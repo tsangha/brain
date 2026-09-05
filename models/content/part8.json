@@ -1924,5 +1924,653 @@
     "pmid": "23345209"
    }
   ]
+ },
+ "Area Lateral Occipital 1": {
+  "summary": "Lateral occipital area 1 is a small retinotopic map on the lateral surface of the occipital lobe, in front of the dorsal part of V3 and below V3A and V3B, around the lunate and middle occipital sulci. Larsson and Heeger described it in 2006 with its neighbour LO2 as two hemifield maps lying inside the broader object-selective lateral occipital complex. In Glasser's parcellation it sits between V3CD behind and LO2 and the MT complex in front.",
+  "why": "LO1 is the first stage of the lateral pathway from retinotopic cortex to the shape-selective cortex that recognises objects. It shows that object cortex is not a homogeneous blob but contains ordered maps, and it is the map most specialised for the orientation of contours.",
+  "function": "LO1 contains a complete representation of the opposite visual hemifield, mirror-reversed relative to LO2, and its neurons respond to the orientation of edges more than to complete shapes; transcranial magnetic stimulation over LO1 disrupts orientation discrimination while stimulation over LO2 disrupts shape discrimination. It lies within the lateral occipital complex, the region first identified by Malach in 1995 as responding more to pictures of objects than to scrambled versions, and it feeds forward to LO2 and the ventral object areas. Its HCP task profile includes responses to tools and shapes, and its connectivity is with the neighbouring visual areas rather than with the parietal or frontal lobes.",
+  "lesion": "Bilateral damage to the lateral occipital cortex, classically from carbon monoxide poisoning as in the patient D.F. studied by Goodale and Milner, produces visual form agnosia: the patient cannot recognise or copy shapes or judge the orientation of a slot, yet can post a card into the slot accurately because the dorsal stream is spared. Unilateral lateral occipital lesions produce a contralateral field defect and subtle deficits in recognising objects from unusual views.",
+  "connections": {
+   "inputs": [
+    "Third Visual Area",
+    "Second Visual Area",
+    "Area V3CD",
+    "Fourth Visual Area",
+    "Pulvinar"
+   ],
+   "outputs": [
+    "Area Lateral Occipital 2",
+    "Area Lateral Occipital 3",
+    "Posterior InferoTemporal complex",
+    "Middle Temporal Area",
+    "Area PH"
+   ]
+  },
+  "facts": [
+   "The patient D.F., who lost the lateral occipital complex on both sides, has no measurable activity in this region when viewing objects yet grasps them almost normally.",
+   "LO1 and LO2 were discovered by mapping the visual field with slowly rotating wedges in cortex that had been assumed to be non-retinotopic.",
+   "Object-selective lateral occipital cortex was one of the first specialised regions found with functional MRI, in 1995, before the fusiform face area."
+  ],
+  "related": [
+   "Area Lateral Occipital 2",
+   "Area Lateral Occipital 3",
+   "Area V3CD",
+   "Third Visual Area",
+   "Middle Temporal Area",
+   "Posterior InferoTemporal complex",
+   "Middle occipital sulcus and lunate sulcus",
+   "MT+ Complex and Neighboring Visual Areas"
+  ],
+  "refs": [
+   {
+    "title": "Two retinotopic visual areas in human lateral occipital cortex",
+    "authors": "Larsson J et al.",
+    "year": 2006,
+    "pmid": "17182764"
+   },
+   {
+    "title": "Specialized and independent processing of orientation and shape in visual field maps LO1 and LO2",
+    "authors": "Silson EH et al.",
+    "year": 2013,
+    "pmid": "23377127"
+   },
+   {
+    "title": "Object-related activity revealed by functional magnetic resonance imaging in human occipital cortex",
+    "authors": "Malach R et al.",
+    "year": 1995,
+    "pmid": "7667258"
+   },
+   {
+    "title": "Ventral occipital lesions impair object recognition but not object-directed grasping: an fMRI study",
+    "authors": "James TW et al.",
+    "year": 2003,
+    "pmid": "14506065"
+   }
+  ]
+ },
+ "Middle Temporal Area": {
+  "summary": "The middle temporal area, MT or V5, is the brain's motion area, a small heavily myelinated patch on the lateral surface at the junction of the occipital and temporal lobes, near the back end of the inferior temporal sulcus and the anterior occipital sulcus. It was named in the owl monkey, where it lies on the middle temporal gyrus, and the name stuck even though in humans it lies further back. It is the core of the MT complex that also includes MST, FST and V4t.",
+  "why": "MT is the clearest case of a cortical area devoted to one perceptual attribute. Almost every neuron in it is tuned to the direction and speed of motion, its loss abolishes the perception of movement, and experiments on it have provided the field's best evidence of how neuronal activity becomes a perceptual decision.",
+  "function": "MT receives fast, magnocellular-dominated input from layer 4B of V1, from the thick stripes of V2 and from V3, and it also receives a small direct projection from the lateral geniculate nucleus and pulvinar that bypasses V1. Its neurons are arranged in columns by preferred direction, and they compute the true direction of a moving pattern rather than the ambiguous motion of its individual edges. Output goes to MST, which integrates motion across the whole field to estimate self-motion, to the lateral and ventral intraparietal areas, and to the frontal eye field, providing the signals that drive smooth pursuit eye movements. Newsome's group showed that a monkey's decision about the direction of a noisy random-dot display can be predicted from single MT neurons and can be biased by microstimulating a column, work that opened the study of perceptual decision making. In humans the area responds to real and implied motion, to moving dots and to motion aftereffects, and its activity can be disrupted by a single pulse of transcranial magnetic stimulation.",
+  "lesion": "Bilateral damage to MT and its surroundings produces akinetopsia, motion blindness. The patient L.M., described by Zihl in 1983 after a venous infarction, saw the world as a series of stills: she could not pour tea because the liquid seemed frozen, and she found crossing roads terrifying because a distant car would suddenly be near. Her acuity, colour vision and object recognition were normal. Unilateral lesions cause milder motion deficits in the opposite field and impair smooth pursuit toward the side of the lesion. When V1 is destroyed, the direct geniculate and pulvinar input to MT can preserve an unconscious or crude awareness of moving stimuli in the blind field, the Riddoch phenomenon and part of blindsight.",
+  "connections": {
+   "inputs": [
+    "Primary Visual Cortex",
+    "Second Visual Area",
+    "Third Visual Area",
+    "Lateral geniculate body",
+    "Pulvinar"
+   ],
+   "outputs": [
+    "Medial Superior Temporal Area",
+    "Area FST",
+    "Area V4t",
+    "Area Lateral IntraParietal dorsal",
+    "Frontal Eye Fields"
+   ]
+  },
+  "facts": [
+   "MT is so densely myelinated that it can be seen as a bright spot on MRI myelin maps and was recognised by Flechsig in the 1920s as an early-myelinating patch.",
+   "About nine in ten MT neurons are direction selective, compared with fewer than a third in V1.",
+   "Dubner and Zeki discovered the motion area in the macaque in 1971; Allman and Kaas named it MT in the owl monkey the same year.",
+   "Microstimulation of a single direction column in MT can shift a monkey's judgement of motion direction by as much as adding coherent motion to the display.",
+   "MT responds to the implied motion in a still photograph of a running athlete, and to the motion aftereffect that follows staring at a waterfall."
+  ],
+  "related": [
+   "Medial Superior Temporal Area",
+   "Area FST",
+   "Area V4t",
+   "Area Lateral Occipital 1",
+   "Area V3CD",
+   "Primary Visual Cortex",
+   "Area Lateral IntraParietal dorsal",
+   "Anterior occipital sulcus and preoccipital notch"
+  ],
+  "refs": [
+   {
+    "title": "Selective disturbance of movement vision after bilateral brain damage",
+    "authors": "Zihl J et al.",
+    "year": 1983,
+    "pmid": "6850272"
+   },
+   {
+    "title": "A selective impairment of motion perception following lesions of the middle temporal visual area (MT)",
+    "authors": "Newsome WT et al.",
+    "year": 1988,
+    "pmid": "3385495"
+   },
+   {
+    "title": "Structure and function of visual area MT",
+    "authors": "Born RT et al.",
+    "year": 2005,
+    "pmid": "16022593"
+   },
+   {
+    "title": "Cortical microstimulation influences perceptual judgements of motion direction",
+    "authors": "Salzman CD et al.",
+    "year": 1990,
+    "pmid": "2366872"
+   },
+   {
+    "title": "Cytoarchitectonic analysis of the human extrastriate cortex in the region of V5/MT+: a probabilistic, stereotaxic map of area hOc5",
+    "authors": "Malikovic A et al.",
+    "year": 2007,
+    "pmid": "16603710"
+   }
+  ]
+ },
+ "ProStriate Area": {
+  "summary": "The prostriate area is a thin, lightly myelinated strip of cortex at the front end of the calcarine sulcus, where the far-peripheral representation of V1 and V2 meets the retrosplenial cortex and the isthmus of the cingulate gyrus. It was described by Sanides in the 1960s as a primitive, poorly laminated belt around the striate cortex and was largely forgotten until it was rediscovered by anatomists in monkeys and then by functional MRI in humans. Glasser placed it with the posterior cingulate areas as one of four transitional areas in the parieto-occipital region.",
+  "why": "Prostriata is a visual area that does not fit the usual hierarchy. It has enormous receptive fields, responds best to very fast motion in the far periphery, and connects directly with limbic and motor cortex rather than with the other visual areas. It is a candidate for an ancient alarm pathway that warns of things approaching from the edge of vision.",
+  "function": "Mikellidou and colleagues mapped the human area in 2017 and found a complete representation of the visual field compressed into a few millimetres, with receptive fields that span tens of degrees and a strong preference for stimuli in the far periphery moving at speeds too fast for the other visual areas. In monkeys it receives input from the peripheral V1 and from the pulvinar and projects to the cingulate motor cortex, the retrosplenial cortex and the medial temporal lobe. These properties suggest a fast, coarse channel that alerts the brain to sudden peripheral motion and helps orient the body, and possibly a role in self-motion signals for navigation. In the HCP data it is activated by working-memory and relational tasks and deactivated during face viewing, a profile that separates it from V1 and V2; its function in humans remains inferred from these imaging and comparative anatomical findings.",
+  "lesion": "No human syndrome has been attributed to the prostriate area, and its position deep in the anterior calcarine sulcus means it is usually damaged together with the retrosplenial cortex and peripheral V1 in posterior cerebral artery infarction. In rodents, bilateral lesions of the homologous area impair spatial learning, hinting at a navigational role.",
+  "connections": {
+   "inputs": [
+    "Primary Visual Cortex",
+    "Second Visual Area",
+    "Pulvinar",
+    "Lateral geniculate body",
+    "Dorsal Transitional Visual Area"
+   ],
+   "outputs": [
+    "RetroSplenial Complex",
+    "Parieto-Occipital Sulcus Area 1",
+    "Ventral Area 24d",
+    "PreSubiculum",
+    "Area ventral 23 a+b"
+   ]
+  },
+  "facts": [
+   "The area's name means 'before the striate cortex'; Sanides considered it a relic of the earliest visual cortex in mammalian evolution.",
+   "Its receptive fields are among the largest in the visual system, and it responds to motion at speeds above 100 degrees per second that leave MT silent.",
+   "It is the only visual area with a direct projection to the cingulate motor areas, described by Morecraft, Rockland and Van Hoesen in the monkey in 2000.",
+   "Prostriata is among the least myelinated areas on HCP myelin maps, in striking contrast to the heavily myelinated V1 next to it."
+  ],
+  "related": [
+   "Primary Visual Cortex",
+   "Second Visual Area",
+   "RetroSplenial Complex",
+   "Dorsal Transitional Visual Area",
+   "Parieto-Occipital Sulcus Area 1",
+   "Calcarine sulcus",
+   "Pericalcarine cortex",
+   "Posterior cingulate gyrus, ventral part (isthmus)"
+  ],
+  "refs": [
+   {
+    "title": "Area Prostriata in the Human Brain",
+    "authors": "Mikellidou K et al.",
+    "year": 2017,
+    "pmid": "28966090"
+   },
+   {
+    "title": "Visual system: prostriata--a visual area off the beaten path",
+    "authors": "Rockland KS",
+    "year": 2012,
+    "pmid": "22835792"
+   },
+   {
+    "title": "Localization of area prostriata and its projection to the cingulate motor cortex in the rhesus monkey",
+    "authors": "Morecraft RJ et al.",
+    "year": 2000,
+    "pmid": "10667987"
+   },
+   {
+    "title": "A multi-modal parcellation of human cerebral cortex",
+    "authors": "Glasser MF et al.",
+    "year": 2016,
+    "pmid": "27437579"
+   }
+  ]
+ },
+ "Area PGs": {
+  "summary": "Area PGs is the superior part of the angular gyrus, the posterior half of the inferior parietal lobule that caps the end of the superior temporal sulcus. It lies between area PFm in front, area PGp behind, the intraparietal area IP1 above and area PGi below, and corresponds to the upper part of Brodmann area 39 and of the cytoarchitectonic area PGa. Glasser split the angular gyrus into PGs, PGi and PGp on the basis of task and connectivity differences.",
+  "why": "The angular gyrus is one of the great convergence zones of the human brain, greatly expanded relative to monkeys, where visual, auditory and somatosensory information meet language, number and memory. PGs is its default-mode component: it is active when we recall the past, understand the meaning of words and stories or imagine the future, and it goes quiet when attention turns outward.",
+  "function": "Meta-analyses of semantic processing put the angular gyrus at the top of the list of regions engaged by meaning, and PGs specifically is a node of the default-mode network with strong connectivity to the posterior cingulate, medial prefrontal cortex and hippocampal system. It is active during successful recollection of episodes, in proportion to the vividness and confidence of the memory, during comprehension of sentences and stories and during mental arithmetic that uses learned facts. Seghier proposed that it acts as a cross-modal hub that integrates and buffers information from many sources so that it can be manipulated. In the HCP data PGs is deactivated by demanding perceptual tasks and activated by the story and social contrasts, distinguishing it from the attention-related PGp behind it.",
+  "lesion": "Left angular gyrus lesions, usually from inferior-division middle cerebral artery infarction, produce Gerstmann's syndrome: agraphia, acalculia, finger agnosia and confusion of left and right, often with alexia and anomia. Dejerine's 1891 patient with alexia and agraphia had a lesion here. Right angular gyrus damage contributes to hemispatial neglect, in which the patient ignores the left side of space, and to anosognosia. Patients with angular gyrus lesions on either side recall past events with less detail and confidence, although they are not amnesic. Stimulation of the right angular gyrus during epilepsy surgery has induced out-of-body experiences.",
+  "connections": {
+   "inputs": [
+    "Area PFm Complex",
+    "Area PGp",
+    "Area IntraParietal 1",
+    "Area STSd posterior",
+    "Pulvinar"
+   ],
+   "outputs": [
+    "Area PGi",
+    "Area 31pd",
+    "Area ventral 23 a+b",
+    "Area 8Ad",
+    "Middle longitudinal fasciculus"
+   ]
+  },
+  "facts": [
+   "The inferior parietal lobule has expanded so much in human evolution that no macaque area corresponds cleanly to the angular gyrus.",
+   "Blanke's group induced an out-of-body experience by stimulating the right angular gyrus in a patient awaiting epilepsy surgery in 2002.",
+   "Josef Gerstmann described his tetrad in the 1920s and it is still used, though it is now regarded as a disconnection of several nearby systems rather than one area's function.",
+   "The angular gyrus is one of the last regions to myelinate and one of the most heavily connected in the human connectome."
+  ],
+  "related": [
+   "Area PGi",
+   "Area PGp",
+   "Area PFm Complex",
+   "Area IntraParietal 1",
+   "Area STSd posterior",
+   "Angular gyrus (inferior parietal lobule)",
+   "Inferior Parietal Cortex",
+   "Default A"
+  ],
+  "refs": [
+   {
+    "title": "The angular gyrus: multiple functions and multiple subdivisions",
+    "authors": "Seghier ML",
+    "year": 2013,
+    "pmid": "22547530"
+   },
+   {
+    "title": "The human inferior parietal cortex: cytoarchitectonic parcellation and interindividual variability",
+    "authors": "Caspers S et al.",
+    "year": 2006,
+    "pmid": "16949304"
+   },
+   {
+    "title": "Functional-anatomic fractionation of the brain's default network",
+    "authors": "Andrews-Hanna JR et al.",
+    "year": 2010,
+    "pmid": "20188659"
+   },
+   {
+    "title": "Where is the semantic system? A critical review and meta-analysis of 120 functional neuroimaging studies",
+    "authors": "Binder JR et al.",
+    "year": 2009,
+    "pmid": "19329570"
+   },
+   {
+    "title": "A disconnection account of Gerstmann syndrome: functional neuroanatomy evidence",
+    "authors": "Rusconi E et al.",
+    "year": 2009,
+    "pmid": "19938150"
+   }
+  ]
+ },
+ "Area STSd posterior": {
+  "summary": "Area STSd posterior is the cortex of the upper (dorsal) bank of the posterior superior temporal sulcus, the long groove that separates the superior and middle temporal gyri. It lies below the auditory association areas A4 and A5 of the superior temporal gyrus and above STSv posterior, and reaches back toward the temporo-parieto-occipital junction. Glasser grouped it with the auditory association areas because it responds to speech and voice.",
+  "why": "The posterior superior temporal sulcus is where hearing meets seeing for social purposes: it is engaged by speech, voices, faces in motion, eye gaze and the movements of living things, and it is a key node of the network for reading other people's minds. It is also part of the classical Wernicke's territory for language comprehension.",
+  "function": "Deen and colleagues showed that the posterior STS contains distinct but neighbouring patches responding to language, to voices, to faces, to biological motion and to theory-of-mind stories, with the dorsal posterior bank leaning toward speech and voice. Neurons in the monkey STS respond to faces, to the direction of gaze and to body movements, and human imaging shows the region combining lip movements with heard speech, the basis of the McGurk illusion in which a seen mouth changes the syllable one hears. In the HCP data STSd posterior is strongly activated by the story-listening contrast, more on the left, and its connectivity is with the auditory belt and parabelt, the perisylvian language area and the inferior frontal cortex. It is best described as a multisensory area for speech and social signals, with the boundary between its dorsal and ventral halves drawn from MRI features.",
+  "lesion": "Left posterior superior temporal lesions from inferior-division middle cerebral artery infarction produce Wernicke's aphasia: fluent but empty speech with paraphasias and poor comprehension, though modern lesion mapping places the core of the comprehension deficit slightly lower, in the posterior middle temporal gyrus. Bilateral lesions of the superior temporal cortex cause pure word deafness, in which hearing is intact but speech sounds like a foreign language. Right posterior STS damage impairs the perception of biological motion and of gaze direction, and transcranial magnetic stimulation over this site disrupts biological motion perception in healthy people.",
+  "connections": {
+   "inputs": [
+    "Auditory 5 Complex",
+    "Auditory 4 Complex",
+    "Area STSv posterior",
+    "Area TemporoParietoOccipital Junction 1",
+    "Middle Temporal Area"
+   ],
+   "outputs": [
+    "PeriSylvian Language Area",
+    "Area 44",
+    "Area 45",
+    "Area STSd anterior",
+    "Arcuate fasciculus"
+   ]
+  },
+  "facts": [
+   "The superior temporal sulcus is the longest sulcus in the temporal lobe and one of the few that is deeper on the left than the right in most people.",
+   "The McGurk effect, in which seeing 'ga' while hearing 'ba' produces the percept 'da', depends on the posterior STS and is abolished by stimulating it magnetically.",
+   "Face-selective and voice-selective patches lie within a few millimetres of one another in the posterior STS, allowing a person's face and voice to be matched.",
+   "Hein and Knight titled a 2008 review 'Superior temporal sulcus - it's my area: or is it?' because so many cognitive fields have claimed the region."
+  ],
+  "related": [
+   "Area STSv posterior",
+   "Area STSd anterior",
+   "Auditory 5 Complex",
+   "Area TemporoParietoOccipital Junction 1",
+   "PeriSylvian Language Area",
+   "Superior Temporal Visual Area",
+   "Superior temporal sulcus (parallel sulcus)",
+   "Auditory Association Cortex"
+  ],
+  "refs": [
+   {
+    "title": "Functional Organization of Social Perception and Cognition in the Superior Temporal Sulcus",
+    "authors": "Deen B et al.",
+    "year": 2015,
+    "pmid": "26048954"
+   },
+   {
+    "title": "Superior temporal sulcus--It's my area: or is it?",
+    "authors": "Hein G et al.",
+    "year": 2008,
+    "pmid": "18457502"
+   },
+   {
+    "title": "Social perception from visual cues: role of the STS region",
+    "authors": "Allison T et al.",
+    "year": 2000,
+    "pmid": "10859571"
+   },
+   {
+    "title": "Repetitive TMS over posterior STS disrupts perception of biological motion",
+    "authors": "Grossman ED et al.",
+    "year": 2005,
+    "pmid": "16039692"
+   }
+  ]
+ },
+ "Superior Temporal Visual Area": {
+  "summary": "The superior temporal visual area lies at the back of the superior temporal sulcus where it rises toward the angular gyrus, at the junction of the temporal and parietal lobes. It sits behind STSd posterior, below the perisylvian language area, and in front of TPOJ1. Glasser placed it in the temporo-parieto-occipital junction group and gave it a name from the macaque literature for a visually responsive area at the upper end of the sulcus.",
+  "why": "STV is part of the temporoparietal junction, one of the most argued-over regions of the human brain, claimed by the language system, the social brain and the attention system. It is the visual member of that cluster, responding to motion and to seen speech, and it is one of the areas whose profile differs between hemispheres.",
+  "function": "In the HCP data the left STV is activated by the story contrast and both sides respond to visual motion and social stimuli, and its connectivity links it to the motion areas MT and MST, the perisylvian language area and the inferior frontal gyrus. Rolls and colleagues' language connectome places it in a semantic network that specialises in auditory and facial-motion information useful for understanding speech and intentions. Given its inputs, a plausible role is integrating visual movement, particularly of faces and mouths, with speech and with the parietal spatial system, but this is an inference from connectivity and imaging rather than an established function; the macaque homology is also uncertain.",
+  "lesion": "No syndrome is specific to STV. Left temporoparietal lesions from inferior-division middle cerebral artery infarction produce Wernicke's aphasia and conduction aphasia, and right temporoparietal lesions produce hemispatial neglect and impaired social perception. Electrical stimulation of the right temporoparietal junction has evoked out-of-body experiences, and seizures arising here cause vestibular sensations and distortions of body image.",
+  "connections": {
+   "inputs": [
+    "Area STSd posterior",
+    "Middle Temporal Area",
+    "Medial Superior Temporal Area",
+    "Area TemporoParietoOccipital Junction 1",
+    "Area PGi"
+   ],
+   "outputs": [
+    "PeriSylvian Language Area",
+    "Area 55b",
+    "Area 44",
+    "Area PGs",
+    "Middle longitudinal fasciculus"
+   ]
+  },
+  "facts": [
+   "The temporoparietal junction was where Blanke's group first induced an out-of-body experience by electrical stimulation in 2002.",
+   "STV is one of the left-lateralised language-responsive areas in the HCP data, alongside 55b, PSL and 44.",
+   "Its macaque namesake was defined by visual responses at the top of the superior temporal sulcus, but whether the two are truly homologous is unresolved."
+  ],
+  "related": [
+   "PeriSylvian Language Area",
+   "Area STSd posterior",
+   "Area TemporoParietoOccipital Junction 1",
+   "Area PGi",
+   "Middle Temporal Area",
+   "Area 55b",
+   "Temporo-Parieto-Occipital Junction",
+   "Superior temporal sulcus (parallel sulcus)"
+  ],
+  "refs": [
+   {
+    "title": "A multi-modal parcellation of human cerebral cortex",
+    "authors": "Glasser MF et al.",
+    "year": 2016,
+    "pmid": "27437579"
+   },
+   {
+    "title": "The human language effective connectome",
+    "authors": "Rolls ET et al.",
+    "year": 2022,
+    "pmid": "35659999"
+   },
+   {
+    "title": "Integration of auditory and visual information about objects in superior temporal sulcus",
+    "authors": "Beauchamp MS et al.",
+    "year": 2004,
+    "pmid": "15003179"
+   },
+   {
+    "title": "Stimulating illusory own-body perceptions",
+    "authors": "Blanke O et al.",
+    "year": 2002,
+    "pmid": "12239558"
+   }
+  ]
+ },
+ "Area TemporoParietoOccipital Junction 3": {
+  "summary": "TPOJ3 is the most posterior of the three temporo-parieto-occipital junction areas, lying where the back of the superior temporal sulcus meets the lateral occipital cortex, between TPOJ2 in front, area PGp above and the MT complex behind. It is a newly named area with no direct Brodmann equivalent, overlapping the border of areas 39 and 19.",
+  "why": "TPOJ3 is the occipital end of the temporoparietal junction, where the ventral attention system that reorients us to unexpected events meets the motion-processing cortex. It helps explain why right temporoparietal lesions cause neglect and why visual motion so readily captures attention.",
+  "function": "In the HCP data TPOJ3 responds to visual motion and to attention-demanding tasks, and its connectivity is with the MT complex, the intraparietal sulcus and the more anterior TPOJ areas. Mars and colleagues divided the right temporoparietal junction by connectivity into a posterior part linked with parietal and lateral occipital cortex and an anterior part linked with the insula and frontal cortex; TPOJ3 falls in the posterior part. Corbetta's ventral attention network, which detects behaviourally relevant stimuli and interrupts ongoing processing, is centred on the temporoparietal junction, so a role in reorienting attention to moving or salient events is a reasonable inference, though not one established by direct recording or focal lesion.",
+  "lesion": "Right temporoparietal damage from middle cerebral artery infarction is the commonest cause of hemispatial neglect and of extinction, in which a stimulus on the left goes unnoticed when one appears on the right at the same time. Lesions extending into the lateral occipital cortex add contralateral field defects and impaired motion perception. Left-sided lesions here contribute to alexia and to the comprehension deficits of Wernicke's aphasia.",
+  "connections": {
+   "inputs": [
+    "Middle Temporal Area",
+    "Medial Superior Temporal Area",
+    "Area PGp",
+    "Area TemporoParietoOccipital Junction 2",
+    "Area Lateral Occipital 3"
+   ],
+   "outputs": [
+    "Area TemporoParietoOccipital Junction 2",
+    "Area PGi",
+    "Area IntraParietal 0",
+    "Area 8Av",
+    "Middle longitudinal fasciculus"
+   ]
+  },
+  "facts": [
+   "The temporoparietal junction is larger and more strongly connected on the right, matching the right-hemisphere dominance for spatial attention.",
+   "Glasser's TPOJ areas are numbered 1 to 3 from front to back because no cardinal-axis label captured their arrangement.",
+   "Neglect after right temporoparietal stroke can be so severe that patients shave or make up only the right half of the face."
+  ],
+  "related": [
+   "Area TemporoParietoOccipital Junction 2",
+   "Area TemporoParietoOccipital Junction 1",
+   "Area PGp",
+   "Middle Temporal Area",
+   "Medial Superior Temporal Area",
+   "Area Lateral Occipital 3",
+   "Temporo-Parieto-Occipital Junction",
+   "Salience / ventral attention B"
+  ],
+  "refs": [
+   {
+    "title": "A multi-modal parcellation of human cerebral cortex",
+    "authors": "Glasser MF et al.",
+    "year": 2016,
+    "pmid": "27437579"
+   },
+   {
+    "title": "Connectivity-based subdivisions of the human right \"temporoparietal junction area\": evidence for different areas participating in different cortical networks",
+    "authors": "Mars RB et al.",
+    "year": 2012,
+    "pmid": "21955921"
+   },
+   {
+    "title": "The reorienting system of the human brain: from environment to theory of mind",
+    "authors": "Corbetta M et al.",
+    "year": 2008,
+    "pmid": "18466742"
+   },
+   {
+    "title": "Control of goal-directed and stimulus-driven attention in the brain",
+    "authors": "Corbetta M et al.",
+    "year": 2002,
+    "pmid": "11994752"
+   }
+  ]
+ },
+ "Area OP4/PV": {
+  "summary": "Area OP4, also called the parietal ventral area PV, is the most lateral and anterior of the four somatosensory areas on the parietal operculum, the upper bank of the Sylvian fissure behind the central sulcus. It lies on the subcentral gyrus and the outer edge of the operculum, next to area 43 and the face region of the postcentral gyrus, with OP1 (the classic secondary somatosensory area) medial and behind it. It corresponds to Brodmann areas 43 and 40 at the operculum.",
+  "why": "OP4 is the second full body map of the parietal operculum, discovered when Disbrow and Krubitzer showed that the human secondary somatosensory region actually contains two mirror-image maps, SII and PV, as in other mammals. Its connections point toward motor cortex, making it the opercular area most concerned with using touch to guide action.",
+  "function": "OP4 contains a somatotopic map that is a mirror image of the map in OP1, with the two sharing a face representation at their border. Eickhoff's connectivity analyses found that OP4 is linked chiefly with primary somatosensory and motor cortex, ventral premotor cortex and the inferior parietal lobule, whereas OP1 connects with higher parietal areas; the proposal is that OP4 handles sensorimotor integration, such as the tactile feedback used in grasping and in moving the mouth during speech, while OP1 handles tactile recognition. Neurons here have large bilateral receptive fields and respond to touch on both sides of the body. In the HCP data OP4 is activated by movement of the hand and tongue in the motor task and by somatosensory stimulation.",
+  "lesion": "Damage to the parietal operculum, usually from middle cerebral artery branch infarction, impairs tactile recognition of objects and tactile learning on the opposite side and sometimes on both sides, and can produce a persistent central pain syndrome because the opercular-insular cortex is the main cortical target of the pain pathway. Lesions at the anterior operculum add the dysarthria and facial weakness of the opercular syndrome. Seizures arising here produce tingling or pain in the face and hand, often bilateral, which distinguishes them from postcentral seizures.",
+  "connections": {
+   "inputs": [
+    "Primary Sensory Cortex",
+    "Area 1",
+    "Area 43",
+    "Area OP1/SII",
+    "Thalamus"
+   ],
+   "outputs": [
+    "Ventral Area 6",
+    "Primary Motor Cortex",
+    "Area PF opercular",
+    "Frontal OPercular Area 1",
+    "Area OP2-3/VS"
+   ]
+  },
+  "facts": [
+   "The parietal ventral area was first described in squirrels and monkeys by Krubitzer's group before Disbrow located it in humans with fMRI in 2000.",
+   "OP4 was the last of the four opercular areas to receive a cytoarchitectonic map, in Eickhoff's 2006 parcellation of the operculum.",
+   "Opercular somatosensory neurons are among the few in cortex with receptive fields covering both hands, which is why patients can lose tactile learning bilaterally after a one-sided lesion."
+  ],
+  "related": [
+   "Area OP1/SII",
+   "Area OP2-3/VS",
+   "Area 43",
+   "Area PF opercular",
+   "Frontal OPercular Area 1",
+   "Primary Sensory Cortex",
+   "Subcentral gyrus (central operculum) and sulci",
+   "Posterior Opercular Cortex"
+  ],
+  "refs": [
+   {
+    "title": "The human parietal operculum. I. Cytoarchitectonic mapping of subdivisions",
+    "authors": "Eickhoff SB et al.",
+    "year": 2006,
+    "pmid": "15888607"
+   },
+   {
+    "title": "Somatotopic organization of cortical fields in the lateral sulcus of Homo sapiens: evidence for SII and PV",
+    "authors": "Disbrow E et al.",
+    "year": 2000,
+    "pmid": "10701752"
+   },
+   {
+    "title": "Anatomical and functional connectivity of cytoarchitectonic areas within the human parietal operculum",
+    "authors": "Eickhoff SB et al.",
+    "year": 2010,
+    "pmid": "20445067"
+   },
+   {
+    "title": "The somatotopic organization of cytoarchitectonic areas on the human parietal operculum",
+    "authors": "Eickhoff SB et al.",
+    "year": 2007,
+    "pmid": "17032710"
+   }
+  ]
+ },
+ "Anterior IntraParietal Area": {
+  "summary": "The anterior intraparietal area lies in the front part of the intraparietal sulcus, where it meets the postcentral sulcus, on the lateral bank near the junction of the superior and inferior parietal lobules. It borders area 2 in front, area 7PC above, area PFt below and the lateral intraparietal areas behind. It is the human counterpart of the macaque area AIP identified by Sakata and colleagues, and lies across the border of Brodmann areas 7 and 40.",
+  "why": "AIP is the grasping area. It works out from the sight of an object how the hand should be shaped to pick it up, and sends that plan to the ventral premotor cortex. Its discovery in monkeys and its confirmation in humans by lesion and imaging studies gave the dorsal visual stream its clearest job description: vision for action.",
+  "function": "Murata and Sakata recorded neurons in monkey AIP that respond to the shape, size and orientation of objects to be grasped, some only when the object is seen, some only during the grasp, and some to both; the area forms a loop with the premotor area F5, where the grasp is executed. In humans, Culham showed that grasping activates AIP far more than reaching to the same object, and the area responds to the manipulability of tools and to the sight of graspable shapes. It also carries tactile and proprioceptive signals from the adjacent area 2 that update the grip as the fingers close. In the HCP data AIP is engaged by the motor task and by tool viewing and its connectivity is with the ventral premotor cortex and the somatosensory areas of the hand.",
+  "lesion": "Binkofski and colleagues showed that patients with lesions confined to the anterior intraparietal sulcus can reach accurately to an object but fail to preshape the hand: the fingers open too wide or close at the wrong time, and the grip has to be corrected by touch. The same territory is involved in tactile apraxia, the inability to explore objects with the hand, and in the limb apraxia that follows left parietal strokes, in which patients cannot pantomime tool use. More extensive superior parietal lesions add optic ataxia, misreaching under visual guidance.",
+  "connections": {
+   "inputs": [
+    "Area 2",
+    "Area 7PC",
+    "Area Lateral IntraParietal ventral",
+    "Ventral IntraParietal Complex",
+    "Posterior InferoTemporal complex"
+   ],
+   "outputs": [
+    "Rostral Area 6",
+    "Ventral Area 6",
+    "Area PFt",
+    "Area 44",
+    "Superior longitudinal fasciculus III"
+   ]
+  },
+  "facts": [
+   "Sakata's group in Tokyo discovered the grasp neurons of AIP in the late 1980s while recording from monkeys reaching for differently shaped objects.",
+   "Reversible inactivation of AIP with muscimol leaves monkeys able to reach but unable to shape the hand to the object.",
+   "Human AIP also responds when people watch someone else grasp, forming part of the parietal half of the mirror system.",
+   "The area is one of the few parietal regions where a monkey-human homology is widely accepted, thanks to matching lesion effects and imaging responses."
+  ],
+  "related": [
+   "Area 2",
+   "Area 7PC",
+   "Area PFt",
+   "Rostral Area 6",
+   "Ventral Area 6",
+   "Area Lateral IntraParietal ventral",
+   "Ventral IntraParietal Complex",
+   "Postcentral sulcus"
+  ],
+  "refs": [
+   {
+    "title": "Human anterior intraparietal area subserves prehension: a combined lesion and functional MRI activation study",
+    "authors": "Binkofski F et al.",
+    "year": 1998,
+    "pmid": "9595971"
+   },
+   {
+    "title": "Selectivity for the shape, size, and orientation of objects for grasping in neurons of monkey parietal area AIP",
+    "authors": "Murata A et al.",
+    "year": 2000,
+    "pmid": "10805659"
+   },
+   {
+    "title": "Visually guided grasping produces fMRI activation in dorsal but not ventral stream brain areas",
+    "authors": "Culham JC et al.",
+    "year": 2003,
+    "pmid": "12961051"
+   },
+   {
+    "title": "The functional organization of the intraparietal sulcus in humans and monkeys",
+    "authors": "Grefkes C et al.",
+    "year": 2005,
+    "pmid": "16011542"
+   }
+  ]
+ },
+ "Medial Area 7P": {
+  "summary": "Medial area 7P is the posterior part of area 7 on the medial surface of the superior parietal lobule, the dorsal precuneus, just above the parieto-occipital sulcus. It lies behind medial area 7A, above area 7m and the parieto-occipital sulcus area POS2, and is continuous over the hemisphere's margin with lateral area 7P. It is Brodmann area 7 cortex and overlaps the cytoarchitectonic area 7P of Scheperjans.",
+  "why": "The dorsal precuneus is the medial node of the dorsal attention network, the system that directs the eyes and hands to locations in space. Medial 7P is its posterior part, close to the visual areas of the parieto-occipital sulcus, and it belongs to the parietal machinery whose bilateral loss produces the disabling spatial disorder of Balint's syndrome.",
+  "function": "Cavanna and Trimble's review places visuospatial imagery, shifts of attention and the planning of eye and reaching movements in the dorsal precuneus, distinct from the self-referential functions of the more ventral precuneus. In the HCP data medial 7P is activated by working-memory and relational tasks and by movement, and its connectivity is with the intraparietal sulcus, the frontal eye field and the dorsal premotor cortex. Rolls and colleagues found that 7Pm and 7Am send effective connectivity to the parahippocampal areas, suggesting a route by which spatial and visuomotor information reaches the memory system. A role in spatial attention and in coordinating eye and hand movements toward targets is well supported for the region; the border with 7Am is an MRI-derived subdivision.",
+  "lesion": "Bilateral lesions of the superior parietal lobule and parieto-occipital region, typically from watershed infarction between the middle and posterior cerebral artery territories or from the posterior cortical atrophy variant of Alzheimer's disease, cause Balint's syndrome: simultanagnosia (seeing only one object at a time), optic ataxia (misreaching for what is seen) and ocular apraxia (difficulty directing gaze voluntarily). Unilateral superior parietal lesions cause optic ataxia in the opposite visual field and hand, and difficulty shifting attention away from the side of the lesion.",
+  "connections": {
+   "inputs": [
+    "Medial Area 7A",
+    "Parieto-Occipital Sulcus Area 2",
+    "Area V6A",
+    "Area 7m",
+    "Pulvinar"
+   ],
+   "outputs": [
+    "Lateral Area 7P",
+    "Area Lateral IntraParietal dorsal",
+    "Frontal Eye Fields",
+    "ParaHippocampal Area 1",
+    "Superior longitudinal fasciculus I"
+   ]
+  },
+  "facts": [
+   "The precuneus is one of the least studied regions of the cortex relative to its size because it is hidden in the medial fissure and rarely damaged in isolation.",
+   "Balint described his syndrome in 1909 in a patient with bilateral parieto-occipital softening; the patient could see only one object at a time however large or small.",
+   "The dorsal precuneus has among the highest resting metabolic rates in the brain and is one of the first regions to lose glucose metabolism in Alzheimer's disease."
+  ],
+  "related": [
+   "Medial Area 7A",
+   "Lateral Area 7P",
+   "Area 7m",
+   "Parieto-Occipital Sulcus Area 2",
+   "Area V6A",
+   "Area Lateral IntraParietal dorsal",
+   "Precuneus",
+   "Superior Parietal Cortex"
+  ],
+  "refs": [
+   {
+    "title": "Observer-independent cytoarchitectonic mapping of the human superior parietal cortex",
+    "authors": "Scheperjans F et al.",
+    "year": 2008,
+    "pmid": "17644831"
+   },
+   {
+    "title": "The precuneus: a review of its functional anatomy and behavioural correlates",
+    "authors": "Cavanna AE et al.",
+    "year": 2006,
+    "pmid": "16399806"
+   },
+   {
+    "title": "Cortical control of visually guided reaching: evidence from patients with optic ataxia",
+    "authors": "Karnath HO et al.",
+    "year": 2005,
+    "pmid": "15716470"
+   },
+   {
+    "title": "Psychoanatomical substrates of Bálint's syndrome",
+    "authors": "Rizzo M et al.",
+    "year": 2002,
+    "pmid": "11796765"
+   }
+  ]
  }
 }

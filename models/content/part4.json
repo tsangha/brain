@@ -1851,5 +1851,665 @@
     "pmid": "20547229"
    }
   ]
+ },
+ "Lingual gyrus (medial occipitotemporal gyrus, lingual part)": {
+  "summary": "The lingual gyrus is the tongue-shaped convolution on the underside of the occipital lobe, lying between the calcarine sulcus above and the collateral sulcus below and running forward to become continuous with the parahippocampal gyrus. Its upper part, in the lower bank of the calcarine sulcus, is primary visual cortex for the upper half of the opposite visual field.",
+  "why": "It is the lower half of the brain's retinal map and the beginning of the ventral pathway that turns vision into recognition. Its damage produces the upper-quadrant blindness that pairs with the cuneus, and lesions of its front end are the classical cause of cortical colour blindness.",
+  "function": "The lingual gyrus holds Brodmann area 17 in the calcarine bank, with the ventral halves of V2 and V3 (Brodmann 18) further down and the ventral occipital areas VO1 and VO2 and the human V4 near its boundary with the fusiform gyrus. Because the visual field is inverted in the cortex, the lower bank of the calcarine sulcus, and hence the lingual gyrus, represents the contralateral upper visual field, with the horizontal meridian along the floor of the sulcus. The ventral V2 and V3 maps each contain a quarter-field representation that mirrors its neighbour, the pattern Sereno used to define their borders with functional MRI.\n\nThe anterior lingual gyrus and adjacent fusiform cortex are the region most reliably activated by colour, and the anterior lingual gyrus also participates in scene processing, as the parahippocampal place area extends into it. The gyrus feeds the fusiform gyrus with early shape and colour information and connects to the parahippocampal cortex and, through the inferior longitudinal fasciculus, to the anterior temporal lobe. It is supplied by the calcarine and temporo-occipital branches of the posterior cerebral artery.",
+  "lesion": "A lesion confined to the lingual gyrus produces a contralateral superior quadrantanopia, pie in the sky, which must be distinguished from the same field defect produced by damage to Meyer's loop of the optic radiation in the temporal lobe. Damage to the anterior lingual and medial fusiform region causes cerebral achromatopsia: the world looks grey or washed out, colours cannot be named or matched, yet form vision is intact. It is usually accompanied by a superior quadrantanopia because the two regions share blood supply, and when bilateral it is often joined by prosopagnosia; Zeki's review traces the syndrome to Verrey's 1888 patient, and Bouvier and Engel's meta-analysis of cases locates the critical lesion in ventral occipital cortex just in front of V1.\n\nA left posterior cerebral artery infarct that destroys the lingual gyrus and the splenium of the corpus callosum produces alexia without agraphia (Dejerine's 1892 syndrome): the patient writes fluently but cannot read what he has written, because visual information from the intact right hemisphere cannot reach the left-hemisphere reading system. Occipital seizures arising here produce coloured elementary hallucinations in the upper contralateral field.",
+  "connections": {
+   "inputs": [
+    "Lateral geniculate body",
+    "Optic radiation",
+    "Cuneus",
+    "Pulvinar",
+    "Corpus callosum"
+   ],
+   "outputs": [
+    "Lateral occipitotemporal gyrus",
+    "Parahippocampal gyrus",
+    "Cuneus",
+    "Inferior longitudinal fasciculus",
+    "Superior colliculus"
+   ]
+  },
+  "facts": [
+   "Louis Verrey described the first patient with acquired colour blindness from a brain lesion in 1888, a woman whose right visual field turned grey after a stroke in the left lingual and fusiform gyri; the finding was disputed for nearly a century.",
+   "Upper visual field is mapped below the calcarine sulcus and lower field above it, so a lesion in the lingual gyrus blinds the sky and one in the cuneus blinds the floor.",
+   "Dejerine's 1892 patient Oscar C., a retired merchant, lost the ability to read but not to write; his autopsy showed exactly the lingual gyrus and splenium lesion that disconnection theory predicts.",
+   "The name comes from lingua, the Latin for tongue, because the gyrus tapers forward like a tongue toward the parahippocampal gyrus."
+  ],
+  "related": [
+   "Lingual gyrus",
+   "Calcarine sulcus",
+   "Cuneus",
+   "Lateral occipitotemporal gyrus",
+   "Collateral sulcus",
+   "Parahippocampal gyrus",
+   "Optic radiation",
+   "Posterior cerebral artery"
+  ],
+  "refs": [
+   {
+    "title": "Brodmann's areas 17 and 18 brought into stereotaxic space-where and how variable?",
+    "authors": "Amunts K et al.",
+    "year": 2000,
+    "pmid": "10686118"
+   },
+   {
+    "title": "Behavioral deficits and cortical damage loci in cerebral achromatopsia",
+    "authors": "Bouvier SE et al.",
+    "year": 2006,
+    "pmid": "15858161"
+   },
+   {
+    "title": "A century of cerebral achromatopsia",
+    "authors": "Zeki S",
+    "year": 1990,
+    "pmid": "2276043"
+   },
+   {
+    "title": "The anatomic basis of pure alexia",
+    "authors": "Damasio AR et al.",
+    "year": 1983,
+    "pmid": "6685830"
+   },
+   {
+    "title": "Borders of multiple visual areas in humans revealed by functional magnetic resonance imaging",
+    "authors": "Sereno MI et al.",
+    "year": 1995,
+    "pmid": "7754376"
+   }
+  ]
+ },
+ "Calcarine sulcus": {
+  "summary": "The calcarine sulcus is the deep horizontal cleft on the medial surface of the occipital lobe that runs forward from the occipital pole to meet the parieto-occipital sulcus, splitting the cuneus above from the lingual gyrus below. Most of the primary visual cortex lies hidden in its walls.",
+  "why": "It is the fold that holds the brain's map of the retina, and it is so deep and constant that its shape predicts the location of primary visual cortex better than any coordinate system. Its two banks divide the visual world into upper and lower halves.",
+  "function": "The sulcus is two to three centimetres deep and bulges into the posterior horn of the lateral ventricle as the calcar avis, the ridge from which it takes its name. About two-thirds of Brodmann area 17 lies within the sulcus and only a third on the visible surfaces of the cuneus and lingual gyrus. The retinotopic map is laid out along it: the fovea at the posterior end near the pole, the periphery progressively further forward, and the extreme monocular temporal crescent at the anterior tip near the junction with the parieto-occipital sulcus. The upper bank represents the lower visual field, the lower bank the upper visual field, and the horizontal meridian runs along the floor. Hinds and colleagues showed that V1 can be located to within a few millimetres from the geometry of the sulcus alone. The calcarine artery, a branch of the posterior cerebral artery, runs along the sulcus and is the vessel whose occlusion causes hemianopia.",
+  "lesion": "Infarction of the calcarine artery causes a contralateral homonymous hemianopia, frequently with macular sparing; a lesion of one bank alone causes a quadrantanopia. Because the sulcus is deep and the anterior part represents far peripheral vision, small anterior lesions produce a temporal crescent defect in one eye only, the one field defect from a cortical lesion that is not homonymous. Bilateral calcarine damage causes cortical blindness with preserved pupil reflexes, and in some patients Anton's syndrome of denial. Cortical spreading depression in migraine begins here, and the sulcus is the site of the earliest occipital changes in posterior reversible encephalopathy. Electrodes placed along the calcarine cortex have been used since Brindley's 1968 experiments to evoke phosphenes for visual prostheses.",
+  "connections": {
+   "inputs": [
+    "Lateral geniculate body",
+    "Optic radiation"
+   ],
+   "outputs": [
+    "Cuneus",
+    "Lingual gyrus",
+    "Occipital pole"
+   ]
+  },
+  "facts": [
+   "Calcar avis means cock's spur; the sulcus pushes a spur-shaped ridge into the lateral ventricle, which early anatomists likened to the spur on a rooster's leg.",
+   "Roughly two-thirds of primary visual cortex is buried in the calcarine sulcus, so only a small part of the area that Gennari's stripe defines is visible on the surface.",
+   "The anterior tip of the sulcus holds the temporal crescent, a sliver of far peripheral vision seen by one eye only; its loss is the single non-homonymous defect a cortical lesion can produce.",
+   "Stensaas and colleagues found that the surface area of V1 in the calcarine region varies almost threefold between individuals, and the whole map can shift by a centimetre relative to skull landmarks."
+  ],
+  "related": [
+   "Calcarine sulcus",
+   "Cuneus",
+   "Lingual gyrus",
+   "Occipital pole",
+   "Parieto-occipital sulcus",
+   "Optic radiation",
+   "Lateral geniculate body",
+   "Posterior cerebral artery"
+  ],
+  "refs": [
+   {
+    "title": "The representation of the visual field in human striate cortex. A revision of the classic Holmes map",
+    "authors": "Horton JC et al.",
+    "year": 1991,
+    "pmid": "2043069"
+   },
+   {
+    "title": "Accurate prediction of V1 location from cortical folds in a surface coordinate system",
+    "authors": "Hinds OP et al.",
+    "year": 2008,
+    "pmid": "18055222"
+   },
+   {
+    "title": "The topography and variability of the primary visual cortex in man",
+    "authors": "Stensaas SS et al.",
+    "year": 1974,
+    "pmid": "4826600"
+   },
+   {
+    "title": "Brodmann's areas 17 and 18 brought into stereotaxic space-where and how variable?",
+    "authors": "Amunts K et al.",
+    "year": 2000,
+    "pmid": "10686118"
+   }
+  ]
+ },
+ "Angular gyrus (inferior parietal lobule)": {
+  "summary": "The angular gyrus is the posterior half of the inferior parietal lobule, the convolution that caps the upturned end of the superior temporal sulcus where the parietal, temporal and occipital lobes meet. It is Brodmann area 39 and lies behind the supramarginal gyrus and below the intraparietal sulcus.",
+  "why": "It is one of the brain's great convergence zones, where reading, arithmetic, spatial attention, memory retrieval and the sense of one's own body all meet. Its damage on the left gives the tetrad of Gerstmann's syndrome and the loss of reading and writing; on the right it contributes to neglect and to out-of-body experiences.",
+  "function": "Cytoarchitecturally the angular gyrus is area 39, which Caspers and colleagues subdivided into an anterior area PGa and a posterior PGp. It is heteromodal association cortex that receives already-processed information from visual, auditory and somatosensory cortices and from the hippocampal system, and it is one of the most expanded cortical regions in humans relative to monkeys. It is a core node of the default mode network and of Binder's semantic system, activated by understanding words and sentences, by retrieving facts including arithmetic facts, and by recollecting episodes.\n\nThe left angular gyrus is central to reading and writing, linking letter shapes to sounds and meaning, and to exact calculation; Seghier's review shows how different tasks engage its subdivisions. The right angular gyrus, as part of the temporoparietal junction, reorients attention to unexpected events, supports thinking about other people's beliefs, and integrates vestibular, visual and proprioceptive signals into a sense of where the body is: Blanke's stimulation of this region in an epilepsy patient produced the sensation of floating above and looking down on her own body. The angular artery, the terminal branch of the middle cerebral artery, supplies it, and it lies at the triple watershed of the anterior, middle and posterior cerebral territories.",
+  "lesion": "Damage to the left angular gyrus produces Gerstmann's syndrome: agraphia, acalculia, finger agnosia and left-right confusion, sometimes with alexia and constructional difficulty; Rusconi and colleagues argue that the four signs co-occur because white matter pathways beneath the gyrus are interrupted rather than because a single module is destroyed, but the localising value remains. Dejerine's 1891 case of alexia with agraphia was a left angular lesion. Larger left lesions produce anomia and a transcortical sensory or Wernicke-type aphasia.\n\nRight angular lesions cause hemispatial neglect, constructional apraxia and dressing apraxia, and abnormal experiences of the body ranging from autoscopy to disowning a limb. The angular gyrus is a classic site of watershed infarction after hypotension and of embolic infarcts to the angular artery, and it atrophies in the logopenic variant of primary progressive aphasia and in posterior cortical atrophy. Developmental dyscalculia is associated with reduced grey matter and activation in this region, and the angular gyrus is among the last cortical areas to complete myelination, which some link to the late acquisition of reading.",
+  "connections": {
+   "inputs": [
+    "Superior temporal gyrus",
+    "Middle temporal gyrus",
+    "Lateral occipital gyrus (Middle occipital gyrus)",
+    "Precuneus",
+    "Posterior cingulate cortex",
+    "Pulvinar",
+    "Middle longitudinal fasciculus"
+   ],
+   "outputs": [
+    "Rostral middle frontal gyrus",
+    "Triangular part of inferior frontal gyrus",
+    "Parahippocampal gyrus",
+    "Supramarginal gyrus",
+    "Superior longitudinal fasciculus II",
+    "Arcuate fasciculus",
+    "Caudate nucleus"
+   ]
+  },
+  "facts": [
+   "Josef Gerstmann described finger agnosia in 1924 and added agraphia, acalculia and left-right disorientation over the following years; whether the four form a true syndrome has been argued about ever since.",
+   "Blanke's 2002 report of an out-of-body experience evoked by stimulating the right angular gyrus made this the first such experience produced on demand in a laboratory.",
+   "The angular gyrus caps the superior temporal sulcus and sits at the meeting point of three lobes, which is also the meeting point of three arterial territories.",
+   "The region shows some of the greatest surface expansion between macaque and human of any cortical area, in step with the human-specific capacities of reading and arithmetic.",
+   "Norman Geschwind called the inferior parietal lobule the association area of association areas, because its inputs come only from other association cortices."
+  ],
+  "related": [
+   "Angular gyrus",
+   "Supramarginal gyrus",
+   "Inferior parietal lobe",
+   "Superior temporal sulcus",
+   "Intraparietal sulcus",
+   "Lateral occipital gyrus (Middle occipital gyrus)",
+   "Arcuate fasciculus",
+   "Parietal branches of middle cerebral artery"
+  ],
+  "refs": [
+   {
+    "title": "The angular gyrus: multiple functions and multiple subdivisions",
+    "authors": "Seghier ML",
+    "year": 2013,
+    "pmid": "22547530"
+   },
+   {
+    "title": "The enigma of Gerstmann's syndrome revisited: a telling tale of the vicissitudes of neuropsychology",
+    "authors": "Rusconi E et al.",
+    "year": 2010,
+    "pmid": "19903731"
+   },
+   {
+    "title": "Where is the semantic system? A critical review and meta-analysis of 120 functional neuroimaging studies",
+    "authors": "Binder JR et al.",
+    "year": 2009,
+    "pmid": "19329570"
+   },
+   {
+    "title": "Stimulating illusory own-body perceptions",
+    "authors": "Blanke O et al.",
+    "year": 2002,
+    "pmid": "12239558"
+   },
+   {
+    "title": "The human inferior parietal cortex: cytoarchitectonic parcellation and interindividual variability",
+    "authors": "Caspers S et al.",
+    "year": 2006,
+    "pmid": "16949304"
+   }
+  ]
+ },
+ "Postcentral gyrus": {
+  "summary": "The postcentral gyrus is the ridge of cortex immediately behind the central sulcus, running from the lateral fissure up over the top of the hemisphere and onto its medial surface. It is the primary somatosensory cortex, the first cortical stop for touch, pressure, vibration and the sense of limb position.",
+  "why": "This is where the body is first laid out on the cortex, the sensory homunculus with its giant hands and lips. It gives us the ability to know what an object is by feel, and its damage produces a distinctive pattern of sensory loss in which crude sensation survives while discrimination fails.",
+  "function": "The gyrus contains four cytoarchitectonic strips, each with its own map of the body: area 3a in the floor of the central sulcus (muscle spindle and proprioceptive input), area 3b on the posterior bank (the true primary cutaneous cortex, receiving the densest input from the ventral posterior thalamus), area 1 on the crown (texture and rapidly adapting input) and area 2 on the posterior slope (shape, size and joint position). Kaas showed that what was long called SI is therefore four areas, and Geyer's group mapped them in the human. Inputs arrive from the ventral posterolateral nucleus for the body and the ventral posteromedial nucleus for the face; outputs go to the secondary somatosensory cortex in the parietal operculum, to areas 5 and 7 behind, to the motor cortex in front, and down to the thalamus, dorsal column nuclei and spinal cord.\n\nThe body is mapped upside down with the leg medially, the hand at the level of the motor hand knob and the face laterally, and the map is distorted by receptor density so that the fingertips, lips and tongue occupy most of it. High-field functional MRI can resolve individual fingers within area 3b. The map is plastic: Merzenich showed in monkeys that it reorganises after amputation or training, and Flor found that the degree of reorganisation in human amputees predicts phantom limb pain. The middle cerebral artery's central and anterior parietal branches supply the lateral gyrus and the anterior cerebral artery supplies the leg area medially.",
+  "lesion": "A lesion of the postcentral gyrus, most often from a middle cerebral artery branch infarct, produces the cortical sensory syndrome on the opposite side of the body: pain and temperature and crude touch are largely preserved, but the patient cannot recognise objects placed in the hand (astereognosis), identify numbers traced on the skin (agraphaesthesia), tell two nearby points apart, localise touch accurately, or judge the position of the fingers, and stimuli on the affected side are extinguished when both sides are touched at once. Bassetti and Bogousslavsky documented these patterns in parietal stroke and showed that small infarcts can produce a pseudoradicular loss confined to the hand or face. The hand becomes clumsy through loss of feedback even without weakness.\n\nSeizures beginning here cause tingling or numbness that marches along the body in the sequence of the homunculus, and Penfield's stimulation produced the same sensations; the responses that gave the sensory homunculus its shape were evoked from this gyrus. Rarely, cortical lesions cause a pseudothalamic pain syndrome. The gyrus is mapped by somatosensory evoked potentials, whose phase reversal across the central sulcus identifies the motor strip during surgery.",
+  "connections": {
+   "inputs": [
+    "Thalamus",
+    "Medial lemniscus",
+    "Superior thalamic radiation",
+    "Precentral gyrus",
+    "Superior parietal lobule"
+   ],
+   "outputs": [
+    "Precentral gyrus",
+    "Superior parietal lobule",
+    "Supramarginal gyrus",
+    "Insula",
+    "Thalamus",
+    "Corticospinal tract",
+    "Corpus callosum"
+   ]
+  },
+  "facts": [
+   "Penfield's homunculus was built from about 400 awake operations; most of the sensory responses came from this gyrus, which is why the sensory and motor figures look so alike.",
+   "The fingertip is represented by an area of cortex hundreds of times larger, per square millimetre of skin, than the back, mirroring the density of touch receptors.",
+   "Blind Braille readers who use several fingers develop an enlarged and sometimes disordered map of those fingers in area 3b.",
+   "Somatosensory evoked potentials reverse polarity across the central sulcus; surgeons use this phase reversal to find the motor cortex before cutting.",
+   "The postcentral gyrus is thinner than the precentral gyrus and lacks Betz cells, which is how Brodmann and later anatomists told the two apart in sections."
+  ],
+  "related": [
+   "Postcentral gyrus",
+   "Central sulcus",
+   "Postcentral sulcus",
+   "Precentral gyrus",
+   "Paracentral gyrus and sulcus",
+   "Superior parietal lobule",
+   "Medial lemniscus",
+   "Thalamus"
+  ],
+  "refs": [
+   {
+    "title": "Areas 3a, 3b, and 1 of human primary somatosensory cortex",
+    "authors": "Geyer S et al.",
+    "year": 1999,
+    "pmid": "10385582"
+   },
+   {
+    "title": "What, if anything, is SI? Organization of first somatosensory area of cortex",
+    "authors": "Kaas JH",
+    "year": 1983,
+    "pmid": "6401864"
+   },
+   {
+    "title": "Mapping human somatosensory cortex in individual subjects with 7T functional MRI",
+    "authors": "Sanchez-Panchuelo RM et al.",
+    "year": 2010,
+    "pmid": "20164393"
+   },
+   {
+    "title": "Phantom-limb pain as a perceptual correlate of cortical reorganization following arm amputation",
+    "authors": "Flor H et al.",
+    "year": 1995,
+    "pmid": "7777055"
+   },
+   {
+    "title": "Sensory syndromes in parietal stroke",
+    "authors": "Bassetti C et al.",
+    "year": 1993,
+    "pmid": "8413950"
+   }
+  ]
+ },
+ "Postcentral sulcus": {
+  "summary": "The postcentral sulcus is the groove behind the postcentral gyrus, running roughly parallel to the central sulcus from near the lateral fissure up to the superior margin of the hemisphere. It separates the primary somatosensory cortex in front from the superior parietal lobule and supramarginal gyrus behind.",
+  "why": "It is the border between the cortex that receives sensation and the cortex that interprets it, and its anterior wall contains somatosensory area 2, the strip that judges the shape of objects and the position of joints. The intraparietal sulcus usually springs from it.",
+  "function": "Zlatkina and Petrides described five morphological patterns of the postcentral sulcus; it is usually in two segments, a superior and an inferior, separated by a gyral bridge, and its inferior end often joins the sylvian fissure while its superior end may reach the medial surface. Its depth is about one and a half to two centimetres. The anterior bank is area 2 of the somatosensory cortex, mapped by Grefkes and colleagues, whose neurons respond to the shape and orientation of objects in the hand and to limb position; the posterior bank is area 5 above and the anterior intraparietal region below, cortex that combines touch with vision to guide grasping. The intraparietal sulcus branches off its posterior wall in most brains. Central and parietal branches of the middle cerebral artery run in and across it.",
+  "lesion": "The sulcus has no syndrome of its own. Lesions of its anterior bank produce the discriminative losses of area 2 damage, especially astereognosis, impaired judgement of finger position and difficulty shaping the hand to grasp, out of proportion to any loss of simple touch. Lesions extending across it into the superior parietal lobule add optic ataxia and tactile neglect. Because it lies within the territory of middle cerebral artery parietal branches it is involved in parietal branch infarcts.",
+  "connections": {
+   "inputs": [
+    "Postcentral gyrus",
+    "Thalamus"
+   ],
+   "outputs": [
+    "Superior parietal lobule",
+    "Supramarginal gyrus",
+    "Intraparietal sulcus",
+    "Precentral gyrus"
+   ]
+  },
+  "facts": [
+   "Area 2, the strip in the anterior wall of the sulcus, is the only somatosensory area whose neurons respond to the shape of an object rather than to touch at a single point.",
+   "Most postcentral sulci come in two pieces; a single continuous sulcus running from the sylvian fissure to the midline occurs in a minority of hemispheres.",
+   "The intraparietal sulcus takes its origin from the postcentral sulcus in most brains, so the two sulci together form a T or Y shape on the lateral parietal surface."
+  ],
+  "related": [
+   "Postcentral sulcus",
+   "Postcentral gyrus",
+   "Central sulcus",
+   "Superior parietal lobule",
+   "Supramarginal gyrus",
+   "Intraparietal sulcus"
+  ],
+  "refs": [
+   {
+    "title": "Morphological patterns of the postcentral sulcus in the human brain",
+    "authors": "Zlatkina V et al.",
+    "year": 2010,
+    "pmid": "20653030"
+   },
+   {
+    "title": "Human somatosensory area 2: observer-independent cytoarchitectonic mapping, interindividual variability, and population map",
+    "authors": "Grefkes C et al.",
+    "year": 2001,
+    "pmid": "11506535"
+   },
+   {
+    "title": "Automatic parcellation of human cortical gyri and sulci using standard anatomical nomenclature",
+    "authors": "Destrieux C et al.",
+    "year": 2010,
+    "pmid": "20547229"
+   }
+  ]
+ },
+ "Parieto-occipital sulcus": {
+  "summary": "The parieto-occipital sulcus is the deep cleft on the medial surface of the hemisphere that separates the precuneus of the parietal lobe from the cuneus of the occipital lobe. It runs downward and forward from the superior margin to meet the calcarine sulcus above the splenium, and a short segment of it notches the lateral surface.",
+  "why": "It is the only true lobar boundary of the occipital lobe and one of the deepest sulci in the brain. Its banks hide the human counterparts of the monkey areas V6 and V6A, which analyse the flow of the visual scene during movement and guide the arm to visual targets.",
+  "function": "The sulcus is about three centimetres deep and forms with the calcarine sulcus a Y whose stem points toward the splenium; the wedge between the two limbs is the cuneus. Its walls contain the far peripheral representations of V2 and V3 at their anterior edge, and Pitzalis and colleagues used wide-field retinotopic mapping to identify area V6 in the dorsal-most part of the sulcus, a map of the whole contralateral hemifield with an emphasis on the periphery and a preference for the optic flow generated by self-motion. Just above it in the anterior bank they identified V6A, a visuomotor area that responds when the arm reaches toward a visual target. This region, sometimes called the superior parieto-occipital cortex, is the medial part of the dorsal stream and connects to the dorsal premotor cortex for reaching. The parieto-occipital artery of the posterior cerebral artery runs in the sulcus, and the cortex of the anterior bank is close to the territory of the anterior cerebral artery, making the sulcus a watershed line.",
+  "lesion": "Lesions of the parieto-occipital region cause optic ataxia, inaccurate reaching to objects in peripheral vision with intact reaching to the same objects when they are looked at directly; Karnath and Perenin's lesion overlap places the critical damage in the parieto-occipital junction and intraparietal sulcus. Bilateral lesions here, typically from watershed infarction, are the core of Balint's syndrome, in which optic ataxia is joined by an inability to move the eyes to targets and simultanagnosia, the perception of only one object at a time. The region is also an early site of posterior cortical atrophy and of posterior reversible encephalopathy syndrome, and posterior cerebral artery infarcts that spread forward from the calcarine sulcus reach it.",
+  "connections": {
+   "inputs": [
+    "Cuneus",
+    "Precuneus",
+    "Pulvinar",
+    "Superior parietal lobule"
+   ],
+   "outputs": [
+    "Superior parietal lobule",
+    "Caudal middle frontal gyrus",
+    "Precuneus",
+    "Superior longitudinal fasciculus I"
+   ]
+  },
+  "facts": [
+   "The sulcus is the only line on the medial surface that anatomists agree separates the parietal from the occipital lobe; on the lateral surface the boundary is drawn by convention.",
+   "Area V6 in the depths of the sulcus responds to the expanding optic flow produced by walking forward, a signal the brain uses to judge heading.",
+   "Rezso Balint described his syndrome in 1909 in a patient with bilateral parieto-occipital softening; the patient could see an object but could not reach it or notice a second one beside it."
+  ],
+  "related": [
+   "Parieto-occipital sulcus",
+   "Cuneus",
+   "Precuneus",
+   "Calcarine sulcus",
+   "Superior parietal lobule",
+   "Anterior occipital sulcus",
+   "Posterior cerebral artery"
+  ],
+  "refs": [
+   {
+    "title": "Wide-field retinotopy defines human cortical visual area v6",
+    "authors": "Pitzalis S et al.",
+    "year": 2006,
+    "pmid": "16870741"
+   },
+   {
+    "title": "The human homologue of macaque area V6A",
+    "authors": "Pitzalis S et al.",
+    "year": 2013,
+    "pmid": "23770406"
+   },
+   {
+    "title": "Cortical control of visually guided reaching: evidence from patients with optic ataxia",
+    "authors": "Karnath HO et al.",
+    "year": 2005,
+    "pmid": "15716470"
+   },
+   {
+    "title": "The occipital lobe convexity sulci and gyri",
+    "authors": "Alves RV et al.",
+    "year": 2012,
+    "pmid": "22339163"
+   }
+  ]
+ },
+ "Superior parietal lobule": {
+  "summary": "The superior parietal lobule is the upper part of the outer surface of the parietal lobe, above the intraparietal sulcus and behind the postcentral sulcus, continuing over the top of the hemisphere into the precuneus. It corresponds to Brodmann areas 5 and 7.",
+  "why": "It is the cortex that turns what we see and feel into where things are relative to our own body, and it steers the hand and the eyes to reach them. It is the seat of the dorsal visual stream and of spatial attention, and its bilateral damage produces the bewildering Balint's syndrome.",
+  "function": "Area 5 at the front receives input from somatosensory area 2 and combines touch with limb position to build a representation of the body's configuration; area 7 behind it receives visual input from V3A, V6 and MT and from the pulvinar and lateral posterior thalamus. Scheperjans and colleagues subdivided the human lobule into seven cytoarchitectonic areas (5L, 5M, 5Ci, 7A, 7P, 7M and 7PC). Together they perform the visuomotor transformations that let us reach for a cup without looking at our hand, grasp with the right hand shape, and keep track of objects as the eyes move; Culham and Valyear's review maps reaching to the parieto-occipital region and grasping to the anterior intraparietal region at the lobule's border.\n\nThe lobule is the parietal node of the dorsal attention network described by Corbetta and Shulman, working with the frontal eye field to shift attention voluntarily across space, and it is engaged by mental rotation, spatial working memory and the recognition of objects by touch (stereognosis). It sends outputs to the dorsal premotor cortex through the first branch of the superior longitudinal fasciculus and to the cerebellum through the pontine nuclei. Parietal branches of the middle cerebral artery supply the lateral surface, the anterior cerebral artery the precuneus, and the region borders the posterior cerebral territory, so it lies in the posterior watershed.",
+  "lesion": "Unilateral damage causes optic ataxia, misreaching to objects in the contralateral visual field or with the contralateral hand, together with astereognosis, impaired judgement of limb position and, with left lesions, difficulty with skilled movement. Bilateral damage, classically from watershed infarction after hypotension, from posterior reversible encephalopathy or from posterior cortical atrophy, produces Balint's syndrome: optic ataxia, ocular apraxia (inability to shift gaze voluntarily to a new target) and simultanagnosia, in which the patient sees only one object or fragment at a time and cannot describe a picture as a whole. Rizzo and Vecera's review shows that the damage typically involves the superior parietal and parieto-occipital cortex on both sides.\n\nRight superior parietal lesions contribute to neglect and to difficulty dressing and copying figures, though the inferior parietal lobule and temporoparietal junction are more critical for neglect. The lobule atrophies in posterior cortical atrophy and in corticobasal degeneration, whose limb apraxia and alien limb reflect its damage, and it is a common site of parietal glioma and of meningiomas along the superior sagittal sinus.",
+  "connections": {
+   "inputs": [
+    "Postcentral gyrus",
+    "Postcentral sulcus",
+    "Cuneus",
+    "Parieto-occipital sulcus",
+    "Pulvinar",
+    "Intralaminar and lateral posterior nuclei",
+    "Precuneus"
+   ],
+   "outputs": [
+    "Caudal middle frontal gyrus",
+    "Precentral gyrus",
+    "Superior frontal gyrus",
+    "Intraparietal sulcus",
+    "Superior longitudinal fasciculus I",
+    "Pons",
+    "Corticopontine tract (parietal)"
+   ]
+  },
+  "facts": [
+   "Ungerleider and Mishkin's 1982 division of vision into a ventral what pathway and a dorsal where pathway placed the superior parietal lobule at the end of the where stream; Milner and Goodale later recast it as the how pathway for action.",
+   "Balint's patient could light a cigarette but not by looking at it; his hand found the match only when guided by touch.",
+   "Area 5 neurons in monkeys respond both to touch on the arm and to the sight of an object approaching the same part of the arm, coding the space immediately around the body.",
+   "Simultanagnosia patients shown a picture of a kitchen scene will describe a single spoon or a single tap and insist there is nothing else, though acuity is normal.",
+   "Posterior cortical atrophy, described by Frank Benson in 1988, is an Alzheimer variant that starts here and in the occipital lobe and presents with Balint-like visual disorientation rather than forgetfulness."
+  ],
+  "related": [
+   "Superior parietal lobule",
+   "Intraparietal sulcus",
+   "Precuneus",
+   "Postcentral gyrus",
+   "Postcentral sulcus",
+   "Parieto-occipital sulcus",
+   "Superior longitudinal fasciculus I",
+   "Caudal middle frontal gyrus"
+  ],
+  "refs": [
+   {
+    "title": "Observer-independent cytoarchitectonic mapping of the human superior parietal cortex",
+    "authors": "Scheperjans F et al.",
+    "year": 2008,
+    "pmid": "17644831"
+   },
+   {
+    "title": "Human parietal cortex in action",
+    "authors": "Culham JC et al.",
+    "year": 2006,
+    "pmid": "16563735"
+   },
+   {
+    "title": "Cortical control of visually guided reaching: evidence from patients with optic ataxia",
+    "authors": "Karnath HO et al.",
+    "year": 2005,
+    "pmid": "15716470"
+   },
+   {
+    "title": "Psychoanatomical substrates of Bálint's syndrome",
+    "authors": "Rizzo M et al.",
+    "year": 2002,
+    "pmid": "11796765"
+   },
+   {
+    "title": "Control of goal-directed and stimulus-driven attention in the brain",
+    "authors": "Corbetta M et al.",
+    "year": 2002,
+    "pmid": "11994752"
+   }
+  ]
+ },
+ "Intraparietal sulcus and transverse parietal sulci": {
+  "summary": "The intraparietal sulcus is the long groove that runs backward and downward across the lateral parietal lobe from the postcentral sulcus toward the occipital lobe, dividing the superior parietal lobule above from the inferior parietal lobule below. The transverse parietal sulci are short side branches that cut across the superior parietal lobule from it.",
+  "why": "The cortex buried in this sulcus is where the brain represents number, plans eye movements, shapes the hand for grasping and holds a map of what deserves attention. It is one of the most functionally dense folds in the brain and a hub of the dorsal attention network.",
+  "function": "The sulcus is about two centimetres deep and six to seven centimetres long; Zlatkina and Petrides found it typically broken into segments and described how the anterior intermediate parietal sulcus of Jensen branches off it between the supramarginal and angular gyri. Its anterior end and banks contain the cytoarchitectonic areas hIP1, hIP2 and hIP3 mapped by Choi and colleagues, and its posterior part carries a series of retinotopic maps (IPS0 to IPS5) that continue the sequence of visual areas from the occipital lobe.\n\nFunctionally, Grefkes and Fink align the human sulcus with the monkey intraparietal areas: an anterior intraparietal region for grasping and object shape, a lateral intraparietal region for saccade planning and the priority map of attention, a ventral intraparietal region for multisensory motion near the face and body, and a medial region for reaching. The horizontal segment of the sulcus is Dehaene's core quantity system, activated by numbers regardless of notation and by comparing magnitudes; its activity scales with the numerical distance between two quantities. The sulcus is the parietal end of the dorsal attention network and of the frontoparietal pathways of the superior longitudinal fasciculus. Middle cerebral artery parietal branches supply it.",
+  "lesion": "Damage to the intraparietal cortex causes optic ataxia when the anterior and middle parts are involved, difficulty preshaping the hand for grasp, and impaired voluntary eye movements toward the opposite side. Bilateral lesions contribute to Balint's syndrome. Left lesions of the horizontal segment produce acalculia in which the sense of approximate quantity is lost, so that the patient cannot say whether 7 is closer to 5 or to 9; developmental dyscalculia is associated with reduced grey matter and activation in the same region, and the sulcus is smaller and more shallow in Turner syndrome, which is accompanied by dyscalculia. Right intraparietal lesions add deficits of visuospatial attention and of tracking several objects at once. The sulcus is involved in parietal branch infarcts and is a boundary in parietal glioma surgery.",
+  "connections": {
+   "inputs": [
+    "Cuneus",
+    "Superior parietal lobule",
+    "Postcentral sulcus",
+    "Lateral occipital gyrus (Middle occipital gyrus)",
+    "Pulvinar"
+   ],
+   "outputs": [
+    "Caudal middle frontal gyrus",
+    "Superior frontal sulcus",
+    "Precentral gyrus",
+    "Superior longitudinal fasciculus I",
+    "Superior longitudinal fasciculus II",
+    "Superior colliculus"
+   ]
+  },
+  "facts": [
+   "Activity in the horizontal intraparietal sulcus rises as two numbers get closer together, the neural counterpart of the fact that people take longer to decide that 8 is larger than 7 than that 8 is larger than 2.",
+   "Monkeys have a separate intraparietal area for each effector: lateral for the eyes, medial for the arm, anterior for the hand; human imaging finds the same sequence along the sulcus.",
+   "The sulcus of Jensen, described in 1870, is a branch of the intraparietal sulcus that separates the supramarginal from the angular gyrus and is still used as a landmark in language mapping.",
+   "Retinotopic maps continue from the occipital lobe up the intraparietal sulcus in a chain of at least six maps, so spatial attention is organised on the same visual coordinates as perception."
+  ],
+  "related": [
+   "Intraparietal sulcus",
+   "Superior parietal lobule",
+   "Inferior parietal lobe",
+   "Angular gyrus",
+   "Supramarginal gyrus",
+   "Sulcus interm prim-Jensen",
+   "Postcentral sulcus",
+   "Transverse occipital sulcus"
+  ],
+  "refs": [
+   {
+    "title": "The functional organization of the intraparietal sulcus in humans and monkeys",
+    "authors": "Grefkes C et al.",
+    "year": 2005,
+    "pmid": "16011542"
+   },
+   {
+    "title": "Three parietal circuits for number processing",
+    "authors": "Dehaene S et al.",
+    "year": 2003,
+    "pmid": "20957581"
+   },
+   {
+    "title": "Cytoarchitectonic identification and probabilistic mapping of two distinct areas within the anterior ventral bank of the human intraparietal sulcus",
+    "authors": "Choi HJ et al.",
+    "year": 2006,
+    "pmid": "16432904"
+   },
+   {
+    "title": "Morphological patterns of the intraparietal sulcus and the anterior intermediate parietal sulcus of Jensen in the human brain",
+    "authors": "Zlatkina V et al.",
+    "year": 2014,
+    "pmid": "25377465"
+   }
+  ]
+ },
+ "Supramarginal gyrus": {
+  "summary": "The supramarginal gyrus is the front half of the inferior parietal lobule, the convolution that arches over the upturned posterior end of the lateral fissure. It lies behind the postcentral sulcus, below the intraparietal sulcus and in front of the angular gyrus, and it is Brodmann area 40.",
+  "why": "On the left it holds the sound patterns of words and the plans for skilled movements, so its damage produces conduction aphasia and ideomotor apraxia. On the right it is part of the temporoparietal junction that keeps attention on the left side of the world; its loss is a major cause of neglect.",
+  "function": "Caspers and colleagues split area 40 into five cytoarchitectonic areas (PFop, PFt, PF, PFm and PFcm) arranged from the operculum outward, each with different connections. The gyrus receives from the somatosensory cortex and secondary somatosensory area in the parietal operculum, from the posterior superior temporal gyrus, and from the vestibular cortex, and it projects forward to the ventral premotor cortex and inferior frontal gyrus through the third branch of the superior longitudinal fasciculus and the arcuate fasciculus, which runs beneath it.\n\nOn the left the supramarginal gyrus is the phonological store of verbal working memory identified by Paulesu and colleagues: it holds the sound form of words for a few seconds while the inferior frontal gyrus rehearses them, and it maps heard speech onto articulation. It also stores the spatiotemporal representations of skilled actions, especially tool use; Buxbaum's lesion analysis places the critical region for tool-use gestures here. On the right it integrates touch, proprioception and vision into a representation of the body and of the space around it, contributes to the sense that one's own actions are one's own, and forms part of the ventral attention network that reorients to unexpected events. The posterior parietal and angular branches of the middle cerebral artery supply it.",
+  "lesion": "Left supramarginal lesions cause conduction aphasia, in which comprehension and fluency are good but repetition is poor and speech is riddled with sound-based errors that the patient notices and tries to correct; the syndrome reflects damage to the gyrus and to the arcuate fasciculus beneath it, as Wernicke predicted and Geschwind's disconnection account elaborated. They also cause ideomotor apraxia, described by Liepmann: the patient knows what a hammer is for but cannot pantomime hammering, uses the hand as the tool, or produces the wrong movement, with both hands affected because the left gyrus holds the plans for both. Agraphia and tactile agnosia may accompany these.\n\nRight lesions, typically from inferior-division middle cerebral artery strokes, produce hemispatial neglect: the patient ignores the left side of space, of the body and of drawings, and may deny the paralysis (anosognosia). Mort's lesion mapping placed the critical damage for neglect in the angular and supramarginal gyri, whereas Karnath argued for the superior temporal gyrus; the debate continues, and both regions of the temporoparietal junction clearly contribute. Right supramarginal damage also impairs the ability to distinguish self-generated from external movements and to take another person's spatial viewpoint.",
+  "connections": {
+   "inputs": [
+    "Postcentral gyrus",
+    "Superior temporal gyrus",
+    "Insula",
+    "Pulvinar",
+    "Angular gyrus",
+    "Vestibular nuclei"
+   ],
+   "outputs": [
+    "Opercular part of inferior frontal gyrus",
+    "Precentral gyrus",
+    "Caudal middle frontal gyrus",
+    "Superior longitudinal fasciculus III",
+    "Arcuate fasciculus",
+    "Putamen"
+   ]
+  },
+  "facts": [
+   "Hugo Liepmann's 1900 patient, a civil servant with a right hemiparesis, could not perform simple gestures on command with his left hand; the study founded the concept of apraxia and pointed to the left parietal lobe.",
+   "People with conduction aphasia hear their own errors and produce a cascade of ever-closer attempts at the word, a phenomenon called conduite d'approche.",
+   "Neglect patients asked to draw a clock crowd all twelve numbers into the right half, and asked to imagine a familiar square describe only the buildings on one side, even in their mind's eye.",
+   "The supramarginal gyrus gets its name because it lies above the end of the sylvian fissure, the margin it wraps around."
+  ],
+  "related": [
+   "Supramarginal gyrus",
+   "Angular gyrus",
+   "Inferior parietal lobe",
+   "Lat Fis-post",
+   "Postcentral gyrus",
+   "Arcuate fasciculus",
+   "Superior longitudinal fasciculus III",
+   "Superior temporal gyrus"
+  ],
+  "refs": [
+   {
+    "title": "The human inferior parietal cortex: cytoarchitectonic parcellation and interindividual variability",
+    "authors": "Caspers S et al.",
+    "year": 2006,
+    "pmid": "16949304"
+   },
+   {
+    "title": "Critical brain regions for tool-related and imitative actions: a componential analysis",
+    "authors": "Buxbaum LJ et al.",
+    "year": 2014,
+    "pmid": "24776969"
+   },
+   {
+    "title": "The neural correlates of the verbal component of working memory",
+    "authors": "Paulesu E et al.",
+    "year": 1993,
+    "pmid": "8455719"
+   },
+   {
+    "title": "The anatomy of visual neglect",
+    "authors": "Mort DJ et al.",
+    "year": 2003,
+    "pmid": "12821519"
+   },
+   {
+    "title": "Disconnexion syndromes in animals and man. I.",
+    "authors": "Geschwind N",
+    "year": 1965,
+    "pmid": "5318481"
+   }
+  ]
+ },
+ "Lateral fissure, posterior ramus": {
+  "summary": "The posterior ramus is the long main course of the lateral (sylvian) fissure, the deep cleft that runs backward and slightly upward along the side of the hemisphere between the frontal and parietal lobes above and the temporal lobe below. It ends by turning up into the supramarginal gyrus as a terminal ascending branch.",
+  "why": "It is the largest fissure of the hemisphere, the roof of the insula and the channel of the middle cerebral artery. Its asymmetry between the two sides, longer and flatter on the left, is one of the oldest structural clues to the left hemisphere's specialisation for language.",
+  "function": "The fissure is about seven centimetres long on the surface and opens into a cavity whose floor is the insula, whose upper wall is the frontoparietal operculum and whose lower wall is the temporal operculum. The superior surface of the temporal lobe inside it carries the planum polare, Heschl's gyrus and the planum temporale, so primary auditory cortex and Wernicke's area lie in its depths. The M2 and M3 segments of the middle cerebral artery and the superficial middle cerebral vein run within it, and the sylvian cistern of cerebrospinal fluid fills it. Rubens and colleagues confirmed Cunningham's nineteenth-century observation that the left posterior ramus is longer and runs more horizontally, while the right turns upward earlier and higher; this is linked to the larger left planum temporale reported by Geschwind and Levitsky and to the general twist of the hemispheres known as the Yakovlevian torque. The asymmetry is present in fetuses and, in weaker form, in great apes.",
+  "lesion": "The fissure is a route rather than a lesion site. Blood from a ruptured middle cerebral artery aneurysm pools in it, and the density of blood in the sylvian cistern on CT is used to grade subarachnoid haemorrhage and predict vasospasm. Occlusion of the middle cerebral artery within the fissure infarcts the opercular cortex on both sides of it, and the fissure is the surgical corridor for aneurysm clipping, insular tumour resection and selective amygdalohippocampectomy. Arachnoid cysts form here more than anywhere else in the brain. Tumours and gliosis in the perisylvian cortex cause the perisylvian syndromes: on the left, aphasia; bilaterally, the anterior opercular syndrome in which voluntary movement of the face, tongue and throat is lost.",
+  "connections": {
+   "inputs": [
+    "Middle cerebral artery (M1-segment)",
+    "Insular branches of middle cerebral artery (M2-segment)"
+   ],
+   "outputs": [
+    "Middle cerebral artery (M3-segment)",
+    "Supramarginal gyrus",
+    "Superior temporal gyrus",
+    "Insula"
+   ]
+  },
+  "facts": [
+   "The fissure is named after Franciscus Sylvius, professor at Leiden, though the first published description in 1641 was by Caspar Bartholin, who credited Sylvius for pointing it out.",
+   "The left sylvian fissure is usually longer and more horizontal than the right, an asymmetry visible on the endocasts of Neanderthals and of Homo erectus.",
+   "Arachnoid cysts occur in the middle cranial fossa in the sylvian fissure more often than at any other site, usually as incidental findings.",
+   "The Fisher grade of subarachnoid haemorrhage, still used to predict vasospasm, was based on how much blood filled the sylvian and other basal cisterns on CT."
+  ],
+  "related": [
+   "Lat Fis-post",
+   "Lat Fis-ant-Vertical",
+   "Lat Fis-ant-Horizont",
+   "Insula",
+   "Supramarginal gyrus",
+   "Superior temporal gyrus",
+   "Temporal plane",
+   "Middle cerebral artery (M1-segment)"
+  ],
+  "refs": [
+   {
+    "title": "Asymmetry of the lateral (sylvian) fissures in man",
+    "authors": "Rubens AB et al.",
+    "year": 1976,
+    "pmid": "945509"
+   },
+   {
+    "title": "Human brain: left-right asymmetries in temporal speech region",
+    "authors": "Geschwind N et al.",
+    "year": 1968,
+    "pmid": "5657070"
+   },
+   {
+    "title": "Mapping brain asymmetry",
+    "authors": "Toga AW et al.",
+    "year": 2003,
+    "pmid": "12511860"
+   },
+   {
+    "title": "Microsurgical anatomy of the temporal lobe: part 2--sylvian fissure region and its clinical application",
+    "authors": "Wen HT et al.",
+    "year": 2009,
+    "pmid": "19934983"
+   }
+  ]
  }
 }

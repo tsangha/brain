@@ -2744,5 +2744,689 @@
     "pmid": "16136173"
    }
   ]
+ },
+ "Visual": {
+  "summary": "The visual network is one of the seven large-scale functional networks that Yeo and colleagues identified in 2011 by clustering resting-state functional MRI from 1,000 healthy young adults. It covers the occipital lobe and its extensions onto the medial, ventral and lateral surfaces, corresponding to the striate and extrastriate visual cortex.",
+  "why": "This is the most anatomically compact and least controversial of the resting-state networks, because it maps almost exactly onto the classical visual cortex, and it serves as a reassuring check that functional clustering of spontaneous brain activity recovers real anatomy. It is important to keep in mind what it is: a statistical community of cortex whose slow spontaneous fluctuations rise and fall together, not a structure with borders that can be seen under a microscope.",
+  "function": "Regions inside the visual network share correlated low-frequency fluctuations in blood oxygenation even when the eyes are closed in a dark scanner, reflecting the dense anatomical wiring among areas V1, V2, V3, V4, V5/MT and the lateral occipital and ventral temporal visual areas. Functionally it is the machinery of seeing: analysing edges, colour, motion and depth, and beginning the recognition of objects, faces, words and scenes. In the 17-network solution the visual cluster splits not by area but by eccentricity, into a central part representing the fovea and a peripheral part, showing that at rest the strongest coupling is between parts of different areas that map the same part of the visual field. The network has few direct resting-state links to the prefrontal cortex; its outward connections run mainly through the dorsal attention network to parietal cortex and through ventral temporal cortex to the limbic and default networks.",
+  "lesion": "Damage to the network's cortex produces the field defects, agnosias and specific perceptual losses described under Brodmann areas 17, 18, 19 and 37, from hemianopia after posterior cerebral artery stroke to prosopagnosia and akinetopsia. As a network, the visual system shows reorganised connectivity in people blind from birth, in whom the occipital cortex couples with language and attention regions and is recruited for Braille and speech. Posterior cortical atrophy, a visual-predominant form of Alzheimer's disease, reduces connectivity of the visual and dorsal attention networks, and migraine with aura and visual snow are associated with altered excitability and connectivity of this network. In schizophrenia and in ageing, the visual network is among the most stable, which makes it a useful control network in clinical studies.",
+  "connections": {
+   "inputs": [
+    "Lateral geniculate body",
+    "Optic radiation",
+    "Pulvinar",
+    "Dorsal attention"
+   ],
+   "outputs": [
+    "Dorsal attention",
+    "Ventral attention",
+    "Default mode",
+    "Limbic",
+    "Superior colliculus"
+   ]
+  },
+  "facts": [
+   "Yeo and colleagues clustered the surfaces of 1,000 subjects using a mixture model and chose 7 and 17 network solutions because they were the most stable across half-splits of the data; the network names were assigned afterwards by comparison with known anatomy.",
+   "Resting-state correlations within the visual cortex are among the strongest in the brain, and the network can be recovered from as little as five minutes of scanning in one person.",
+   "The visual network is present in newborn infants and is one of the first resting-state networks to appear during development, before the frontoparietal and default networks.",
+   "Connectivity of the visual network is as strong with the eyes closed as open, and is preserved in light sleep and under anaesthesia, unlike the higher-order networks.",
+   "In the 17-network solution the split into central and peripheral visual clusters cuts across V1, V2 and V3, meaning that these functional communities do not respect cytoarchitectonic borders."
+  ],
+  "related": [
+   "Visual A (central)",
+   "Visual B (peripheral)",
+   "Brodmann area 17",
+   "Brodmann area 18",
+   "Brodmann area 19",
+   "Calcarine sulcus",
+   "Dorsal attention",
+   "Optic radiation"
+  ],
+  "refs": [
+   {
+    "title": "The organization of the human cerebral cortex estimated by intrinsic functional connectivity",
+    "authors": "Yeo BT et al.",
+    "year": 2011,
+    "pmid": "21653723"
+   },
+   {
+    "title": "Visual field maps in human cortex",
+    "authors": "Wandell BA, Dumoulin SO, Brewer AA",
+    "year": 2007,
+    "pmid": "17964252"
+   },
+   {
+    "title": "Correspondence of the brain's functional architecture during activation and rest",
+    "authors": "Smith SM et al.",
+    "year": 2009,
+    "pmid": "19620724"
+   }
+  ]
+ },
+ "Visual A (central)": {
+  "summary": "Visual A is the central-vision half of the visual network in the 17-network solution of Yeo and colleagues (2011). It covers the occipital pole and the adjacent parts of the calcarine, lateral occipital and ventral occipitotemporal cortex that represent the fovea and the central few degrees of the visual field.",
+  "why": "This cluster shows that spontaneous activity in the visual cortex is organised by what part of the world a region sees rather than by which area it belongs to: the foveal parts of V1, V2, V3 and the lateral occipital complex fluctuate together and separate from their own peripheral halves. It is also the part of the visual system that carries reading, face recognition and every task that needs high acuity.",
+  "function": "Central vision has an enormous cortical magnification, so the foveal representations of the early visual areas occupy a large territory around the occipital pole and are connected by dense short-range fibres. At rest these regions share correlated fluctuations, and during behaviour they support the fine discrimination of detail: reading, recognising faces and objects, and inspecting whatever is fixated. The cluster extends into the ventral temporal cortex where the fusiform face area and visual word form area lie, both of which draw on foveal input, and into the lateral occipital cortex that represents object shape. It couples more strongly with the ventral visual stream and with the default and limbic networks than the peripheral cluster does, consistent with its role in recognition rather than orienting.",
+  "lesion": "Loss of the occipital pole, for example from an embolus lodging at the tip of the posterior cerebral artery or from a watershed infarct at the boundary with the middle cerebral artery territory, produces a central scotoma in the contralateral hemifield or, when bilateral, a loss of central vision with preserved peripheral fields that leaves reading impossible. Macular degeneration deprives this cluster of input and, in some patients, its cortex becomes responsive to peripheral stimuli, an example of adult plasticity. Pure alexia and prosopagnosia follow damage to the ventral extension of the cluster. Because the pole receives collateral supply from the middle cerebral artery, occipital strokes often spare central vision, the macular sparing familiar from hemianopia.",
+  "connections": {
+   "inputs": [
+    "Lateral geniculate body",
+    "Optic radiation",
+    "Visual B (peripheral)",
+    "Pulvinar"
+   ],
+   "outputs": [
+    "Visual B (peripheral)",
+    "Dorsal attention A",
+    "Default mode",
+    "Limbic A (temporal pole)",
+    "Brodmann area 37"
+   ]
+  },
+  "facts": [
+   "The central and peripheral split in the Yeo 17-network solution was one of the results that led Buckner and Yeo to argue that visual cortex is organised into eccentricity-based clusters spanning multiple areas.",
+   "About half of primary visual cortex is devoted to the central ten degrees of vision, which subtends less than one percent of the visual field.",
+   "Foveal representations of V1, V2 and V3 meet at the occipital pole in a confluent region where the borders between the areas cannot be traced retinotopically.",
+   "The central visual cluster is the part of the visual cortex most active during dreaming, consistent with the detailed imagery reported on waking."
+  ],
+  "related": [
+   "Visual",
+   "Visual B (peripheral)",
+   "Brodmann area 17",
+   "Brodmann area 37",
+   "Occipital pole",
+   "Fusiform Face Complex",
+   "Calcarine sulcus"
+  ],
+  "refs": [
+   {
+    "title": "The organization of the human cerebral cortex estimated by intrinsic functional connectivity",
+    "authors": "Yeo BT et al.",
+    "year": 2011,
+    "pmid": "21653723"
+   },
+   {
+    "title": "Borders, map clusters, and supra-areal organization in visual cortex",
+    "authors": "Buckner RL, Yeo BT",
+    "year": 2014,
+    "pmid": "24374078"
+   },
+   {
+    "title": "Local-Global Parcellation of the Human Cerebral Cortex from Intrinsic Functional Connectivity MRI",
+    "authors": "Schaefer A et al.",
+    "year": 2018,
+    "pmid": "28981612"
+   }
+  ]
+ },
+ "Visual B (peripheral)": {
+  "summary": "Visual B is the peripheral-vision half of the visual network in the Yeo 17-network parcellation. It occupies the anterior parts of the calcarine sulcus, the cuneus and lingual gyrus, and the dorsal occipital and parieto-occipital cortex that represent the outer visual field.",
+  "why": "The peripheral visual cluster is the part of the visual cortex that keeps watch on the world outside the point of gaze and that feeds the dorsal stream for locating targets and guiding movement. Its separation from the central cluster in resting data demonstrates that functional communities can cut straight across cytoarchitectonic areas.",
+  "function": "The anterior calcarine cortex and the dorsal occipital areas V3A, V6 and V7 represent the periphery of the visual field, and at rest their fluctuations are correlated with one another more than with the foveal parts of the same areas. This cluster is specialised for detecting motion and change in the periphery, for optic flow that signals self-motion and for the spatial layout needed for navigation and reaching; it connects strongly with the dorsal attention network in the intraparietal sulcus and with the retrosplenial and parahippocampal scene regions. It processes coarse, fast, magnocellular-dominated information and is more heavily driven by the peripheral retina, which explains its bias toward orienting rather than identification.",
+  "lesion": "Infarction of the anterior calcarine cortex in the posterior cerebral artery territory produces a contralateral peripheral field loss, often a crescentic defect of the far temporal periphery when the most anterior cortex representing the monocular crescent is destroyed. Bilateral dorsal occipitoparietal lesions that include this cluster cause the simultanagnosia and optic ataxia of Balint's syndrome, in which the patient can see a single object at fixation but cannot perceive the scene around it. Retinitis pigmentosa and glaucoma deprive the peripheral cluster of input, and posterior cortical atrophy involves this dorsal visual and parietal cortex prominently, producing difficulty with navigating and locating objects before naming or memory fail.",
+  "connections": {
+   "inputs": [
+    "Lateral geniculate body",
+    "Optic radiation",
+    "Visual A (central)",
+    "Pulvinar"
+   ],
+   "outputs": [
+    "Dorsal attention A",
+    "Brodmann area 7",
+    "Visual A (central)",
+    "Default C",
+    "Superior colliculus"
+   ]
+  },
+  "facts": [
+   "The anterior calcarine cortex, which represents the far periphery, receives input from only one eye because the far temporal field is seen only by the nasal retina of the opposite eye.",
+   "Peripheral visual cortex is relatively larger in nocturnal and prey species and relatively smaller in humans, whose visual system is heavily biased toward central vision.",
+   "Resting-state coupling between the peripheral visual cluster and the dorsal attention network is one of the strongest links between a sensory network and a control network.",
+   "The cuneus and lingual gyrus parts of this cluster are the regions activated by peripheral flicker, a stimulus used clinically to map the visual cortex before surgery."
+  ],
+  "related": [
+   "Visual",
+   "Visual A (central)",
+   "Brodmann area 18",
+   "Brodmann area 19",
+   "Cuneus",
+   "Lingual gyrus",
+   "Dorsal attention A",
+   "Parieto-occipital sulcus"
+  ],
+  "refs": [
+   {
+    "title": "The organization of the human cerebral cortex estimated by intrinsic functional connectivity",
+    "authors": "Yeo BT et al.",
+    "year": 2011,
+    "pmid": "21653723"
+   },
+   {
+    "title": "Borders, map clusters, and supra-areal organization in visual cortex",
+    "authors": "Buckner RL, Yeo BT",
+    "year": 2014,
+    "pmid": "24374078"
+   },
+   {
+    "title": "Visual field maps in human cortex",
+    "authors": "Wandell BA, Dumoulin SO, Brewer AA",
+    "year": 2007,
+    "pmid": "17964252"
+   }
+  ]
+ },
+ "Somatomotor": {
+  "summary": "The somatomotor network is one of the seven resting-state networks of Yeo and colleagues (2011). It covers the precentral and postcentral gyri on both sides, the paracentral lobule on the medial surface, the supplementary motor area and, notably, the auditory cortex and adjacent parts of the insula and operculum.",
+  "why": "The somatomotor network was the first resting-state network ever described: in 1995 Biswal noticed that the left and right motor cortices fluctuate in step while a person lies still, launching the whole field. It is the network that moves and feels the body, and the strength of its coupling across the midline is one of the best predictors of how well a person will recover the use of a hand after a stroke.",
+  "function": "Regions in the network share spontaneous fluctuations because they are densely interconnected by callosal and association fibres and by common thalamic input. During behaviour it supports voluntary movement, the sensation of touch and limb position, the planning of sequences in the supplementary motor area, and the sensorimotor control of the mouth and vocal tract. The inclusion of Heschl's gyrus and the superior temporal plane in the same cluster reflects the strong resting correlation between auditory cortex and the ventral, face-related part of the sensorimotor strip, and it fits the tight coupling between hearing and speaking. In the 17-network solution the cluster divides into a dorsal body-related part and a ventral face, mouth and auditory part. The network has strong links to the dorsal attention network and to the cingulo-opercular part of the salience network, and weak links to the default network.",
+  "lesion": "Focal damage produces the hemiparesis, cortical sensory loss and apraxias described under Brodmann areas 4, 6, 3, 1 and 2. At the network level, a stroke in one motor cortex or its descending fibres reduces the interhemispheric correlation between the two motor cortices within days, and the degree to which that correlation returns tracks motor recovery over the following months, which has made it a candidate marker for rehabilitation trials. Amyotrophic lateral sclerosis, Parkinson's disease and dystonia alter connectivity within the network, and spinal cord injury and amputation reorganise it. Somatomotor connectivity is remarkably preserved in early Alzheimer's disease, in keeping with the late involvement of primary cortex in that condition.",
+  "connections": {
+   "inputs": [
+    "Ventral posterolateral nucleus of thalamus",
+    "Ventral lateroventral nucleus",
+    "Medial geniculate body",
+    "Dorsal attention",
+    "Ventral attention",
+    "Superior thalamic radiation"
+   ],
+   "outputs": [
+    "Corticospinal tract",
+    "Corticobulbar tract",
+    "Putamen",
+    "Dorsal attention",
+    "Ventral attention",
+    "Corticopontine tract (frontal)"
+   ]
+  },
+  "facts": [
+   "Biswal's 1995 paper reported that the resting signal in the left motor cortex correlated with the right motor cortex and the supplementary motor area, and was initially dismissed by many as artefact from breathing or heartbeat.",
+   "The somatomotor network is detectable in premature infants before term and is one of the earliest adult-like networks to emerge.",
+   "The network's strong cross-hemisphere coupling depends on the corpus callosum: it is reduced in people born without one and after callosotomy, though not abolished.",
+   "Yeo and colleagues placed the auditory cortex within the somatomotor network because their clustering grouped it with the ventral sensorimotor cortex; many later parcellations separate an auditory network, illustrating that network boundaries depend on the method.",
+   "The somatomotor strip is interrupted by small zones that connect with the cingulo-opercular network rather than with the neighbouring body representations, a 2023 finding that revised the classic continuous homunculus."
+  ],
+  "related": [
+   "Somatomotor A",
+   "Somatomotor B",
+   "Brodmann area 4",
+   "Brodmann area 3",
+   "Brodmann area 6",
+   "Precentral gyrus",
+   "Postcentral gyrus",
+   "Corticospinal tract"
+  ],
+  "refs": [
+   {
+    "title": "The organization of the human cerebral cortex estimated by intrinsic functional connectivity",
+    "authors": "Yeo BT et al.",
+    "year": 2011,
+    "pmid": "21653723"
+   },
+   {
+    "title": "Functional connectivity in the motor cortex of resting human brain using echo-planar MRI",
+    "authors": "Biswal B et al.",
+    "year": 1995,
+    "pmid": "8524021"
+   },
+   {
+    "title": "Functional network organization of the human brain",
+    "authors": "Power JD et al.",
+    "year": 2011,
+    "pmid": "22099467"
+   }
+  ]
+ },
+ "Somatomotor A": {
+  "summary": "Somatomotor A is the dorsal, body-related half of the somatomotor network in the Yeo 17-network parcellation. It covers the upper parts of the precentral and postcentral gyri, the paracentral lobule and the adjacent supplementary motor area, the regions representing the hand, arm, trunk and leg.",
+  "why": "This cluster is the part of the sensorimotor cortex that controls and feels the limbs and body. Its interhemispheric coupling underlies bimanual coordination, and its disruption after stroke is the most studied network change in rehabilitation research. Separating it from the face and auditory cluster shows that at rest the cortex groups by body part rather than by sensory versus motor function.",
+  "function": "The hand, arm, trunk and leg representations of the motor cortex, the somatosensory cortex and the supplementary motor area fluctuate together at rest, and the strongest correlations link mirror-image points in the two hemispheres. In behaviour the cluster supports skilled limb movement, the planning of movement sequences, posture and locomotion, and the tactile and proprioceptive sensations of the body. It receives input from the ventral posterior and ventral lateral thalamic nuclei and from the cerebellum and basal ganglia through them, and sends the corticospinal tract to the spinal cord. The cluster couples with the dorsal attention network during visually guided action and with the cingulo-opercular network for the initiation and maintenance of movement.",
+  "lesion": "Middle cerebral artery strokes damaging the hand and arm region, and anterior cerebral artery strokes damaging the leg region on the medial surface, produce contralateral weakness and sensory loss; at the network level the correlation between the two hand areas falls, and its recovery predicts return of function. Spinal cord injury and limb amputation leave the cortex intact but reorganise its maps and connectivity. The cluster is affected in amyotrophic lateral sclerosis, where the upper motor neurons degenerate, and in corticobasal syndrome, where asymmetric parietal and motor atrophy produces limb apraxia and the alien limb phenomenon. Focal dystonias such as writer's cramp show blurred and enlarged hand representations within this cluster.",
+  "connections": {
+   "inputs": [
+    "Ventral posterolateral nucleus of thalamus",
+    "Ventral lateroventral nucleus",
+    "Dorsal attention B",
+    "Salience / ventral attention A",
+    "Superior thalamic radiation"
+   ],
+   "outputs": [
+    "Corticospinal tract",
+    "Putamen",
+    "Dorsal attention B",
+    "Somatomotor B",
+    "Corticopontine tract (frontal)"
+   ]
+  },
+  "facts": [
+   "The hand knob, an omega-shaped bend in the precentral gyrus, marks the hand motor area and lies within this cluster; it is used by surgeons and radiologists as a landmark.",
+   "Interhemispheric correlation of the hand areas is reduced within days of a stroke even when the lesion is entirely subcortical, showing that network changes are not confined to damaged cortex.",
+   "The leg representation on the medial surface has its own distinct connectivity with the cerebellum, matching its role in gait and balance.",
+   "Musicians who train from childhood show enlarged hand representations and stronger connectivity within this cluster, especially for the hand that does the fine work."
+  ],
+  "related": [
+   "Somatomotor",
+   "Somatomotor B",
+   "Brodmann area 4",
+   "Brodmann area 3",
+   "Brodmann area 1",
+   "Paracentral lobule",
+   "Precentral gyrus",
+   "Postcentral gyrus"
+  ],
+  "refs": [
+   {
+    "title": "The organization of the human cerebral cortex estimated by intrinsic functional connectivity",
+    "authors": "Yeo BT et al.",
+    "year": 2011,
+    "pmid": "21653723"
+   },
+   {
+    "title": "Functional connectivity in the motor cortex of resting human brain using echo-planar MRI",
+    "authors": "Biswal B et al.",
+    "year": 1995,
+    "pmid": "8524021"
+   },
+   {
+    "title": "Local-Global Parcellation of the Human Cerebral Cortex from Intrinsic Functional Connectivity MRI",
+    "authors": "Schaefer A et al.",
+    "year": 2018,
+    "pmid": "28981612"
+   }
+  ]
+ },
+ "Somatomotor B": {
+  "summary": "Somatomotor B is the ventral half of the somatomotor network in the Yeo 17-network parcellation. It covers the lower parts of the precentral and postcentral gyri that represent the face, mouth and tongue, together with the central operculum, the posterior insula and the auditory cortex on Heschl's gyrus and the superior temporal plane.",
+  "why": "This cluster gathers the cortex that hears and the cortex that moves the mouth into a single functional community, which is exactly what speaking requires. Its composition shows that resting connectivity follows behaviour: the face motor cortex and the auditory cortex are more strongly coupled to each other than to the neighbouring hand or visual regions.",
+  "function": "The ventral sensorimotor cortex controls the lips, tongue, jaw, pharynx and larynx and receives their sensory feedback, the auditory cortex analyses sound, and the operculum and posterior insula handle taste, visceral sensation and the integration of touch from the mouth. At rest these regions fluctuate together, and in action they form the sensorimotor loop of speech, swallowing and chewing: the sound of one's own voice is monitored in auditory cortex and used to correct articulation within a fraction of a second. The cluster also includes the secondary somatosensory cortex of the parietal operculum and part of the posterior insula that processes pain and temperature. It couples with the dorsal language pathway to the inferior frontal gyrus and with the cingulo-opercular network.",
+  "lesion": "Strokes in the lower middle cerebral artery territory affecting this cluster produce facial weakness, dysarthria and dysphagia, and when bilateral the Foix-Chavany-Marie syndrome of lost voluntary control of the face and mouth. Damage to its auditory part produces the cortical hearing deficits described under Brodmann areas 41 and 42. In amyotrophic lateral sclerosis with bulbar onset, the face and tongue regions degenerate first. Tinnitus and auditory hallucinations in schizophrenia are associated with altered activity and connectivity in the auditory part of the cluster, and in developmental stuttering the coupling between auditory and motor speech regions is abnormal.",
+  "connections": {
+   "inputs": [
+    "Ventral posteromedial nucleus of thalamus",
+    "Medial geniculate body",
+    "Acoustic radiation",
+    "Salience / ventral attention A",
+    "Brodmann area 44"
+   ],
+   "outputs": [
+    "Corticobulbar tract",
+    "Brodmann area 44",
+    "Somatomotor A",
+    "Temporal-parietal",
+    "Putamen"
+   ]
+  },
+  "facts": [
+   "Yeo and colleagues reported that auditory cortex clustered with the ventral somatomotor cortex in both their 7 and 17 network solutions, and noted that this grouping was among the more unexpected results.",
+   "The face region of the motor cortex is bilaterally controlled for the upper face but mainly contralaterally for the lower face, which is why cortical strokes spare forehead movement.",
+   "The posterior insula included in this cluster contains the primary interoceptive cortex, where signals about the internal state of the body first reach the cortex.",
+   "When people listen to speech, the motor cortex for the lips and tongue in this cluster becomes active even though no movement occurs, a finding cited in support of motor theories of speech perception."
+  ],
+  "related": [
+   "Somatomotor",
+   "Somatomotor A",
+   "Brodmann area 41",
+   "Brodmann area 42",
+   "Brodmann area 43",
+   "Transverse temporal gyri",
+   "Insula",
+   "Subcentral gyrus (central operculum) and sulci"
+  ],
+  "refs": [
+   {
+    "title": "The organization of the human cerebral cortex estimated by intrinsic functional connectivity",
+    "authors": "Yeo BT et al.",
+    "year": 2011,
+    "pmid": "21653723"
+   },
+   {
+    "title": "Local-Global Parcellation of the Human Cerebral Cortex from Intrinsic Functional Connectivity MRI",
+    "authors": "Schaefer A et al.",
+    "year": 2018,
+    "pmid": "28981612"
+   },
+   {
+    "title": "The cortical organization of speech processing",
+    "authors": "Hickok G, Poeppel D",
+    "year": 2007,
+    "pmid": "17431404"
+   }
+  ]
+ },
+ "Dorsal attention": {
+  "summary": "The dorsal attention network is one of the seven resting-state networks of Yeo and colleagues (2011). Its core regions are the intraparietal sulcus and superior parietal lobule, the frontal eye field at the junction of the precentral and superior frontal sulci, and the motion-sensitive cortex at the occipitotemporal junction (MT+), on both sides of the brain.",
+  "why": "This is the network that aims the mind. It deliberately directs attention and gaze toward a location or feature we have chosen, and it is the system that task-based imaging had identified a decade before resting-state methods rediscovered it. Its relationship with the default network, the two rising and falling in opposition, is one of the founding observations of network neuroscience.",
+  "function": "Corbetta and Shulman described the dorsal frontoparietal system as the source of top-down, goal-directed attention: it holds a representation of the current target or task set and biases sensory cortex toward it, so that a search for a red car makes red things pop out. Its regions contain maps of visual space in which attention, eye movements and reaching are planned, and it is engaged by visual search, tracking moving objects, spatial working memory, mental rotation and any task that requires selecting a location in space. Fox and colleagues showed in 2006 that its spontaneous activity is correlated within the network and separate from the ventral attention network, and that the two interact when attention is shifted. The dorsal attention network couples with the visual and somatomotor networks and with the frontoparietal control network, and is anticorrelated with the default network during tasks and, more controversially, at rest.",
+  "lesion": "Unilateral damage to the intraparietal sulcus or frontal eye field impairs attention to the contralateral side and the ability to search it, but the severe neglect syndrome follows damage to the right ventral attention network, which then unbalances the dorsal networks of the two hemispheres. Bilateral damage to the dorsal attention regions of the parietal lobe produces Balint's syndrome, in which only one object can be attended at a time. Posterior cortical atrophy targets the network, causing progressive difficulty finding objects and reading. Connectivity of the dorsal attention network is reduced in attention-deficit hyperactivity disorder and altered in schizophrenia, and its coupling with the default network becomes less segregated in normal ageing, correlating with slower attention.",
+  "connections": {
+   "inputs": [
+    "Visual",
+    "Somatomotor",
+    "Pulvinar",
+    "Frontoparietal control",
+    "Ventral attention",
+    "Superior colliculus"
+   ],
+   "outputs": [
+    "Visual",
+    "Frontoparietal control",
+    "Somatomotor",
+    "Superior colliculus",
+    "Caudate nucleus",
+    "Superior longitudinal fasciculus I"
+   ]
+  },
+  "facts": [
+   "Fox and colleagues in 2005 showed that the dorsal attention network and the default network fluctuate in opposition at rest, the first description of anticorrelated networks; whether the anticorrelation is partly an artefact of preprocessing remains debated.",
+   "The dorsal attention network is bilaterally symmetric, whereas the ventral attention network is right-lateralised, a difference that helps explain why neglect follows right-hemisphere lesions.",
+   "Homologues of the dorsal attention network have been found in macaques with resting-state imaging, making it one of the networks most clearly conserved across primates.",
+   "Transcranial magnetic stimulation of the right intraparietal sulcus in healthy volunteers produces a transient neglect-like bias in attention."
+  ],
+  "related": [
+   "Dorsal attention A",
+   "Dorsal attention B",
+   "Ventral attention",
+   "Brodmann area 7",
+   "Brodmann area 8",
+   "Intraparietal sulcus",
+   "Superior parietal lobule",
+   "Frontal Eye Fields"
+  ],
+  "refs": [
+   {
+    "title": "The organization of the human cerebral cortex estimated by intrinsic functional connectivity",
+    "authors": "Yeo BT et al.",
+    "year": 2011,
+    "pmid": "21653723"
+   },
+   {
+    "title": "Control of goal-directed and stimulus-driven attention in the brain",
+    "authors": "Corbetta M, Shulman GL",
+    "year": 2002,
+    "pmid": "11994752"
+   },
+   {
+    "title": "Spontaneous neuronal activity distinguishes human dorsal and ventral attention systems",
+    "authors": "Fox MD et al.",
+    "year": 2006,
+    "pmid": "16788060"
+   },
+   {
+    "title": "The human brain is intrinsically organized into dynamic, anticorrelated functional networks",
+    "authors": "Fox MD et al.",
+    "year": 2005,
+    "pmid": "15976020"
+   }
+  ]
+ },
+ "Ventral attention": {
+  "summary": "The ventral attention network is one of the seven resting-state networks of Yeo and colleagues (2011). In their parcellation it combines the temporoparietal junction and supramarginal gyrus, the anterior insula and frontal operculum, and the dorsal anterior cingulate and supplementary motor region, a set that other authors call the salience or cingulo-opercular network.",
+  "why": "This network detects what matters and sounds the alarm. It responds when something unexpected or important appears, switches the brain from its default mode to task engagement, and drives the bodily arousal that accompanies salient events. It is the network whose right-hemisphere damage produces neglect and whose degeneration defines behavioural-variant frontotemporal dementia.",
+  "function": "Corbetta and Shulman's ventral attention system, centred on the right temporoparietal junction and ventral frontal cortex, acts as a circuit breaker: when a salient stimulus appears outside the current focus, it interrupts the dorsal attention network and redirects it. Seeley and colleagues described a partly overlapping salience network anchored in the anterior insula and dorsal anterior cingulate that responds to pain, emotional stimuli, errors and uncertainty and integrates them with interoceptive signals from the body. Menon and Uddin proposed that the anterior insula uses this signal to switch between the default network and the frontoparietal control network. Yeo's clustering merged these into one network at the 7-network level and separated them into two at the 17-network level. Together they support alerting, reorienting, the detection of errors, the feeling of effort and the autonomic responses that prepare the body for action.",
+  "lesion": "Strokes in the right temporoparietal junction and ventral frontal cortex produce hemispatial neglect, in which the patient ignores the left side of space and body, and lesion studies show that neglect correlates with disrupted coupling within the dorsal attention network even when its cortex is spared. Behavioural-variant frontotemporal dementia selectively destroys the anterior insula and anterior cingulate, including their von Economo neurons, and reduced salience network connectivity is its imaging signature, contrasting with increased salience connectivity in early Alzheimer's disease. Anxiety disorders show heightened salience network reactivity to threat, chronic pain shows altered insula-cingulate coupling, and Menon's triple-network model attributes the symptoms of schizophrenia and depression partly to a failure of the salience network to switch appropriately between default and control networks. Autism is associated with reduced salience network connectivity in childhood.",
+  "connections": {
+   "inputs": [
+    "Somatomotor",
+    "Visual",
+    "Amygdaloid body",
+    "Mediodorsal nucleus",
+    "Insula",
+    "Ventral tegmental area"
+   ],
+   "outputs": [
+    "Dorsal attention",
+    "Frontoparietal control",
+    "Default mode",
+    "Lateral hypothalamus",
+    "Periaqueductal grey",
+    "Caudate nucleus"
+   ]
+  },
+  "facts": [
+   "The ventral attention network is strongly right-lateralised, which Corbetta and Shulman linked to the right-hemisphere dominance of neglect.",
+   "Seeley and colleagues showed in 2009 that each major neurodegenerative disease targets a specific network, with behavioural-variant frontotemporal dementia mapping onto the salience network.",
+   "Von Economo neurons, found in the anterior insula and anterior cingulate at the heart of this network, are the cells lost earliest in frontotemporal dementia.",
+   "Activity in the salience network predicts whether a person will notice a change in a visual scene and how strongly they will feel a placebo effect.",
+   "Dosenbach and colleagues distinguished a cingulo-opercular network for stable task maintenance from a frontoparietal network for moment-to-moment adjustment; the former corresponds to the medial and insular part of Yeo's ventral attention network."
+  ],
+  "related": [
+   "Salience / ventral attention A",
+   "Salience / ventral attention B",
+   "Dorsal attention",
+   "Insula",
+   "Brodmann area 24",
+   "Brodmann area 32",
+   "Brodmann area 40",
+   "Supramarginal gyrus"
+  ],
+  "refs": [
+   {
+    "title": "The organization of the human cerebral cortex estimated by intrinsic functional connectivity",
+    "authors": "Yeo BT et al.",
+    "year": 2011,
+    "pmid": "21653723"
+   },
+   {
+    "title": "Dissociable intrinsic connectivity networks for salience processing and executive control",
+    "authors": "Seeley WW et al.",
+    "year": 2007,
+    "pmid": "17329432"
+   },
+   {
+    "title": "Control of goal-directed and stimulus-driven attention in the brain",
+    "authors": "Corbetta M, Shulman GL",
+    "year": 2002,
+    "pmid": "11994752"
+   },
+   {
+    "title": "Neurodegenerative diseases target large-scale human brain networks",
+    "authors": "Seeley WW et al.",
+    "year": 2009,
+    "pmid": "19376066"
+   }
+  ]
+ },
+ "Limbic": {
+  "summary": "The limbic network is one of the seven resting-state networks of Yeo and colleagues (2011). It consists of the temporal poles and anterior inferior temporal cortex together with the orbitofrontal and ventromedial prefrontal cortex, the paralimbic cortex that borders the older structures of the medial temporal lobe and basal forebrain.",
+  "why": "The limbic network is the cortical side of emotion, value and meaning: the orbitofrontal cortex assigns worth to experiences and the temporal pole stores what people and things are. It is also the network that functional MRI sees least clearly, because both of its parts lie against air-filled sinuses, so its boundaries are the least certain in the parcellation and it should be read with that caveat.",
+  "function": "The orbitofrontal and temporal polar cortex are joined by the uncinate fasciculus and share connections with the amygdala, hippocampal region, ventral striatum and hypothalamus, which explains their correlated spontaneous activity. Functionally the network supports the evaluation of rewards and punishments, the integration of taste and smell into flavour and pleasantness, the recognition of familiar people and the retrieval of social and emotional knowledge, and the linking of memories with feelings. It is the cortical network most closely tied to the subcortical limbic structures and to the autonomic and endocrine systems, and it couples with the default network's medial prefrontal node and with the salience network's anterior insula. In the 17-network solution it separates into a temporal pole cluster and an orbitofrontal cluster.",
+  "lesion": "The two neurodegenerative diseases that target this network are semantic dementia, which begins in the temporal poles and dissolves the meaning of words and faces, and behavioural-variant frontotemporal dementia, which begins in the orbitofrontal and insular cortex and dissolves social conduct. Traumatic brain injury bruises exactly these regions against the skull base, and the resulting orbitofrontal syndrome of disinhibition and poor judgement is a common sequel. Temporal lobe epilepsy involves the temporal pole and often requires its resection. Herpes simplex encephalitis attacks the same paralimbic cortex, and depression, addiction and obsessive-compulsive disorder show altered orbitofrontal connectivity. Because the network is hard to image, disease effects here are more reliably shown by structural MRI, PET and histology than by resting-state connectivity.",
+  "connections": {
+   "inputs": [
+    "Amygdaloid body",
+    "Hippocampus",
+    "Mediodorsal nucleus",
+    "Piriform Cortex",
+    "Insula",
+    "Default mode"
+   ],
+   "outputs": [
+    "Nucleus accumbens",
+    "Lateral hypothalamus",
+    "Amygdaloid body",
+    "Default mode",
+    "Ventral attention",
+    "Uncinate fasciculus"
+   ]
+  },
+  "facts": [
+   "Yeo and colleagues noted that the limbic network had the lowest signal-to-noise ratio in their data because of susceptibility artefact from the sinuses, and that its confidence maps were the weakest of the seven networks.",
+   "The uncinate fasciculus that links the two halves of the network continues to mature into the fourth decade of life and is among the tracts most consistently altered in psychopathy and antisocial behaviour.",
+   "The orbitofrontal and temporal polar cortex are the two most common sites of contusion in head injury, which is why personality change is so frequent after severe trauma.",
+   "The limbic network overlaps with the paralimbic belt that Mesulam defined from cytoarchitecture as the transition between the primitive allocortex and the six-layered neocortex."
+  ],
+  "related": [
+   "Limbic A (temporal pole)",
+   "Limbic B (orbitofrontal)",
+   "Brodmann area 38",
+   "Brodmann area 11",
+   "Temporal pole",
+   "Orbital gyri",
+   "Uncinate fasciculus",
+   "Amygdaloid body"
+  ],
+  "refs": [
+   {
+    "title": "The organization of the human cerebral cortex estimated by intrinsic functional connectivity",
+    "authors": "Yeo BT et al.",
+    "year": 2011,
+    "pmid": "21653723"
+   },
+   {
+    "title": "The human orbitofrontal cortex: linking reward to hedonic experience",
+    "authors": "Kringelbach ML",
+    "year": 2005,
+    "pmid": "16136173"
+   },
+   {
+    "title": "The Enigmatic temporal pole: a review of findings on social and emotional processing",
+    "authors": "Olson IR, Plotzker A, Ezzyat Y",
+    "year": 2007,
+    "pmid": "17392317"
+   },
+   {
+    "title": "Neurodegenerative diseases target large-scale human brain networks",
+    "authors": "Seeley WW et al.",
+    "year": 2009,
+    "pmid": "19376066"
+   }
+  ]
+ },
+ "Frontoparietal control": {
+  "summary": "The frontoparietal control network is one of the seven resting-state networks of Yeo and colleagues (2011). It comprises the dorsolateral and ventrolateral prefrontal cortex, the anterior part of the inferior parietal lobule and intraparietal sulcus, the dorsal anterior cingulate and the precuneus, along with a strip of lateral temporal cortex.",
+  "why": "This is the network of deliberate control. It holds goals and rules, adjusts behaviour from moment to moment on the basis of feedback, and can couple with either the outward-facing dorsal attention network or the inward-facing default network depending on what the task demands. Its integrity predicts general cognitive ability, and its failure is central to schizophrenia, depression and the cognitive changes of ageing.",
+  "function": "Vincent and colleagues in 2008 identified this network as a system interposed between the dorsal attention and default networks, and Dosenbach and colleagues characterised it as a frontoparietal system for rapid, trial-by-trial adjustment of control, complementary to the cingulo-opercular system for stable task maintenance. Its regions show sustained activity while a rule is held in mind, respond to errors and to changes in task demands, and adapt their connectivity to whichever network is currently needed, acting as a flexible hub. It supports working memory, planning, reasoning, problem solving and the deliberate regulation of emotion, and it is the network most consistently engaged by tests of fluid intelligence. In the 17-network solution it splits into three clusters that differ in their affiliation with the default and dorsal attention networks.",
+  "lesion": "Focal lesions of its prefrontal and parietal nodes produce the dysexecutive syndrome described under Brodmann areas 9 and 46: poor planning, perseveration, distractibility and impaired working memory with intact basic perception and language. Lesion studies show that damage to the hub regions of this network causes wider cognitive impairment than damage of equal size elsewhere. Menon's triple-network model attributes the cognitive symptoms of schizophrenia, depression and other disorders to weak engagement of the frontoparietal control network coupled with inappropriate default network activity, and reduced within-network connectivity is a robust finding in schizophrenia. In normal ageing, the segregation of the control network from the default network declines, and this loss of segregation tracks decline in memory and processing speed. The left dorsolateral prefrontal node is the site of magnetic stimulation treatment for depression, and stimulation there is thought to act by restoring control network influence over the subgenual cingulate.",
+  "connections": {
+   "inputs": [
+    "Dorsal attention",
+    "Ventral attention",
+    "Default mode",
+    "Mediodorsal nucleus",
+    "Somatomotor"
+   ],
+   "outputs": [
+    "Dorsal attention",
+    "Default mode",
+    "Ventral attention",
+    "Caudate nucleus",
+    "Superior longitudinal fasciculus II",
+    "Corticopontine tract (frontal)"
+   ]
+  },
+  "facts": [
+   "The frontoparietal control network overlaps most with the multiple-demand system that Duncan identified from task activations, the set of regions engaged by nearly any difficult task.",
+   "Individual differences in the strength of this network's connectivity predict scores on intelligence tests better than any other network, and the network's connectivity pattern can identify an individual like a fingerprint.",
+   "This network shows the greatest expansion between macaque and human of any resting-state network, in keeping with the late evolutionary enlargement of the lateral prefrontal and inferior parietal cortex.",
+   "In the 17-network solution the three control clusters interdigitate with the default network clusters across the lateral prefrontal cortex in alternating stripes, a pattern seen clearly in individual subjects scanned at length."
+  ],
+  "related": [
+   "Control A",
+   "Control B",
+   "Control C",
+   "Brodmann area 46",
+   "Brodmann area 9",
+   "Brodmann area 40",
+   "Default mode",
+   "Dorsal attention"
+  ],
+  "refs": [
+   {
+    "title": "The organization of the human cerebral cortex estimated by intrinsic functional connectivity",
+    "authors": "Yeo BT et al.",
+    "year": 2011,
+    "pmid": "21653723"
+   },
+   {
+    "title": "Evidence for a frontoparietal control system revealed by intrinsic functional connectivity",
+    "authors": "Vincent JL et al.",
+    "year": 2008,
+    "pmid": "18799601"
+   },
+   {
+    "title": "Distinct brain networks for adaptive and stable task control in humans",
+    "authors": "Dosenbach NU et al.",
+    "year": 2007,
+    "pmid": "17576922"
+   },
+   {
+    "title": "Large-scale brain networks and psychopathology: a unifying triple network model",
+    "authors": "Menon V",
+    "year": 2011,
+    "pmid": "21908230"
+   }
+  ]
+ },
+ "Default mode": {
+  "summary": "The default mode network is one of the seven resting-state networks of Yeo and colleagues (2011) and the most famous of them. Its core lies in the posterior cingulate cortex and precuneus, the medial prefrontal cortex and the angular gyrus, with additional territory in the lateral temporal cortex, the superior frontal gyrus and the medial temporal lobe.",
+  "why": "The default network was discovered by noticing that certain regions become less active whenever people do almost any task, and it turned out to be the brain's internal narrator: it is engaged when we remember, imagine, plan, think about ourselves and other people or simply let the mind wander. Its regions are the hubs of the whole cortex, and it is the network that Alzheimer's disease targets first, so it sits at the centre of both cognitive neuroscience and clinical neurology.",
+  "function": "Raichle and colleagues in 2001 showed that a consistent set of midline and parietal regions has high metabolism at rest and reduces its activity during attention-demanding tasks, and called this the default mode of brain function. The same regions are activated by autobiographical memory, envisioning the future, spatial navigation, theory of mind, moral judgement and self-referential thought, all of which involve constructing internal models rather than processing the world outside. Andrews-Hanna and colleagues showed that the network contains a core (posterior cingulate and anterior medial prefrontal cortex), a dorsal medial prefrontal subsystem for thinking about minds, and a medial temporal subsystem for memory-based construction, which correspond to Default A, B and C in the 17-network solution. The network sits at the far end of the principal gradient of cortical organisation, maximally distant from sensory and motor cortex, and it is anticorrelated with the dorsal attention network during tasks. Its activity is not idleness: it continues during tasks that require internal thought, and its suppression during external tasks is graded by task difficulty.",
+  "lesion": "The default network is the earliest site of amyloid deposition and reduced glucose metabolism in Alzheimer's disease, and Greicius and colleagues showed in 2004 that its resting connectivity is reduced in patients and distinguishes them from healthy elders; connectivity between the posterior cingulate and the hippocampus falls in the prodromal stage. In major depression the network is overactive and abnormally coupled with the subgenual cingulate, and Sheline and colleagues linked this to rumination and impaired self-regulation. Failure to suppress the network during tasks is reported in attention-deficit disorder, schizophrenia and mind-wandering lapses in healthy people. Its activity and connectivity are lost in deep anaesthesia, the vegetative state and deep sleep and return with consciousness, and it is fragmented by traumatic brain injury in proportion to the damage of its long white matter connections. Focal lesions of its hubs produce amnesia, disorientation and impaired social cognition, as described under the posterior cingulate, retrosplenial and medial prefrontal areas.",
+  "connections": {
+   "inputs": [
+    "Hippocampus",
+    "Frontoparietal control",
+    "Limbic",
+    "Anterior nuclei of thalamus",
+    "Ventral attention"
+   ],
+   "outputs": [
+    "Frontoparietal control",
+    "Limbic",
+    "Hippocampus",
+    "Caudate nucleus",
+    "Nucleus accumbens",
+    "Cingulum bundle"
+   ]
+  },
+  "facts": [
+   "Shulman and colleagues first noticed in 1997 that a common set of regions decreased its activity across nine different PET studies of visual tasks, the observation that led to the default network.",
+   "The regions of the default network are the most highly connected cortical hubs, as Buckner and colleagues showed in 2009, and their location matches the distribution of amyloid plaques in Alzheimer's disease.",
+   "Homologues of the default network exist in macaques, marmosets and even rodents, suggesting that internally directed processing is an ancient function of the mammalian cortex.",
+   "When individuals are scanned for many hours, the default network resolves into two or more parallel networks that interdigitate across the cortex, a finding by Braga and Buckner that group averages blur together.",
+   "The default network is engaged during creative idea generation and during the appreciation of stories, and it is suppressed by meditation practices that reduce mind-wandering."
+  ],
+  "related": [
+   "Default A",
+   "Default B",
+   "Default C",
+   "Temporal-parietal",
+   "Precuneus",
+   "Posterior cingulate cortex",
+   "Angular gyrus",
+   "Brodmann area 23"
+  ],
+  "refs": [
+   {
+    "title": "The organization of the human cerebral cortex estimated by intrinsic functional connectivity",
+    "authors": "Yeo BT et al.",
+    "year": 2011,
+    "pmid": "21653723"
+   },
+   {
+    "title": "A default mode of brain function",
+    "authors": "Raichle ME et al.",
+    "year": 2001,
+    "pmid": "11209064"
+   },
+   {
+    "title": "The brain's default network: anatomy, function, and relevance to disease",
+    "authors": "Buckner RL, Andrews-Hanna JR, Schacter DL",
+    "year": 2008,
+    "pmid": "18400922"
+   },
+   {
+    "title": "Default-mode network activity distinguishes Alzheimer's disease from healthy aging: evidence from functional MRI",
+    "authors": "Greicius MD et al.",
+    "year": 2004,
+    "pmid": "15070770"
+   },
+   {
+    "title": "The default mode network and self-referential processes in depression",
+    "authors": "Sheline YI et al.",
+    "year": 2009,
+    "pmid": "19171889"
+   }
+  ]
  }
 }

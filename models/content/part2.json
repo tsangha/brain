@@ -3069,5 +3069,419 @@
     "pmid": "17659349"
    }
   ]
+ },
+ "Accessory nerve (XI)": {
+  "summary": "The accessory nerve is the eleventh cranial nerve and the only one that begins in the spinal cord. Its fibres arise from motor neurons in the upper five cervical segments, climb up beside the cord, enter the skull through the foramen magnum and immediately leave again through the jugular foramen alongside the glossopharyngeal and vagus nerves, before running down the side of the neck to supply two muscles: the sternocleidomastoid and the trapezius.",
+  "why": "A purely motor nerve to just two muscles, it nevertheless matters because those muscles turn the head and lift the shoulder, and because its superficial course through the neck makes it one of the most frequently injured nerves in surgery. Its odd anatomy, a cranial nerve with spinal origins, is a lesson in how the classification of nerves reflects history as much as biology.",
+  "function": "The spinal accessory nucleus lies in the lateral part of the ventral horn from the first to about the fifth cervical segment. Its axons emerge from the side of the cord between the dorsal and ventral roots, form a trunk that ascends through the foramen magnum, briefly joins the vagal rootlets, and exits the jugular foramen. In the neck the nerve passes through or deep to the sternocleidomastoid, which it supplies, then crosses the posterior triangle just beneath the skin to reach the trapezius. The sternocleidomastoid turns the face to the opposite side and tilts the head; the trapezius lifts and braces the shoulder blade, letting the arm rise above the horizontal, and helps extend the neck. The cortical control of the sternocleidomastoid is unusual: each hemisphere drives the muscle on its own side, so that it turns the head toward the side of space that hemisphere controls. Fibres from the nucleus ambiguus in the medulla that were traditionally called the cranial root of the accessory nerve are now regarded as part of the vagus, and careful dissection finds no separate cranial root in most people.",
+  "lesion": "The commonest injury is surgical, during lymph node biopsy or dissection in the posterior triangle, where the nerve lies just under the skin, and after radical neck operations for cancer. The result is a drooping shoulder, an inability to lift the arm fully overhead, winging of the shoulder blade that appears when the arm is raised sideways, a weak shrug, and a chronic aching pain from the stretched muscles; weakness of turning the head to the opposite side accompanies a more proximal injury. Tumours, fractures or inflammation at the jugular foramen produce combined palsies of nerves IX, X and XI (Vernet syndrome), or with XII as well (Collet-Sicard syndrome), adding a hoarse voice, difficulty swallowing and a deviated tongue. Diseases of the upper cervical cord, such as syringomyelia and motor neuron disease, can wast the trapezius and sternocleidomastoid. In cervical dystonia the muscles supplied by this nerve pull the head into involuntary postures; selective cutting of the nerve was once used as treatment and has been replaced by botulinum toxin injections. Sensation is spared, because the nerve carries no sensory fibres of its own.",
+  "connections": {
+   "inputs": [
+    "Spinal cord",
+    "Precentral gyrus",
+    "Corticobulbar tract",
+    "Medulla oblongata"
+   ],
+   "outputs": [
+    "Sternocleidomastoid muscle",
+    "Trapezius muscle",
+    "Vagus nerve (X)",
+    "Cervical plexus"
+   ]
+  },
+  "facts": [
+   "Thomas Willis named it the accessory nerve in 1664 because he thought of it as an accessory to the vagus, with which it shares its exit from the skull.",
+   "It is the only cranial nerve that enters the skull before leaving it, and the only one whose motor neurons lie in the spinal cord.",
+   "Because each hemisphere controls the sternocleidomastoid on its own side, a patient with a stroke has weakness of the sternocleidomastoid on the side of the lesion, the opposite side from the paralysed arm and leg, a useful sign in distinguishing organic from feigned weakness.",
+   "Lymph node biopsy in the posterior triangle of the neck is the single largest cause of accessory nerve palsy in most surgical series, and the injury is often unrecognised for months."
+  ],
+  "related": [
+   "Vagus nerve (X)",
+   "Hypoglossal nerve (XII)",
+   "Medulla oblongata",
+   "Facial nerve (VII)",
+   "Corticobulbar tract",
+   "Sigmoid sinus",
+   "Inferior petrosal sinus"
+  ],
+  "refs": [
+   {
+    "title": "Anatomical evidence for the absence of a morphologically distinct cranial root of the accessory nerve in man.",
+    "authors": "Lachman N et al.",
+    "year": 2002,
+    "pmid": "11835537"
+   },
+   {
+    "title": "Spinal accessory nerve injury.",
+    "authors": "Wiater JM et al.",
+    "year": 1999,
+    "pmid": "10613148"
+   },
+   {
+    "title": "Location of the spinal nucleus of the accessory nerve in the human spinal cord.",
+    "authors": "Routal RV et al.",
+    "year": 2000,
+    "pmid": "10739022"
+   },
+   {
+    "title": "Surgical anatomy of the spinal accessory nerve and the trapezius branches of the cervical plexus.",
+    "authors": "Kierner AC et al.",
+    "year": 2000,
+    "pmid": "11115348"
+   }
+  ]
+ },
+ "Facial nerve (VII)": {
+  "summary": "The facial nerve is the seventh cranial nerve and the nerve of facial expression. It leaves the brainstem at the junction of pons and medulla, travels with the hearing and balance nerve into the inner ear, winds for about three centimetres through a narrow bony canal in the temporal bone, emerges behind the ear and fans out through the parotid gland into five branches for the muscles of the face. Along the way it also carries taste from the front of the tongue, drives the tear and salivary glands, and supplies a small patch of skin around the ear.",
+  "why": "The face is how we recognise one another and how we show what we feel, and a facial palsy is among the most distressing conditions a person can have. The nerve's long course through bone makes it vulnerable to swelling, infection, fracture and tumour, and the order in which its branches leave allows a neurologist to locate the damage almost to the millimetre. The difference between a stroke and Bell palsy is decided by looking at the forehead.",
+  "function": "The main trunk carries motor fibres from the facial nucleus in the pons to the roughly twenty muscles of expression, as well as to the stapedius muscle that damps loud sounds in the middle ear, the platysma, the stylohyoid and the posterior belly of the digastric. The fibres take a curious internal course, looping around the abducens nucleus before leaving the brainstem. The nervus intermedius component carries preganglionic parasympathetic fibres from the superior salivatory nucleus to the lacrimal gland and the glands of the nose and palate (through the greater petrosal nerve) and to the submandibular and sublingual glands (through the chorda tympani), taste fibres from the anterior two-thirds of the tongue that also travel in the chorda tympani, and sensory fibres from the external ear. The facial nucleus receives cortical input for voluntary movement, with the lower face controlled mainly from the opposite hemisphere while the forehead and eye-closing muscles receive input from both sides and from the cingulate motor areas, and it receives separate input from limbic structures for emotional expression, which is why a person may smile spontaneously but not to command, or the reverse. Closure of the eye by the orbicularis oculi is the nerve's most important protective job, completed by the blink reflex whose sensory limb is the trigeminal nerve.",
+  "lesion": "Bell palsy, an abrupt paralysis of one whole side of the face including the forehead, is the commonest disorder of any cranial nerve, affecting about one person in sixty over a lifetime; it is thought to result from swelling of the nerve in its bony canal, probably triggered by reactivation of herpes simplex virus. Around seven in ten recover fully without treatment, and prednisolone given within three days improves the odds; antivirals add little. Incomplete recovery leaves weakness, involuntary co-movement of muscles (synkinesis) as regenerating fibres reach the wrong targets, and crocodile tears when salivary fibres reach the lacrimal gland. Ramsay Hunt syndrome, facial palsy with herpes zoster blisters in the ear, carries a worse prognosis. Other causes include Lyme disease (often bilateral in children), sarcoidosis, Guillain-Barre syndrome, fractures of the temporal bone, tumours of the parotid gland, and surgery for acoustic neuroma at the cerebellopontine angle, where the nerve is stretched over the tumour. The level of the lesion is read from the accompanying signs: loss of tearing indicates a lesion at or above the geniculate ganglion, sensitivity to loud sounds indicates involvement above the branch to the stapedius, and loss of taste places it above the chorda tympani. A stroke affecting the corticobulbar fibres paralyses the lower face but spares the forehead, whereas a pontine lesion involving the nucleus paralyses the whole side, often with an abducens palsy and contralateral weakness (Millard-Gubler syndrome). Hemifacial spasm, involuntary twitching of one side, is caused by an artery pulsating against the nerve's exit from the brainstem and can be cured by moving the vessel. Facial weakness is graded on the House-Brackmann scale, and facial reanimation surgery can restore movement when the nerve does not recover.",
+  "connections": {
+   "inputs": [
+    "Motor nucleus of facial nerve",
+    "Superior salivatory nucleus",
+    "Precentral gyrus",
+    "Corticobulbar tract",
+    "Cingulate gyrus and sulcus (Middle anterior part)",
+    "Sensory root of trigeminal nerve",
+    "Superior olivary complex"
+   ],
+   "outputs": [
+    "Muscles of facial expression",
+    "Stapedius muscle",
+    "Lingual nerve",
+    "Pterygopalatine ganglion",
+    "Submandibular ganglion",
+    "Solitary nucleus",
+    "Lacrimal gland"
+   ]
+  },
+  "facts": [
+   "The facial canal is the longest bony channel traversed by any nerve in the body, about three centimetres, which is why even mild swelling of the nerve can paralyse it.",
+   "Sir Charles Bell established in the 1820s that the nerve was motor to the face and separate from the trigeminal, work that gave both Bell palsy and the concept of separate motor and sensory nerves their names.",
+   "The facial nerve fibres loop around the abducens nucleus inside the pons, raising a small bump on the floor of the fourth ventricle called the facial colliculus; the bump is made by the facial nerve but marks the position of the abducens nucleus.",
+   "Humans have more distinct facial muscles than any other animal, and the facial nerve is correspondingly the most elaborately branched of the cranial nerves.",
+   "The largest ever study of facial palsy followed 2,500 Danish patients over 25 years and found that in Bell palsy every patient showed some recovery within six months, whereas no recovery by that time meant the diagnosis was wrong."
+  ],
+  "related": [
+   "Motor nucleus of facial nerve",
+   "Superior salivatory nucleus",
+   "Nucleus of abducens nerve",
+   "Vestibulocochlear nerve (VIII)",
+   "Lingual nerve",
+   "Pons",
+   "Anterior inferior cerebellar artery",
+   "Corticobulbar tract"
+  ],
+  "refs": [
+   {
+    "title": "Bell's palsy: the spontaneous course of 2,500 peripheral facial nerve palsies of different etiologies.",
+    "authors": "Peitersen E",
+    "year": 2002,
+    "pmid": "12482166"
+   },
+   {
+    "title": "Early treatment with prednisolone or acyclovir in Bell's palsy.",
+    "authors": "Sullivan FM et al.",
+    "year": 2007,
+    "pmid": "17942873"
+   },
+   {
+    "title": "Cortical innervation of the facial nucleus in the non-human primate: a new interpretation of the effects of stroke and related subtotal brain trauma on the muscles of facial expression.",
+    "authors": "Morecraft RJ et al.",
+    "year": 2001,
+    "pmid": "11133797"
+   },
+   {
+    "title": "Facial nerve grading system.",
+    "authors": "House JW et al.",
+    "year": 1985,
+    "pmid": "3921901"
+   }
+  ]
+ },
+ "Optic nerve (II)": {
+  "summary": "The optic nerve carries the output of the retina to the brain: about 1.2 million axons of retinal ganglion cells leave the back of each eye at the optic disc, run some five centimetres backwards through the orbit and the bony optic canal, and join their partner at the optic chiasm. Despite its name it is not a peripheral nerve but a tract of the central nervous system, wrapped in the same three meningeal layers as the brain and bathed in cerebrospinal fluid.",
+  "why": "It is the only piece of the central nervous system a doctor can inspect directly, by looking through the pupil at the optic disc, which makes it a window on raised intracranial pressure, demyelination and vascular disease. Its damage is the final common pathway of blindness in glaucoma, optic neuritis and ischaemic optic neuropathy, and because it is central nervous tissue it cannot regrow.",
+  "function": "The ganglion cell axons leave the eye through a sieve-like plate in the sclera, the lamina cribrosa, and acquire myelin only beyond it, so that within the retina they remain transparent and do not block light. Fibres from the macula, which serve central, detailed vision, form a large bundle in the centre of the nerve; fibres from the peripheral retina surround them in an orderly map. The nerve carries everything the eye reports: form, colour and motion for conscious sight, the signals for the pupillary light reflex, and the melanopsin-driven input to the circadian clock. It is nourished by a plexus of small vessels from the ophthalmic artery, and the central retinal artery and vein run inside its front portion. The subarachnoid space around the nerve is continuous with that of the brain, so intracranial pressure is transmitted to the nerve head.",
+  "lesion": "Optic neuritis, inflammatory demyelination of the nerve, causes painful loss of vision in one eye over days, with reduced colour perception and a central scotoma, in young adults; the Optic Neuritis Treatment Trial showed that high-dose intravenous steroids speed recovery but do not change final vision, and that about half of patients develop multiple sclerosis within fifteen years, the risk depending on whether the brain MRI shows lesions. Antibody-mediated forms (neuromyelitis optica, MOG disease) are more severe. Anterior ischaemic optic neuropathy, infarction of the nerve head, causes sudden painless loss of vision typically on waking in older people; when caused by giant cell arteritis it is an emergency because the second eye may follow within days. Glaucoma, the commonest optic neuropathy worldwide, slowly destroys ganglion cell axons at the lamina cribrosa, hollowing the disc and eroding the peripheral field. Swelling of both discs from raised intracranial pressure (papilloedema) is a cardinal sign of brain tumour, venous thrombosis and idiopathic intracranial hypertension. Inherited mitochondrial mutations cause Leber hereditary optic neuropathy in young men, and tumours of the nerve (gliomas in neurofibromatosis, sheath meningiomas), compression by pituitary tumours, trauma in the optic canal, and toxins such as methanol and ethambutol complete the list. The hallmark of a unilateral optic nerve lesion at the bedside is a relative afferent pupillary defect on the swinging-flashlight test, with pallor of the disc appearing weeks later.",
+  "connections": {
+   "inputs": [
+    "Retina"
+   ],
+   "outputs": [
+    "Optic chiasm",
+    "Optic tract",
+    "Lateral geniculate body",
+    "Superior colliculus",
+    "Accessory nucleus of oculomotor nerve",
+    "Anterior hypothalamus"
+   ]
+  },
+  "facts": [
+   "Each optic nerve loses on the order of four to five thousand axons a year throughout adult life, so an eighty-year-old sees the world through a nerve with perhaps a quarter fewer fibres than at twenty.",
+   "The blind spot in each eye's field corresponds to the optic disc, where the nerve leaves and there are no photoreceptors; Edme Mariotte discovered it in 1660 and demonstrated it to the French court.",
+   "Because the nerve is central nervous tissue with oligodendrocyte myelin, it is attacked in multiple sclerosis and cannot regenerate after injury, whereas a cut peripheral nerve in the arm can regrow.",
+   "The 1.2 million fibres of the optic nerve carry information from about 125 million photoreceptors, so the retina compresses the visual image roughly a hundredfold before it leaves the eye.",
+   "Papilloedema was first linked to brain tumours by Albrecht von Graefe in the 1860s, soon after the invention of the ophthalmoscope made the disc visible in living patients."
+  ],
+  "related": [
+   "Optic chiasm",
+   "Optic tract",
+   "Lateral geniculate body",
+   "Optic radiation",
+   "Ophthalmic artery",
+   "Internal carotid artery",
+   "Anterior cerebral artery",
+   "Calcarine sulcus"
+  ],
+  "refs": [
+   {
+    "title": "A randomized, controlled trial of corticosteroids in the treatment of acute optic neuritis. The Optic Neuritis Study Group.",
+    "authors": "Beck RW et al.",
+    "year": 1992,
+    "pmid": "1734247"
+   },
+   {
+    "title": "Multiple sclerosis risk after optic neuritis: final optic neuritis treatment trial follow-up.",
+    "authors": "Optic Neuritis Study Group",
+    "year": 2008,
+    "pmid": "18541792"
+   },
+   {
+    "title": "Optic neuritis.",
+    "authors": "Toosy AT et al.",
+    "year": 2014,
+    "pmid": "24331795"
+   },
+   {
+    "title": "Human optic nerve fiber count and optic disc size.",
+    "authors": "Jonas JB et al.",
+    "year": 1992,
+    "pmid": "1582806"
+   },
+   {
+    "title": "Ischemic optic neuropathy.",
+    "authors": "Hayreh SS",
+    "year": 2009,
+    "pmid": "19063989"
+   }
+  ]
+ },
+ "Trigeminal nerve (V)": {
+  "summary": "The trigeminal nerve is the largest cranial nerve and the sensory nerve of the face. Its three divisions, ophthalmic, maxillary and mandibular, gather sensation from the forehead and eye, the cheek and upper teeth, and the jaw, lower teeth and front of the tongue, and converge on the trigeminal ganglion beside the cavernous sinus before entering the side of the pons as a thick sensory root. A separate, much smaller motor root supplies the muscles of chewing.",
+  "why": "Everything we feel on the face, in the mouth and in the eye, and the pain of headache from the coverings of the brain, travels in this nerve. It protects the cornea through the blink reflex, it lets us chew, and its disorders include trigeminal neuralgia, often called the most severe pain known to medicine, and the head pain of migraine.",
+  "function": "Touch, pain, temperature and position sense from the face enter the brainstem and are sorted among four nuclei. The principal sensory nucleus in the pons handles fine touch; the spinal trigeminal nucleus, a long column extending from the pons into the upper cervical cord, handles pain and temperature and also receives fibres from the upper neck, which is why neck disorders cause facial and head pain; the mesencephalic nucleus holds the cell bodies of the proprioceptive fibres from the jaw muscles and is the only place where primary sensory neurons sit inside the central nervous system; and the motor nucleus drives the masseter, temporalis and pterygoid muscles, along with the tensor tympani, the tensor of the soft palate and two small muscles of the floor of the mouth. From the sensory nuclei, fibres cross to the opposite thalamus and reach the lower part of the postcentral gyrus, where the lips and tongue occupy a disproportionately large area. The nerve also supplies the dura mater and the large blood vessels of the brain; activation of these trigeminovascular fibres, with release of the peptide CGRP, is now understood to generate the pain of migraine, and blocking CGRP is a modern migraine treatment. The trigeminal nerve provides the sensory side of the corneal and blink reflexes, the jaw jerk and the sneeze.",
+  "lesion": "Trigeminal neuralgia produces brief, excruciating, electric-shock pains in the cheek or jaw, triggered by chewing, talking or a light touch, with normal sensation between attacks. In the classical form an artery, usually the superior cerebellar, pulsates against the nerve where it enters the pons and wears away its myelin; carbamazepine is the first treatment and microvascular decompression cures most patients who fail drugs. Secondary forms are caused by multiple sclerosis plaques in the pons or by tumours at the cerebellopontine angle. Herpes zoster of the ophthalmic division threatens the cornea and can be followed by long-lasting postherpetic neuralgia. Tumours in the cavernous sinus or Meckel's cave, and cancers spreading along the nerve from the skin or jaw, cause progressive facial numbness; a numb chin is a classic sign of metastatic cancer in the jaw. A stroke in the lateral medulla damages the spinal trigeminal nucleus and abolishes pain and temperature sensation on the same side of the face while sparing the body's touch, the crossed pattern of Wallenberg syndrome. Loss of the corneal reflex is an early sign of an acoustic neuroma pressing on the nerve. Motor root lesions make the jaw deviate toward the weak side on opening. Deliberate destruction of the nerve for pain can leave a numb face that nonetheless hurts, anaesthesia dolorosa, one of the reasons ablative procedures are used sparingly.",
+  "connections": {
+   "inputs": [
+    "Ophthalmic nerve",
+    "Maxillary nerve",
+    "Anterior division of mandibular nerve",
+    "Posterior division of mandibular nerve",
+    "Lingual nerve",
+    "Inferior alveolar nerve",
+    "Buccal nerve",
+    "Mental nerve",
+    "Meningeal branch of maxillary nerve",
+    "Precentral gyrus",
+    "Corticobulbar tract"
+   ],
+   "outputs": [
+    "Sensory root of trigeminal nerve",
+    "Motor root of trigeminal nerve",
+    "Medial lemniscus",
+    "Thalamus",
+    "Postcentral gyrus",
+    "Facial nerve (VII)",
+    "Superior salivatory nucleus",
+    "Reticular formation",
+    "Muscles of mastication"
+   ]
+  },
+  "facts": [
+   "The name means triplets, for the three divisions; the trigeminal ganglion is named after Johann Gasser, an 18th-century Viennese anatomist whose student attached his teacher's name to it in a thesis in 1765.",
+   "The cornea is the most densely innervated surface in the body, with several hundred times the nerve ending density of skin, all supplied by the ophthalmic division.",
+   "The spinal trigeminal nucleus extends down to the second or third cervical segment and merges with the dorsal horn, so pain from the neck can be felt in the face and forehead, the basis of the trigeminocervical complex in headache.",
+   "John Fothergill gave the first clear clinical description of trigeminal neuralgia in 1773, and for two centuries it was known as Fothergill's disease or tic douloureux.",
+   "The brief headache from eating ice cream too fast is a trigeminal phenomenon, triggered by rapid cooling of the palate and referred to the forehead."
+  ],
+  "related": [
+   "Ophthalmic nerve",
+   "Maxillary nerve",
+   "Sensory root of trigeminal nerve",
+   "Motor root of trigeminal nerve",
+   "Lingual nerve",
+   "Inferior alveolar nerve",
+   "Pons",
+   "Superior cerebellar artery"
+  ],
+  "refs": [
+   {
+    "title": "Trigeminal neuralgia: New classification and diagnostic grading for practice and research.",
+    "authors": "Cruccu G et al.",
+    "year": 2016,
+    "pmid": "27306631"
+   },
+   {
+    "title": "Trigeminal neuralgia - diagnosis and treatment.",
+    "authors": "Maarbjerg S et al.",
+    "year": 2017,
+    "pmid": "28076964"
+   },
+   {
+    "title": "Microsurgical anatomy of the trigeminal nerve.",
+    "authors": "Joo W et al.",
+    "year": 2014,
+    "pmid": "24323792"
+   },
+   {
+    "title": "Acute and chronic craniofacial pain: brainstem mechanisms of nociceptive transmission and neuroplasticity, and their clinical correlates.",
+    "authors": "Sessle BJ",
+    "year": 2000,
+    "pmid": "10682901"
+   },
+   {
+    "title": "Detailed anatomy of the intracranial portion of the trigeminal nerve.",
+    "authors": "Gudmundsson K et al.",
+    "year": 1971,
+    "pmid": "5120007"
+   }
+  ]
+ },
+ "Lingual nerve": {
+  "summary": "The lingual nerve is a sensory branch of the mandibular division of the trigeminal nerve. It descends from the skull base between the pterygoid muscles, is joined by the chorda tympani from the facial nerve, passes just inside the jaw next to the wisdom tooth, loops under the submandibular duct and ends in the front two-thirds of the tongue, the floor of the mouth and the gums on the inner side of the lower teeth.",
+  "why": "This nerve is why the tip of the tongue is one of the most sensitive places on the body, and because it also carries the facial nerve's taste fibres for part of its course, injuring it takes away both feeling and taste on one side of the tongue. Its position a few millimetres from the wisdom teeth makes it the nerve dentists and oral surgeons worry about most.",
+  "function": "The lingual nerve carries touch, pain, temperature and pressure from the mucosa of the anterior two-thirds of the tongue, the floor of the mouth and the lingual gingiva; these signals travel through the mandibular nerve and the trigeminal ganglion to the trigeminal sensory nuclei in the brainstem. About a centimetre below the skull base it is joined by the chorda tympani, which contributes taste fibres from the same region of the tongue destined for the solitary nucleus and preganglionic parasympathetic fibres from the superior salivatory nucleus. The latter leave the lingual nerve at the submandibular ganglion, which hangs from it, and after synapsing there supply the submandibular and sublingual glands. Sensory feedback from the tongue through this nerve is essential for chewing without biting the tongue, for the manipulation of food, for the appreciation of texture and temperature, and for the fine control of tongue position in speech.",
+  "lesion": "Injury is almost always iatrogenic. Removal of lower wisdom teeth causes temporary numbness of the tongue in up to a few percent of cases and permanent damage in a fraction of one percent, the risk rising when a flap is raised on the tongue side of the tooth; local anaesthetic injections for lower dental work occasionally damage the nerve directly; and surgery on the submandibular gland or the floor of the mouth may divide it. The patient has a numb, tingling or burning half-tongue, loses taste on that side because the chorda tympani fibres are interrupted, bites the tongue while eating, dribbles and may speak less clearly. Because the nerve is compressed or stretched more often than cut, sensation usually returns over three to six months; complete transection can be repaired microsurgically, with best results in the first few months. Persistent painful dysaesthesia after injury is difficult to treat. Isolated disease of the nerve from causes other than trauma is rare; tumours of the floor of the mouth invade it, and cancer spreading along it can reach the skull base.",
+  "connections": {
+   "inputs": [
+    "Tongue",
+    "Floor of mouth",
+    "Facial nerve (VII)",
+    "Chorda tympani"
+   ],
+   "outputs": [
+    "Posterior division of mandibular nerve",
+    "Trigeminal nerve (V)",
+    "Sensory root of trigeminal nerve",
+    "Submandibular ganglion",
+    "Solitary nucleus"
+   ]
+  },
+  "facts": [
+   "In cadaver studies the nerve lies at or above the crest of the bone behind the wisdom tooth in roughly one jaw in ten to twenty, and touches the inner surface of the bone in around a fifth, which is why some surgeons avoid instruments on the tongue side of that tooth altogether.",
+   "The nerve crosses the submandibular duct twice, passing from outside to below to inside it, an anatomical loop that surgeons removing the gland must untangle to avoid cutting the nerve.",
+   "Taste is not a trigeminal function, yet a lingual nerve injury abolishes taste on that side of the tongue because the facial nerve's taste fibres travel inside it for the last part of their journey.",
+   "The tip of the tongue can distinguish two points barely a millimetre apart, a spatial resolution matched only by the fingertips and lips, thanks to the density of receptors this nerve serves."
+  ],
+  "related": [
+   "Posterior division of mandibular nerve",
+   "Inferior alveolar nerve",
+   "Facial nerve (VII)",
+   "Trigeminal nerve (V)",
+   "Superior salivatory nucleus",
+   "Mental nerve",
+   "Buccal nerve",
+   "Sensory root of trigeminal nerve"
+  ],
+  "refs": [
+   {
+    "title": "Clinical and anatomic observations on the relationship of the lingual nerve to the mandibular third molar region.",
+    "authors": "Kiesselbach JE et al.",
+    "year": 1984,
+    "pmid": "6590806"
+   },
+   {
+    "title": "The relationship of the lingual nerve to the mandibular third molar region: an anatomic study.",
+    "authors": "Pogrel MA et al.",
+    "year": 1995,
+    "pmid": "7562172"
+   },
+   {
+    "title": "Iatrogenic injury to oral branches of the trigeminal nerve: records of 449 cases.",
+    "authors": "Hillerup S",
+    "year": 2007,
+    "pmid": "17186310"
+   },
+   {
+    "title": "Anatomic position of the lingual nerve in the mandibular third molar region with special consideration of an atrophied mandibular crest: an anatomical study.",
+    "authors": "Hölzle FW et al.",
+    "year": 2001,
+    "pmid": "11518358"
+   }
+  ]
+ },
+ "Motor root of trigeminal nerve": {
+  "summary": "The motor root of the trigeminal nerve, also called the portio minor, is the slender bundle of motor fibres that leaves the pons beside the much larger sensory root, passes beneath the trigeminal ganglion without joining it, and exits the skull through the foramen ovale to become part of the mandibular nerve. It supplies the muscles of chewing and a handful of small muscles in the middle ear, palate and floor of the mouth.",
+  "why": "This small root is the reason we can bite and chew, and its separateness from the sensory root is what allows surgeons to cut trigeminal fibres for pain without paralysing the jaw. It also carries the reflex arc for the jaw jerk, a bedside test that helps decide whether a patient's weakness comes from the brain or the spinal cord.",
+  "function": "The motor fibres arise in the trigeminal motor nucleus in the middle of the pons, medial to the principal sensory nucleus. After leaving the skull they distribute mainly through the anterior division of the mandibular nerve to the masseter, temporalis and medial and lateral pterygoid muscles, which close the jaw, protrude and retract it and swing it from side to side in grinding, and through smaller branches to the tensor tympani, which stiffens the eardrum against loud sound, the tensor veli palatini, which tenses the soft palate and opens the Eustachian tube during swallowing, and the mylohyoid and anterior belly of the digastric in the floor of the mouth. The root also carries the proprioceptive fibres from the muscle spindles of the jaw muscles, whose cell bodies lie in the mesencephalic nucleus within the brainstem; these form the sensory limb of the jaw jerk, a monosynaptic stretch reflex like the knee jerk. Rhythmic chewing is generated by a pattern generator in the pontine reticular formation, and cortical control of the motor nucleus comes from both hemispheres, so a stroke on one side rarely weakens the jaw.",
+  "lesion": "Weakness of one motor root causes the jaw to deviate toward the weak side when the mouth opens, because the healthy lateral pterygoid pushes the jaw across, along with wasting of the temporalis and masseter that can be seen and felt, and a weak bite on that side. Causes include tumours at the foramen ovale and in Meckel's cave, spread of skin or oral cancers along the mandibular nerve, trigeminal schwannomas, pontine gliomas and strokes, and the rare pure trigeminal motor neuropathy. Bilateral weakness, as in motor neuron disease or myasthenia gravis, makes the jaw hang open and chewing exhausting. The jaw jerk is brisk when the corticobulbar pathways above the pons are damaged, as in pseudobulbar palsy, and this distinguishes brainstem or bilateral hemispheric disease from a lesion of the cervical spinal cord, where the limbs are spastic but the jaw is normal. In tetanus, the toxin reaches the short trigeminal motor pathway first and produces spasm of the masseters, the lockjaw that is usually the first sign of the disease. The motor root is deliberately spared in operations for trigeminal neuralgia, although radiofrequency lesions of the ganglion sometimes weaken the masseter.",
+  "connections": {
+   "inputs": [
+    "Pons",
+    "Precentral gyrus",
+    "Corticobulbar tract",
+    "Reticular formation",
+    "Superior olivary complex",
+    "Mesencephalic nucleus of trigeminal nerve"
+   ],
+   "outputs": [
+    "Anterior division of mandibular nerve",
+    "Posterior division of mandibular nerve",
+    "Muscles of mastication",
+    "Tensor tympani muscle",
+    "Tensor veli palatini muscle"
+   ]
+  },
+  "facts": [
+   "The motor root passes underneath the trigeminal ganglion without any of its fibres entering it, so the ganglion, unlike the spinal ganglia, contains no motor cells at all.",
+   "The cell bodies of the jaw muscle spindle afferents sit inside the brainstem in the mesencephalic nucleus, the only primary sensory neurons in the body located within the central nervous system, and their axons travel in the motor root.",
+   "The masseter generates the greatest force per gram of any muscle in the body, and molar bite forces in healthy adults commonly exceed 700 newtons.",
+   "The muscles of chewing, the mandible itself and two of the three middle-ear bones all develop from the same first pharyngeal arch, which is why one nerve supplies muscles as different as the masseter and the tensor tympani.",
+   "Older texts note that a few sensory fibres travel in the motor root, which explains why some patients retain faint facial sensation after the sensory root has been completely cut."
+  ],
+  "related": [
+   "Trigeminal nerve (V)",
+   "Sensory root of trigeminal nerve",
+   "Anterior division of mandibular nerve",
+   "Posterior division of mandibular nerve",
+   "Pons",
+   "Motor nucleus of facial nerve",
+   "Corticobulbar tract",
+   "Buccal nerve"
+  ],
+  "refs": [
+   {
+    "title": "Functional localization in the trigeminal root.",
+    "authors": "Pelletier VA et al.",
+    "year": 1974,
+    "pmid": "4205320"
+   },
+   {
+    "title": "Pure trigeminal motor neuropathy.",
+    "authors": "Chia LG",
+    "year": 1988,
+    "pmid": "3349352"
+   },
+   {
+    "title": "Brainstem reflex circuits revisited.",
+    "authors": "Cruccu G et al.",
+    "year": 2005,
+    "pmid": "15601661"
+   },
+   {
+    "title": "The trigeminal nerve and ganglion: an anatomical, histological, and radiological study addressing the transtrigeminal approach.",
+    "authors": "Ziyal IM et al.",
+    "year": 2004,
+    "pmid": "15165800"
+   },
+   {
+    "title": "Detailed anatomy of the intracranial portion of the trigeminal nerve.",
+    "authors": "Gudmundsson K et al.",
+    "year": 1971,
+    "pmid": "5120007"
+   }
+  ]
  }
 }
