@@ -73,7 +73,7 @@
    "Brodmann area 2",
    "Brodmann area 3",
    "Postcentral gyrus",
-   "Central sulcus",
+   "Central sulcus (fissure of Rolando)",
    "Primary Sensory Cortex",
    "Area 1",
    "Somatomotor A"
@@ -188,7 +188,7 @@
    "Brodmann area 1",
    "Brodmann area 2",
    "Brodmann area 4",
-   "Central sulcus",
+   "Central sulcus (fissure of Rolando)",
    "Postcentral gyrus",
    "Area 3a",
    "Primary Sensory Cortex",
@@ -251,7 +251,7 @@
   ],
   "related": [
    "Precentral gyrus",
-   "Central sulcus",
+   "Central sulcus (fissure of Rolando)",
    "Brodmann area 6",
    "Brodmann area 3",
    "Corticospinal tract",
@@ -443,7 +443,7 @@
    "Brodmann area 40",
    "Superior parietal lobule",
    "Precuneus",
-   "Intraparietal sulcus",
+   "Intraparietal sulcus and transverse parietal sulci",
    "Dorsal attention",
    "Default mode"
   ],
@@ -634,7 +634,7 @@
    "Brodmann area 46",
    "Brodmann area 11",
    "Frontal pole",
-   "Transverse frontopolar gyrus and sulcus",
+   "Transverse frontopolar gyri and sulci",
    "Superior frontal gyrus",
    "Default mode",
    "Frontoparietal control"
@@ -706,8 +706,8 @@
    "Brodmann area 10",
    "Brodmann area 25",
    "Orbital gyri",
-   "Straight gyrus (Gyrus rectus)",
-   "Olfactory sulcus",
+   "Gyrus rectus (straight gyrus)",
+   "Medial orbital sulcus (olfactory sulcus)",
    "Medial orbitofrontal cortex",
    "Limbic B (orbitofrontal)"
   ],
@@ -894,8 +894,8 @@
    "Brodmann area 18",
    "Brodmann area 37",
    "Brodmann area 7",
-   "Lateral occipital gyrus (Middle occipital gyrus)",
-   "Superior occipital gyri",
+   "Middle occipital gyrus (lateral occipital gyrus)",
+   "Superior occipital gyrus",
    "Inferior occipital gyrus and sulcus",
    "MT+ Complex and Neighboring Visual Areas",
    "Visual B (peripheral)"
@@ -1028,7 +1028,7 @@
    "Brodmann area 20",
    "Brodmann area 37",
    "Middle temporal gyrus",
-   "Superior temporal sulcus",
+   "Superior temporal sulcus (parallel sulcus)",
    "Inferior temporal sulcus",
    "Middle longitudinal fasciculus",
    "Temporal-parietal"
@@ -1092,7 +1092,7 @@
    "Brodmann area 21",
    "Brodmann area 40",
    "Superior temporal gyrus",
-   "Temporal plane",
+   "Planum temporale (superior temporal gyrus)",
    "Arcuate fasciculus",
    "Brodmann area 44"
   ],
@@ -1163,7 +1163,7 @@
    "Brodmann area 24",
    "Brodmann area 30",
    "Posterior cingulate cortex",
-   "Cingulate gyrus (Posteroventral part)",
+   "Posterior cingulate gyrus, dorsal part",
    "Precuneus",
    "Default mode",
    "Default A"
@@ -1231,7 +1231,7 @@
    "Brodmann area 23",
    "Rostral anterior cingulate cortex",
    "Caudal anterior cingulate cortex",
-   "Cingulate gyrus and sulcus (Middle anterior part)",
+   "Middle-anterior cingulate gyrus and sulcus (anterior midcingulate)",
    "Insula",
    "Salience / ventral attention A"
   ],
@@ -1812,7 +1812,7 @@
    "Brodmann area 28",
    "Brodmann area 20",
    "Brodmann area 38",
-   "Collateral sulcus",
+   "Medial occipitotemporal sulcus (collateral sulcus) and lingual sulcus",
    "Parahippocampal gyrus",
    "Perirhinal Ectorhinal Cortex",
    "Hippocampus"
@@ -1875,7 +1875,7 @@
    "Brodmann area 37",
    "Brodmann area 28",
    "Brodmann area 20",
-   "Collateral sulcus",
+   "Medial occipitotemporal sulcus (collateral sulcus) and lingual sulcus",
    "Fusiform gyrus",
    "Parahippocampal gyrus",
    "ParaHippocampal Area 1"
@@ -1940,7 +1940,7 @@
    "Brodmann area 20",
    "Brodmann area 36",
    "Fusiform gyrus",
-   "Lateral occipitotemporal gyrus",
+   "Lateral occipitotemporal gyrus (fusiform gyrus)",
    "Fusiform Face Complex",
    "Inferior longitudinal fasciculus",
    "Visual A (central)"
@@ -2084,9 +2084,9 @@
    "Brodmann area 22",
    "Brodmann area 19",
    "Brodmann area 7",
-   "Angular gyrus",
+   "Angular gyrus (inferior parietal lobule)",
    "Inferior parietal lobule",
-   "Superior temporal sulcus",
+   "Superior temporal sulcus (parallel sulcus)",
    "Default mode"
   ],
   "refs": [
@@ -2208,8 +2208,8 @@
   "related": [
    "Brodmann area 42",
    "Brodmann area 22",
-   "Transverse temporal gyri",
-   "Temporal plane",
+   "Transverse temporal gyri (Heschl)",
+   "Planum temporale (superior temporal gyrus)",
    "Acoustic radiation",
    "Medial geniculate body",
    "Primary Auditory Cortex",
@@ -2273,8 +2273,8 @@
   "related": [
    "Brodmann area 41",
    "Brodmann area 22",
-   "Transverse temporal gyri",
-   "Temporal plane",
+   "Transverse temporal gyri (Heschl)",
+   "Planum temporale (superior temporal gyrus)",
    "Superior temporal gyrus",
    "Early Auditory Cortex",
    "Acoustic radiation",
@@ -2335,7 +2335,7 @@
    "Brodmann area 3",
    "Insula",
    "Subcentral gyrus (central operculum) and sulci",
-   "Insula (Subcentral gyrus and ant. and post. sulci)",
+   "Insular and Frontal Opercular Cortex",
    "Area OP4/PV",
    "Area 43",
    "Somatomotor B"
@@ -2400,7 +2400,7 @@
    "Brodmann area 6",
    "Brodmann area 22",
    "Brodmann area 40",
-   "Opercular part of inferior frontal gyrus",
+   "Inferior frontal gyrus, opercular part (pars opercularis)",
    "Area 44",
    "Arcuate fasciculus",
    "Frontal aslant tract"
@@ -2471,7 +2471,7 @@
    "Brodmann area 47",
    "Brodmann area 46",
    "Brodmann area 21",
-   "Triangular part of inferior frontal gyrus",
+   "Inferior frontal gyrus, triangular part (pars triangularis)",
    "Area 45",
    "Inferior fronto-occipital fasciculus",
    "Uncinate fasciculus"
@@ -2617,7 +2617,7 @@
    "Brodmann area 11",
    "Brodmann area 44",
    "Brodmann area 38",
-   "Orbital part of inferior frontal gyrus",
+   "Inferior frontal gyrus, orbital part (pars orbitalis)",
    "Lateral orbitofrontal cortex",
    "Uncinate fasciculus",
    "Limbic B (orbitofrontal)"
@@ -2718,8 +2718,8 @@
   "related": [
    "Brodmann area 11",
    "Orbital gyri",
-   "Straight gyrus (Gyrus rectus)",
-   "Olfactory sulcus",
+   "Gyrus rectus (straight gyrus)",
+   "Medial orbital sulcus (olfactory sulcus)",
    "Medial orbitofrontal cortex",
    "Limbic B (orbitofrontal)",
    "GYRUS"
@@ -3068,7 +3068,7 @@
    "Brodmann area 41",
    "Brodmann area 42",
    "Brodmann area 43",
-   "Transverse temporal gyri",
+   "Transverse temporal gyri (Heschl)",
    "Insula",
    "Subcentral gyrus (central operculum) and sulci"
   ],
@@ -3128,7 +3128,7 @@
    "Ventral attention",
    "Brodmann area 7",
    "Brodmann area 8",
-   "Intraparietal sulcus",
+   "Intraparietal sulcus and transverse parietal sulci",
    "Superior parietal lobule",
    "Frontal Eye Fields"
   ],
@@ -3393,7 +3393,7 @@
    "Temporal-parietal",
    "Precuneus",
    "Posterior cingulate cortex",
-   "Angular gyrus",
+   "Angular gyrus (inferior parietal lobule)",
    "Brodmann area 23"
   ],
   "refs": [
@@ -3426,6 +3426,789 @@
     "authors": "Sheline YI et al.",
     "year": 2009,
     "pmid": "19171889"
+   }
+  ]
+ },
+ "Dorsal attention A": {
+  "summary": "Dorsal attention A is the posterior half of the dorsal attention network in the Yeo 17-network parcellation. It covers the superior parietal lobule and posterior intraparietal sulcus, the motion-sensitive cortex at the occipitotemporal junction (MT+) and the adjacent dorsal and lateral occipital cortex bordering the visual network.",
+  "why": "This cluster is where visual space and attention meet: it takes the output of the visual system and turns it into priority maps that say which locations deserve processing. It is the part of the attention system closest to sensory cortex and the one most involved in tracking moving objects and guiding the eyes and hands toward them.",
+  "function": "The superior parietal and posterior intraparietal cortex hold maps of visual space in which each location's activity reflects its behavioural relevance, and MT+ supplies information about motion and direction. Together they support covert shifts of attention, multiple-object tracking, visual search and the visual guidance of reaching and saccades, and they send top-down signals back to the visual network that enhance responses to attended locations and features. This cluster couples strongly with the peripheral visual cluster and with the frontal half of the dorsal attention network, and it shows the greatest task-related modulation of any part of the parietal lobe. It is also engaged when attention is directed to the timing of events and to spatial working memory.",
+  "lesion": "Damage to the posterior parietal part of this cluster, from middle or posterior cerebral artery branch strokes, impairs attention to the contralateral visual field and disturbs visually guided reaching (optic ataxia); bilateral damage produces the simultanagnosia of Balint's syndrome. Lesions of MT+ abolish the perception of motion in the contralateral field. Posterior cortical atrophy targets this cluster and the visual network, producing difficulty locating objects, reading and navigating while memory is initially preserved. Reduced coupling between this cluster and its frontal partner is found in neglect after right-hemisphere stroke even when the parietal cortex itself is intact.",
+  "connections": {
+   "inputs": [
+    "Visual B (peripheral)",
+    "Visual A (central)",
+    "Pulvinar",
+    "Dorsal attention B",
+    "Brodmann area 5"
+   ],
+   "outputs": [
+    "Dorsal attention B",
+    "Visual B (peripheral)",
+    "Control A",
+    "Superior colliculus",
+    "Superior longitudinal fasciculus I"
+   ]
+  },
+  "facts": [
+   "MT+ is placed within the dorsal attention network rather than the visual network in the Yeo parcellation because its resting fluctuations correlate more with parietal cortex than with the neighbouring visual areas.",
+   "The posterior intraparietal sulcus contains several retinotopic maps (IPS0 to IPS5) that are engaged by attention even when no eye movement is made.",
+   "This cluster is the parietal region most consistently activated by mental arithmetic, and its activity scales with the number of objects being tracked up to a limit of about four.",
+   "In macaques, the lateral intraparietal area within the corresponding region contains neurons whose activity predicts where the animal will look next."
+  ],
+  "related": [
+   "Dorsal attention",
+   "Dorsal attention B",
+   "Brodmann area 7",
+   "Brodmann area 19",
+   "Superior parietal lobule",
+   "Intraparietal sulcus and transverse parietal sulci",
+   "MT+ Complex and Neighboring Visual Areas",
+   "Visual B (peripheral)"
+  ],
+  "refs": [
+   {
+    "title": "The organization of the human cerebral cortex estimated by intrinsic functional connectivity",
+    "authors": "Yeo BT et al.",
+    "year": 2011,
+    "pmid": "21653723"
+   },
+   {
+    "title": "Control of goal-directed and stimulus-driven attention in the brain",
+    "authors": "Corbetta M, Shulman GL",
+    "year": 2002,
+    "pmid": "11994752"
+   },
+   {
+    "title": "Local-Global Parcellation of the Human Cerebral Cortex from Intrinsic Functional Connectivity MRI",
+    "authors": "Schaefer A et al.",
+    "year": 2018,
+    "pmid": "28981612"
+   }
+  ]
+ },
+ "Dorsal attention B": {
+  "summary": "Dorsal attention B is the anterior half of the dorsal attention network in the Yeo 17-network parcellation. It includes the frontal eye field at the junction of the precentral and superior frontal sulci, the ventral premotor cortex, the anterior intraparietal sulcus and the neighbouring parts of the postcentral sulcus.",
+  "why": "This cluster is the motor end of attention. Its regions plan eye movements and reaching and hold the target of attention in a form that can be acted on, and it is the bridge between the attention system and the somatomotor network. Its frontal node is the site whose stimulation shifts attention even without moving the eyes.",
+  "function": "The frontal eye field and the anterior intraparietal sulcus contain neurons that represent the location of an intended saccade or reach and that maintain that location across delays, providing the spatial working memory needed to plan a sequence of glances or grasps. The cluster contributes to visual search by directing the eyes efficiently, to the coordination of eye and hand during reaching and grasping, and to attention to tactile and proprioceptive events. It couples with the hand and arm sensorimotor cortex and with the frontoparietal control network, and it sends projections to the superior colliculus and basal ganglia that trigger eye movements. During tasks its activity rises with the number of items that must be kept in mind and with the precision required of the movement.",
+  "lesion": "Unilateral damage to the frontal eye field produces a transient inability to look voluntarily toward the opposite side, with the eyes drifting toward the lesion, and slows attention shifts to the contralateral field. Anterior intraparietal lesions impair the shaping of the hand for grasping and the use of visual information to guide it. Bilateral involvement contributes to the oculomotor apraxia of Balint's syndrome, in which patients cannot direct gaze at will. In progressive supranuclear palsy and other parkinsonian disorders the coupling of this cluster with the basal ganglia is disrupted, producing slowed saccades. Attention-deficit hyperactivity disorder is associated with reduced connectivity within the dorsal attention network including this frontal cluster.",
+  "connections": {
+   "inputs": [
+    "Dorsal attention A",
+    "Somatomotor A",
+    "Control A",
+    "Pulvinar",
+    "Mediodorsal nucleus"
+   ],
+   "outputs": [
+    "Superior colliculus",
+    "Caudate nucleus",
+    "Somatomotor A",
+    "Dorsal attention A",
+    "Brodmann area 4",
+    "Superior longitudinal fasciculus II"
+   ]
+  },
+  "facts": [
+   "The human frontal eye field sits mainly within Brodmann area 6 rather than area 8, and its location at the precentral sulcus can be found in an individual with a few minutes of resting-state data.",
+   "Subthreshold stimulation of the frontal eye field in monkeys improves visual discrimination at the corresponding location, a direct demonstration that attention uses motor circuitry.",
+   "The anterior intraparietal region contains neurons that respond both when grasping an object and when seeing it, and it is linked to the ventral premotor cortex in a circuit dedicated to grasping.",
+   "This cluster's coupling with the sensorimotor hand area is strongest in people who perform skilled visually guided tasks, such as surgeons and athletes."
+  ],
+  "related": [
+   "Dorsal attention",
+   "Dorsal attention A",
+   "Brodmann area 8",
+   "Brodmann area 6",
+   "Frontal Eye Fields",
+   "Precentral sulcus, superior part",
+   "Intraparietal sulcus and transverse parietal sulci",
+   "Somatomotor A"
+  ],
+  "refs": [
+   {
+    "title": "The organization of the human cerebral cortex estimated by intrinsic functional connectivity",
+    "authors": "Yeo BT et al.",
+    "year": 2011,
+    "pmid": "21653723"
+   },
+   {
+    "title": "Spontaneous neuronal activity distinguishes human dorsal and ventral attention systems",
+    "authors": "Fox MD et al.",
+    "year": 2006,
+    "pmid": "16788060"
+   },
+   {
+    "title": "Location and function of the human frontal eye-field: a selective review",
+    "authors": "Paus T",
+    "year": 1996,
+    "pmid": "8736560"
+   }
+  ]
+ },
+ "Salience / ventral attention A": {
+  "summary": "Salience / ventral attention A is one of the two clusters into which the ventral attention network divides in the Yeo 17-network parcellation. It is anchored in the anterior insula and frontal operculum, the dorsal anterior cingulate and pre-supplementary motor area, and the parietal operculum, the set of regions usually called the salience or cingulo-opercular network.",
+  "why": "This cluster is the brain's alarm and effort system. It responds to pain, errors, surprises and emotionally charged events, integrates them with the state of the body, and decides whether the situation warrants engaging the control networks or staying in default mode. It is the network destroyed by behavioural-variant frontotemporal dementia and one of the most consistently disturbed in psychiatric illness.",
+  "function": "The anterior insula receives interoceptive signals about the heart, gut and skin and combines them with information about the outside world to produce a unified sense of how salient the current moment is; the dorsal anterior cingulate uses that signal to drive autonomic responses, to register conflict and error, and to decide how much effort to invest. Dosenbach and colleagues characterised this cingulo-opercular set as a system for sustained task maintenance that stays active throughout a task, in contrast to the trial-by-trial adjustments of the frontoparietal network. Menon and Uddin proposed that the right anterior insula initiates switching between the default mode and central executive networks. The cluster contains von Economo neurons in both its insular and cingulate nodes, and it couples with the amygdala, hypothalamus, periaqueductal grey and brainstem arousal systems.",
+  "lesion": "Behavioural-variant frontotemporal dementia begins with loss of von Economo neurons and atrophy in the anterior insula and anterior cingulate, and reduced connectivity of this cluster is its imaging signature; patients lose empathy, social awareness and the ability to feel the significance of events. Strokes of the insula, usually with the surrounding middle cerebral artery territory, produce autonomic instability, cardiac arrhythmias and, on the right, loss of awareness of deficit. Hyperactivity of the cluster characterises anxiety disorders and chronic pain, and altered insula-cingulate coupling is found in addiction, where the insula supports craving, and in schizophrenia, where Menon's model links a failure of salience mapping to delusions. Reduced salience connectivity is reported in children with autism, and cingulotomy, which lesions the cingulate node, relieves obsessive-compulsive symptoms and the suffering of chronic pain.",
+  "connections": {
+   "inputs": [
+    "Insula",
+    "Amygdaloid body",
+    "Mediodorsal nucleus",
+    "Somatomotor B",
+    "Ventral posteromedial nucleus of thalamus",
+    "Ventral tegmental area"
+   ],
+   "outputs": [
+    "Control A",
+    "Default A",
+    "Lateral hypothalamus",
+    "Periaqueductal grey",
+    "Caudate nucleus",
+    "Brodmann area 6"
+   ]
+  },
+  "facts": [
+   "Seeley and colleagues named the salience network in 2007 after finding that anterior insula and anterior cingulate connectivity correlated with anxiety, whereas the separate executive network correlated with cognitive performance.",
+   "Von Economo neurons in this cluster are about four times larger than typical pyramidal cells and are found only in humans, great apes, elephants, whales and a few other social mammals.",
+   "The anterior insula is activated by the feeling of one's own heartbeat, by disgust, by unfair offers in economic games and by the sight of others in pain, all of which involve judging the significance of a bodily or social state.",
+   "The dorsal anterior cingulate node is the source of the error-related negativity and of the increase in heart rate and skin conductance that accompanies mistakes."
+  ],
+  "related": [
+   "Ventral attention",
+   "Salience / ventral attention B",
+   "Insula",
+   "Brodmann area 24",
+   "Brodmann area 32",
+   "Caudal anterior cingulate cortex",
+   "Anterior Agranular Insula Complex",
+   "Control A"
+  ],
+  "refs": [
+   {
+    "title": "The organization of the human cerebral cortex estimated by intrinsic functional connectivity",
+    "authors": "Yeo BT et al.",
+    "year": 2011,
+    "pmid": "21653723"
+   },
+   {
+    "title": "Dissociable intrinsic connectivity networks for salience processing and executive control",
+    "authors": "Seeley WW et al.",
+    "year": 2007,
+    "pmid": "17329432"
+   },
+   {
+    "title": "Saliency, switching, attention and control: a network model of insula function",
+    "authors": "Menon V, Uddin LQ",
+    "year": 2010,
+    "pmid": "20512370"
+   },
+   {
+    "title": "Salience processing and insular cortical function and dysfunction",
+    "authors": "Uddin LQ",
+    "year": 2015,
+    "pmid": "25406711"
+   }
+  ]
+ },
+ "Salience / ventral attention B": {
+  "summary": "Salience / ventral attention B is the second cluster of the ventral attention network in the Yeo 17-network parcellation. It centres on the temporoparietal junction and posterior supramarginal gyrus, the ventral part of the lateral prefrontal cortex and inferior frontal gyrus, and the anterior insula and dorsomedial frontal cortex, and is the closest match to the ventral attention system of Corbetta and Shulman.",
+  "why": "This cluster is the circuit breaker of attention. When something unexpected and relevant appears, its right-lateralised regions interrupt the current focus and hand control to the dorsal attention network. Damage to its right temporoparietal node is the most common cause of hemispatial neglect, one of the most striking syndromes in neurology.",
+  "function": "The temporoparietal junction and ventral frontal cortex respond when a behaviourally relevant stimulus appears at an unattended location, when a target is detected after a search, and when expectations are violated; they do not carry spatial maps of their own but signal the need to reorient. The cluster is suppressed during focused attention so that irrelevant events do not distract, and is released when a task ends. Corbetta and Shulman proposed that it interacts with the dorsal network through the middle frontal gyrus. The temporoparietal node also contributes to social cognition, responding when we infer other people's beliefs, and to the sense of the body in space, so the cluster overlaps with the default network's social subsystem at its posterior edge. The ventral frontal node contributes to stopping actions and to switching tasks.",
+  "lesion": "Right-hemisphere strokes of the temporoparietal junction and ventral frontal cortex, usually in the middle cerebral artery territory, produce neglect: patients fail to notice people on their left, eat from only the right half of the plate and may deny ownership of their left arm. Corbetta and colleagues showed that neglect after such lesions is accompanied by a breakdown in the balance of dorsal attention network activity between the hemispheres, and that recovery tracks the return of that balance. Left-sided lesions of the same regions contribute to conduction aphasia and apraxia rather than neglect. Reduced connectivity of the right temporoparietal junction is reported in autism, where difficulty inferring the mental states of others is a core feature, and in schizophrenia.",
+  "connections": {
+   "inputs": [
+    "Visual",
+    "Somatomotor B",
+    "Salience / ventral attention A",
+    "Pulvinar",
+    "Brodmann area 22"
+   ],
+   "outputs": [
+    "Dorsal attention B",
+    "Control B",
+    "Default B",
+    "Brodmann area 46",
+    "Superior longitudinal fasciculus III"
+   ]
+  },
+  "facts": [
+   "The right lateralisation of this cluster is one of the clearest hemispheric asymmetries in resting-state data and matches the clinical observation that neglect is far more common and severe after right-hemisphere damage.",
+   "Fox and colleagues in 2006 showed that the ventral attention regions form a resting network distinct from the dorsal network, confirming a separation first proposed from task studies.",
+   "The temporoparietal junction in this cluster is adjacent to, but distinct from, the part of the temporoparietal junction that belongs to the default network and supports theory of mind; the two are separated by only a few millimetres.",
+   "Transcranial magnetic stimulation over the right temporoparietal junction impairs the ability to reorient attention to unexpected targets, mimicking a mild neglect."
+  ],
+  "related": [
+   "Ventral attention",
+   "Salience / ventral attention A",
+   "Brodmann area 40",
+   "Brodmann area 47",
+   "Supramarginal gyrus",
+   "Inferior Frontal Cortex",
+   "Dorsal attention",
+   "Default B"
+  ],
+  "refs": [
+   {
+    "title": "The organization of the human cerebral cortex estimated by intrinsic functional connectivity",
+    "authors": "Yeo BT et al.",
+    "year": 2011,
+    "pmid": "21653723"
+   },
+   {
+    "title": "Control of goal-directed and stimulus-driven attention in the brain",
+    "authors": "Corbetta M, Shulman GL",
+    "year": 2002,
+    "pmid": "11994752"
+   },
+   {
+    "title": "Spontaneous neuronal activity distinguishes human dorsal and ventral attention systems",
+    "authors": "Fox MD et al.",
+    "year": 2006,
+    "pmid": "16788060"
+   }
+  ]
+ },
+ "Limbic B (orbitofrontal)": {
+  "summary": "Limbic B is the orbitofrontal half of the limbic network in the Yeo 17-network parcellation. It covers the orbital surface of the frontal lobe, the gyrus rectus and the ventromedial prefrontal cortex, extending onto the medial surface below the genu of the corpus callosum toward the subgenual cingulate.",
+  "why": "This cluster is the cortex of value. It decides how good or bad an outcome is likely to be, updates that estimate when the world changes and feeds the answer to the systems that choose and act. It is the region bruised in head injury, atrophied in frontotemporal dementia and overactive in obsessive-compulsive disorder, and its imaging is limited by the sinuses that lie beneath it.",
+  "function": "The orbitofrontal and ventromedial prefrontal cortex receive taste, smell, touch and visual information about objects together with input from the amygdala, hippocampus and ventral striatum, and their neurons encode the expected value of stimuli and actions in a common currency that allows unlike options to be compared. The medial part signals reward and pleasantness, the lateral part signals punishment and the need to change behaviour, and both are required for reversal learning and for guiding choices by anticipated feelings. The cluster couples with the subgenual cingulate and the default network's medial prefrontal node, and it projects to the hypothalamus and brainstem to drive the autonomic accompaniments of emotion. Its spontaneous activity is coherent with the temporal pole cluster through the uncinate fasciculus.",
+  "lesion": "Bilateral orbitofrontal damage from head injury, anterior communicating artery aneurysm rupture, meningioma or behavioural-variant frontotemporal dementia produces the orbitofrontal syndrome of impulsivity, disinhibition, poor judgement, socially inappropriate behaviour and failure to learn from consequences, exemplified by Phineas Gage and by the patient EVR. Anosmia often accompanies it because the olfactory tracts run along the orbital surface. Orbitofrontal hyperactivity is a consistent finding in obsessive-compulsive disorder, and the cluster shows reduced volume and altered connectivity in addiction and in depression, where its coupling with the subgenual cingulate is disturbed. Resting-state studies of this cluster are hampered by signal dropout, so evidence from lesions, PET and animal recordings carries more weight here than in other networks.",
+  "connections": {
+   "inputs": [
+    "Amygdaloid body",
+    "Piriform Cortex",
+    "Insula",
+    "Mediodorsal nucleus",
+    "Limbic A (temporal pole)",
+    "Hippocampus"
+   ],
+   "outputs": [
+    "Nucleus accumbens",
+    "Lateral hypothalamus",
+    "Amygdaloid body",
+    "Brodmann area 25",
+    "Default A",
+    "Uncinate fasciculus"
+   ]
+  },
+  "facts": [
+   "Yeo and colleagues reported that the orbitofrontal cluster had the lowest confidence of any of the 17 networks because of magnetic susceptibility artefact from the frontal sinus and orbit.",
+   "Neurons in the monkey orbitofrontal cortex reduce their response to a food as the animal eats it to satiety while still responding to other foods, the basis of sensory-specific satiety.",
+   "The ventromedial prefrontal part of this cluster is where damage abolishes the anticipatory skin conductance responses that healthy people show before risky choices in the Iowa gambling task.",
+   "The orbitofrontal cortex is one of the last regions to complete myelination and one of the first to atrophy in behavioural-variant frontotemporal dementia."
+  ],
+  "related": [
+   "Limbic",
+   "Limbic A (temporal pole)",
+   "Brodmann area 11",
+   "Brodmann area 47",
+   "Brodmann area 25",
+   "Orbital gyri",
+   "Gyrus rectus (straight gyrus)",
+   "Medial orbitofrontal cortex"
+  ],
+  "refs": [
+   {
+    "title": "The organization of the human cerebral cortex estimated by intrinsic functional connectivity",
+    "authors": "Yeo BT et al.",
+    "year": 2011,
+    "pmid": "21653723"
+   },
+   {
+    "title": "The human orbitofrontal cortex: linking reward to hedonic experience",
+    "authors": "Kringelbach ML",
+    "year": 2005,
+    "pmid": "16136173"
+   },
+   {
+    "title": "Emotion, decision making and the orbitofrontal cortex",
+    "authors": "Bechara A, Damasio H, Damasio AR",
+    "year": 2000,
+    "pmid": "10731224"
+   }
+  ]
+ },
+ "Limbic A (temporal pole)": {
+  "summary": "Limbic A is the temporal-pole half of the limbic network in the Yeo 17-network parcellation. It covers the temporal pole and the anterior parts of the inferior and middle temporal gyri and the anterior fusiform and parahippocampal cortex, the paralimbic cortex at the front of the temporal lobe.",
+  "why": "This cluster is the anterior temporal semantic and social hub: it holds knowledge of what things are and who people are, and it colours that knowledge with feeling. Its degeneration produces semantic dementia, one of the purest disorders of meaning in neurology, and it is the region removed in the most common operation for epilepsy.",
+  "function": "The anterior temporal cortex receives converging input from the visual, auditory and olfactory pathways and from the amygdala and orbitofrontal cortex, and it forms a hub in which the many features of a concept, its appearance, sound, name, uses and emotional associations, are bound together. It is engaged when recognising a familiar face or voice, retrieving a name, understanding a word or a story, and judging the social meaning of a situation. The cluster couples with the orbitofrontal limbic cluster through the uncinate fasciculus, with the default network through the lateral temporal cortex, and with the hippocampal formation, which it feeds through the perirhinal and entorhinal cortex. Like the orbitofrontal cluster, it lies against the skull base and sphenoid sinus, so its resting-state signal is weak and its boundaries uncertain.",
+  "lesion": "Semantic dementia begins with asymmetric atrophy of this cluster: left-predominant cases lose word meaning and naming while speaking fluently, right-predominant cases lose recognition of familiar people and show emotional blunting and rigid behaviour. Herpes simplex encephalitis attacks the anterior temporal lobe and can produce a similar loss of semantic knowledge together with amnesia. Anterior temporal lobectomy for epilepsy removes the pole and adjacent cortex; dominant-side resection produces measurable naming deficits, and bilateral damage produces the Kluver-Bucy syndrome. The temporal pole is a common site of contusion in head injury, and reduced connectivity of the cluster is reported in depression and in the social deficits of frontotemporal dementia.",
+  "connections": {
+   "inputs": [
+    "Brodmann area 20",
+    "Brodmann area 21",
+    "Brodmann area 22",
+    "Amygdaloid body",
+    "Brodmann area 28",
+    "Insula",
+    "Limbic B (orbitofrontal)"
+   ],
+   "outputs": [
+    "Limbic B (orbitofrontal)",
+    "Amygdaloid body",
+    "Brodmann area 28",
+    "Default B",
+    "Uncinate fasciculus",
+    "Hypothalamus"
+   ]
+  },
+  "facts": [
+   "The anterior temporal lobe is one of the regions most often missed in functional imaging because of signal dropout, which for years led to its role in semantic memory being underestimated relative to lesion evidence.",
+   "Patients with right anterior temporal atrophy may lose the ability to recognise familiar faces while still identifying the same people by voice, and left-sided cases show the reverse.",
+   "Stimulation of the anterior temporal cortex in epilepsy patients evokes vivid memories, familiar feelings and, occasionally, the sense of a presence, as Penfield reported in the 1950s.",
+   "The temporal pole is the only cortical region in this cluster with direct olfactory input, which links smell to memory and emotion."
+  ],
+  "related": [
+   "Limbic",
+   "Limbic B (orbitofrontal)",
+   "Brodmann area 38",
+   "Brodmann area 20",
+   "Brodmann area 28",
+   "Temporal pole",
+   "Uncinate fasciculus",
+   "Amygdaloid body"
+  ],
+  "refs": [
+   {
+    "title": "The organization of the human cerebral cortex estimated by intrinsic functional connectivity",
+    "authors": "Yeo BT et al.",
+    "year": 2011,
+    "pmid": "21653723"
+   },
+   {
+    "title": "The Enigmatic temporal pole: a review of findings on social and emotional processing",
+    "authors": "Olson IR, Plotzker A, Ezzyat Y",
+    "year": 2007,
+    "pmid": "17392317"
+   },
+   {
+    "title": "The neural and computational bases of semantic cognition",
+    "authors": "Lambon Ralph MA et al.",
+    "year": 2017,
+    "pmid": "27881854"
+   }
+  ]
+ },
+ "Control C": {
+  "summary": "Control C is the medial parietal cluster of the frontoparietal control network in the Yeo 17-network parcellation. It occupies the dorsal precuneus and the dorsal part of the posterior cingulate cortex, with small extensions into the medial prefrontal cortex, and it is the smallest of the three control clusters.",
+  "why": "This cluster shows that the medial parietal lobe is not a single default-mode region: the dorsal precuneus belongs functionally to the control system, whereas the ventral precuneus and posterior cingulate belong to the default network. Its position between those systems fits its role in switching between internal and external processing and in the control of memory retrieval.",
+  "function": "The dorsal precuneus and dorsal posterior cingulate cortex are engaged during tasks that require the deliberate retrieval of memories, the manipulation of spatial imagery, shifts of attention between internal and external information, and the monitoring of one's own performance. Their spontaneous activity correlates with the lateral prefrontal and parietal control regions rather than with the ventral default core a centimetre away, and they show the same task-positive pattern as the rest of the control network. Leech and Sharp proposed that the dorsal posterior cingulate regulates the balance between the default and attention networks, adjusting the breadth of attention. The cluster couples with the dorsal attention network's superior parietal node and with the control network's lateral frontal nodes.",
+  "lesion": "Focal lesions of the dorsal precuneus are rare, arising from falx meningiomas, posterior cerebral artery branch strokes or parasagittal tumours, and produce impaired spatial imagery, difficulty with navigation and mild memory retrieval deficits. The cluster is affected early in Alzheimer's disease along with the rest of the medial parietal cortex, where hypometabolism precedes symptoms, and altered connectivity of the dorsal posterior cingulate is reported after traumatic brain injury, where it correlates with lapses of sustained attention. In posterior cortical atrophy and corticobasal degeneration the precuneus atrophies asymmetrically. The cluster's activity is among the last to recover as patients emerge from anaesthesia.",
+  "connections": {
+   "inputs": [
+    "Control A",
+    "Control B",
+    "Dorsal attention A",
+    "Default A",
+    "Intralaminar and lateral posterior nuclei"
+   ],
+   "outputs": [
+    "Control A",
+    "Dorsal attention A",
+    "Default A",
+    "Brodmann area 8",
+    "Caudate nucleus"
+   ]
+  },
+  "facts": [
+   "Margulies and colleagues showed that the precuneus contains at least three functionally distinct zones (sensorimotor, cognitive and visual), and the cognitive zone corresponds to this control cluster.",
+   "The dorsal posterior cingulate is one of the most metabolically expensive regions of the cortex despite its small size.",
+   "Individual-subject scanning shows that the border between this control cluster and the default core in the precuneus is sharp and reproducible within a person but varies in position between people.",
+   "The precuneus is one of the regions with the greatest surface expansion between macaque and human, and its control-network part is thought to be largely absent in monkeys."
+  ],
+  "related": [
+   "Frontoparietal control",
+   "Control A",
+   "Control B",
+   "Precuneus",
+   "Brodmann area 31",
+   "Brodmann area 7",
+   "Posterior cingulate cortex",
+   "Default A"
+  ],
+  "refs": [
+   {
+    "title": "The organization of the human cerebral cortex estimated by intrinsic functional connectivity",
+    "authors": "Yeo BT et al.",
+    "year": 2011,
+    "pmid": "21653723"
+   },
+   {
+    "title": "The role of the posterior cingulate cortex in cognition and disease",
+    "authors": "Leech R, Sharp DJ",
+    "year": 2014,
+    "pmid": "23869106"
+   },
+   {
+    "title": "Heterogeneity within the frontoparietal control network and its relationship to the default and dorsal attention networks",
+    "authors": "Dixon ML et al.",
+    "year": 2018,
+    "pmid": "29382744"
+   }
+  ]
+ },
+ "Control A": {
+  "summary": "Control A is the lateral, task-focused cluster of the frontoparietal control network in the Yeo 17-network parcellation. It includes the dorsolateral prefrontal cortex on the middle frontal gyrus, the ventrolateral prefrontal cortex, the anterior intraparietal sulcus and adjacent inferior parietal lobule, part of the dorsal anterior cingulate and a patch of posterior lateral temporal cortex.",
+  "why": "This cluster is the executive proper: the regions that hold task rules, manipulate working memory and adjust behaviour when feedback says it is wrong. Of the three control clusters it is the one most tightly coupled to the dorsal attention network, so it is the part of the control system that faces outward toward perception and action.",
+  "function": "Dixon and colleagues showed that the frontoparietal control network divides into a subsystem coupled with the dorsal attention network and engaged by external, perceptually demanding tasks, and a subsystem coupled with the default network and engaged by introspection; Control A corresponds to the first. Its dorsolateral prefrontal node maintains and monitors information in working memory, its intraparietal node holds task-relevant representations of space and number, and its cingulate node registers conflict and error. Together they implement rule-based behaviour, task switching, response inhibition and the flexible allocation of attention, adjusting from trial to trial. The cluster is the resting-state counterpart of the multiple-demand system of task studies, and its coupling with sensorimotor networks increases during demanding tasks.",
+  "lesion": "Lesions of the lateral prefrontal and intraparietal nodes, from stroke, tumour or traumatic injury, produce the dysexecutive syndrome: impaired working memory, perseveration, distractibility and poor planning with intact basic perception and language, as described under Brodmann areas 9 and 46. Reduced activation and connectivity of this cluster during working memory tasks are among the most replicated findings in schizophrenia and are found in the unaffected relatives of patients, suggesting a heritable trait. Its connectivity declines in normal ageing and more steeply in mild cognitive impairment, and its left prefrontal node is the standard target of transcranial magnetic stimulation for depression, where its engagement is thought to restore control over limbic and default regions.",
+  "connections": {
+   "inputs": [
+    "Dorsal attention A",
+    "Dorsal attention B",
+    "Salience / ventral attention A",
+    "Control C",
+    "Mediodorsal nucleus",
+    "Brodmann area 40"
+   ],
+   "outputs": [
+    "Dorsal attention B",
+    "Control B",
+    "Somatomotor A",
+    "Caudate nucleus",
+    "Superior longitudinal fasciculus II"
+   ]
+  },
+  "facts": [
+   "The dorsolateral prefrontal node of this cluster overlaps the region where Goldman-Rakic recorded delay-period neurons in monkeys and where human imaging localises the manipulation of working memory.",
+   "Individual differences in the strength of this cluster's connectivity are among the best network predictors of fluid intelligence and working memory capacity.",
+   "This cluster and the neighbouring default clusters interdigitate across the lateral prefrontal cortex in alternating bands that are visible only in individuals scanned for hours.",
+   "Its posterior temporal patch, on the posterior middle temporal gyrus, is one of the few control-network regions outside the frontal and parietal lobes and is thought to support the control of semantic retrieval."
+  ],
+  "related": [
+   "Frontoparietal control",
+   "Control B",
+   "Control C",
+   "Brodmann area 46",
+   "Brodmann area 9",
+   "Brodmann area 40",
+   "Middle frontal gyrus",
+   "Dorsal attention B"
+  ],
+  "refs": [
+   {
+    "title": "The organization of the human cerebral cortex estimated by intrinsic functional connectivity",
+    "authors": "Yeo BT et al.",
+    "year": 2011,
+    "pmid": "21653723"
+   },
+   {
+    "title": "Heterogeneity within the frontoparietal control network and its relationship to the default and dorsal attention networks",
+    "authors": "Dixon ML et al.",
+    "year": 2018,
+    "pmid": "29382744"
+   },
+   {
+    "title": "Distinct brain networks for adaptive and stable task control in humans",
+    "authors": "Dosenbach NU et al.",
+    "year": 2007,
+    "pmid": "17576922"
+   }
+  ]
+ },
+ "Control B": {
+  "summary": "Control B is the introspective cluster of the frontoparietal control network in the Yeo 17-network parcellation. It comprises the rostrolateral and anterior dorsolateral prefrontal cortex, the dorsomedial prefrontal cortex and pre-supplementary motor region, the posterior inferior parietal lobule near the angular gyrus and a strip of lateral temporal cortex.",
+  "why": "This cluster is the part of the control system that turns inward. It is coupled with the default network rather than the dorsal attention network, so it is engaged when cognition must be controlled without external input: planning the future, weighing abstract options, regulating emotion and thinking deliberately about other people. It is the region that links executive control to self-reflection.",
+  "function": "Dixon and colleagues identified this cluster as the control subsystem whose spontaneous activity correlates with the default network, and showed that it is engaged by tasks requiring the deliberate manipulation of internally generated information, such as prospective planning, abstract reasoning, moral decision-making and the cognitive reappraisal of emotion. Its rostrolateral prefrontal node handles branching and the integration of multiple relations, its dorsomedial node monitors and updates goals and contributes to the control of social inferences, and its parietal and temporal nodes access memory and conceptual knowledge. The cluster sits between the default and salience systems and is thought to select and shape the contents of internally directed thought, keeping mind-wandering goal-directed.",
+  "lesion": "Lesions of the rostral and dorsomedial prefrontal nodes, most often from head injury, anterior cerebral artery infarcts or ruptured anterior communicating artery aneurysms, impair multitasking, prospective memory and the planning of everyday activities while sparing performance on structured tests, the pattern captured by Burgess's multiple errands test. Patients may also show reduced emotional regulation and difficulty adjusting social behaviour. Reduced connectivity of this cluster with the default network is found in depression, where rumination is thought to reflect a loss of control over self-referential thought, and abnormalities are reported in obsessive-compulsive disorder and schizophrenia. In behavioural-variant frontotemporal dementia the dorsomedial and rostral prefrontal nodes atrophy along with the salience network.",
+  "connections": {
+   "inputs": [
+    "Default A",
+    "Default B",
+    "Control A",
+    "Salience / ventral attention B",
+    "Mediodorsal nucleus",
+    "Brodmann area 10"
+   ],
+   "outputs": [
+    "Default B",
+    "Control A",
+    "Control C",
+    "Brodmann area 32",
+    "Caudate nucleus",
+    "Corpus callosum"
+   ]
+  },
+  "facts": [
+   "The rostrolateral prefrontal node of this cluster lies in Brodmann area 10, the area that has expanded most in human evolution and that is engaged when a pending goal must be kept in mind during another task.",
+   "Coupling between this cluster and the default network increases during creative thinking, autobiographical planning and the evaluation of one's own decisions.",
+   "This cluster's medial node in the pre-supplementary motor region is the same territory implicated in the decision to act and in the voluntary inhibition of action.",
+   "Group-average parcellations often assign parts of this cluster to the default network, which illustrates how the boundary between control and default systems depends on the number of networks chosen."
+  ],
+  "related": [
+   "Frontoparietal control",
+   "Control A",
+   "Control C",
+   "Brodmann area 10",
+   "Brodmann area 9",
+   "Brodmann area 39",
+   "Default B",
+   "Superior frontal gyrus"
+  ],
+  "refs": [
+   {
+    "title": "The organization of the human cerebral cortex estimated by intrinsic functional connectivity",
+    "authors": "Yeo BT et al.",
+    "year": 2011,
+    "pmid": "21653723"
+   },
+   {
+    "title": "Heterogeneity within the frontoparietal control network and its relationship to the default and dorsal attention networks",
+    "authors": "Dixon ML et al.",
+    "year": 2018,
+    "pmid": "29382744"
+   },
+   {
+    "title": "Evidence for a frontoparietal control system revealed by intrinsic functional connectivity",
+    "authors": "Vincent JL et al.",
+    "year": 2008,
+    "pmid": "18799601"
+   }
+  ]
+ },
+ "Temporal-parietal": {
+  "summary": "Temporal-parietal is a small cluster in the Yeo 17-network parcellation, grouped with the default mode family in this atlas, that occupies the posterior superior temporal gyrus and sulcus and the adjacent temporoparietal junction. In the 7-network solution most of this territory is absorbed into the default network, and in the 17-network solution it appears as a separate community.",
+  "why": "This cluster occupies the cortex of language comprehension and social perception, the region where Wernicke's area, the voice-selective cortex and the theory-of-mind part of the temporoparietal junction lie. Its emergence as a distinct network in the 17-network solution, and later work showing it corresponds largely to the language network, illustrate how finer parcellations reveal specialised systems that coarse ones merge.",
+  "function": "The posterior superior temporal cortex and temporoparietal junction process the sound structure of speech, the identity and emotion of voices, the biological motion of faces and bodies and the inference of others' intentions. Braga and colleagues showed in 2020 that when individuals are scanned at length, a left-lateralised language network emerges that occupies the posterior superior temporal cortex and the inferior frontal gyrus and lies adjacent to but distinct from the default network; the group-level temporal-parietal cluster in Yeo's parcellation is the blurred trace of that network. The cluster is engaged when listening to speech and stories, reading sentences, watching people interact and judging what someone else believes, and it couples with the default network's dorsal medial subsystem and with the auditory and somatomotor cortex.",
+  "lesion": "Left-hemisphere strokes in this territory produce Wernicke's aphasia and, when more posterior, transcortical sensory aphasia and reading and writing disorders; right-sided lesions produce difficulty recognising voices and emotional prosody and contribute to neglect. Logopenic primary progressive aphasia, usually caused by Alzheimer pathology, begins with atrophy of the left posterior superior temporal and inferior parietal cortex and causes word-finding pauses and impaired sentence repetition. Reduced grey matter and altered connectivity of the superior temporal cortex are among the most consistent findings in schizophrenia and correlate with auditory hallucinations, and reduced connectivity of the temporoparietal junction is reported in autism.",
+  "connections": {
+   "inputs": [
+    "Somatomotor B",
+    "Brodmann area 41",
+    "Brodmann area 42",
+    "Salience / ventral attention B",
+    "Default B",
+    "Visual A (central)"
+   ],
+   "outputs": [
+    "Default B",
+    "Brodmann area 44",
+    "Brodmann area 45",
+    "Arcuate fasciculus",
+    "Middle longitudinal fasciculus"
+   ]
+  },
+  "facts": [
+   "The temporal-parietal cluster is one of the few in the 17-network solution that does not have an obvious counterpart in the 7-network solution, which is why atlases differ about whether to group it with the default or somatomotor family.",
+   "The language network that this cluster approximates is strongly left-lateralised in most people, whereas group-averaged resting-state clusters appear more symmetric because they blend individuals.",
+   "Voice-selective regions along the superior temporal sulcus, discovered by Belin and colleagues in 2000, lie within this cluster and are the auditory counterpart of the fusiform face area.",
+   "The posterior superior temporal sulcus in this cluster responds to eye gaze and biological motion and is one of the regions most consistently associated with social perception."
+  ],
+  "related": [
+   "Default mode",
+   "Default B",
+   "Brodmann area 22",
+   "Brodmann area 39",
+   "Superior temporal gyrus",
+   "Superior temporal sulcus (parallel sulcus)",
+   "Somatomotor B",
+   "Arcuate fasciculus"
+  ],
+  "refs": [
+   {
+    "title": "The organization of the human cerebral cortex estimated by intrinsic functional connectivity",
+    "authors": "Yeo BT et al.",
+    "year": 2011,
+    "pmid": "21653723"
+   },
+   {
+    "title": "Situating the left-lateralized language network in the broader organization of multiple specialized large-scale distributed networks",
+    "authors": "Braga RM et al.",
+    "year": 2020,
+    "pmid": "32965153"
+   },
+   {
+    "title": "Local-Global Parcellation of the Human Cerebral Cortex from Intrinsic Functional Connectivity MRI",
+    "authors": "Schaefer A et al.",
+    "year": 2018,
+    "pmid": "28981612"
+   }
+  ]
+ },
+ "Default C": {
+  "summary": "Default C is the medial temporal subsystem of the default mode network in the Yeo 17-network parcellation. It comprises the retrosplenial cortex, the parahippocampal cortex, the ventral precuneus near the parieto-occipital sulcus and a posterior part of the inferior parietal lobule, the cortical regions most tightly linked to the hippocampus.",
+  "why": "This cluster is the part of the default network that builds scenes: it retrieves the spatial and contextual details of memories and assembles them into imagined places and events. Andrews-Hanna and colleagues showed that it is engaged when people think about their personal future, and its early degeneration in Alzheimer's disease explains why getting lost and forgetting recent events are the first symptoms.",
+  "function": "The retrosplenial and parahippocampal cortex receive the output of the hippocampus and convert it into representations of place, orientation and context, and they respond to scenes, landmarks and the layout of space; the ventral precuneus contributes visual imagery and the posterior inferior parietal cortex contributes the retrieval of episodic detail. The cluster is engaged by autobiographical recollection, spatial navigation, imagining the future and constructing fictional scenes, functions that share a reliance on scene construction, and it couples with the hippocampus during rest more than any other cortical cluster. It is anticorrelated with the dorsal attention network and interacts with the default core through the posterior cingulate.",
+  "lesion": "Alzheimer's disease begins in the entorhinal cortex and spreads to the retrosplenial and parahippocampal cortex, and hypometabolism and reduced connectivity of this cluster with the hippocampus are among the earliest imaging signs; the topographical disorientation and episodic memory loss that open the illness reflect its involvement. Focal retrosplenial lesions produce the heading disorientation and transient amnesia described under Brodmann areas 29 and 30, and posterior cerebral artery strokes damaging the parahippocampal cortex cause landmark agnosia. Reduced connectivity between this cluster and the hippocampus is also reported in depression, where recollection is impaired, and in schizophrenia, and it is disrupted in transient global amnesia during the attack.",
+  "connections": {
+   "inputs": [
+    "Hippocampus",
+    "Brodmann area 28",
+    "Anterior nuclei of thalamus",
+    "Visual B (peripheral)",
+    "Default A"
+   ],
+   "outputs": [
+    "Default A",
+    "Brodmann area 28",
+    "Hippocampus",
+    "Anterior nuclei of thalamus",
+    "Cingulum bundle"
+   ]
+  },
+  "facts": [
+   "Andrews-Hanna and colleagues named this the medial temporal subsystem in 2010 after showing that it was selectively engaged when participants imagined their personal future.",
+   "The parahippocampal place area and the retrosplenial complex, the two scene-selective regions of imaging studies, both lie within this cluster.",
+   "Connectivity between this cluster and the hippocampus is stronger during rest after learning, consistent with a role in the offline consolidation of memories.",
+   "The ventral precuneus part of this cluster is distinct from the dorsal precuneus that belongs to the control network, a division that group-level maps blur."
+  ],
+  "related": [
+   "Default mode",
+   "Default A",
+   "Default B",
+   "Brodmann area 30",
+   "Brodmann area 29",
+   "Brodmann area 36",
+   "Parahippocampal gyrus",
+   "RetroSplenial Complex"
+  ],
+  "refs": [
+   {
+    "title": "The organization of the human cerebral cortex estimated by intrinsic functional connectivity",
+    "authors": "Yeo BT et al.",
+    "year": 2011,
+    "pmid": "21653723"
+   },
+   {
+    "title": "Functional-anatomic fractionation of the brain's default network",
+    "authors": "Andrews-Hanna JR et al.",
+    "year": 2010,
+    "pmid": "20188659"
+   },
+   {
+    "title": "What does the retrosplenial cortex do?",
+    "authors": "Vann SD, Aggleton JP, Maguire EA",
+    "year": 2009,
+    "pmid": "19812579"
+   }
+  ]
+ },
+ "Default A": {
+  "summary": "Default A is the core of the default mode network in the Yeo 17-network parcellation. It consists of the posterior cingulate cortex and ventral precuneus, the anterior medial prefrontal cortex, the angular gyrus and parts of the superior frontal gyrus, the midline and parietal hubs that define the network.",
+  "why": "This cluster contains the hubs of the whole cerebral cortex. Its posterior cingulate and medial prefrontal nodes are engaged by almost every form of internally directed thought and act as the meeting point of the memory and social subsystems of the default network. They are also the regions where amyloid first accumulates in Alzheimer's disease and where activity is abnormal in depression, making this cluster the clinical centre of network neuroscience.",
+  "function": "Andrews-Hanna and colleagues identified the posterior cingulate and anterior medial prefrontal cortex as a core that is active whenever people make self-relevant, affective judgements, regardless of whether they are remembering the past or imagining the future, and that is functionally connected to both the medial temporal and dorsal medial subsystems. The cluster is engaged by self-reflection, evaluating the personal significance of information, autobiographical memory and mind-wandering, and its activity falls when attention is directed outward in proportion to task difficulty. Margulies and colleagues showed it sits at the apex of a principal gradient of cortical organisation, maximally distant from sensory and motor cortex, consistent with its role in integrating information across the longest timescales. Its angular gyrus node adds multimodal semantic and memory retrieval, and its hubs maintain high metabolic activity at rest.",
+  "lesion": "The posterior cingulate and precuneus of this cluster are the earliest sites of amyloid deposition and hypometabolism in Alzheimer's disease, and reduced connectivity between them and the hippocampus and medial prefrontal cortex is detectable in the prodromal phase. In depression, the anterior medial prefrontal node shows increased activity during rest and abnormally strong coupling with the subgenual cingulate, linked to rumination, and normalisation of this coupling accompanies recovery. Failure to deactivate the cluster during tasks is reported in attention-deficit disorder and schizophrenia and in lapses of attention in healthy people, and activity in the posterior cingulate node is lost in the vegetative state and under general anaesthesia. Focal strokes of the posterior cingulate produce amnesia and disorientation, and medial prefrontal lesions impair self-awareness and social judgement.",
+  "connections": {
+   "inputs": [
+    "Default B",
+    "Default C",
+    "Control B",
+    "Control C",
+    "Hippocampus",
+    "Anterior nuclei of thalamus",
+    "Limbic B (orbitofrontal)"
+   ],
+   "outputs": [
+    "Default B",
+    "Default C",
+    "Control B",
+    "Caudate nucleus",
+    "Nucleus accumbens",
+    "Cingulum bundle"
+   ]
+  },
+  "facts": [
+   "Buckner and colleagues showed in 2009 that the cortical hubs identified by resting-state connectivity, most of which lie in this cluster, coincide with the regions of highest amyloid deposition in Alzheimer's disease.",
+   "The posterior cingulate node of this cluster is the region whose activity most reliably distinguishes wakeful rest from the loss of consciousness produced by propofol anaesthesia.",
+   "The anterior medial prefrontal node responds more to information about oneself than about close friends, and more to close friends than to strangers, a graded self-relevance effect.",
+   "Braga and Buckner found that in individuals scanned for many hours this core resolves into two parallel networks that interdigitate across the medial and lateral cortex."
+  ],
+  "related": [
+   "Default mode",
+   "Default B",
+   "Default C",
+   "Brodmann area 23",
+   "Brodmann area 31",
+   "Brodmann area 10",
+   "Posterior cingulate cortex",
+   "Angular gyrus (inferior parietal lobule)"
+  ],
+  "refs": [
+   {
+    "title": "The organization of the human cerebral cortex estimated by intrinsic functional connectivity",
+    "authors": "Yeo BT et al.",
+    "year": 2011,
+    "pmid": "21653723"
+   },
+   {
+    "title": "Functional-anatomic fractionation of the brain's default network",
+    "authors": "Andrews-Hanna JR et al.",
+    "year": 2010,
+    "pmid": "20188659"
+   },
+   {
+    "title": "Cortical hubs revealed by intrinsic functional connectivity: mapping, assessment of stability, and relation to Alzheimer's disease",
+    "authors": "Buckner RL et al.",
+    "year": 2009,
+    "pmid": "19211893"
+   },
+   {
+    "title": "Situating the default-mode network along a principal gradient of macroscale cortical organization",
+    "authors": "Margulies DS et al.",
+    "year": 2016,
+    "pmid": "27791099"
+   }
+  ]
+ },
+ "Default B": {
+  "summary": "Default B is the dorsal medial prefrontal subsystem of the default mode network in the Yeo 17-network parcellation. It includes the dorsomedial prefrontal cortex, the inferior frontal gyrus and ventrolateral prefrontal cortex, the lateral temporal cortex along the middle temporal gyrus and superior temporal sulcus, and the temporoparietal junction.",
+  "why": "This cluster is the social brain within the default network. It is engaged whenever we think about what other people believe, feel and intend, and when we reflect on our own mental states, and Andrews-Hanna and colleagues showed it is selectively activated by judgements about the minds of others. Its disruption is associated with autism, schizophrenia and the loss of empathy in frontotemporal dementia.",
+  "function": "The dorsomedial prefrontal cortex, the temporoparietal junction and the anterior temporal cortex form the classic mentalising system identified by task studies of theory of mind, and this cluster is their resting-state counterpart. It is engaged by inferring beliefs and intentions, reading stories about people, judging personality traits, moral reasoning and reflecting on one's own emotions, and its lateral temporal nodes contribute conceptual knowledge about people and social situations. The cluster couples with the default core through the medial prefrontal cortex and with the anterior temporal limbic cluster, and it interacts with the control network's introspective cluster when social reasoning must be effortful. Braga and colleagues showed that in individuals this subsystem is distinct from the neighbouring language network in the lateral temporal and inferior frontal cortex.",
+  "lesion": "Lesions of the dorsomedial prefrontal cortex and temporoparietal junction, from strokes, tumours and head injury, impair the ability to infer the mental states of others while leaving general intelligence intact, and produce social awkwardness and reduced empathy. Behavioural-variant frontotemporal dementia atrophies the dorsomedial prefrontal and anterior temporal nodes together with the salience network, producing the loss of empathy and social insight that defines the disease. Reduced connectivity within this cluster is reported in autism spectrum disorders, and altered connectivity between it and the default core in schizophrenia, where misattribution of intentions may contribute to paranoid delusions. In depression the cluster shows heightened coupling with the subgenual cingulate during self-referential thought.",
+  "connections": {
+   "inputs": [
+    "Default A",
+    "Temporal-parietal",
+    "Limbic A (temporal pole)",
+    "Control B",
+    "Salience / ventral attention B",
+    "Brodmann area 21"
+   ],
+   "outputs": [
+    "Default A",
+    "Control B",
+    "Limbic A (temporal pole)",
+    "Brodmann area 32",
+    "Uncinate fasciculus",
+    "Amygdaloid body"
+   ]
+  },
+  "facts": [
+   "Andrews-Hanna and colleagues named this the dorsal medial prefrontal subsystem in 2010 after showing that it was selectively engaged when participants considered the mental states of other people in the present.",
+   "The temporoparietal junction node of this cluster is the region identified by Saxe and Kanwisher in 2003 as selectively responsive to thinking about beliefs.",
+   "This cluster's lateral temporal nodes interleave with the language network along the middle temporal gyrus, so group-average maps of the two overlap even though they are separate in individuals.",
+   "Activity in this cluster while listening to a story synchronises across listeners and predicts how well they later remember the story."
+  ],
+  "related": [
+   "Default mode",
+   "Default A",
+   "Default C",
+   "Temporal-parietal",
+   "Brodmann area 9",
+   "Brodmann area 21",
+   "Brodmann area 45",
+   "Superior temporal sulcus (parallel sulcus)"
+  ],
+  "refs": [
+   {
+    "title": "The organization of the human cerebral cortex estimated by intrinsic functional connectivity",
+    "authors": "Yeo BT et al.",
+    "year": 2011,
+    "pmid": "21653723"
+   },
+   {
+    "title": "Functional-anatomic fractionation of the brain's default network",
+    "authors": "Andrews-Hanna JR et al.",
+    "year": 2010,
+    "pmid": "20188659"
+   },
+   {
+    "title": "Parallel Interdigitated Distributed Networks within the Individual Estimated by Intrinsic Functional Connectivity",
+    "authors": "Braga RM, Buckner RL",
+    "year": 2017,
+    "pmid": "28728026"
    }
   ]
  }
