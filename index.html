@@ -76,8 +76,8 @@ const rim = new T.DirectionalLight(0x9ad0ff, 0.5); rim.position.set(400, 200, -8
 
 /* ---------- data ---------- */
 const jget = u => fetch(u).then(r => r.ok ? r.json() : null).catch(() => null);
-const [tree, pathways, book, content, cx, reg] = await Promise.all([jget('./models/tree.json'), jget('./models/pathways.json'), jget('./models/book.json').then(b => b ?? {}),
-  jget('./models/content/index.json').then(c => c ?? {}), jget('./models/cortex/cortex.json'), jget('./models/registration.json')]);
+const [tree, pathways, book, content, cx, reg, names] = await Promise.all([jget('./models/tree.json'), jget('./models/pathways.json'), jget('./models/book.json').then(b => b ?? {}),
+  jget('./models/content/index.json').then(c => c ?? {}), jget('./models/cortex/cortex.json'), jget('./models/registration.json'), jget('./models/cortex/names.json').then(n => n ?? {})]);
 const byName = new Map(), leafOfId = new Map();
 (function index(n, parent) {
   n.parent = parent; byName.set(n.name, n); n.ids ??= [];
@@ -87,8 +87,70 @@ const byName = new Map(), leafOfId = new Map();
 const leaves = n => n.sides ? [n] : (n.children ?? []).flatMap(leaves);
 const ancestors = n => n.parent ? [...ancestors(n.parent), n.parent] : [];
 const idsOnSide = (n, side) => leaves(n).flatMap(l => l.sides[side] != null ? [l.sides[side]] : l.sides.median != null ? [l.sides.median] : l.ids);
+const flip = side => side === 'left' ? 'right' : side === 'right' ? 'left' : side;
+const stationSides = (p, side) => { let cur = side; return p.stations.map(st => { const r = cur; if ((p.cross ?? []).includes(st.split('|')[0])) cur = flip(cur); return r; }); };
 const station = (s, side) => { const [name, forced] = s.split('|'); return { name, ids: idsOnSide(byName.get(name), forced || side) }; };
+const stationsOf = (p, side) => stationSides(p, side).map((sd, i) => station(p.stations[i], sd));
 const pathwaysThrough = n => pathways.filter(p => p.stations.some(s => { const sn = byName.get(s.split('|')[0]); return sn === n || ancestors(sn).includes(n); }));
+
+/* ---------- pathway drawing: a smooth tube through the stations' anatomy, with flowing signal ---------- */
+const pathGroup = new T.Group(); scene.add(pathGroup);
+const flowU = { uTime: { value: 0 } };
+function anchors(ids, prev) {
+  if (ids.length === 1 && !isCortexId(ids[0])) {
+    const m = byId.get(ids[0]);
+    if (m && ['tracts', 'cranial_nerves', 'arteries', 'veins_sinuses', 'white_matter'].includes(m.userData.cat)) return polyline(m, prev);
+  }
+  const box = boundsOf(ids);
+  if (isCortexId(ids[0])) { // cortex: mean of the parcel's surface vertices, pushed slightly outward so the tube sits on the surface
+    const sum = new T.Vector3(), v = new T.Vector3(); let n = 0;
+    for (const id of ids) { const c = cortexIds[id], H = hemis[c.hemi], lab = H.labels[c.scheme], p = H.g.attributes.position.array; for (let i = 0; i < H.n; i++) if (lab[i] === c.label) { sum.add(v.set(p[i * 3], p[i * 3 + 1], p[i * 3 + 2])); n++; } }
+    return n ? [sum.divideScalar(n)] : [];
+  }
+  return box.isEmpty() ? [] : [box.getCenter(new T.Vector3())];
+}
+function polyline(m, prev) {   // ordered centre-line of an elongated mesh: PCA axis, sliced into bins
+  const p = m.geometry.attributes.position, pts = [], c = new T.Vector3(), v = new T.Vector3();
+  const step = Math.max(1, Math.floor(p.count / 4000));
+  for (let i = 0; i < p.count; i += step) { v.fromBufferAttribute(p, i).applyMatrix4(m.matrixWorld); pts.push(v.clone()); c.add(v); }
+  c.divideScalar(pts.length);
+  const cov = [[0, 0, 0], [0, 0, 0], [0, 0, 0]];
+  for (const q of pts) { const d = [q.x - c.x, q.y - c.y, q.z - c.z]; for (let a = 0; a < 3; a++) for (let b = 0; b < 3; b++) cov[a][b] += d[a] * d[b]; }
+  let ax = new T.Vector3(1, 1, 1);
+  for (let k = 0; k < 30; k++) ax.set(cov[0][0] * ax.x + cov[0][1] * ax.y + cov[0][2] * ax.z, cov[1][0] * ax.x + cov[1][1] * ax.y + cov[1][2] * ax.z, cov[2][0] * ax.x + cov[2][1] * ax.y + cov[2][2] * ax.z).normalize();
+  const t = pts.map(q => q.clone().sub(c).dot(ax)), lo = Math.min(...t), hi = Math.max(...t), nb = 10, bins = Array.from({ length: nb }, () => ({ s: new T.Vector3(), n: 0 }));
+  pts.forEach((q, i) => { const b = Math.min(nb - 1, Math.floor((t[i] - lo) / (hi - lo + 1e-6) * nb)); bins[b].s.add(q); bins[b].n++; });
+  const line = bins.filter(b => b.n).map(b => b.s.divideScalar(b.n));
+  if (prev && line.length && prev.distanceTo(line[0]) > prev.distanceTo(line[line.length - 1])) line.reverse();
+  return line;
+}
+function drawPath(sts, cur) {
+  pathGroup.clear();
+  const segs = []; let prev = null;
+  for (const st of sts) { const a = anchors(st.ids, prev); segs.push(a); if (a.length) prev = a[a.length - 1]; }
+  // stations without their own centre-line (nuclei, regions) that sit on a tract's route snap onto that route, so the tube follows real fibre geometry instead of zig-zagging between centroids
+  const rails = segs.filter(a => a.length > 1).flat();
+  const pts = [], stationPts = [];
+  segs.forEach(a => {
+    if (a.length === 1 && rails.length) { let best = null, bd = 20; for (const r of rails) { const d = r.distanceTo(a[0]); if (d < bd) { bd = d; best = r; } } if (best) a = [best.clone()]; }
+    stationPts.push(a[0] ?? null); pts.push(...a);
+  });
+  const clean = pts.filter((p, i) => i === 0 || p.distanceTo(pts[i - 1]) > 0.5);
+  if (clean.length < 2) return;
+  const curve = new T.CatmullRomCurve3(clean, false, 'centripetal', 0.5);
+  const mat = new T.MeshStandardMaterial({ color: 0x5b8def, emissive: 0x1a3a8a, roughness: 0.4, transparent: true, opacity: 0.95, depthTest: false });
+  mat.onBeforeCompile = sh => {
+    sh.uniforms.uTime = flowU.uTime;
+    sh.vertexShader = 'varying vec2 vUvF;\n' + sh.vertexShader.replace('#include <uv_vertex>', '#include <uv_vertex>\nvUvF = uv;');
+    sh.fragmentShader = 'uniform float uTime; varying vec2 vUvF;\n' + sh.fragmentShader.replace('#include <dithering_fragment>', '#include <dithering_fragment>\nfloat f = fract(vUvF.x * 60.0 - uTime * 1.5); gl_FragColor.rgb += vec3(0.6, 0.8, 1.0) * smoothstep(0.7, 1.0, f);');
+  };
+  const tube = new T.Mesh(new T.TubeGeometry(curve, Math.max(64, clean.length * 24), 1.4, 10, false), mat); tube.renderOrder = 10;
+  pathGroup.add(tube);
+  stationPts.forEach((p, i) => { if (!p) return; const sph = new T.Mesh(new T.SphereGeometry(i === cur ? 4.5 : 2.6, 16, 12), new T.MeshStandardMaterial({ color: i === cur ? 0xffffff : 0x8ab4f8, emissive: i === cur ? 0x88aaff : 0x223366, depthTest: false, transparent: true })); sph.position.copy(p); sph.renderOrder = 11; pathGroup.add(sph); });
+  const end = curve.getPointAt(1), dir = curve.getTangentAt(1);
+  const cone = new T.Mesh(new T.ConeGeometry(3.5, 9, 12), new T.MeshStandardMaterial({ color: 0xffffff, emissive: 0x88aaff, depthTest: false, transparent: true }));
+  cone.position.copy(end).addScaledVector(dir, 4); cone.quaternion.setFromUnitVectors(new T.Vector3(0, 1, 0), dir); cone.renderOrder = 11; pathGroup.add(cone);
+}
 
 /* ---------- cortex: one mesh per hemisphere, parcellations as per-vertex labels ---------- */
 const SCHEMES = cx.schemes;                       // ['dk','destrieux','hcp','hcpsec','ba','yeo7','yeo17']
@@ -144,8 +206,10 @@ const selIds = () => new Set(sel?.ids ?? []);
 const tmpC = new T.Color();
 function paint() {
   const s = selIds();
-  const cur = path ? new Set(station(path.p.stations[path.i], path.side).ids) : null;
-  const all = path ? new Set(path.p.stations.flatMap(st => station(st, path.side).ids)) : null;
+  const sts = path ? stationsOf(path.p, path.side) : null;
+  const cur = path ? new Set(sts[path.i].ids) : null;
+  const all = path ? new Set(sts.flatMap(st => st.ids)) : null;
+  if (!path && pathGroup.children.length) pathGroup.clear();
   for (const m of meshes) {
     const u = m.userData, id = u.id;
     const inSel = s.has(id), inPath = all?.has(id), isCur = cur?.has(id);
@@ -269,6 +333,8 @@ function select(node, ids = node.ids, side) {
   const scheme = node.scheme ? ` · ${SCHEME_NAME[node.scheme]}${node.code && node.code !== node.name ? ` <span class="dim">${esc(node.code)}</span>` : ''}` : '';
   const c = content[node.name];
   const para = t => t ? `<p>${esc(t)}</p>` : '';
+  const hcp = node.scheme === 'hcp' ? names.hcp?.[node.code] : null;
+  const areaInfo = hcp ? `<p>${esc(hcp.desc)}</p><p class="dim" style="font-size:12px">Section: ${esc(hcp.section)}${hcp.ba ? ` · Brodmann ${esc(hcp.ba)}` : ''}</p>` : '';
   const body = c ? `<h2>Summary</h2>${para(c.summary)}<h2>Why it matters</h2>${para(c.why)}<h2>Function</h2>${para(c.function)}<h2>When damaged</h2>${para(c.lesion)}`
     + (c.connections ? `<h2>Connections</h2><p><span class="dim">in</span> ${c.connections.inputs.map(n => byName.has(n) ? link(byName.get(n)) : esc(n)).join(', ')}<br><span class="dim">out</span> ${c.connections.outputs.map(n => byName.has(n) ? link(byName.get(n)) : esc(n)).join(', ')}</p>` : '')
     + (c.facts?.length ? `<h2>Worth knowing</h2><ul>${c.facts.map(f => `<li class="paper">${esc(f)}</li>`).join('')}</ul>` : '')
@@ -276,6 +342,7 @@ function select(node, ids = node.ids, side) {
     + (c.refs?.length ? `<h2>Key references</h2><ul>${c.refs.map(r => `<li class="paper"><a href="https://pubmed.ncbi.nlm.nih.gov/${r.pmid}" target="_blank">${esc(r.title)}</a><div class="m">${esc(r.authors)} · ${r.year}</div></li>`).join('')}</ul>` : '')
     : '';
   info.innerHTML = `<p class="crumb">${crumb}</p><h1>${swatch(node)}${esc(node.name)}${sideTxt}</h1><p class="links dim" style="font-size:12px">${node.ids.length} structure${node.ids.length === 1 ? '' : 's'}${scheme}${other}</p>`
+    + areaInfo
     + (kids ? `<h2>Contains</h2><ul>${kids}</ul>` : '')
     + (paths ? `<h2>Pathways</h2><ul>${paths}</ul>` : '')
     + body
@@ -288,13 +355,20 @@ function select(node, ids = node.ids, side) {
 
 function followPath(p, i = 0, side = sel?.side && sel.side !== 'median' ? sel.side : 'left') {
   path = { p, i, side };
-  const st = station(p.stations[i], side);
+  const sts = stationsOf(p, side), st = sts[i];
+  drawPath(sts, i);
   sel = { node: byName.get(st.name), ids: st.ids, side };
   paint(); focus(st.ids);
   panel.classList.add('open');
-  const list = p.stations.map((s, j) => { const n = s.split('|')[0], f = s.split('|')[1]; return `<li class="${j === i ? 'cur' : ''}"><a data-step="${j}">${esc(n)}${f ? ` <span class="n">${f}</span>` : ''}</a></li>`; }).join('');
-  info.innerHTML = `<p class="crumb"><a data-nav="paths">Pathways</a> › ${esc(p.system)}</p><h1>${esc(p.name)}</h1><p>${esc(p.note)}</p>`
-    + `<p class="links"><a data-step="${i - 1}">← prev</a><a data-step="${i + 1}">next →</a><a data-node="${esc(st.name)}" data-id="${st.ids[0]}">open ${esc(st.name)}</a></p><h2>Stations</h2><ul>${list}</ul>`;
+  const sides = stationSides(p, side);
+  const list = p.stations.map((s, j) => { const n = s.split('|')[0]; const crossed = (p.cross ?? []).includes(n); return `<li class="${j === i ? 'cur' : ''}"><a data-step="${j}">${esc(n)}<span class="n">${sides[j]}</span></a>${crossed ? '<div class="m dim" style="font-size:11px">⤭ crosses the midline</div>' : ''}</li>`; }).join('');
+  const para = t => t ? `<p>${esc(t)}</p>` : '';
+  info.innerHTML = `<p class="crumb"><a data-nav="paths">Pathways</a> › ${esc(p.system)}</p><h1>${esc(p.name)}</h1>${para(p.summary ?? p.note)}`
+    + `<p class="links"><a data-step="${i - 1}">← prev</a><a data-step="${i + 1}">next →</a><a data-node="${esc(st.name)}" data-id="${st.ids[0]}">open ${esc(st.name)}</a></p><h2>Stations</h2><ul>${list}</ul>`
+    + (p.function ? `<h2>Function</h2>${para(p.function)}` : '') + (p.lesion ? `<h2>When interrupted</h2>${para(p.lesion)}` : '')
+    + (p.facts?.length ? `<h2>Worth knowing</h2><ul>${p.facts.map(f => `<li class="paper">${esc(f)}</li>`).join('')}</ul>` : '')
+    + (p.missing ? `<p class="dim" style="font-size:12px">Not in the model yet: ${esc(p.missing)}</p>` : '')
+    + (p.refs?.length ? `<h2>Key references</h2><ul>${p.refs.map(r => `<li class="paper"><a href="https://pubmed.ncbi.nlm.nih.gov/${r.pmid}" target="_blank">${esc(r.title)}</a><div class="m">${esc(r.authors)} · ${r.year}</div></li>`).join('')}</ul>` : '');
 }
 
 function showPathways() {
@@ -378,6 +452,7 @@ renderer.setAnimationLoop(now => {
     }
     if (inflT > 0) for (const m of meshes) m.visible = false; else paint();
   }
+  flowU.uTime.value = now / 1000;
   controls.update(); renderer.render(scene, camera);
 });
 </script>

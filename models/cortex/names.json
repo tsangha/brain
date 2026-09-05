@@ -1,0 +1,1600 @@
+{
+ "destrieux": {
+  "Unknown": {
+   "name": "Unknown (unlabelled)",
+   "short": "Unknown"
+  },
+  "Medial_wall": {
+   "name": "Medial wall (non-cortical)",
+   "short": "Medial wall"
+  },
+  "G_and_S_frontomargin": {
+   "name": "Frontomarginal gyrus and sulcus",
+   "short": "Frontomarginal gyrus/sulcus"
+  },
+  "G_and_S_occipital_inf": {
+   "name": "Inferior occipital gyrus and sulcus",
+   "short": "Inferior occipital gyrus/sulcus"
+  },
+  "G_and_S_paracentral": {
+   "name": "Paracentral lobule and sulcus",
+   "short": "Paracentral lobule"
+  },
+  "G_and_S_subcentral": {
+   "name": "Subcentral gyrus (central operculum) and sulci",
+   "short": "Subcentral gyrus"
+  },
+  "G_and_S_transv_frontopol": {
+   "name": "Transverse frontopolar gyri and sulci",
+   "short": "Transverse frontopolar gyri"
+  },
+  "G_and_S_cingul-Ant": {
+   "name": "Anterior cingulate gyrus and sulcus",
+   "short": "Anterior cingulate"
+  },
+  "G_and_S_cingul-Mid-Ant": {
+   "name": "Middle-anterior cingulate gyrus and sulcus (anterior midcingulate)",
+   "short": "Anterior midcingulate"
+  },
+  "G_and_S_cingul-Mid-Post": {
+   "name": "Middle-posterior cingulate gyrus and sulcus (posterior midcingulate)",
+   "short": "Posterior midcingulate"
+  },
+  "G_cingul-Post-dorsal": {
+   "name": "Posterior cingulate gyrus, dorsal part",
+   "short": "Dorsal posterior cingulate"
+  },
+  "G_cingul-Post-ventral": {
+   "name": "Posterior cingulate gyrus, ventral part (isthmus)",
+   "short": "Ventral posterior cingulate"
+  },
+  "G_cuneus": {
+   "name": "Cuneus",
+   "short": "Cuneus"
+  },
+  "G_front_inf-Opercular": {
+   "name": "Inferior frontal gyrus, opercular part (pars opercularis)",
+   "short": "Pars opercularis"
+  },
+  "G_front_inf-Orbital": {
+   "name": "Inferior frontal gyrus, orbital part (pars orbitalis)",
+   "short": "Pars orbitalis"
+  },
+  "G_front_inf-Triangul": {
+   "name": "Inferior frontal gyrus, triangular part (pars triangularis)",
+   "short": "Pars triangularis"
+  },
+  "G_front_middle": {
+   "name": "Middle frontal gyrus",
+   "short": "Middle frontal gyrus"
+  },
+  "G_front_sup": {
+   "name": "Superior frontal gyrus",
+   "short": "Superior frontal gyrus"
+  },
+  "G_Ins_lg_and_S_cent_ins": {
+   "name": "Long insular gyrus and central sulcus of the insula",
+   "short": "Long insular gyrus"
+  },
+  "G_insular_short": {
+   "name": "Short insular gyri",
+   "short": "Short insular gyri"
+  },
+  "G_occipital_middle": {
+   "name": "Middle occipital gyrus (lateral occipital gyrus)",
+   "short": "Middle occipital gyrus"
+  },
+  "G_occipital_sup": {
+   "name": "Superior occipital gyrus",
+   "short": "Superior occipital gyrus"
+  },
+  "G_oc-temp_lat-fusifor": {
+   "name": "Lateral occipitotemporal gyrus (fusiform gyrus)",
+   "short": "Fusiform gyrus"
+  },
+  "G_oc-temp_med-Lingual": {
+   "name": "Lingual gyrus (medial occipitotemporal gyrus, lingual part)",
+   "short": "Lingual gyrus"
+  },
+  "G_oc-temp_med-Parahip": {
+   "name": "Parahippocampal gyrus (medial occipitotemporal gyrus, parahippocampal part)",
+   "short": "Parahippocampal gyrus"
+  },
+  "G_orbital": {
+   "name": "Orbital gyri",
+   "short": "Orbital gyri"
+  },
+  "G_pariet_inf-Angular": {
+   "name": "Angular gyrus (inferior parietal lobule)",
+   "short": "Angular gyrus"
+  },
+  "G_pariet_inf-Supramar": {
+   "name": "Supramarginal gyrus (inferior parietal lobule)",
+   "short": "Supramarginal gyrus"
+  },
+  "G_parietal_sup": {
+   "name": "Superior parietal lobule",
+   "short": "Superior parietal lobule"
+  },
+  "G_postcentral": {
+   "name": "Postcentral gyrus",
+   "short": "Postcentral gyrus"
+  },
+  "G_precentral": {
+   "name": "Precentral gyrus",
+   "short": "Precentral gyrus"
+  },
+  "G_precuneus": {
+   "name": "Precuneus",
+   "short": "Precuneus"
+  },
+  "G_rectus": {
+   "name": "Gyrus rectus (straight gyrus)",
+   "short": "Gyrus rectus"
+  },
+  "G_subcallosal": {
+   "name": "Subcallosal area (subcallosal gyrus)",
+   "short": "Subcallosal area"
+  },
+  "G_temp_sup-G_T_transv": {
+   "name": "Transverse temporal gyri (Heschl)",
+   "short": "Heschl gyrus"
+  },
+  "G_temp_sup-Lateral": {
+   "name": "Superior temporal gyrus, lateral aspect",
+   "short": "Lateral superior temporal gyrus"
+  },
+  "G_temp_sup-Plan_polar": {
+   "name": "Planum polare (superior temporal gyrus)",
+   "short": "Planum polare"
+  },
+  "G_temp_sup-Plan_tempo": {
+   "name": "Planum temporale (superior temporal gyrus)",
+   "short": "Planum temporale"
+  },
+  "G_temporal_inf": {
+   "name": "Inferior temporal gyrus",
+   "short": "Inferior temporal gyrus"
+  },
+  "G_temporal_middle": {
+   "name": "Middle temporal gyrus",
+   "short": "Middle temporal gyrus"
+  },
+  "Lat_Fis-ant-Horizont": {
+   "name": "Lateral fissure, anterior horizontal ramus",
+   "short": "Lateral fissure, ant. horizontal ramus"
+  },
+  "Lat_Fis-ant-Vertical": {
+   "name": "Lateral fissure, anterior vertical ramus",
+   "short": "Lateral fissure, ant. vertical ramus"
+  },
+  "Lat_Fis-post": {
+   "name": "Lateral fissure, posterior ramus",
+   "short": "Lateral fissure, posterior ramus"
+  },
+  "Pole_occipital": {
+   "name": "Occipital pole",
+   "short": "Occipital pole"
+  },
+  "Pole_temporal": {
+   "name": "Temporal pole",
+   "short": "Temporal pole"
+  },
+  "S_calcarine": {
+   "name": "Calcarine sulcus",
+   "short": "Calcarine sulcus"
+  },
+  "S_central": {
+   "name": "Central sulcus (fissure of Rolando)",
+   "short": "Central sulcus"
+  },
+  "S_cingul-Marginalis": {
+   "name": "Marginal branch of the cingulate sulcus",
+   "short": "Marginal sulcus"
+  },
+  "S_circular_insula_ant": {
+   "name": "Circular sulcus of the insula, anterior segment",
+   "short": "Anterior circular insular sulcus"
+  },
+  "S_circular_insula_inf": {
+   "name": "Circular sulcus of the insula, inferior segment",
+   "short": "Inferior circular insular sulcus"
+  },
+  "S_circular_insula_sup": {
+   "name": "Circular sulcus of the insula, superior segment",
+   "short": "Superior circular insular sulcus"
+  },
+  "S_collat_transv_ant": {
+   "name": "Anterior transverse collateral sulcus",
+   "short": "Ant. transverse collateral sulcus"
+  },
+  "S_collat_transv_post": {
+   "name": "Posterior transverse collateral sulcus",
+   "short": "Post. transverse collateral sulcus"
+  },
+  "S_front_inf": {
+   "name": "Inferior frontal sulcus",
+   "short": "Inferior frontal sulcus"
+  },
+  "S_front_middle": {
+   "name": "Middle frontal sulcus",
+   "short": "Middle frontal sulcus"
+  },
+  "S_front_sup": {
+   "name": "Superior frontal sulcus",
+   "short": "Superior frontal sulcus"
+  },
+  "S_interm_prim-Jensen": {
+   "name": "Sulcus intermedius primus (of Jensen)",
+   "short": "Sulcus of Jensen"
+  },
+  "S_intrapariet_and_P_trans": {
+   "name": "Intraparietal sulcus and transverse parietal sulci",
+   "short": "Intraparietal sulcus"
+  },
+  "S_oc_middle_and_Lunatus": {
+   "name": "Middle occipital sulcus and lunate sulcus",
+   "short": "Middle occipital / lunate sulcus"
+  },
+  "S_oc_sup_and_transversal": {
+   "name": "Superior occipital sulcus and transverse occipital sulcus",
+   "short": "Superior / transverse occipital sulcus"
+  },
+  "S_occipital_ant": {
+   "name": "Anterior occipital sulcus and preoccipital notch",
+   "short": "Anterior occipital sulcus"
+  },
+  "S_oc-temp_lat": {
+   "name": "Lateral occipitotemporal sulcus",
+   "short": "Lateral occipitotemporal sulcus"
+  },
+  "S_oc-temp_med_and_Lingual": {
+   "name": "Medial occipitotemporal sulcus (collateral sulcus) and lingual sulcus",
+   "short": "Collateral / lingual sulcus"
+  },
+  "S_orbital_lateral": {
+   "name": "Lateral orbital sulcus",
+   "short": "Lateral orbital sulcus"
+  },
+  "S_orbital_med-olfact": {
+   "name": "Medial orbital sulcus (olfactory sulcus)",
+   "short": "Olfactory sulcus"
+  },
+  "S_orbital-H_Shaped": {
+   "name": "Orbital sulci (H-shaped sulci)",
+   "short": "H-shaped orbital sulci"
+  },
+  "S_parieto_occipital": {
+   "name": "Parieto-occipital sulcus",
+   "short": "Parieto-occipital sulcus"
+  },
+  "S_pericallosal": {
+   "name": "Pericallosal sulcus (sulcus of the corpus callosum)",
+   "short": "Pericallosal sulcus"
+  },
+  "S_postcentral": {
+   "name": "Postcentral sulcus",
+   "short": "Postcentral sulcus"
+  },
+  "S_precentral-inf-part": {
+   "name": "Precentral sulcus, inferior part",
+   "short": "Inferior precentral sulcus"
+  },
+  "S_precentral-sup-part": {
+   "name": "Precentral sulcus, superior part",
+   "short": "Superior precentral sulcus"
+  },
+  "S_suborbital": {
+   "name": "Suborbital sulcus (supraorbital or rostral sulcus)",
+   "short": "Suborbital sulcus"
+  },
+  "S_subparietal": {
+   "name": "Subparietal sulcus",
+   "short": "Subparietal sulcus"
+  },
+  "S_temporal_inf": {
+   "name": "Inferior temporal sulcus",
+   "short": "Inferior temporal sulcus"
+  },
+  "S_temporal_sup": {
+   "name": "Superior temporal sulcus (parallel sulcus)",
+   "short": "Superior temporal sulcus"
+  },
+  "S_temporal_transverse": {
+   "name": "Transverse temporal sulcus",
+   "short": "Transverse temporal sulcus"
+  }
+ },
+ "dk": {
+  "unknown": {
+   "name": "Unknown (unlabelled)",
+   "short": "Unknown",
+   "lobe": ""
+  },
+  "corpuscallosum": {
+   "name": "Corpus callosum (non-cortical)",
+   "short": "Corpus callosum",
+   "lobe": ""
+  },
+  "bankssts": {
+   "name": "Banks of the superior temporal sulcus",
+   "short": "Banks of STS",
+   "lobe": "Temporal lobe"
+  },
+  "caudalanteriorcingulate": {
+   "name": "Caudal anterior cingulate cortex",
+   "short": "Caudal anterior cingulate",
+   "lobe": "Limbic lobe"
+  },
+  "caudalmiddlefrontal": {
+   "name": "Caudal middle frontal gyrus",
+   "short": "Caudal middle frontal",
+   "lobe": "Frontal lobe"
+  },
+  "cuneus": {
+   "name": "Cuneus",
+   "short": "Cuneus",
+   "lobe": "Occipital lobe"
+  },
+  "entorhinal": {
+   "name": "Entorhinal cortex",
+   "short": "Entorhinal",
+   "lobe": "Limbic lobe"
+  },
+  "fusiform": {
+   "name": "Fusiform gyrus",
+   "short": "Fusiform",
+   "lobe": "Temporal lobe"
+  },
+  "inferiorparietal": {
+   "name": "Inferior parietal cortex (angular gyrus region)",
+   "short": "Inferior parietal",
+   "lobe": "Parietal lobe"
+  },
+  "inferiortemporal": {
+   "name": "Inferior temporal gyrus",
+   "short": "Inferior temporal",
+   "lobe": "Temporal lobe"
+  },
+  "isthmuscingulate": {
+   "name": "Isthmus of the cingulate gyrus",
+   "short": "Isthmus cingulate",
+   "lobe": "Limbic lobe"
+  },
+  "lateraloccipital": {
+   "name": "Lateral occipital cortex",
+   "short": "Lateral occipital",
+   "lobe": "Occipital lobe"
+  },
+  "lateralorbitofrontal": {
+   "name": "Lateral orbitofrontal cortex",
+   "short": "Lateral orbitofrontal",
+   "lobe": "Frontal lobe"
+  },
+  "lingual": {
+   "name": "Lingual gyrus",
+   "short": "Lingual",
+   "lobe": "Occipital lobe"
+  },
+  "medialorbitofrontal": {
+   "name": "Medial orbitofrontal cortex",
+   "short": "Medial orbitofrontal",
+   "lobe": "Frontal lobe"
+  },
+  "middletemporal": {
+   "name": "Middle temporal gyrus",
+   "short": "Middle temporal",
+   "lobe": "Temporal lobe"
+  },
+  "parahippocampal": {
+   "name": "Parahippocampal gyrus",
+   "short": "Parahippocampal",
+   "lobe": "Limbic lobe"
+  },
+  "paracentral": {
+   "name": "Paracentral lobule",
+   "short": "Paracentral",
+   "lobe": "Frontal lobe"
+  },
+  "parsopercularis": {
+   "name": "Pars opercularis (inferior frontal gyrus)",
+   "short": "Pars opercularis",
+   "lobe": "Frontal lobe"
+  },
+  "parsorbitalis": {
+   "name": "Pars orbitalis (inferior frontal gyrus)",
+   "short": "Pars orbitalis",
+   "lobe": "Frontal lobe"
+  },
+  "parstriangularis": {
+   "name": "Pars triangularis (inferior frontal gyrus)",
+   "short": "Pars triangularis",
+   "lobe": "Frontal lobe"
+  },
+  "pericalcarine": {
+   "name": "Pericalcarine cortex",
+   "short": "Pericalcarine",
+   "lobe": "Occipital lobe"
+  },
+  "postcentral": {
+   "name": "Postcentral gyrus",
+   "short": "Postcentral",
+   "lobe": "Parietal lobe"
+  },
+  "posteriorcingulate": {
+   "name": "Posterior cingulate cortex",
+   "short": "Posterior cingulate",
+   "lobe": "Limbic lobe"
+  },
+  "precentral": {
+   "name": "Precentral gyrus",
+   "short": "Precentral",
+   "lobe": "Frontal lobe"
+  },
+  "precuneus": {
+   "name": "Precuneus",
+   "short": "Precuneus",
+   "lobe": "Parietal lobe"
+  },
+  "rostralanteriorcingulate": {
+   "name": "Rostral anterior cingulate cortex",
+   "short": "Rostral anterior cingulate",
+   "lobe": "Limbic lobe"
+  },
+  "rostralmiddlefrontal": {
+   "name": "Rostral middle frontal gyrus",
+   "short": "Rostral middle frontal",
+   "lobe": "Frontal lobe"
+  },
+  "superiorfrontal": {
+   "name": "Superior frontal gyrus",
+   "short": "Superior frontal",
+   "lobe": "Frontal lobe"
+  },
+  "superiorparietal": {
+   "name": "Superior parietal cortex",
+   "short": "Superior parietal",
+   "lobe": "Parietal lobe"
+  },
+  "superiortemporal": {
+   "name": "Superior temporal gyrus",
+   "short": "Superior temporal",
+   "lobe": "Temporal lobe"
+  },
+  "supramarginal": {
+   "name": "Supramarginal gyrus",
+   "short": "Supramarginal",
+   "lobe": "Parietal lobe"
+  },
+  "frontalpole": {
+   "name": "Frontal pole",
+   "short": "Frontal pole",
+   "lobe": "Frontal lobe"
+  },
+  "temporalpole": {
+   "name": "Temporal pole",
+   "short": "Temporal pole",
+   "lobe": "Temporal lobe"
+  },
+  "transversetemporal": {
+   "name": "Transverse temporal gyrus (Heschl)",
+   "short": "Transverse temporal",
+   "lobe": "Temporal lobe"
+  },
+  "insula": {
+   "name": "Insula",
+   "short": "Insula",
+   "lobe": "Insula"
+  }
+ },
+ "hcp": {
+  "V1": {
+   "name": "Primary Visual Cortex",
+   "section": "Primary Visual",
+   "desc": "First cortical stage of vision: a complete retinotopic map of the opposite visual field in which the fovea takes up a hugely disproportionate share of cortex at the occipital pole.",
+   "ba": "17"
+  },
+  "MST": {
+   "name": "Medial Superior Temporal Area",
+   "section": "MT+ Complex and Neighboring Visual Areas",
+   "desc": "Motion area anterior to MT that integrates optic flow to estimate heading during self-motion and to track moving objects.",
+   "ba": "19/37"
+  },
+  "V6": {
+   "name": "Sixth Visual Area",
+   "section": "Dorsal Stream Visual",
+   "desc": "Motion area buried in the parieto-occipital sulcus with an unusually complete representation of the far periphery, useful for telling self-motion from object motion.",
+   "ba": "19"
+  },
+  "V2": {
+   "name": "Second Visual Area",
+   "section": "Early Visual",
+   "desc": "Second retinotopic map, wrapped around V1, where thin, thick and pale stripes begin separating colour, disparity and orientation signals.",
+   "ba": "18"
+  },
+  "V3": {
+   "name": "Third Visual Area",
+   "section": "Early Visual",
+   "desc": "Third retinotopic map with a dorsal half for the lower visual field and a ventral half for the upper field, emphasising contours and motion.",
+   "ba": "18"
+  },
+  "V4": {
+   "name": "Fourth Visual Area",
+   "section": "Early Visual",
+   "desc": "Human V4 (hV4) is the ventral retinotopic area most associated with colour and form; damage here is the classic cause of cerebral achromatopsia.",
+   "ba": "19"
+  },
+  "V8": {
+   "name": "Eighth Visual Area",
+   "section": "Ventral Stream Visual",
+   "desc": "Ventral occipital retinotopic area (VO1), long associated with hue processing and the historically proposed colour centre.",
+   "ba": "19"
+  },
+  "4": {
+   "name": "Primary Motor Cortex",
+   "section": "Somatosensory and Motor",
+   "desc": "Primary motor cortex on the anterior bank of the central sulcus; its Betz cells send the corticospinal axons that drive fine voluntary movement.",
+   "ba": "4"
+  },
+  "3b": {
+   "name": "Primary Sensory Cortex",
+   "section": "Somatosensory and Motor",
+   "desc": "Core primary somatosensory area on the posterior bank of the central sulcus, where the sensory homunculus of touch is first laid out.",
+   "ba": "3b"
+  },
+  "FEF": {
+   "name": "Frontal Eye Fields",
+   "section": "Premotor",
+   "desc": "Frontal eye field at the junction of the precentral and superior frontal sulci that commands voluntary saccades and shifts of attention.",
+   "ba": "6/8"
+  },
+  "PEF": {
+   "name": "Premotor Eye Field",
+   "section": "Premotor",
+   "desc": "Premotor eye field in ventral premotor cortex that contributes to eye movements and eye-hand coordination.",
+   "ba": "6"
+  },
+  "55b": {
+   "name": "Area 55b",
+   "section": "Premotor",
+   "desc": "Small premotor area between FEF and ventral premotor cortex that is strongly engaged by language tasks in the left hemisphere.",
+   "ba": "6"
+  },
+  "V3A": {
+   "name": "Area V3A",
+   "section": "Dorsal Stream Visual",
+   "desc": "Dorsal retinotopic area in the transverse occipital sulcus region that responds strongly to visual motion and binocular depth.",
+   "ba": "19"
+  },
+  "RSC": {
+   "name": "RetroSplenial Complex",
+   "section": "Posterior Cingulate",
+   "desc": "Retrosplenial complex (areas 29/30) behind the splenium that links hippocampal memory to spatial orientation.",
+   "ba": "29/30"
+  },
+  "POS2": {
+   "name": "Parieto-Occipital Sulcus Area 2",
+   "section": "Posterior Cingulate",
+   "desc": "Parieto-occipital sulcus area 2, a visually responsive region involved in spatial navigation and self-motion.",
+   "ba": "19/7"
+  },
+  "V7": {
+   "name": "Seventh Visual Area",
+   "section": "Dorsal Stream Visual",
+   "desc": "Retinotopic map (also called IPS0) at the occipito-parietal transition that participates in visuospatial attention.",
+   "ba": "19/7"
+  },
+  "IPS1": {
+   "name": "IntraParietal Sulcus Area 1",
+   "section": "Dorsal Stream Visual",
+   "desc": "Retinotopic map in the posterior intraparietal sulcus that holds a priority map used for covert attention and saccade targets.",
+   "ba": "7/19"
+  },
+  "FFC": {
+   "name": "Fusiform Face Complex",
+   "section": "Ventral Stream Visual",
+   "desc": "Fusiform face complex on the lateral fusiform gyrus that responds selectively to faces, usually more strongly in the right hemisphere.",
+   "ba": "37"
+  },
+  "V3B": {
+   "name": "Area V3B",
+   "section": "Dorsal Stream Visual",
+   "desc": "Small retinotopic map beside V3A that is sensitive to depth from stereo and to motion-defined edges.",
+   "ba": "19"
+  },
+  "LO1": {
+   "name": "Area Lateral Occipital 1",
+   "section": "MT+ Complex and Neighboring Visual Areas",
+   "desc": "Retinotopic lateral occipital map within the object-selective lateral occipital complex, tuned to orientation and shape.",
+   "ba": "19"
+  },
+  "LO2": {
+   "name": "Area Lateral Occipital 2",
+   "section": "MT+ Complex and Neighboring Visual Areas",
+   "desc": "Lateral occipital map anterior to LO1 that emphasises object shape and boundaries over low-level features.",
+   "ba": "19"
+  },
+  "PIT": {
+   "name": "Posterior InferoTemporal complex",
+   "section": "Ventral Stream Visual",
+   "desc": "Posterior inferotemporal complex on the lateral occipital surface, overlapping the occipital face area, that encodes parts of faces and objects.",
+   "ba": "19/37"
+  },
+  "MT": {
+   "name": "Middle Temporal Area",
+   "section": "MT+ Complex and Neighboring Visual Areas",
+   "desc": "The classic motion area V5/MT whose neurons are tuned to direction and speed; bilateral loss produces akinetopsia (motion blindness).",
+   "ba": "19/37"
+  },
+  "A1": {
+   "name": "Primary Auditory Cortex",
+   "section": "Early Auditory",
+   "desc": "Primary auditory cortex on Heschl's gyrus, arranged tonotopically from low to high frequencies.",
+   "ba": "41"
+  },
+  "PSL": {
+   "name": "PeriSylvian Language Area",
+   "section": "Temporo-Parieto-Occipital Junction",
+   "desc": "Perisylvian language area in the posterior Sylvian fissure (near the Sylvian parietal-temporal region Spt), a sensorimotor interface for speech and auditory working memory.",
+   "ba": "40/22"
+  },
+  "SFL": {
+   "name": "Superior Frontal Language Area",
+   "section": "Dorsolateral Prefrontal",
+   "desc": "Superior frontal language area on the dorsomedial superior frontal gyrus, active during language tasks.",
+   "ba": "8/6"
+  },
+  "PCV": {
+   "name": "PreCuneus Visual Area",
+   "section": "Posterior Cingulate",
+   "desc": "Precuneus visual area with visuospatial and default-mode connectivity.",
+   "ba": "7"
+  },
+  "STV": {
+   "name": "Superior Temporal Visual Area",
+   "section": "Temporo-Parieto-Occipital Junction",
+   "desc": "Superior temporal visual area near the angular gyrus that responds to visual motion and language.",
+   "ba": "39/22"
+  },
+  "7Pm": {
+   "name": "Medial Area 7P",
+   "section": "Superior Parietal",
+   "desc": "Medial area 7P near the precuneus involved in spatial cognition and saccade planning.",
+   "ba": "7"
+  },
+  "7m": {
+   "name": "Area 7m",
+   "section": "Posterior Cingulate",
+   "desc": "Medial area 7m of the precuneus involved in visuospatial imagery and episodic memory retrieval.",
+   "ba": "7"
+  },
+  "POS1": {
+   "name": "Parieto-Occipital Sulcus Area 1",
+   "section": "Posterior Cingulate",
+   "desc": "Parieto-occipital sulcus area 1, matching the scene-selective 'retrosplenial complex' used in navigation.",
+   "ba": ""
+  },
+  "23d": {
+   "name": "Area 23d",
+   "section": "Posterior Cingulate",
+   "desc": "Dorsal area 23d in the cingulate gyrus, at the transition from posterior to mid-cingulate cortex.",
+   "ba": "23"
+  },
+  "v23ab": {
+   "name": "Area ventral 23 a+b",
+   "section": "Posterior Cingulate",
+   "desc": "Ventral area 23 of the posterior cingulate, a default mode network hub for self-referential thought.",
+   "ba": "23"
+  },
+  "d23ab": {
+   "name": "Area dorsal 23 a+b",
+   "section": "Posterior Cingulate",
+   "desc": "Dorsal area 23 of the posterior cingulate involved in memory retrieval and attention.",
+   "ba": "23"
+  },
+  "31pv": {
+   "name": "Area 31p ventral",
+   "section": "Posterior Cingulate",
+   "desc": "Ventral posterior area 31 in the precuneus/posterior cingulate, a default mode network node.",
+   "ba": "31"
+  },
+  "5m": {
+   "name": "Area 5m",
+   "section": "Paracentral Lobular and Mid Cingulate",
+   "desc": "Medial area 5 on the paracentral lobule that integrates proprioception for posture and limb control.",
+   "ba": "5"
+  },
+  "5mv": {
+   "name": "Area 5m ventral",
+   "section": "Paracentral Lobular and Mid Cingulate",
+   "desc": "Ventral part of medial area 5 in the cingulate sulcus (5ci) that supports sensorimotor integration for the limbs.",
+   "ba": "5"
+  },
+  "23c": {
+   "name": "Area 23c",
+   "section": "Paracentral Lobular and Mid Cingulate",
+   "desc": "Cingulate sulcus area within the posterior cingulate motor region, active during hand and eye movement tasks.",
+   "ba": "23"
+  },
+  "5L": {
+   "name": "Area 5L",
+   "section": "Paracentral Lobular and Mid Cingulate",
+   "desc": "Lateral area 5 behind the leg and trunk representations that contributes to reaching and body-centred spatial coding.",
+   "ba": "5"
+  },
+  "24dd": {
+   "name": "Dorsal Area 24d",
+   "section": "Paracentral Lobular and Mid Cingulate",
+   "desc": "Dorsal cingulate motor area in the cingulate sulcus holding a leg and arm motor representation.",
+   "ba": "24"
+  },
+  "24dv": {
+   "name": "Ventral Area 24d",
+   "section": "Paracentral Lobular and Mid Cingulate",
+   "desc": "Ventral cingulate motor area with corticospinal projections that contributes to voluntary movement and effort.",
+   "ba": "24"
+  },
+  "7AL": {
+   "name": "Lateral Area 7A",
+   "section": "Superior Parietal",
+   "desc": "Lateral area 7A involved in visually guided reaching and eye-hand coordination.",
+   "ba": "7"
+  },
+  "SCEF": {
+   "name": "Supplementary and Cingulate Eye Field",
+   "section": "Paracentral Lobular and Mid Cingulate",
+   "desc": "Supplementary and cingulate eye fields on the medial wall that drive eye movements under cognitive control.",
+   "ba": "6"
+  },
+  "6ma": {
+   "name": "Area 6m anterior",
+   "section": "Paracentral Lobular and Mid Cingulate",
+   "desc": "Anterior (rostral) supplementary motor region that plans, sequences and inhibits actions.",
+   "ba": "6"
+  },
+  "7Am": {
+   "name": "Medial Area 7A",
+   "section": "Superior Parietal",
+   "desc": "Medial area 7A of the superior parietal lobule involved in spatial attention and reaching.",
+   "ba": "7"
+  },
+  "7PL": {
+   "name": "Lateral Area 7P",
+   "section": "Superior Parietal",
+   "desc": "Lateral area 7P of the posterior superior parietal lobule, involved in visuospatial attention and eye movements.",
+   "ba": "7"
+  },
+  "7PC": {
+   "name": "Area 7PC",
+   "section": "Superior Parietal",
+   "desc": "Area 7PC on the anterior superior parietal lobule that guides reaching and grasping with the hand.",
+   "ba": "7"
+  },
+  "LIPv": {
+   "name": "Area Lateral IntraParietal ventral",
+   "section": "Superior Parietal",
+   "desc": "Ventral lateral intraparietal area that forms a priority map for saccades and attention.",
+   "ba": "7"
+  },
+  "VIP": {
+   "name": "Ventral IntraParietal Complex",
+   "section": "Superior Parietal",
+   "desc": "Ventral intraparietal complex that encodes multisensory peripersonal space and self-motion.",
+   "ba": "7"
+  },
+  "MIP": {
+   "name": "Medial IntraParietal Area",
+   "section": "Superior Parietal",
+   "desc": "Medial intraparietal area (parietal reach region) that plans reaching movements.",
+   "ba": "7"
+  },
+  "1": {
+   "name": "Area 1",
+   "section": "Somatosensory and Motor",
+   "desc": "Crown of the postcentral gyrus, refining raw touch from 3b into texture and edge information.",
+   "ba": "1"
+  },
+  "2": {
+   "name": "Area 2",
+   "section": "Somatosensory and Motor",
+   "desc": "Posterior postcentral strip that combines touch with proprioception to represent object shape and limb position.",
+   "ba": "2"
+  },
+  "3a": {
+   "name": "Area 3a",
+   "section": "Somatosensory and Motor",
+   "desc": "Proprioceptive strip deep in the central sulcus that receives muscle spindle input and bridges sensation and motor control.",
+   "ba": "3a"
+  },
+  "6d": {
+   "name": "Dorsal area 6",
+   "section": "Premotor",
+   "desc": "Dorsal premotor cortex that plans reaching movements from spatial and arbitrary cues.",
+   "ba": "6"
+  },
+  "6mp": {
+   "name": "Area 6mp",
+   "section": "Paracentral Lobular and Mid Cingulate",
+   "desc": "Posterior supplementary motor area (SMA proper) that organises bilateral, self-initiated movements.",
+   "ba": "6"
+  },
+  "6v": {
+   "name": "Ventral Area 6",
+   "section": "Premotor",
+   "desc": "Ventral premotor cortex controlling hand and mouth actions and part of the human mirror-neuron system.",
+   "ba": "6"
+  },
+  "p24pr": {
+   "name": "Area Posterior 24 prime",
+   "section": "Anterior Cingulate and Medial Prefrontal",
+   "desc": "Posterior area 24 prime in the cingulate sulcus, a cingulate motor and pain-related region.",
+   "ba": "24"
+  },
+  "33pr": {
+   "name": "Area 33 prime",
+   "section": "Anterior Cingulate and Medial Prefrontal",
+   "desc": "Area 33 prime, a thin cingulate strip beside the corpus callosum involved in pain processing.",
+   "ba": "33"
+  },
+  "a24pr": {
+   "name": "Anterior 24 prime",
+   "section": "Anterior Cingulate and Medial Prefrontal",
+   "desc": "Anterior area 24 prime in the mid-cingulate, a salience network core active in conflict and pain.",
+   "ba": "24"
+  },
+  "p32pr": {
+   "name": "Area p32 prime",
+   "section": "Anterior Cingulate and Medial Prefrontal",
+   "desc": "Posterior area 32 prime in the dorsal mid-cingulate, involved in cognitive control and error monitoring.",
+   "ba": "32"
+  },
+  "a24": {
+   "name": "Area a24",
+   "section": "Anterior Cingulate and Medial Prefrontal",
+   "desc": "Anterior area 24 (subgenual/pregenual cingulate), involved in mood regulation.",
+   "ba": "24"
+  },
+  "d32": {
+   "name": "Area dorsal 32",
+   "section": "Anterior Cingulate and Medial Prefrontal",
+   "desc": "Dorsal area 32 in the medial prefrontal cortex, involved in social cognition and decision making.",
+   "ba": "32"
+  },
+  "8BM": {
+   "name": "Area 8BM",
+   "section": "Anterior Cingulate and Medial Prefrontal",
+   "desc": "Medial area 8B in the dorsomedial prefrontal cortex, involved in cognitive control and social cognition.",
+   "ba": "8"
+  },
+  "p32": {
+   "name": "Area p32",
+   "section": "Anterior Cingulate and Medial Prefrontal",
+   "desc": "Posterior area 32 in the pregenual anterior cingulate, involved in emotion regulation.",
+   "ba": "32"
+  },
+  "10r": {
+   "name": "Area 10r",
+   "section": "Anterior Cingulate and Medial Prefrontal",
+   "desc": "Rostral area 10 in the ventromedial prefrontal cortex, part of the default mode network.",
+   "ba": "10"
+  },
+  "47m": {
+   "name": "Area 47m",
+   "section": "Orbital and Polar Frontal",
+   "desc": "Medial area 47 on the lateral orbital surface, involved in reward and semantic processing.",
+   "ba": "47"
+  },
+  "8Av": {
+   "name": "Area 8Av",
+   "section": "Dorsolateral Prefrontal",
+   "desc": "Ventral area 8A, part of the frontal attention and eye movement system.",
+   "ba": "8"
+  },
+  "8Ad": {
+   "name": "Area 8Ad",
+   "section": "Dorsolateral Prefrontal",
+   "desc": "Dorsal area 8A involved in spatial attention and working memory.",
+   "ba": "8"
+  },
+  "9m": {
+   "name": "Area 9 Middle",
+   "section": "Anterior Cingulate and Medial Prefrontal",
+   "desc": "Medial area 9 in the dorsomedial prefrontal cortex, a default mode network node for mentalizing.",
+   "ba": "9"
+  },
+  "8BL": {
+   "name": "Area 8B Lateral",
+   "section": "Dorsolateral Prefrontal",
+   "desc": "Lateral area 8B in the superior frontal gyrus involved in attention and cognitive control.",
+   "ba": "8"
+  },
+  "9p": {
+   "name": "Area 9 Posterior",
+   "section": "Dorsolateral Prefrontal",
+   "desc": "Posterior area 9 in the dorsolateral prefrontal cortex, involved in working memory.",
+   "ba": "9"
+  },
+  "10d": {
+   "name": "Area 10d",
+   "section": "Orbital and Polar Frontal",
+   "desc": "Dorsal area 10 of the frontal pole, involved in prospective memory and multitasking.",
+   "ba": "10"
+  },
+  "8C": {
+   "name": "Area 8C",
+   "section": "Dorsolateral Prefrontal",
+   "desc": "Area 8C on the middle frontal gyrus involved in attention and eye movement control.",
+   "ba": "8"
+  },
+  "44": {
+   "name": "Area 44",
+   "section": "Inferior Frontal",
+   "desc": "Posterior Broca's area (pars opercularis), essential for speech production and syntax in the left hemisphere.",
+   "ba": "44"
+  },
+  "45": {
+   "name": "Area 45",
+   "section": "Inferior Frontal",
+   "desc": "Anterior Broca's area (pars triangularis), involved in semantic retrieval and controlled lexical selection.",
+   "ba": "45"
+  },
+  "47l": {
+   "name": "Area 47l (47 lateral)",
+   "section": "Inferior Frontal",
+   "desc": "Lateral area 47 (pars orbitalis) involved in semantic processing and language.",
+   "ba": "47"
+  },
+  "a47r": {
+   "name": "Area anterior 47r",
+   "section": "Inferior Frontal",
+   "desc": "Anterior rostral area 47r in the inferior frontal gyrus, involved in semantic control and reasoning.",
+   "ba": "47"
+  },
+  "6r": {
+   "name": "Rostral Area 6",
+   "section": "Premotor",
+   "desc": "Rostral ventral premotor area next to Broca's area that links action planning with speech-related motor control.",
+   "ba": "6"
+  },
+  "IFJa": {
+   "name": "Area IFJa",
+   "section": "Inferior Frontal",
+   "desc": "Anterior inferior frontal junction, a hub for task switching and working memory updating.",
+   "ba": "44/6"
+  },
+  "IFJp": {
+   "name": "Area IFJp",
+   "section": "Inferior Frontal",
+   "desc": "Posterior inferior frontal junction, involved in cognitive control and attention.",
+   "ba": "6/44"
+  },
+  "IFSp": {
+   "name": "Area IFSp",
+   "section": "Inferior Frontal",
+   "desc": "Posterior inferior frontal sulcus involved in working memory and language.",
+   "ba": "44/46"
+  },
+  "IFSa": {
+   "name": "Area IFSa",
+   "section": "Inferior Frontal",
+   "desc": "Anterior inferior frontal sulcus involved in semantic control and working memory.",
+   "ba": "45/46"
+  },
+  "p9-46v": {
+   "name": "Area posterior 9-46v",
+   "section": "Dorsolateral Prefrontal",
+   "desc": "Posterior ventral area 9/46, involved in working memory and cognitive control.",
+   "ba": "9/46"
+  },
+  "46": {
+   "name": "Area 46",
+   "section": "Dorsolateral Prefrontal",
+   "desc": "Area 46, the dorsolateral prefrontal region for working memory and executive control.",
+   "ba": "46"
+  },
+  "a9-46v": {
+   "name": "Area anterior 9-46v",
+   "section": "Dorsolateral Prefrontal",
+   "desc": "Anterior ventral area 9/46, involved in abstract reasoning and working memory.",
+   "ba": "9/46"
+  },
+  "9-46d": {
+   "name": "Area 9-46d",
+   "section": "Dorsolateral Prefrontal",
+   "desc": "Dorsal area 9/46, the classic dorsolateral prefrontal region for working memory.",
+   "ba": "9/46"
+  },
+  "9a": {
+   "name": "Area 9 anterior",
+   "section": "Dorsolateral Prefrontal",
+   "desc": "Anterior area 9 involved in mentalizing and reasoning.",
+   "ba": "9"
+  },
+  "10v": {
+   "name": "Area 10v",
+   "section": "Anterior Cingulate and Medial Prefrontal",
+   "desc": "Ventral area 10 in the ventromedial prefrontal cortex, involved in value and reward-guided decision making.",
+   "ba": "10"
+  },
+  "a10p": {
+   "name": "Area anterior 10p",
+   "section": "Orbital and Polar Frontal",
+   "desc": "Anterior area 10p in the frontal pole, involved in higher-order reasoning and branching.",
+   "ba": "10"
+  },
+  "10pp": {
+   "name": "Polar 10p",
+   "section": "Orbital and Polar Frontal",
+   "desc": "Polar area 10 at the frontal pole, the tip of the prefrontal hierarchy for abstract goal management.",
+   "ba": "10"
+  },
+  "11l": {
+   "name": "Area 11l",
+   "section": "Orbital and Polar Frontal",
+   "desc": "Lateral area 11 of the orbitofrontal cortex, encoding reward value and expected outcomes.",
+   "ba": "11"
+  },
+  "13l": {
+   "name": "Area 13l",
+   "section": "Orbital and Polar Frontal",
+   "desc": "Lateral area 13 of the posterior orbitofrontal cortex, involved in taste, smell and reward.",
+   "ba": "13"
+  },
+  "OFC": {
+   "name": "Orbital Frontal Complex",
+   "section": "Orbital and Polar Frontal",
+   "desc": "Orbital frontal complex on the medial orbital surface involved in value and reward decision making.",
+   "ba": "11/13/14"
+  },
+  "47s": {
+   "name": "Area 47s",
+   "section": "Orbital and Polar Frontal",
+   "desc": "Area 47s on the orbital surface near the insula, involved in emotion and reward.",
+   "ba": "47"
+  },
+  "LIPd": {
+   "name": "Area Lateral IntraParietal dorsal",
+   "section": "Superior Parietal",
+   "desc": "Dorsal lateral intraparietal area involved in saccade planning and accumulating evidence for decisions.",
+   "ba": "7"
+  },
+  "6a": {
+   "name": "Area 6 anterior",
+   "section": "Premotor",
+   "desc": "Anterior dorsal premotor area at the superior frontal sulcus that prepares movements and coordinates eye and hand.",
+   "ba": "6"
+  },
+  "i6-8": {
+   "name": "Inferior 6-8 Transitional Area",
+   "section": "Dorsolateral Prefrontal",
+   "desc": "Inferior 6-8 transitional area between premotor and prefrontal cortex, involved in cognitive control.",
+   "ba": "6/8"
+  },
+  "s6-8": {
+   "name": "Superior 6-8 Transitional Area",
+   "section": "Dorsolateral Prefrontal",
+   "desc": "Superior 6-8 transitional area on the superior frontal gyrus, linking premotor and prefrontal cortex.",
+   "ba": "6/8"
+  },
+  "43": {
+   "name": "Area 43",
+   "section": "Posterior Opercular",
+   "desc": "Subcentral area at the base of the central sulcus representing the tongue, taste and oral sensation.",
+   "ba": "43"
+  },
+  "OP4": {
+   "name": "Area OP4/PV",
+   "section": "Posterior Opercular",
+   "desc": "Parietal ventral area (PV) of the secondary somatosensory region on the parietal operculum, with its own body map.",
+   "ba": "43/40"
+  },
+  "OP1": {
+   "name": "Area OP1/SII",
+   "section": "Posterior Opercular",
+   "desc": "Secondary somatosensory cortex (SII) on the parietal operculum that processes bilateral touch and tactile learning.",
+   "ba": "40/43"
+  },
+  "OP2-3": {
+   "name": "Area OP2-3/VS",
+   "section": "Posterior Opercular",
+   "desc": "Parietal opercular areas that include the core vestibular cortex (parieto-insular vestibular cortex).",
+   "ba": "40/43"
+  },
+  "52": {
+   "name": "Area 52",
+   "section": "Early Auditory",
+   "desc": "Parainsular area at the junction of insula and superior temporal plane, part of the auditory belt region.",
+   "ba": "52"
+  },
+  "RI": {
+   "name": "RetroInsular Cortex",
+   "section": "Early Auditory",
+   "desc": "Retroinsular cortex behind Heschl's gyrus that combines auditory, somatosensory and vestibular signals.",
+   "ba": "41/42"
+  },
+  "PFcm": {
+   "name": "Area PFcm",
+   "section": "Early Auditory",
+   "desc": "Area PFcm deep in the posterior Sylvian fissure with auditory, somatosensory and language-related responses.",
+   "ba": "40"
+  },
+  "PoI2": {
+   "name": "Posterior Insular Area 2",
+   "section": "Insular and Frontal Opercular",
+   "desc": "Posterior insular area 2 (dysgranular) that encodes pain intensity and bodily sensation.",
+   "ba": "13"
+  },
+  "TA2": {
+   "name": "Area TA2",
+   "section": "Auditory Association",
+   "desc": "Auditory association area on the planum polare in front of Heschl's gyrus (TE1.2 region) that responds strongly to music and other complex sounds.",
+   "ba": "22/42"
+  },
+  "FOP4": {
+   "name": "Frontal OPercular Area 4",
+   "section": "Insular and Frontal Opercular",
+   "desc": "Frontal opercular area 4 beneath Broca's area, active in speech production and cognitive control.",
+   "ba": "44"
+  },
+  "MI": {
+   "name": "Middle Insular Area",
+   "section": "Insular and Frontal Opercular",
+   "desc": "Middle insular area that transitions from sensory to affective processing and includes gustatory cortex.",
+   "ba": "13"
+  },
+  "Pir": {
+   "name": "Piriform Cortex",
+   "section": "Insular and Frontal Opercular",
+   "desc": "Piriform cortex, the primary olfactory cortex receiving direct input from the olfactory bulb.",
+   "ba": ""
+  },
+  "AVI": {
+   "name": "Anterior Ventral Insular Area",
+   "section": "Insular and Frontal Opercular",
+   "desc": "Anterior ventral insula, a hub of the salience network for emotion, taste and subjective awareness.",
+   "ba": "13"
+  },
+  "AAIC": {
+   "name": "Anterior Agranular Insula Complex",
+   "section": "Insular and Frontal Opercular",
+   "desc": "Anterior agranular insula complex that links interoception with emotion and autonomic control.",
+   "ba": "13"
+  },
+  "FOP1": {
+   "name": "Frontal OPercular Area 1",
+   "section": "Posterior Opercular",
+   "desc": "Posterior frontal opercular area adjoining the insula that supports oral sensorimotor control and speech.",
+   "ba": ""
+  },
+  "FOP3": {
+   "name": "Frontal OPercular Area 3",
+   "section": "Insular and Frontal Opercular",
+   "desc": "Frontal opercular area 3 involved in gustatory processing and speech-related control.",
+   "ba": ""
+  },
+  "FOP2": {
+   "name": "Frontal OPercular Area 2",
+   "section": "Insular and Frontal Opercular",
+   "desc": "Frontal opercular area 2 adjoining the insula, involved in taste and orofacial sensation.",
+   "ba": ""
+  },
+  "PFt": {
+   "name": "Area PFt",
+   "section": "Inferior Parietal",
+   "desc": "Area PFt of the anterior supramarginal gyrus, part of the human mirror system for grasping.",
+   "ba": "40"
+  },
+  "AIP": {
+   "name": "Anterior IntraParietal Area",
+   "section": "Superior Parietal",
+   "desc": "Anterior intraparietal area that shapes the hand for grasping based on object properties.",
+   "ba": "7/40"
+  },
+  "EC": {
+   "name": "Entorhinal Cortex",
+   "section": "Medial Temporal",
+   "desc": "Entorhinal cortex, the gateway between neocortex and hippocampus, containing grid cells and the earliest tau pathology of Alzheimer's disease.",
+   "ba": "28/34"
+  },
+  "PreS": {
+   "name": "PreSubiculum",
+   "section": "Medial Temporal",
+   "desc": "Presubiculum, home of head-direction cells, connecting the hippocampus with entorhinal cortex.",
+   "ba": "27"
+  },
+  "H": {
+   "name": "Hippocampus",
+   "section": "Medial Temporal",
+   "desc": "The hippocampus, essential for forming new declarative memories and for spatial navigation (only its surface-exposed portion appears in this parcellation).",
+   "ba": ""
+  },
+  "ProS": {
+   "name": "ProStriate Area",
+   "section": "Posterior Cingulate",
+   "desc": "Prostriate area at the anterior end of the calcarine sulcus, a primitive visual area responsive to fast peripheral motion.",
+   "ba": ""
+  },
+  "PeEc": {
+   "name": "Perirhinal Ectorhinal Cortex",
+   "section": "Medial Temporal",
+   "desc": "Perirhinal and ectorhinal cortex, supporting object recognition memory and the sense of familiarity.",
+   "ba": "35/36"
+  },
+  "STGa": {
+   "name": "Area STGa",
+   "section": "Auditory Association",
+   "desc": "Anterior superior temporal gyrus that contributes to sentence-level speech comprehension and voice identity.",
+   "ba": "22/38"
+  },
+  "PBelt": {
+   "name": "ParaBelt Complex",
+   "section": "Early Auditory",
+   "desc": "Parabelt auditory cortex on the lateral superior temporal gyrus, a third stage of auditory processing.",
+   "ba": "42/22"
+  },
+  "A5": {
+   "name": "Auditory 5 Complex",
+   "section": "Auditory Association",
+   "desc": "Auditory association area on the posterior superior temporal gyrus engaged by speech and voices.",
+   "ba": "22"
+  },
+  "PHA1": {
+   "name": "ParaHippocampal Area 1",
+   "section": "Medial Temporal",
+   "desc": "First of three parahippocampal areas on the posterior parahippocampal gyrus, within the scene-responsive parahippocampal place area region.",
+   "ba": "36"
+  },
+  "PHA3": {
+   "name": "ParaHippocampal Area 3",
+   "section": "Medial Temporal",
+   "desc": "Third of the parahippocampal areas, linking scene and landmark processing to the medial temporal memory system.",
+   "ba": "36"
+  },
+  "STSda": {
+   "name": "Area STSd anterior",
+   "section": "Auditory Association",
+   "desc": "Dorsal anterior bank of the superior temporal sulcus, responsive to voices and speech.",
+   "ba": "22/21"
+  },
+  "STSdp": {
+   "name": "Area STSd posterior",
+   "section": "Auditory Association",
+   "desc": "Dorsal posterior bank of the superior temporal sulcus involved in speech perception and biological motion.",
+   "ba": "22"
+  },
+  "STSvp": {
+   "name": "Area STSv posterior",
+   "section": "Auditory Association",
+   "desc": "Ventral posterior bank of the superior temporal sulcus engaged by social perception and language comprehension.",
+   "ba": "21/22"
+  },
+  "TGd": {
+   "name": "Area TG dorsal",
+   "section": "Lateral Temporal",
+   "desc": "Dorsal temporal pole, a semantic hub for concepts, names and social knowledge that atrophies in semantic dementia.",
+   "ba": "38"
+  },
+  "TE1a": {
+   "name": "Area TE1 anterior",
+   "section": "Lateral Temporal",
+   "desc": "Anterior middle temporal gyrus involved in semantic and lexical processing.",
+   "ba": "21"
+  },
+  "TE1p": {
+   "name": "Area TE1 posterior",
+   "section": "Lateral Temporal",
+   "desc": "Posterior middle temporal gyrus, a key node for lexical-semantic access and action knowledge.",
+   "ba": "21/37"
+  },
+  "TE2a": {
+   "name": "Area TE2 anterior",
+   "section": "Lateral Temporal",
+   "desc": "Anterior inferior temporal gyrus involved in object identity and semantic memory.",
+   "ba": "20"
+  },
+  "TF": {
+   "name": "Area TF",
+   "section": "Medial Temporal",
+   "desc": "Area TF of the medial fusiform/parahippocampal region, an object and scene memory area feeding perirhinal cortex.",
+   "ba": "36/20"
+  },
+  "TE2p": {
+   "name": "Area TE2 posterior",
+   "section": "Lateral Temporal",
+   "desc": "Posterior inferior temporal region contributing to object shape recognition and reading.",
+   "ba": "20/37"
+  },
+  "PHT": {
+   "name": "Area PHT",
+   "section": "Lateral Temporal",
+   "desc": "Posterior temporal area at the occipital junction engaged by tool use, motion and object knowledge.",
+   "ba": "37"
+  },
+  "PH": {
+   "name": "Area PH",
+   "section": "MT+ Complex and Neighboring Visual Areas",
+   "desc": "Posterior temporal area at the occipitotemporal junction that helps recognise objects and written words.",
+   "ba": "37"
+  },
+  "TPOJ1": {
+   "name": "Area TemporoParietoOccipital Junction 1",
+   "section": "Temporo-Parieto-Occipital Junction",
+   "desc": "Temporo-parieto-occipital junction area 1 in the posterior superior temporal sulcus, involved in social cognition and theory of mind.",
+   "ba": "22/39"
+  },
+  "TPOJ2": {
+   "name": "Area TemporoParietoOccipital Junction 2",
+   "section": "Temporo-Parieto-Occipital Junction",
+   "desc": "Temporo-parieto-occipital junction area 2, in the temporoparietal junction region associated with reorienting attention and perceiving biological motion.",
+   "ba": "39/37"
+  },
+  "TPOJ3": {
+   "name": "Area TemporoParietoOccipital Junction 3",
+   "section": "Temporo-Parieto-Occipital Junction",
+   "desc": "Temporo-parieto-occipital junction area 3 near the occipital border, involved in visual motion and attention.",
+   "ba": "39/19"
+  },
+  "DVT": {
+   "name": "Dorsal Transitional Visual Area",
+   "section": "Posterior Cingulate",
+   "desc": "Dorsal visual transitional area on the medial surface between dorsal V2/V3 and the parieto-occipital sulcus.",
+   "ba": "19/18"
+  },
+  "PGp": {
+   "name": "Area PGp",
+   "section": "Inferior Parietal",
+   "desc": "Posterior angular gyrus area with visual and default-mode connections.",
+   "ba": "39/19"
+  },
+  "IP2": {
+   "name": "Area IntraParietal 2",
+   "section": "Inferior Parietal",
+   "desc": "Intraparietal area 2 in the anterior intraparietal sulcus, part of the frontoparietal control network.",
+   "ba": "40/7"
+  },
+  "IP1": {
+   "name": "Area IntraParietal 1",
+   "section": "Inferior Parietal",
+   "desc": "Intraparietal area 1 involved in number processing and visuospatial working memory.",
+   "ba": "40/7"
+  },
+  "IP0": {
+   "name": "Area IntraParietal 0",
+   "section": "Inferior Parietal",
+   "desc": "Intraparietal area 0 at the occipital end of the intraparietal sulcus, a visually driven attention area.",
+   "ba": "19/39"
+  },
+  "PFop": {
+   "name": "Area PF opercular",
+   "section": "Inferior Parietal",
+   "desc": "Opercular part of area PF on the parietal operculum that contributes to somatosensory integration.",
+   "ba": "40"
+  },
+  "PF": {
+   "name": "Area PF Complex",
+   "section": "Inferior Parietal",
+   "desc": "Area PF complex of the supramarginal gyrus involved in tool use and action understanding.",
+   "ba": "40"
+  },
+  "PFm": {
+   "name": "Area PFm Complex",
+   "section": "Inferior Parietal",
+   "desc": "Area PFm complex on the supramarginal/angular border, part of the frontoparietal control network.",
+   "ba": "40"
+  },
+  "PGi": {
+   "name": "Area PGi",
+   "section": "Inferior Parietal",
+   "desc": "Inferior angular gyrus area involved in semantic processing and theory of mind.",
+   "ba": "39"
+  },
+  "PGs": {
+   "name": "Area PGs",
+   "section": "Inferior Parietal",
+   "desc": "Superior angular gyrus area, a default mode network node for semantic and episodic memory.",
+   "ba": "39"
+  },
+  "V6A": {
+   "name": "Area V6A",
+   "section": "Dorsal Stream Visual",
+   "desc": "Visuomotor area just above V6 that helps guide reaching and grasping toward targets seen in the periphery.",
+   "ba": "7/19"
+  },
+  "VMV1": {
+   "name": "VentroMedial Visual Area 1",
+   "section": "Ventral Stream Visual",
+   "desc": "Ventromedial visual area (PHC2 region) on the anterior lingual/parahippocampal border with a peripheral field bias and scene selectivity.",
+   "ba": "19/37"
+  },
+  "VMV3": {
+   "name": "VentroMedial Visual Area 3",
+   "section": "Ventral Stream Visual",
+   "desc": "Ventromedial visual area corresponding to VO2, a retinotopic map on the ventral occipital surface involved in colour and texture.",
+   "ba": "19"
+  },
+  "PHA2": {
+   "name": "ParaHippocampal Area 2",
+   "section": "Medial Temporal",
+   "desc": "Second of the parahippocampal areas, contributing to scene recognition and memory for spatial context.",
+   "ba": "36"
+  },
+  "V4t": {
+   "name": "Area V4t",
+   "section": "MT+ Complex and Neighboring Visual Areas",
+   "desc": "Narrow motion-sensitive strip between MT and V4 (the MT crescent) with its own retinotopic map.",
+   "ba": "19"
+  },
+  "FST": {
+   "name": "Area FST",
+   "section": "MT+ Complex and Neighboring Visual Areas",
+   "desc": "Motion area of the fundus of the superior temporal sulcus that merges motion with shape information.",
+   "ba": "37"
+  },
+  "V3CD": {
+   "name": "Area V3CD",
+   "section": "MT+ Complex and Neighboring Visual Areas",
+   "desc": "Lateral occipital area between V3 and LO1 (formerly part of V3A/V3B) that responds to motion and shape.",
+   "ba": "19"
+  },
+  "LO3": {
+   "name": "Area Lateral Occipital 3",
+   "section": "MT+ Complex and Neighboring Visual Areas",
+   "desc": "Lateral occipital area above LO1/LO2 with strong responses to visual shape and motion.",
+   "ba": "19"
+  },
+  "VMV2": {
+   "name": "VentroMedial Visual Area 2",
+   "section": "Ventral Stream Visual",
+   "desc": "Ventromedial visual area (PHC1 region) on the ventral occipital surface that carries scene-related and peripheral-field responses.",
+   "ba": "19"
+  },
+  "31pd": {
+   "name": "Area 31pd",
+   "section": "Posterior Cingulate",
+   "desc": "Dorsal posterior area 31, part of the precuneus-posterior cingulate default mode region.",
+   "ba": "31"
+  },
+  "31a": {
+   "name": "Area 31a",
+   "section": "Posterior Cingulate",
+   "desc": "Anterior area 31 in the precuneus involved in episodic memory and self-related processing.",
+   "ba": "31"
+  },
+  "VVC": {
+   "name": "Ventral Visual Complex",
+   "section": "Ventral Stream Visual",
+   "desc": "Broad ventral occipitotemporal complex along the collateral sulcus and medial fusiform gyrus that responds to scenes, objects and colour.",
+   "ba": "37/19"
+  },
+  "25": {
+   "name": "Area 25",
+   "section": "Anterior Cingulate and Medial Prefrontal",
+   "desc": "Subgenual area 25, the target of deep brain stimulation for treatment-resistant depression.",
+   "ba": "25"
+  },
+  "s32": {
+   "name": "Area s32",
+   "section": "Anterior Cingulate and Medial Prefrontal",
+   "desc": "Subgenual area 32, part of the subgenual cingulate implicated in depression.",
+   "ba": "32"
+  },
+  "pOFC": {
+   "name": "Posterior OFC Complex",
+   "section": "Anterior Cingulate and Medial Prefrontal",
+   "desc": "Posterior orbitofrontal complex adjoining the insula and olfactory cortex, involved in taste, smell and reward value.",
+   "ba": "13/14"
+  },
+  "PoI1": {
+   "name": "Area Posterior Insular 1",
+   "section": "Insular and Frontal Opercular",
+   "desc": "Posterior insular area 1 that represents pain, temperature and internal body state.",
+   "ba": "13"
+  },
+  "Ig": {
+   "name": "Insular Granular Complex",
+   "section": "Insular and Frontal Opercular",
+   "desc": "Granular posterior insula, the primary interoceptive cortex receiving visceral, thermal and pain signals.",
+   "ba": "13"
+  },
+  "FOP5": {
+   "name": "Area Frontal Opercular 5",
+   "section": "Insular and Frontal Opercular",
+   "desc": "Frontal opercular area 5 (precentral operculum) at the ventral end of the precentral gyrus, involved in orofacial and vocal motor control.",
+   "ba": ""
+  },
+  "p10p": {
+   "name": "Area posterior 10p",
+   "section": "Orbital and Polar Frontal",
+   "desc": "Posterior area 10p of the frontal pole involved in abstract reasoning and metacognition.",
+   "ba": "10"
+  },
+  "p47r": {
+   "name": "Area posterior 47r",
+   "section": "Inferior Frontal",
+   "desc": "Posterior rostral area 47 in the inferior frontal gyrus, involved in semantic control.",
+   "ba": "47"
+  },
+  "TGv": {
+   "name": "Area TG Ventral",
+   "section": "Lateral Temporal",
+   "desc": "Ventral temporal pole involved in semantic memory, face identity and emotion.",
+   "ba": "38"
+  },
+  "MBelt": {
+   "name": "Medial Belt Complex",
+   "section": "Early Auditory",
+   "desc": "Medial belt of auditory cortex, a second processing stage lying medial to the core on Heschl's gyrus.",
+   "ba": "41"
+  },
+  "LBelt": {
+   "name": "Lateral Belt Complex",
+   "section": "Early Auditory",
+   "desc": "Lateral belt of auditory cortex where neurons start to prefer complex sounds over pure tones.",
+   "ba": "42"
+  },
+  "A4": {
+   "name": "Auditory 4 Complex",
+   "section": "Auditory Association",
+   "desc": "Auditory association area on the lateral superior temporal gyrus (TE3) that responds to speech and complex sounds.",
+   "ba": "22"
+  },
+  "STSva": {
+   "name": "Area STSv anterior",
+   "section": "Auditory Association",
+   "desc": "Ventral anterior bank of the superior temporal sulcus linked with semantic and social processing.",
+   "ba": "21"
+  },
+  "TE1m": {
+   "name": "Area TE1 Middle",
+   "section": "Lateral Temporal",
+   "desc": "Middle portion of the middle temporal gyrus supporting word meaning and sentence comprehension.",
+   "ba": "21"
+  },
+  "PI": {
+   "name": "Para-Insular Area",
+   "section": "Insular and Frontal Opercular",
+   "desc": "Para-insular area at the insula-temporal junction associated with auditory and interoceptive processing.",
+   "ba": "52"
+  },
+  "a32pr": {
+   "name": "Area anterior 32 prime",
+   "section": "Anterior Cingulate and Medial Prefrontal",
+   "desc": "Anterior area 32 prime, part of dorsal anterior cingulate involved in conflict and effort.",
+   "ba": "32"
+  },
+  "p24": {
+   "name": "Area posterior 24",
+   "section": "Anterior Cingulate and Medial Prefrontal",
+   "desc": "Posterior area 24 in the anterior cingulate gyrus, involved in emotion and autonomic regulation.",
+   "ba": "24"
+  }
+ },
+ "yeo7": {
+  "1": "Visual",
+  "2": "Somatomotor",
+  "3": "Dorsal attention",
+  "4": "Ventral attention",
+  "5": "Limbic",
+  "6": "Frontoparietal control",
+  "7": "Default mode"
+ },
+ "yeo17": {
+  "1": "Visual A (central)",
+  "2": "Visual B (peripheral)",
+  "3": "Somatomotor A",
+  "4": "Somatomotor B",
+  "5": "Dorsal attention A",
+  "6": "Dorsal attention B",
+  "7": "Salience / ventral attention A",
+  "8": "Salience / ventral attention B",
+  "9": "Limbic A (temporal pole)",
+  "10": "Limbic B (orbitofrontal)",
+  "11": "Control C",
+  "12": "Control A",
+  "13": "Control B",
+  "14": "Temporal-parietal",
+  "15": "Default C",
+  "16": "Default A",
+  "17": "Default B"
+ }
+}

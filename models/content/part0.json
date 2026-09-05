@@ -1,0 +1,576 @@
+{
+ "Cardiovascular system": {
+  "summary": "The cardiovascular system is the heart plus the closed loop of arteries, capillaries and veins that moves blood around the body. In this atlas it appears as the brain's own plumbing: the internal carotid and vertebral arteries that meet at the circle of Willis, the cortical and deep branches that fan out from it, and the dural venous sinuses that return blood to the jugular veins.",
+  "why": "The brain is about two percent of body weight yet takes roughly a fifth of the heart's output and of the body's oxygen at rest, and it stores almost no fuel of its own. Cut the flow for seconds and consciousness is lost; for minutes and tissue dies. Stroke, aneurysm rupture and venous thrombosis, the commonest acquired brain lesions studied in neurology, are all diseases of this system, and most of what we know about localisation of function in the human brain came from mapping their damage.",
+  "function": "Cerebral vessels deliver oxygen and glucose, carry away carbon dioxide and waste, and hold brain temperature steady. Two regulatory tricks make this reliable. Autoregulation keeps total flow near 50 millilitres per 100 grams per minute across a wide range of blood pressures by adjusting the tone of small arteries, so standing up or a bout of exercise does not starve or flood the brain. Neurovascular coupling then redistributes that flow locally: when a patch of cortex becomes active, neurons and astrocytes release signals that dilate the nearby arterioles within a second or two, which is the physiological basis of the blood-oxygen signal read by functional MRI.\n\nThe capillary wall itself is specialised. Tight junctions between endothelial cells form the blood-brain barrier, which admits glucose and amino acids by transporters while excluding most large or charged molecules, drugs and pathogens. Reflexes housed in the medulla (baroreceptor and chemoreceptor loops) adjust heart rate and vessel tone in the rest of the body so that the head stays perfused when posture or blood gases change.",
+  "lesion": "Ischaemic stroke accounts for roughly 85 percent of strokes and produces territory syndromes that map directly onto the arteries shown here: middle cerebral artery occlusion gives contralateral face and arm weakness with aphasia (left) or neglect (right); anterior cerebral occlusion gives leg weakness and loss of drive; posterior cerebral occlusion gives a homonymous hemianopia; vertebrobasilar disease gives crossed brainstem and cerebellar signs. Rupture of a saccular aneurysm, most often at the anterior communicating artery, causes subarachnoid haemorrhage with a sudden thunderclap headache. Venous sinus thrombosis presents with headache, seizures and raised intracranial pressure and can mimic tumour.\n\nGlobal failure of perfusion after cardiac arrest injures the watershed zones between arterial territories and the most vulnerable neurons (hippocampal CA1, cerebellar Purkinje cells, deep cortical layers). Years of hypertension damage small penetrating arteries, causing lacunar infarcts, white matter disease and vascular dementia, while an acute pressure surge that overwhelms autoregulation produces posterior reversible encephalopathy.",
+  "connections": {
+   "inputs": [
+    "Aorta",
+    "Subclavian artery",
+    "Internal carotid artery",
+    "Vertebral artery"
+   ],
+   "outputs": [
+    "Arteries",
+    "Systemic veins",
+    "Superior sagittal sinus",
+    "Sigmoid sinus",
+    "internal jugular vein"
+   ]
+  },
+  "facts": [
+   "Thomas Willis published the first clear account of the arterial circle at the base of the brain in 1664, in a book illustrated by the architect Christopher Wren.",
+   "In 1890 Charles Roy and Charles Sherrington proposed that active brain tissue calls up its own blood supply, the idea now called neurovascular coupling; a decade earlier Angelo Mosso had watched brain pulsations change through skull defects while patients did mental arithmetic.",
+   "Paul Ehrlich noticed in 1885 that dyes injected into the bloodstream stained every organ except the brain, the first hint of a blood-brain barrier.",
+   "Normal grey matter flow is about 50 millilitres per 100 grams per minute; electrical function fails below roughly 20 and cells die within minutes below about 10, the window that makes rapid clot removal worthwhile.",
+   "Laid end to end, the capillaries of a single human brain would run for several hundred kilometres, yet almost no neuron lies more than about 20 micrometres from one."
+  ],
+  "related": [
+   "Arteries",
+   "Systemic veins",
+   "Internal carotid artery",
+   "Vertebral artery",
+   "Basilar artery",
+   "Superior sagittal sinus",
+   "Aorta",
+   "Subclavian artery"
+  ],
+  "refs": [
+   {
+    "title": "The Neurovascular Unit Coming of Age: A Journey through Neurovascular Coupling in Health and Disease",
+    "authors": "Iadecola C",
+    "year": 2017,
+    "pmid": "28957666"
+   },
+   {
+    "title": "Glial and neuronal control of brain blood flow",
+    "authors": "Attwell D et al.",
+    "year": 2010,
+    "pmid": "21068832"
+   }
+  ]
+ },
+ "Callosomarginal artery": {
+  "summary": "The callosomarginal artery is the largest branch of the distal anterior cerebral artery. It leaves the pericallosal artery near the knee of the corpus callosum and runs backward in the cingulate sulcus, sending branches up over the medial edge of the hemisphere onto the superior frontal gyrus and the paracentral lobule.",
+  "why": "It feeds the medial wall of the frontal lobe: the supplementary motor area, the anterior cingulate, the medial superior frontal gyrus and the front of the paracentral lobule where the leg and foot are represented. That makes it the vessel behind the leg-weak, apathetic stroke picture that distinguishes anterior cerebral from middle cerebral infarcts.",
+  "function": "As a vessel its job is perfusion. Its named branches are the anteromedial, intermediomedial and posteromedial frontal arteries and, in many people, the paracentral artery. The cortex they irrigate initiates and sequences voluntary movement and speech, monitors errors and effort, controls the contralateral lower limb, and, through the medial frontal micturition centre, decides when the bladder may empty.",
+  "lesion": "Infarction in its territory gives contralateral weakness and sensory loss that is worst in the leg and foot and relatively spares the face and arm, the mirror image of a middle cerebral stroke. Patients are often abulic: awake but slow to start anything, speaking little. Urinary incontinence is common. A left-sided lesion involving the supplementary motor area produces transcortical motor aphasia, in which spontaneous speech is sparse but repetition is intact. A grasping, groping contralateral hand that acts on its own (the frontal form of alien hand) can follow damage to the supplementary motor area and adjacent callosal fibres.\n\nBilateral infarction, seen when both anterior cerebral arteries arise from a single trunk or after vasospasm following anterior communicating aneurysm rupture, causes akinetic mutism and paraparesis. Anterior cerebral territory strokes make up only about one to three percent of ischaemic strokes and are usually embolic or vasospastic rather than atherosclerotic.",
+  "connections": {
+   "inputs": [
+    "Pericallosal artery",
+    "Anterior cerebral artery"
+   ],
+   "outputs": [
+    "Frontal branches of callosomarginal artery",
+    "Superior frontal gyrus",
+    "Paracentral gyrus and sulcus",
+    "Cingulate gyrus and sulcus (Middle anterior part)",
+    "supplementary motor area"
+   ]
+  },
+  "facts": [
+   "The name describes its course: it follows the callosal (cingulate) sulcus along the margin between the cingulate and superior frontal gyri.",
+   "It is absent as a single trunk in a sizeable minority of hemispheres; in those cases its usual branches arise one by one directly from the pericallosal artery.",
+   "On a lateral angiogram the callosomarginal and pericallosal arteries together outline the cingulate sulcus, and before CT scanning their displacement across the midline was a key sign of a mass lesion.",
+   "The superior border zone between its branches and the middle cerebral artery is where hypotension produces the man-in-a-barrel pattern of bilateral shoulder and hip weakness with spared hands and feet."
+  ],
+  "related": [
+   "Pericallosal artery",
+   "Anterior cerebral artery",
+   "Frontal branches of callosomarginal artery",
+   "Superior frontal gyrus",
+   "Paracentral gyrus and sulcus",
+   "Cingulate gyrus and sulcus (Middle anterior part)",
+   "Anterior communicating artery"
+  ],
+  "refs": [
+   {
+    "title": "Microsurgical anatomy of the distal anterior cerebral artery",
+    "authors": "Perlmutter D, Rhoton AL",
+    "year": 1978,
+    "pmid": "671075"
+   },
+   {
+    "title": "Spectrum of anterior cerebral artery territory infarction: clinical and MRI findings",
+    "authors": "Kumral E et al.",
+    "year": 2002,
+    "pmid": "12453077"
+   }
+  ]
+ },
+ "Insular branches of middle cerebral artery (M2-segment)": {
+  "summary": "When the main trunk of the middle cerebral artery reaches the threshold of the insula it divides, usually into two trunks, and these run over the insular surface hidden deep in the lateral fissure. This insular stretch is the M2 segment; along it the trunks give off dozens of short perforating twigs into the insular cortex before turning up and out onto the opercula as M3.",
+  "why": "The M2 segment nourishes the insula, a hub for taste, visceral sensation, pain, and autonomic control, and it is the conduit for everything the middle cerebral artery sends to the perisylvian language, motor and auditory cortex. It is also the most common site after M1 for clot retrieval and the vessel a surgeon must protect when removing an insular tumour.",
+  "function": "The superior and inferior trunks (three trunks in roughly one person in eight) carry blood to the frontal, parietal and temporal opercula respectively, while their insular perforators supply the insular cortex, the claustrum and the extreme capsule. A handful of longer perforators reach the corona radiata. The cortex they feed monitors the body's interior: the anterior insula builds a sense of one's own heartbeat, breathing and emotional state, the mid-insula processes taste and temperature, and the posterior insula codes pain intensity and vestibular signals. The insula also helps set heart rhythm and blood pressure, which is why insular strokes are watched for arrhythmia.",
+  "lesion": "Occlusion of a single M2 division produces a partial middle cerebral syndrome. A superior-division clot gives contralateral face and arm weakness and, on the left, non-fluent Broca-type aphasia. An inferior-division clot spares strength but causes fluent Wernicke-type aphasia on the left or profound neglect on the right, often with a contralateral upper quadrant visual field loss. Infarction of the insula itself can produce loss of taste, autonomic instability, cardiac arrhythmias and, with right-sided lesions, unawareness of deficit. On early CT, loss of the sharp grey-white boundary of the insula (the insular ribbon sign) is one of the first visible marks of a middle cerebral infarct.\n\nSurgeons operating on insular gliomas dissect between these branches; injury to the long perforators or to the lenticulostriate arteries produces a deep infarct in the corona radiata and hemiparesis even when the cortex looks intact. Mechanical thrombectomy for M2 occlusions is now routine, though the evidence for benefit is less robust than for the M1 trunk.",
+  "connections": {
+   "inputs": [
+    "Middle cerebral artery (M1-segment)"
+   ],
+   "outputs": [
+    "Middle cerebral artery (M3-segment)",
+    "Insula",
+    "Temporal branches of middle cerebral artery",
+    "Parietal branches of middle cerebral artery",
+    "claustrum",
+    "extreme capsule"
+   ]
+  },
+  "facts": [
+   "In a classic microsurgical series the middle cerebral artery divided into two trunks in about 78 percent of hemispheres, three in about 12 percent and four in the remainder.",
+   "A study of the arteries of the insula counted on average around ninety-six separate insular arteries per hemisphere, most only a few millimetres long.",
+   "The insula is the only lobe of cortex completely hidden from the surface; Johann Christian Reil described it in 1809 and it was long called the island of Reil.",
+   "The fetal lateral fissure is wide open and the opercula grow over the insula only late in gestation, so the M2 segment is buried gradually as the brain matures."
+  ],
+  "related": [
+   "Middle cerebral artery (M1-segment)",
+   "Middle cerebral artery (M3-segment)",
+   "Insula",
+   "Circular sulcus of insula",
+   "Temporal branches of middle cerebral artery",
+   "Parietal branches of middle cerebral artery",
+   "Proximal lateral striate branches"
+  ],
+  "refs": [
+   {
+    "title": "Microsurgical anatomy of the middle cerebral artery",
+    "authors": "Gibo H et al.",
+    "year": 1981,
+    "pmid": "7452329"
+   },
+   {
+    "title": "Arteries of the insula",
+    "authors": "Türe U et al.",
+    "year": 2000,
+    "pmid": "10761659"
+   },
+   {
+    "title": "Microsurgical anatomy of the insula and the sylvian fissure",
+    "authors": "Tanriover N et al.",
+    "year": 2004,
+    "pmid": "15137609"
+   }
+  ]
+ },
+ "Middle cerebral artery (M3-segment)": {
+  "summary": "The M3 or opercular segment is the part of the middle cerebral artery that runs along the inner faces of the frontal, parietal and temporal opercula, the lips of cortex that cover the insula. Its branches start where the arteries leave the insular surface and end where they emerge from the lateral fissure onto the convexity, where they become the M4 cortical branches.",
+  "why": "These vessels carry blood to the perisylvian cortex that handles speech, hearing, and the movement and feeling of the face and hand. Occlusions here are small compared to a trunk occlusion but produce sharply focused deficits, and they sit at the frontier of what clot-retrieval devices can safely reach.",
+  "function": "The opercular arteries relay flow from the insular cistern to the named cortical branches: orbitofrontal, prefrontal, precentral, central, anterior and posterior parietal, angular, temporo-occipital and the temporal branches. Together these perfuse the lateral two-thirds of the hemisphere surface and, through medullary branches that dive into the white matter, the underlying corona radiata down to the level of the deep perforators.",
+  "lesion": "Branch occlusions produce cortical syndromes without the drowsiness and dense hemiplegia of a trunk occlusion. Precentral and central branch infarcts weaken the contralateral face and hand and, on the left, produce Broca-type aphasia. Angular branch infarcts on the left give Gerstmann syndrome (trouble writing, calculating, naming fingers and telling left from right) and alexia. Posterior temporal branch infarcts cause Wernicke-type aphasia on the left and hemispatial neglect or dressing apraxia on the right. Emboli from the heart or carotid tend to lodge at bifurcations; those that pass the M2 division end up here and cause the small pial territory infarcts described in the Lausanne stroke registry.\n\nInfective (mycotic) aneurysms from endocarditis favour these distal branches, unlike ordinary saccular aneurysms, which sit at the proximal bifurcations. The cortex between M3 branches and the anterior or posterior cerebral territory is a watershed that infarcts during hypotension.",
+  "connections": {
+   "inputs": [
+    "Insular branches of middle cerebral artery (M2-segment)"
+   ],
+   "outputs": [
+    "Temporal branches of middle cerebral artery",
+    "Parietal branches of middle cerebral artery",
+    "Precentral gyrus",
+    "Postcentral gyrus",
+    "Inferior frontal gyrus",
+    "Superior temporal gyrus",
+    "Supramarginal gyrus",
+    "Angular gyrus"
+   ]
+  },
+  "facts": [
+   "The numbered segments M1 to M4 follow the convention Ernst Fischer introduced for the carotid in 1938 and that Gazi Yasargil later applied to the middle cerebral artery.",
+   "The dot sign on non-contrast CT, a bright speck in the lateral fissure, marks a clot in an M2 or M3 branch, just as the hyperdense artery sign marks one in the M1 trunk.",
+   "Operculum means little lid; the frontal, parietal and temporal opercula close over the insula like the lids of a box, and the M3 arteries run along their undersides.",
+   "The middle cerebral artery is the vessel most often affected in ischaemic stroke, and its distal branches are the usual site of the medium-vessel occlusions now being tested in thrombectomy trials."
+  ],
+  "related": [
+   "Insular branches of middle cerebral artery (M2-segment)",
+   "Middle cerebral artery (M1-segment)",
+   "Temporal branches of middle cerebral artery",
+   "Parietal branches of middle cerebral artery",
+   "Precentral gyrus",
+   "Superior temporal gyrus",
+   "Inferior frontal gyrus"
+  ],
+  "refs": [
+   {
+    "title": "Microsurgical anatomy of the middle cerebral artery",
+    "authors": "Gibo H et al.",
+    "year": 1981,
+    "pmid": "7452329"
+   },
+   {
+    "title": "Middle cerebral artery pial territory infarcts: a study of the Lausanne Stroke Registry",
+    "authors": "Bogousslavsky J et al.",
+    "year": 1989,
+    "pmid": "2742358"
+   },
+   {
+    "title": "Microsurgical anatomy of the insula and the sylvian fissure",
+    "authors": "Tanriover N et al.",
+    "year": 2004,
+    "pmid": "15137609"
+   }
+  ]
+ },
+ "Pericallosal artery": {
+  "summary": "The pericallosal artery is the anterior cerebral artery once it has passed the anterior communicating artery. It climbs in front of the knee of the corpus callosum and then runs backward along the callosal body, tucked in the sulcus between callosum and cingulate gyrus, until it reaches the splenium and meets branches of the posterior cerebral artery.",
+  "why": "It is the trunk from which the whole medial frontal and parietal blood supply springs and it is the main source of blood for the corpus callosum itself. Its course also makes it the site of distal anterior cerebral aneurysms and the midline reference used to detect displacement of the hemispheres.",
+  "function": "Short perforators from its underside irrigate the corpus callosum along its length, while larger branches leave its upper side: the medial orbitofrontal and frontopolar arteries near the front, then the callosomarginal artery or its individual frontal branches, the paracentral artery, and finally the superior and inferior internal parietal (precuneal) arteries. In its first centimetre, just above the optic chiasm, small perforators reach the hypothalamus, the columns of the fornix and the septal region. The tissue it serves controls the contralateral leg, initiates action and speech, and, in the precuneus, supports memory retrieval and self-referential thought.",
+  "lesion": "Occlusion produces the anterior cerebral syndrome: contralateral leg-dominant weakness and numbness, incontinence, abulia and, on the left, transcortical motor aphasia. When the callosal perforators are involved the two hemispheres become partly disconnected: the left hand may be unable to follow verbal commands or write, and objects placed in it cannot be named, because the right hemisphere that feels them can no longer report to the left hemisphere that speaks.\n\nPericallosal aneurysms, about one in twenty intracranial aneurysms, arise typically where the callosomarginal branches off; when they rupture they bleed into the interhemispheric fissure, the cingulate gyrus or the corpus callosum and may break into the ventricles. Vasospasm after such haemorrhage, or an azygos anterior cerebral artery that supplies both hemispheres, can cause bilateral medial frontal infarction with akinetic mutism and paraparesis.",
+  "connections": {
+   "inputs": [
+    "Anterior cerebral artery",
+    "Anterior communicating artery"
+   ],
+   "outputs": [
+    "Callosomarginal artery",
+    "Orbitofrontal branches of anterior cerebral artery",
+    "Corpus callosum",
+    "Precuneus",
+    "Paracentral gyrus and sulcus",
+    "Fornix",
+    "Septal nuclei"
+   ]
+  },
+  "facts": [
+   "At its posterior end it meets the splenial branch of the posterior cerebral artery, giving the two great arterial systems of the hemisphere a small collateral bridge over the back of the callosum.",
+   "In about one person in a hundred a single azygos trunk replaces both pericallosal arteries, and in roughly one in ten a third, median callosal artery arises from the anterior communicating artery.",
+   "Before CT scanning, a bowed or shifted pericallosal artery on angiography was the radiologist's main evidence of a frontal mass or a subdural haematoma.",
+   "Distal anterior cerebral aneurysms are unusual in that they often point away from the surgeon and sit within a narrow fissure, which made them among the harder aneurysms to clip."
+  ],
+  "related": [
+   "Anterior cerebral artery",
+   "Callosomarginal artery",
+   "Anterior communicating artery",
+   "Corpus callosum",
+   "Precuneus",
+   "Orbitofrontal branches of anterior cerebral artery",
+   "Cingulate gyrus and sulcus (Middle posterior part)"
+  ],
+  "refs": [
+   {
+    "title": "Microsurgical anatomy of the distal anterior cerebral artery",
+    "authors": "Perlmutter D, Rhoton AL",
+    "year": 1978,
+    "pmid": "671075"
+   },
+   {
+    "title": "Microsurgical anatomy of the anterior cerebral-anterior communicating-recurrent artery complex",
+    "authors": "Perlmutter D, Rhoton AL",
+    "year": 1976,
+    "pmid": "948013"
+   },
+   {
+    "title": "Spectrum of anterior cerebral artery territory infarction: clinical and MRI findings",
+    "authors": "Kumral E et al.",
+    "year": 2002,
+    "pmid": "12453077"
+   }
+  ]
+ },
+ "Anterior inferior cerebellar artery": {
+  "summary": "The anterior inferior cerebellar artery leaves the lower part of the basilar artery, crosses the pons, and runs into the cerebellopontine angle, where it loops around the facial and vestibulocochlear nerves at the mouth of the internal acoustic canal. It supplies the lateral lower pons, the middle cerebellar peduncle, the flocculus and the front of the underside of the cerebellum, and in most people gives off the artery to the inner ear.",
+  "why": "Of the three cerebellar arteries this is the one tied to hearing and balance: its territory takes in the cochlea and labyrinth, the cochlear and vestibular nuclei, the facial nucleus and the flocculus. Its stroke is the one cerebellar infarct that causes deafness, and its loops are what surgeons work around when removing tumours of the cerebellopontine angle.",
+  "function": "The artery has no function beyond delivery of blood, but the territory it perfuses is dense with critical machinery. In the lateral pontine tegmentum lie the facial motor nucleus, the vestibular and cochlear nuclei, the spinal trigeminal nucleus and tract, the spinothalamic tract and descending sympathetic fibres. The labyrinthine artery, which arises from it in roughly four out of five people, is the only supply to the cochlea and vestibular labyrinth. In the cerebellum it feeds the flocculus, which stabilises gaze during head movement, and the anterior part of the inferior surface including part of the biventral lobule.",
+  "lesion": "Infarction gives the lateral inferior pontine syndrome: sudden vertigo and vomiting with nystagmus, ipsilateral deafness and tinnitus from cochlear ischaemia, ipsilateral facial weakness of lower motor neuron type, ipsilateral facial numbness, an ipsilateral Horner syndrome, ipsilateral limb ataxia, and loss of pain and temperature sensation on the opposite side of the body. The hearing loss is the clinical clue that separates it from a posterior inferior cerebellar stroke, which spares the ear. Isolated occlusion of the labyrinthine branch causes abrupt deafness and vertigo that can be mistaken for a viral labyrinthitis, so sudden hearing loss in someone with vascular risk factors warrants imaging.\n\nVascular loops of the artery pressing on the seventh or eighth nerve are implicated in some cases of hemifacial spasm and vestibular paroxysmia, which respond to microvascular decompression. Injury during vestibular schwannoma surgery can produce the full infarct picture.",
+  "connections": {
+   "inputs": [
+    "Basilar artery"
+   ],
+   "outputs": [
+    "labyrinthine artery",
+    "Flocculus",
+    "Middle cerebellar peduncle",
+    "Pons",
+    "Vestibular nuclei",
+    "Motor nucleus of facial nerve",
+    "Biventral lobule"
+   ]
+  },
+  "facts": [
+   "It is the smallest of the three cerebellar arteries and its territory is the most variable, expanding when the posterior inferior cerebellar artery is small and shrinking when that vessel is large.",
+   "In about half of people the artery forms a loop that actually enters the internal acoustic canal alongside the facial and vestibulocochlear nerves.",
+   "Raymond Adams first described the clinical picture of its occlusion in 1943, decades before imaging could confirm the diagnosis in life.",
+   "A 1990 clinicopathological series of twenty cases established that the classic full syndrome is rare; many infarcts present with vertigo and hearing loss alone."
+  ],
+  "related": [
+   "Basilar artery",
+   "Posterior inferior cerebellar artery",
+   "Superior cerebellar artery",
+   "Flocculus",
+   "Vestibulocochlear nerve (VIII)",
+   "Facial nerve (VII)",
+   "Middle cerebellar peduncle",
+   "Pons"
+  ],
+  "refs": [
+   {
+    "title": "Microsurgical relationships of the anterior inferior cerebellar artery and the facial-vestibulocochlear nerve complex",
+    "authors": "Martin RG et al.",
+    "year": 1980,
+    "pmid": "6251396"
+   },
+   {
+    "title": "Cerebellar infarction in the territory of the anterior and inferior cerebellar artery. A clinicopathological study of 20 cases",
+    "authors": "Amarenco P, Hauw JJ",
+    "year": 1990,
+    "pmid": "2302529"
+   }
+  ]
+ },
+ "Posterior cerebral artery": {
+  "summary": "The two posterior cerebral arteries are the terminal branches of the basilar artery. Each sweeps around the midbrain, receives the posterior communicating artery from the carotid system, passes over the edge of the tentorium, and spreads across the underside of the temporal lobe and the medial surface of the occipital lobe, ending as the calcarine and parieto-occipital arteries.",
+  "why": "This artery feeds the primary visual cortex and the medial temporal memory system, and through its perforators the thalamus and midbrain. It is the artery of hemianopia, and its strokes produce some of the most instructive syndromes in neurology: reading without writing, failure to recognise faces, denial of blindness, and thalamic pain.",
+  "function": "From its first segment it sends thalamoperforating arteries into the medial thalamus and paramedian midbrain; from the second, thalamogeniculate arteries to the lateral thalamus, peduncular perforators to the cerebral peduncle, and posterior choroidal arteries to the choroid plexus, pineal region and pulvinar. Its cortical branches supply the hippocampus, parahippocampal and fusiform gyri, inferior temporal gyrus, cuneus, lingual gyrus and the calcarine cortex. So the territory covers seeing (V1 and the ventral visual stream), remembering (hippocampus), and the thalamic relays that gate both.",
+  "lesion": "Occlusion of the cortical branches produces a contralateral homonymous hemianopia that usually spares the macula because the occipital pole also receives middle cerebral blood. Left-sided infarcts that also involve the splenium give alexia without agraphia, the disconnection syndrome Dejerine described in 1892, along with colour anomia and verbal memory loss from hippocampal damage. Right-sided infarcts impair spatial orientation and face recognition. Bilateral infarction, often from an embolus lodging at the top of the basilar, causes cortical blindness, sometimes with Anton syndrome in which the patient denies being blind, or with lasting amnesia from bilateral hippocampal loss.\n\nDeep branch occlusions have their own eponyms. Thalamogeniculate infarction causes the Dejerine-Roussy syndrome: hemisensory loss followed weeks later by burning central pain. Paramedian midbrain infarcts produce Weber (third nerve palsy with contralateral hemiparesis), Claude or Benedikt syndromes. When a single artery of Percheron feeds both medial thalami, its occlusion causes bilateral thalamic infarction with coma, vertical gaze palsy and amnesia. In the 10 to 30 percent of people with a fetal origin, the posterior cerebral artery arises from the carotid, so carotid disease can cause occipital stroke.",
+  "connections": {
+   "inputs": [
+    "Basilar artery",
+    "Posterior communicating artery"
+   ],
+   "outputs": [
+    "Calcarine sulcus",
+    "Cuneus",
+    "Lingual gyrus",
+    "Hippocampus",
+    "Medial occipitotemporal gyrus (Parahippocampal)",
+    "Thalamus",
+    "Pulvinar",
+    "Lateral geniculate body",
+    "Midbrain",
+    "Choroid plexus",
+    "Pineal gland"
+   ]
+  },
+  "facts": [
+   "In the embryo the posterior cerebral artery begins as a branch of the internal carotid and only later shifts its supply to the basilar; when the shift fails to complete, the adult keeps a fetal-type artery.",
+   "Macular sparing in hemianopia is explained by the double supply of the occipital pole, though a contribution from bilateral representation of the fovea is still debated.",
+   "Gerard Percheron described in 1973 the single-trunk variant of the thalamoperforating arteries that now bears his name and produces bilateral thalamic strokes from one occlusion.",
+   "Posterior cerebral territory strokes make up roughly five to ten percent of ischaemic strokes and are more often embolic than atherosclerotic."
+  ],
+  "related": [
+   "Basilar artery",
+   "Posterior communicating artery",
+   "Superior cerebellar artery",
+   "Calcarine sulcus",
+   "Cuneus",
+   "Lingual gyrus",
+   "Hippocampus",
+   "Thalamus"
+  ],
+  "refs": [
+   {
+    "title": "Microsurgical anatomy of the posterior cerebral artery",
+    "authors": "Zeal AA, Rhoton AL",
+    "year": 1978,
+    "pmid": "632878"
+   },
+   {
+    "title": "Posterior cerebral artery territory infarcts: clinical features, infarct topography, causes and outcome",
+    "authors": "Brandt T et al.",
+    "year": 2000,
+    "pmid": "10773642"
+   }
+  ]
+ },
+ "Anterior communicating artery": {
+  "summary": "The anterior communicating artery is a short bridge, often only two or three millimetres long, that joins the two anterior cerebral arteries just in front of the optic chiasm and closes the front of the circle of Willis. It sits in a pool of cerebrospinal fluid beneath the rostrum of the corpus callosum and gives off a few tiny perforating arteries to the structures above it.",
+  "why": "Despite its size it is the single most common site of intracranial aneurysm and therefore of subarachnoid haemorrhage. Its perforators feed the basal forebrain, fornix and hypothalamus, so both the haemorrhage and its surgical repair can leave a distinctive syndrome of amnesia and personality change.",
+  "function": "Its physiological role is collateral flow. Because it links the two carotid systems, a person whose internal carotid is blocked on one side can still perfuse that side's anterior and middle cerebral territories with blood crossing from the other carotid. How well this works depends on the vessel's calibre, which varies greatly. Its perforating branches, present in most people, supply the optic chiasm, the lamina terminalis, the anterior hypothalamus, the septal region, the columns of the fornix and the anterior commissure.",
+  "lesion": "Aneurysms here account for about a third of ruptured intracranial aneurysms. Rupture causes subarachnoid haemorrhage with a sudden, worst-ever headache, neck stiffness and often transient loss of consciousness; blood collects in the interhemispheric fissure and may burst into the frontal lobes or ventricles. Survivors, whether treated by clipping or coiling, commonly show the anterior communicating artery syndrome: anterograde amnesia with confabulation, apathy or disinhibition, and poor executive function. This is attributed to injury of the septal nuclei and diagonal band in the basal forebrain, the fornix and the head of the caudate, either from the bleed, from perforator damage, or from occlusion of the recurrent artery of Heubner nearby.\n\nVasospasm four to fourteen days after the bleed can infarct both anterior cerebral territories, producing akinetic mutism and paraparesis. Large unruptured aneurysms may press on the chiasm and cut the visual fields. A hypoplastic or absent communicating artery removes the collateral safety valve but is otherwise harmless.",
+  "connections": {
+   "inputs": [
+    "Anterior cerebral artery"
+   ],
+   "outputs": [
+    "Pericallosal artery",
+    "Optic chiasm",
+    "Preoptic hypothalamus",
+    "Anterior hypothalamus",
+    "Septal nuclei",
+    "Fornix",
+    "Anterior commissure",
+    "Basal forebrain"
+   ]
+  },
+  "facts": [
+   "A textbook-complete circle of Willis with all segments of normal calibre is found in only around half of people; asymmetry is the rule rather than the exception.",
+   "Aneurysms favour the anterior communicating artery when one first segment of the anterior cerebral artery is small, because the whole flow of the dominant side then slams into the junction.",
+   "The vessel is duplicated, fenestrated or forms a network rather than a single channel in a substantial minority of specimens, a nuisance for the surgeon placing a clip.",
+   "Perforators from this artery to the fornix and septal region explain why a bleed from a vessel the size of a matchstick head can erase the ability to form new memories."
+  ],
+  "related": [
+   "Anterior cerebral artery",
+   "Pericallosal artery",
+   "Internal carotid artery",
+   "Optic chiasm",
+   "Septal nuclei",
+   "Fornix",
+   "Basal forebrain",
+   "Posterior communicating artery"
+  ],
+  "refs": [
+   {
+    "title": "Microsurgical anatomy of the anterior cerebral-anterior communicating-recurrent artery complex",
+    "authors": "Perlmutter D, Rhoton AL",
+    "year": 1976,
+    "pmid": "948013"
+   },
+   {
+    "title": "Aneurysm of the anterior communicating artery: a review of neuroanatomical and neuropsychological sequelae",
+    "authors": "DeLuca J, Diamond BJ",
+    "year": 1995,
+    "pmid": "7608293"
+   },
+   {
+    "title": "Cerebral aneurysms and variations in the circle of Willis",
+    "authors": "Kayembe KN et al.",
+    "year": 1984,
+    "pmid": "6474536"
+   }
+  ]
+ },
+ "Anterior intercavernous sinus": {
+  "summary": "The anterior intercavernous sinus is a venous channel inside the dura that crosses the midline in front of the pituitary stalk, running in the front edge of the diaphragma sellae. It connects the right and left cavernous sinuses and, with its posterior counterpart behind the stalk, forms a venous ring around the pituitary gland.",
+  "why": "This small vein matters mostly to surgeons and to anyone tracing how infection spreads: it lies directly across the path of every transsphenoidal approach to the pituitary, and it is the route by which thrombosis or infection in one cavernous sinus reaches the other.",
+  "function": "It drains the pituitary gland, the diaphragma sellae and the surrounding dura, and it equalises pressure between the two cavernous sinuses, which then empty via the superior and inferior petrosal sinuses toward the jugular veins. Because the pituitary's venous outflow passes through this ring, hormones the anterior pituitary secretes leave the gland through these channels on their way to the general circulation.",
+  "lesion": "Thrombosis confined to this channel is rarely recognised clinically. Its importance is threefold. First, during endoscopic or microscopic transsphenoidal surgery a wide, low-lying anterior sinus bleeds briskly when the dura of the sella is opened and must be coagulated or packed; pre-operative imaging that shows a large sinus alerts the surgeon. Second, septic cavernous sinus thrombosis arising from a facial or sphenoid infection can cross to the opposite side through it, converting a one-sided picture of proptosis, chemosis and ophthalmoplegia into a bilateral one. Third, inferior petrosal sinus sampling to lateralise an ACTH-secreting pituitary microadenoma is unreliable in part because intercavernous channels mix venous blood from the two halves of the gland.",
+  "connections": {
+   "inputs": [
+    "Pituitary gland",
+    "Cavernous sinus",
+    "hypophyseal veins"
+   ],
+   "outputs": [
+    "Cavernous sinus",
+    "Posterior intercavernous sinus",
+    "Basilar venous plexus",
+    "Superior petrosal sinus",
+    "Inferior petrosal sinus"
+   ]
+  },
+  "facts": [
+   "Together with the cavernous and posterior intercavernous sinuses it makes up what older anatomists called the circular sinus, a venous moat around the pituitary.",
+   "The anterior channel is usually larger than the posterior one and is present in most cadaver dissections; a third, inferior intercavernous sinus below the gland appears in a minority.",
+   "Dural sinuses have no valves and no muscular wall; they are simply endothelium-lined clefts between layers of dura, which is why they cannot constrict to stop bleeding.",
+   "Whether the cavernous sinus is a true sinus or a plexus of separate veins was debated for decades; microsurgical studies favour a plexus, with the intercavernous channels as its midline bridges."
+  ],
+  "related": [
+   "Cavernous sinus",
+   "Posterior intercavernous sinus",
+   "Pituitary gland",
+   "Basilar venous plexus",
+   "Superior petrosal sinus",
+   "Inferior petrosal sinus",
+   "Adenohypophysis"
+  ],
+  "refs": [
+   {
+    "title": "The cavernous sinus, the cavernous venous plexus, and the carotid collar",
+    "authors": "Rhoton AL",
+    "year": 2002,
+    "pmid": "12234454"
+   },
+   {
+    "title": "Anatomy of the cavernous sinus. A microsurgical study",
+    "authors": "Harris FS, Rhoton AL",
+    "year": 1976,
+    "pmid": "939976"
+   }
+  ]
+ },
+ "Inferior sagittal sinus": {
+  "summary": "The inferior sagittal sinus is a slender vein that runs backward in the free lower edge of the falx cerebri, just above the corpus callosum. It begins around the middle of the falx and ends where it meets the great cerebral vein of Galen to form the straight sinus.",
+  "why": "It collects blood from the falx and the medial surfaces of the hemispheres, and its junction with the great vein is a critical confluence for the deep venous system. It is also the first vein a surgeon meets when working between the hemispheres.",
+  "function": "Small veins from the cingulate gyrus, the medial frontal and parietal cortex, the corpus callosum and the falx itself drain into it, and it carries that blood posteriorly into the straight sinus. Like all dural sinuses it has no valves, so flow is passive and follows pressure gradients; when other sinuses are blocked it can serve as a collateral pathway.",
+  "lesion": "Thrombosis isolated to this sinus is rare and usually part of a wider thrombosis involving the straight sinus and deep veins, in which case bilateral medial hemisphere or callosal venous congestion can add to the picture of headache, seizures and altered consciousness. In surgery the sinus can generally be divided with little consequence, unlike the back half of the superior sagittal sinus, but surgeons preserve it when possible because its size and dominance vary. Falcine meningiomas may invade it, and dural arteriovenous fistulas occasionally drain into it.",
+  "connections": {
+   "inputs": [
+    "Falx cerebri",
+    "Corpus callosum",
+    "Cingulate gyrus and sulcus (Middle posterior part)",
+    "Precuneus"
+   ],
+   "outputs": [
+    "Straight sinus"
+   ]
+  },
+  "facts": [
+   "Its calibre is often under three millimetres, so it is frequently invisible on MR venography; failing to see it does not mean it is blocked.",
+   "The falx cerebri carries both sagittal sinuses: the superior in its attached upper edge along the skull, the inferior in its free lower edge above the corpus callosum.",
+   "Cerebral venous thrombosis as a whole is a disease of the young, with a median age near forty and a female predominance linked to pregnancy and oral contraceptives."
+  ],
+  "related": [
+   "Straight sinus",
+   "Superior sagittal sinus",
+   "Falx cerebri",
+   "Corpus callosum",
+   "Systemic veins",
+   "Transverse sinus"
+  ],
+  "refs": [
+   {
+    "title": "The cerebral veins",
+    "authors": "Rhoton AL",
+    "year": 2002,
+    "pmid": "12234449"
+   },
+   {
+    "title": "Diagnosis and management of cerebral venous thrombosis: a statement for healthcare professionals from the American Heart Association/American Stroke Association",
+    "authors": "Saposnik G et al.",
+    "year": 2011,
+    "pmid": "21293023"
+   }
+  ]
+ },
+ "Straight sinus": {
+  "summary": "The straight sinus runs backward and downward along the seam where the falx cerebri meets the tentorium cerebelli. It is formed where the inferior sagittal sinus joins the great cerebral vein of Galen, and it empties into the confluence of the sinuses at the back of the skull, more often into the left transverse sinus than the right.",
+  "why": "It is the only outflow for the deep venous system, the internal cerebral and basal veins that drain the thalamus, basal ganglia, deep white matter, choroid plexus and upper brainstem. When it clots, both thalami swell and the patient may slip into coma, one of the most dangerous forms of venous stroke.",
+  "function": "It carries the deep venous blood arriving through the great cerebral vein, plus the superior cerebellar veins and small tentorial veins, toward the transverse sinuses. At the confluence the superior sagittal sinus usually favours the right transverse sinus and the straight sinus the left, which is why the two jugular veins are typically unequal. It also provides a collateral route if the superior sagittal sinus is obstructed.",
+  "lesion": "Thrombosis of the deep venous system, which almost always involves the straight sinus, makes up roughly one in ten cases of cerebral venous thrombosis and is the form most likely to end badly. Patients decline rapidly, with drowsiness progressing to coma, and imaging shows symmetric swelling of both thalami that can be mistaken for a tumour or for a bilateral thalamic arterial infarct. Survivors often have lasting memory and executive problems. In the large international registry, deep venous involvement was one of the strongest predictors of death or dependency.\n\nTumours of the pineal region and falcotentorial meningiomas can compress or invade the sinus; dividing a patent straight sinus during surgery risks fatal venous infarction of the deep structures. In newborns, a vein of Galen malformation shunts arterial blood into the precursor of this system and can cause heart failure.",
+  "connections": {
+   "inputs": [
+    "Inferior sagittal sinus",
+    "great cerebral vein of Galen",
+    "Cerebellum",
+    "Tentorium cerebelli"
+   ],
+   "outputs": [
+    "Transverse sinus",
+    "Occipital sinus"
+   ]
+  },
+  "facts": [
+   "The confluence it drains into is the torcular Herophili, the wine press of Herophilus, named for the Alexandrian anatomist who described it around 300 BC.",
+   "The great cerebral vein that feeds it is named for Galen, though he probably described it in animals rather than humans.",
+   "Its usual preference for the left transverse sinus, while the superior sagittal sinus drains right, explains why a small or absent left transverse sinus can still be normal.",
+   "Bilateral thalamic swelling on a scan has a short differential list, and deep venous thrombosis sits on it next to artery of Percheron infarction and some tumours."
+  ],
+  "related": [
+   "Inferior sagittal sinus",
+   "Transverse sinus",
+   "Superior sagittal sinus",
+   "Tentorium cerebelli",
+   "Falx cerebri",
+   "Occipital sinus",
+   "Thalamus"
+  ],
+  "refs": [
+   {
+    "title": "The cerebral veins",
+    "authors": "Rhoton AL",
+    "year": 2002,
+    "pmid": "12234449"
+   },
+   {
+    "title": "Prognosis of cerebral vein and dural sinus thrombosis: results of the International Study on Cerebral Vein and Dural Sinus Thrombosis (ISCVT)",
+    "authors": "Ferro JM et al.",
+    "year": 2004,
+    "pmid": "14976332"
+   },
+   {
+    "title": "The spectrum of presentations of venous infarction caused by deep cerebral vein thrombosis",
+    "authors": "van den Bergh WM et al.",
+    "year": 2005,
+    "pmid": "16043785"
+   }
+  ]
+ }
+}

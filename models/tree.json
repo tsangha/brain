@@ -1469,7 +1469,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "G_orbital",
+"name": "Orbital gyri",
 "scheme": "destrieux",
 "code": "G_orbital",
 "ids": [
@@ -1488,7 +1488,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area 10pp",
+"name": "Polar 10p",
 "scheme": "hcp",
 "code": "10pp_ROI",
 "ids": [
@@ -1545,7 +1545,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area a47r",
+"name": "Area anterior 47r",
 "scheme": "hcp",
 "code": "a47r_ROI",
 "ids": [
@@ -1566,7 +1566,7 @@
 ]
 },
 {
-"name": "S_circular_insula_ant",
+"name": "Circular sulcus of the insula, anterior segment",
 "scheme": "destrieux",
 "code": "S_circular_insula_ant",
 "ids": [
@@ -1585,7 +1585,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area AVI",
+"name": "Anterior Ventral Insular Area",
 "scheme": "hcp",
 "code": "AVI_ROI",
 "ids": [
@@ -1606,7 +1606,7 @@
 ]
 },
 {
-"name": "S_orbital-H_Shaped",
+"name": "Orbital sulci (H-shaped sulci)",
 "scheme": "destrieux",
 "code": "S_orbital-H_Shaped",
 "ids": [
@@ -1665,7 +1665,7 @@
 ]
 },
 {
-"name": "S_orbital_med-olfact",
+"name": "Medial orbital sulcus (olfactory sulcus)",
 "scheme": "destrieux",
 "code": "S_orbital_med-olfact",
 "ids": [
@@ -1684,7 +1684,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area OFC",
+"name": "Orbital Frontal Complex",
 "scheme": "hcp",
 "code": "OFC_ROI",
 "ids": [
@@ -1703,7 +1703,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area pOFC",
+"name": "Posterior OFC Complex",
 "scheme": "hcp",
 "code": "pOFC_ROI",
 "ids": [
@@ -1745,7 +1745,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "G_rectus",
+"name": "Gyrus rectus (straight gyrus)",
 "scheme": "destrieux",
 "code": "G_rectus",
 "ids": [
@@ -1785,7 +1785,7 @@
 ]
 },
 {
-"name": "G_subcallosal",
+"name": "Subcallosal area (subcallosal gyrus)",
 "scheme": "destrieux",
 "code": "G_subcallosal",
 "ids": [
@@ -1805,7 +1805,7 @@
 "children": []
 },
 {
-"name": "S_suborbital",
+"name": "Suborbital sulcus (supraorbital or rostral sulcus)",
 "scheme": "destrieux",
 "code": "S_suborbital",
 "ids": [
@@ -1885,7 +1885,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "G_and_S_paracentral",
+"name": "Paracentral lobule and sulcus",
 "scheme": "destrieux",
 "code": "G_and_S_paracentral",
 "ids": [
@@ -1944,7 +1944,7 @@
 ]
 },
 {
-"name": "S_cingul-Marginalis",
+"name": "Marginal branch of the cingulate sulcus",
 "scheme": "destrieux",
 "code": "S_cingul-Marginalis",
 "ids": [
@@ -1982,7 +1982,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area 5mv",
+"name": "Area 5m ventral",
 "scheme": "hcp",
 "code": "5mv_ROI",
 "ids": [
@@ -2024,7 +2024,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "G_front_inf-Opercular",
+"name": "Inferior frontal gyrus, opercular part (pars opercularis)",
 "scheme": "destrieux",
 "code": "G_front_inf-Opercular",
 "ids": [
@@ -2062,7 +2062,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area FOP1",
+"name": "Frontal OPercular Area 1",
 "scheme": "hcp",
 "code": "FOP1_ROI",
 "ids": [
@@ -2083,7 +2083,7 @@
 ]
 },
 {
-"name": "Lat_Fis-ant-Vertical",
+"name": "Lateral fissure, anterior vertical ramus",
 "scheme": "destrieux",
 "code": "Lat_Fis-ant-Vertical",
 "ids": [
@@ -2124,7 +2124,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "G_front_inf-Orbital",
+"name": "Inferior frontal gyrus, orbital part (pars orbitalis)",
 "scheme": "destrieux",
 "code": "G_front_inf-Orbital",
 "ids": [
@@ -2143,7 +2143,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area 47l",
+"name": "Area 47l (47 lateral)",
 "scheme": "hcp",
 "code": "47l_ROI",
 "ids": [
@@ -2185,7 +2185,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "G_front_inf-Triangul",
+"name": "Inferior frontal gyrus, triangular part (pars triangularis)",
 "scheme": "destrieux",
 "code": "G_front_inf-Triangul",
 "ids": [
@@ -2225,7 +2225,7 @@
 ]
 },
 {
-"name": "Lat_Fis-ant-Horizont",
+"name": "Lateral fissure, anterior horizontal ramus",
 "scheme": "destrieux",
 "code": "Lat_Fis-ant-Horizont",
 "ids": [
@@ -2266,7 +2266,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "G_precentral",
+"name": "Precentral gyrus",
 "scheme": "destrieux",
 "code": "G_precentral",
 "ids": [
@@ -2304,7 +2304,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area 6d",
+"name": "Dorsal area 6",
 "scheme": "hcp",
 "code": "6d_ROI",
 "ids": [
@@ -2323,7 +2323,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area 6v",
+"name": "Ventral Area 6",
 "scheme": "hcp",
 "code": "6v_ROI",
 "ids": [
@@ -2344,7 +2344,7 @@
 ]
 },
 {
-"name": "S_central",
+"name": "Central sulcus (fissure of Rolando)",
 "scheme": "destrieux",
 "code": "S_central",
 "ids": [
@@ -2382,7 +2382,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area 3b",
+"name": "Primary Sensory Cortex",
 "scheme": "hcp",
 "code": "3b_ROI",
 "ids": [
@@ -2401,7 +2401,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area 4",
+"name": "Primary Motor Cortex",
 "scheme": "hcp",
 "code": "4_ROI",
 "ids": [
@@ -2422,7 +2422,7 @@
 ]
 },
 {
-"name": "S_precentral-inf-part",
+"name": "Precentral sulcus, inferior part",
 "scheme": "destrieux",
 "code": "S_precentral-inf-part",
 "ids": [
@@ -2441,7 +2441,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area 6r",
+"name": "Rostral Area 6",
 "scheme": "hcp",
 "code": "6r_ROI",
 "ids": [
@@ -2479,7 +2479,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area PEF",
+"name": "Premotor Eye Field",
 "scheme": "hcp",
 "code": "PEF_ROI",
 "ids": [
@@ -2500,7 +2500,7 @@
 ]
 },
 {
-"name": "S_precentral-sup-part",
+"name": "Precentral sulcus, superior part",
 "scheme": "destrieux",
 "code": "S_precentral-sup-part",
 "ids": [
@@ -2519,7 +2519,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area 6a",
+"name": "Area 6 anterior",
 "scheme": "hcp",
 "code": "6a_ROI",
 "ids": [
@@ -2538,7 +2538,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area FEF",
+"name": "Frontal Eye Fields",
 "scheme": "hcp",
 "code": "FEF_ROI",
 "ids": [
@@ -2580,7 +2580,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "G_and_S_frontomargin",
+"name": "Frontomarginal gyrus and sulcus",
 "scheme": "destrieux",
 "code": "G_and_S_frontomargin",
 "ids": [
@@ -2599,7 +2599,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area a10p",
+"name": "Area anterior 10p",
 "scheme": "hcp",
 "code": "a10p_ROI",
 "ids": [
@@ -2620,7 +2620,7 @@
 ]
 },
 {
-"name": "G_and_S_transv_frontopol",
+"name": "Transverse frontopolar gyri and sulci",
 "scheme": "destrieux",
 "code": "G_and_S_transv_frontopol",
 "ids": [
@@ -2639,7 +2639,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area p10p",
+"name": "Area posterior 10p",
 "scheme": "hcp",
 "code": "p10p_ROI",
 "ids": [
@@ -2660,7 +2660,7 @@
 ]
 },
 {
-"name": "G_front_middle",
+"name": "Middle frontal gyrus",
 "scheme": "destrieux",
 "code": "G_front_middle",
 "ids": [
@@ -2717,7 +2717,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area a9-46v",
+"name": "Area anterior 9-46v",
 "scheme": "hcp",
 "code": "a9-46v_ROI",
 "ids": [
@@ -2736,7 +2736,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area i6-8",
+"name": "Inferior 6-8 Transitional Area",
 "scheme": "hcp",
 "code": "i6-8_ROI",
 "ids": [
@@ -2755,7 +2755,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area p9-46v",
+"name": "Area posterior 9-46v",
 "scheme": "hcp",
 "code": "p9-46v_ROI",
 "ids": [
@@ -2776,7 +2776,7 @@
 ]
 },
 {
-"name": "S_front_inf",
+"name": "Inferior frontal sulcus",
 "scheme": "destrieux",
 "code": "S_front_inf",
 "ids": [
@@ -2873,7 +2873,7 @@
 ]
 },
 {
-"name": "S_front_middle",
+"name": "Middle frontal sulcus",
 "scheme": "destrieux",
 "code": "S_front_middle",
 "ids": [
@@ -2913,7 +2913,7 @@
 ]
 },
 {
-"name": "S_orbital_lateral",
+"name": "Lateral orbital sulcus",
 "scheme": "destrieux",
 "code": "S_orbital_lateral",
 "ids": [
@@ -2932,7 +2932,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area p47r",
+"name": "Area posterior 47r",
 "scheme": "hcp",
 "code": "p47r_ROI",
 "ids": [
@@ -2974,7 +2974,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "G_and_S_cingul-Ant",
+"name": "Anterior cingulate gyrus and sulcus",
 "scheme": "destrieux",
 "code": "G_and_S_cingul-Ant",
 "ids": [
@@ -3012,7 +3012,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area a32pr",
+"name": "Area anterior 32 prime",
 "scheme": "hcp",
 "code": "a32pr_ROI",
 "ids": [
@@ -3031,7 +3031,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area d32",
+"name": "Area dorsal 32",
 "scheme": "hcp",
 "code": "d32_ROI",
 "ids": [
@@ -3050,7 +3050,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area p24",
+"name": "Area posterior 24",
 "scheme": "hcp",
 "code": "p24_ROI",
 "ids": [
@@ -3109,7 +3109,7 @@
 ]
 },
 {
-"name": "G_and_S_cingul-Mid-Ant",
+"name": "Middle-anterior cingulate gyrus and sulcus (anterior midcingulate)",
 "scheme": "destrieux",
 "code": "G_and_S_cingul-Mid-Ant",
 "ids": [
@@ -3128,7 +3128,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area a24pr",
+"name": "Anterior 24 prime",
 "scheme": "hcp",
 "code": "a24pr_ROI",
 "ids": [
@@ -3147,7 +3147,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area p32pr",
+"name": "Area p32 prime",
 "scheme": "hcp",
 "code": "p32pr_ROI",
 "ids": [
@@ -3168,7 +3168,7 @@
 ]
 },
 {
-"name": "G_front_sup",
+"name": "Superior frontal gyrus",
 "scheme": "destrieux",
 "code": "G_front_sup",
 "ids": [
@@ -3206,7 +3206,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area 6ma",
+"name": "Area 6m anterior",
 "scheme": "hcp",
 "code": "6ma_ROI",
 "ids": [
@@ -3244,7 +3244,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area 8BL",
+"name": "Area 8B Lateral",
 "scheme": "hcp",
 "code": "8BL_ROI",
 "ids": [
@@ -3282,7 +3282,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area 9a",
+"name": "Area 9 anterior",
 "scheme": "hcp",
 "code": "9a_ROI",
 "ids": [
@@ -3301,7 +3301,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area 9m",
+"name": "Area 9 Middle",
 "scheme": "hcp",
 "code": "9m_ROI",
 "ids": [
@@ -3320,7 +3320,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area 9p",
+"name": "Area 9 Posterior",
 "scheme": "hcp",
 "code": "9p_ROI",
 "ids": [
@@ -3339,7 +3339,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area SCEF",
+"name": "Supplementary and Cingulate Eye Field",
 "scheme": "hcp",
 "code": "SCEF_ROI",
 "ids": [
@@ -3358,7 +3358,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area SFL",
+"name": "Superior Frontal Language Area",
 "scheme": "hcp",
 "code": "SFL_ROI",
 "ids": [
@@ -3377,7 +3377,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area s6-8",
+"name": "Superior 6-8 Transitional Area",
 "scheme": "hcp",
 "code": "s6-8_ROI",
 "ids": [
@@ -3398,7 +3398,7 @@
 ]
 },
 {
-"name": "S_front_sup",
+"name": "Superior frontal sulcus",
 "scheme": "destrieux",
 "code": "S_front_sup",
 "ids": [
@@ -3464,7 +3464,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "G_Ins_lg_and_S_cent_ins",
+"name": "Long insular gyrus and central sulcus of the insula",
 "scheme": "destrieux",
 "code": "G_Ins_lg_and_S_cent_ins",
 "ids": [
@@ -3483,7 +3483,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area PoI2",
+"name": "Posterior Insular Area 2",
 "scheme": "hcp",
 "code": "PoI2_ROI",
 "ids": [
@@ -3504,7 +3504,7 @@
 ]
 },
 {
-"name": "G_insular_short",
+"name": "Short insular gyri",
 "scheme": "destrieux",
 "code": "G_insular_short",
 "ids": [
@@ -3523,7 +3523,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area AAIC",
+"name": "Anterior Agranular Insula Complex",
 "scheme": "hcp",
 "code": "AAIC_ROI",
 "ids": [
@@ -3544,7 +3544,7 @@
 ]
 },
 {
-"name": "S_circular_insula_sup",
+"name": "Circular sulcus of the insula, superior segment",
 "scheme": "destrieux",
 "code": "S_circular_insula_sup",
 "ids": [
@@ -3563,7 +3563,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area FOP2",
+"name": "Frontal OPercular Area 2",
 "scheme": "hcp",
 "code": "FOP2_ROI",
 "ids": [
@@ -3582,7 +3582,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area FOP3",
+"name": "Frontal OPercular Area 3",
 "scheme": "hcp",
 "code": "FOP3_ROI",
 "ids": [
@@ -3601,7 +3601,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area FOP4",
+"name": "Frontal OPercular Area 4",
 "scheme": "hcp",
 "code": "FOP4_ROI",
 "ids": [
@@ -3620,7 +3620,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area FOP5",
+"name": "Area Frontal Opercular 5",
 "scheme": "hcp",
 "code": "FOP5_ROI",
 "ids": [
@@ -3639,7 +3639,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area Ig",
+"name": "Insular Granular Complex",
 "scheme": "hcp",
 "code": "Ig_ROI",
 "ids": [
@@ -3658,7 +3658,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area MI",
+"name": "Middle Insular Area",
 "scheme": "hcp",
 "code": "MI_ROI",
 "ids": [
@@ -3745,7 +3745,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "G_cingul-Post-dorsal",
+"name": "Posterior cingulate gyrus, dorsal part",
 "scheme": "destrieux",
 "code": "G_cingul-Post-dorsal",
 "ids": [
@@ -3764,7 +3764,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area d23ab",
+"name": "Area dorsal 23 a+b",
 "scheme": "hcp",
 "code": "d23ab_ROI",
 "ids": [
@@ -3785,7 +3785,7 @@
 ]
 },
 {
-"name": "G_cingul-Post-ventral",
+"name": "Posterior cingulate gyrus, ventral part (isthmus)",
 "scheme": "destrieux",
 "code": "G_cingul-Post-ventral",
 "ids": [
@@ -3826,7 +3826,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "G_oc-temp_med-Parahip",
+"name": "Parahippocampal gyrus (medial occipitotemporal gyrus, parahippocampal part)",
 "scheme": "destrieux",
 "code": "G_oc-temp_med-Parahip",
 "ids": [
@@ -3845,7 +3845,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area EC",
+"name": "Entorhinal Cortex",
 "scheme": "hcp",
 "code": "EC_ROI",
 "ids": [
@@ -3864,7 +3864,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area H",
+"name": "Hippocampus",
 "scheme": "hcp",
 "code": "H_ROI",
 "ids": [
@@ -3883,7 +3883,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area PHA1",
+"name": "ParaHippocampal Area 1",
 "scheme": "hcp",
 "code": "PHA1_ROI",
 "ids": [
@@ -3902,7 +3902,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area PeEc",
+"name": "Perirhinal Ectorhinal Cortex",
 "scheme": "hcp",
 "code": "PeEc_ROI",
 "ids": [
@@ -3921,7 +3921,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area PreS",
+"name": "PreSubiculum",
 "scheme": "hcp",
 "code": "PreS_ROI",
 "ids": [
@@ -3963,7 +3963,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "G_and_S_cingul-Mid-Post",
+"name": "Middle-posterior cingulate gyrus and sulcus (posterior midcingulate)",
 "scheme": "destrieux",
 "code": "G_and_S_cingul-Mid-Post",
 "ids": [
@@ -4001,7 +4001,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area 24dd",
+"name": "Dorsal Area 24d",
 "scheme": "hcp",
 "code": "24dd_ROI",
 "ids": [
@@ -4020,7 +4020,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area 24dv",
+"name": "Ventral Area 24d",
 "scheme": "hcp",
 "code": "24dv_ROI",
 "ids": [
@@ -4039,7 +4039,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area p24pr",
+"name": "Area Posterior 24 prime",
 "scheme": "hcp",
 "code": "p24pr_ROI",
 "ids": [
@@ -4060,7 +4060,7 @@
 ]
 },
 {
-"name": "S_pericallosal",
+"name": "Pericallosal sulcus (sulcus of the corpus callosum)",
 "scheme": "destrieux",
 "code": "S_pericallosal",
 "ids": [
@@ -4079,7 +4079,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area 33pr",
+"name": "Area 33 prime",
 "scheme": "hcp",
 "code": "33pr_ROI",
 "ids": [
@@ -4098,7 +4098,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area RSC",
+"name": "RetroSplenial Complex",
 "scheme": "hcp",
 "code": "RSC_ROI",
 "ids": [
@@ -4177,7 +4177,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "G_cuneus",
+"name": "Cuneus",
 "scheme": "destrieux",
 "code": "G_cuneus",
 "ids": [
@@ -4218,7 +4218,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "G_and_S_occipital_inf",
+"name": "Inferior occipital gyrus and sulcus",
 "scheme": "destrieux",
 "code": "G_and_S_occipital_inf",
 "ids": [
@@ -4237,7 +4237,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area LO2",
+"name": "Area Lateral Occipital 2",
 "scheme": "hcp",
 "code": "LO2_ROI",
 "ids": [
@@ -4256,7 +4256,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area PIT",
+"name": "Posterior InferoTemporal complex",
 "scheme": "hcp",
 "code": "PIT_ROI",
 "ids": [
@@ -4275,7 +4275,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area V4",
+"name": "Fourth Visual Area",
 "scheme": "hcp",
 "code": "V4_ROI",
 "ids": [
@@ -4296,7 +4296,7 @@
 ]
 },
 {
-"name": "G_occipital_middle",
+"name": "Middle occipital gyrus (lateral occipital gyrus)",
 "scheme": "destrieux",
 "code": "G_occipital_middle",
 "ids": [
@@ -4315,7 +4315,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area LO3",
+"name": "Area Lateral Occipital 3",
 "scheme": "hcp",
 "code": "LO3_ROI",
 "ids": [
@@ -4393,7 +4393,7 @@
 ]
 },
 {
-"name": "Pole_occipital",
+"name": "Occipital pole",
 "scheme": "destrieux",
 "code": "Pole_occipital",
 "ids": [
@@ -4412,7 +4412,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area V3",
+"name": "Third Visual Area",
 "scheme": "hcp",
 "code": "V3_ROI",
 "ids": [
@@ -4433,7 +4433,7 @@
 ]
 },
 {
-"name": "S_oc_middle_and_Lunatus",
+"name": "Middle occipital sulcus and lunate sulcus",
 "scheme": "destrieux",
 "code": "S_oc_middle_and_Lunatus",
 "ids": [
@@ -4452,7 +4452,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area LO1",
+"name": "Area Lateral Occipital 1",
 "scheme": "hcp",
 "code": "LO1_ROI",
 "ids": [
@@ -4473,7 +4473,7 @@
 ]
 },
 {
-"name": "S_occipital_ant",
+"name": "Anterior occipital sulcus and preoccipital notch",
 "scheme": "destrieux",
 "code": "S_occipital_ant",
 "ids": [
@@ -4511,7 +4511,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area MST",
+"name": "Medial Superior Temporal Area",
 "scheme": "hcp",
 "code": "MST_ROI",
 "ids": [
@@ -4530,7 +4530,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area MT",
+"name": "Middle Temporal Area",
 "scheme": "hcp",
 "code": "MT_ROI",
 "ids": [
@@ -4572,7 +4572,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "G_oc-temp_med-Lingual",
+"name": "Lingual gyrus (medial occipitotemporal gyrus, lingual part)",
 "scheme": "destrieux",
 "code": "G_oc-temp_med-Lingual",
 "ids": [
@@ -4591,7 +4591,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area V2",
+"name": "Second Visual Area",
 "scheme": "hcp",
 "code": "V2_ROI",
 "ids": [
@@ -4610,7 +4610,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area VMV1",
+"name": "VentroMedial Visual Area 1",
 "scheme": "hcp",
 "code": "VMV1_ROI",
 "ids": [
@@ -4652,7 +4652,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "S_calcarine",
+"name": "Calcarine sulcus",
 "scheme": "destrieux",
 "code": "S_calcarine",
 "ids": [
@@ -4671,7 +4671,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area ProS",
+"name": "ProStriate Area",
 "scheme": "hcp",
 "code": "ProS_ROI",
 "ids": [
@@ -4690,7 +4690,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area V1",
+"name": "Primary Visual Cortex",
 "scheme": "hcp",
 "code": "V1_ROI",
 "ids": [
@@ -4737,7 +4737,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "G_pariet_inf-Angular",
+"name": "Angular gyrus (inferior parietal lobule)",
 "scheme": "destrieux",
 "code": "G_pariet_inf-Angular",
 "ids": [
@@ -4756,7 +4756,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area PFm",
+"name": "Area PFm Complex",
 "scheme": "hcp",
 "code": "PFm_ROI",
 "ids": [
@@ -4796,7 +4796,7 @@
 ]
 },
 {
-"name": "S_temporal_sup",
+"name": "Superior temporal sulcus (parallel sulcus)",
 "scheme": "destrieux",
 "code": "S_temporal_sup",
 "ids": [
@@ -4834,7 +4834,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area STSda",
+"name": "Area STSd anterior",
 "scheme": "hcp",
 "code": "STSda_ROI",
 "ids": [
@@ -4853,7 +4853,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area STSdp",
+"name": "Area STSd posterior",
 "scheme": "hcp",
 "code": "STSdp_ROI",
 "ids": [
@@ -4872,7 +4872,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area STSva",
+"name": "Area STSv anterior",
 "scheme": "hcp",
 "code": "STSva_ROI",
 "ids": [
@@ -4891,7 +4891,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area STSvp",
+"name": "Area STSv posterior",
 "scheme": "hcp",
 "code": "STSvp_ROI",
 "ids": [
@@ -4910,7 +4910,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area STV",
+"name": "Superior Temporal Visual Area",
 "scheme": "hcp",
 "code": "STV_ROI",
 "ids": [
@@ -4929,7 +4929,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area TPOJ1",
+"name": "Area TemporoParietoOccipital Junction 1",
 "scheme": "hcp",
 "code": "TPOJ1_ROI",
 "ids": [
@@ -4948,7 +4948,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area TPOJ2",
+"name": "Area TemporoParietoOccipital Junction 2",
 "scheme": "hcp",
 "code": "TPOJ2_ROI",
 "ids": [
@@ -4967,7 +4967,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area TPOJ3",
+"name": "Area TemporoParietoOccipital Junction 3",
 "scheme": "hcp",
 "code": "TPOJ3_ROI",
 "ids": [
@@ -5009,7 +5009,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "G_and_S_subcentral",
+"name": "Subcentral gyrus (central operculum) and sulci",
 "scheme": "destrieux",
 "code": "G_and_S_subcentral",
 "ids": [
@@ -5047,7 +5047,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area OP1",
+"name": "Area OP1/SII",
 "scheme": "hcp",
 "code": "OP1_ROI",
 "ids": [
@@ -5066,7 +5066,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area OP4",
+"name": "Area OP4/PV",
 "scheme": "hcp",
 "code": "OP4_ROI",
 "ids": [
@@ -5087,7 +5087,7 @@
 ]
 },
 {
-"name": "G_postcentral",
+"name": "Postcentral gyrus",
 "scheme": "destrieux",
 "code": "G_postcentral",
 "ids": [
@@ -5127,7 +5127,7 @@
 ]
 },
 {
-"name": "S_postcentral",
+"name": "Postcentral sulcus",
 "scheme": "destrieux",
 "code": "S_postcentral",
 "ids": [
@@ -5165,7 +5165,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area AIP",
+"name": "Anterior IntraParietal Area",
 "scheme": "hcp",
 "code": "AIP_ROI",
 "ids": [
@@ -5226,7 +5226,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "G_precuneus",
+"name": "Precuneus",
 "scheme": "destrieux",
 "code": "G_precuneus",
 "ids": [
@@ -5245,7 +5245,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area 7Am",
+"name": "Medial Area 7A",
 "scheme": "hcp",
 "code": "7Am_ROI",
 "ids": [
@@ -5264,7 +5264,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area 7Pm",
+"name": "Medial Area 7P",
 "scheme": "hcp",
 "code": "7Pm_ROI",
 "ids": [
@@ -5302,7 +5302,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area PCV",
+"name": "PreCuneus Visual Area",
 "scheme": "hcp",
 "code": "PCV_ROI",
 "ids": [
@@ -5321,7 +5321,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area v23ab",
+"name": "Area ventral 23 a+b",
 "scheme": "hcp",
 "code": "v23ab_ROI",
 "ids": [
@@ -5342,7 +5342,7 @@
 ]
 },
 {
-"name": "S_parieto_occipital",
+"name": "Parieto-occipital sulcus",
 "scheme": "destrieux",
 "code": "S_parieto_occipital",
 "ids": [
@@ -5361,7 +5361,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area DVT",
+"name": "Dorsal Transitional Visual Area",
 "scheme": "hcp",
 "code": "DVT_ROI",
 "ids": [
@@ -5380,7 +5380,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area POS1",
+"name": "Parieto-Occipital Sulcus Area 1",
 "scheme": "hcp",
 "code": "POS1_ROI",
 "ids": [
@@ -5399,7 +5399,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area POS2",
+"name": "Parieto-Occipital Sulcus Area 2",
 "scheme": "hcp",
 "code": "POS2_ROI",
 "ids": [
@@ -5418,7 +5418,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area V6",
+"name": "Sixth Visual Area",
 "scheme": "hcp",
 "code": "V6_ROI",
 "ids": [
@@ -5439,7 +5439,7 @@
 ]
 },
 {
-"name": "S_subparietal",
+"name": "Subparietal sulcus",
 "scheme": "destrieux",
 "code": "S_subparietal",
 "ids": [
@@ -5496,7 +5496,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area 31pv",
+"name": "Area 31p ventral",
 "scheme": "hcp",
 "code": "31pv_ROI",
 "ids": [
@@ -5538,7 +5538,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "G_occipital_sup",
+"name": "Superior occipital gyrus",
 "scheme": "destrieux",
 "code": "G_occipital_sup",
 "ids": [
@@ -5595,7 +5595,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area V7",
+"name": "Seventh Visual Area",
 "scheme": "hcp",
 "code": "V7_ROI",
 "ids": [
@@ -5616,7 +5616,7 @@
 ]
 },
 {
-"name": "G_parietal_sup",
+"name": "Superior parietal lobule",
 "scheme": "destrieux",
 "code": "G_parietal_sup",
 "ids": [
@@ -5635,7 +5635,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area 7AL",
+"name": "Lateral Area 7A",
 "scheme": "hcp",
 "code": "7AL_ROI",
 "ids": [
@@ -5673,7 +5673,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area 7PL",
+"name": "Lateral Area 7P",
 "scheme": "hcp",
 "code": "7PL_ROI",
 "ids": [
@@ -5692,7 +5692,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area VIP",
+"name": "Ventral IntraParietal Complex",
 "scheme": "hcp",
 "code": "VIP_ROI",
 "ids": [
@@ -5713,7 +5713,7 @@
 ]
 },
 {
-"name": "S_intrapariet_and_P_trans",
+"name": "Intraparietal sulcus and transverse parietal sulci",
 "scheme": "destrieux",
 "code": "S_intrapariet_and_P_trans",
 "ids": [
@@ -5732,7 +5732,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area IP1",
+"name": "Area IntraParietal 1",
 "scheme": "hcp",
 "code": "IP1_ROI",
 "ids": [
@@ -5751,7 +5751,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area IP2",
+"name": "Area IntraParietal 2",
 "scheme": "hcp",
 "code": "IP2_ROI",
 "ids": [
@@ -5770,7 +5770,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area IPS1",
+"name": "IntraParietal Sulcus Area 1",
 "scheme": "hcp",
 "code": "IPS1_ROI",
 "ids": [
@@ -5789,7 +5789,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area LIPd",
+"name": "Area Lateral IntraParietal dorsal",
 "scheme": "hcp",
 "code": "LIPd_ROI",
 "ids": [
@@ -5808,7 +5808,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area LIPv",
+"name": "Area Lateral IntraParietal ventral",
 "scheme": "hcp",
 "code": "LIPv_ROI",
 "ids": [
@@ -5827,7 +5827,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area MIP",
+"name": "Medial IntraParietal Area",
 "scheme": "hcp",
 "code": "MIP_ROI",
 "ids": [
@@ -5848,7 +5848,7 @@
 ]
 },
 {
-"name": "S_oc_sup_and_transversal",
+"name": "Superior occipital sulcus and transverse occipital sulcus",
 "scheme": "destrieux",
 "code": "S_oc_sup_and_transversal",
 "ids": [
@@ -5867,7 +5867,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area IP0",
+"name": "Area IntraParietal 0",
 "scheme": "hcp",
 "code": "IP0_ROI",
 "ids": [
@@ -5928,7 +5928,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "G_pariet_inf-Supramar",
+"name": "Supramarginal gyrus (inferior parietal lobule)",
 "scheme": "destrieux",
 "code": "G_pariet_inf-Supramar",
 "ids": [
@@ -5947,7 +5947,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area PF",
+"name": "Area PF Complex",
 "scheme": "hcp",
 "code": "PF_ROI",
 "ids": [
@@ -5985,7 +5985,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area PFop",
+"name": "Area PF opercular",
 "scheme": "hcp",
 "code": "PFop_ROI",
 "ids": [
@@ -6006,7 +6006,7 @@
 ]
 },
 {
-"name": "Lat_Fis-post",
+"name": "Lateral fissure, posterior ramus",
 "scheme": "destrieux",
 "code": "Lat_Fis-post",
 "ids": [
@@ -6025,7 +6025,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area OP2-3",
+"name": "Area OP2-3/VS",
 "scheme": "hcp",
 "code": "OP2-3_ROI",
 "ids": [
@@ -6044,7 +6044,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area RI",
+"name": "RetroInsular Cortex",
 "scheme": "hcp",
 "code": "RI_ROI",
 "ids": [
@@ -6065,7 +6065,7 @@
 ]
 },
 {
-"name": "S_interm_prim-Jensen",
+"name": "Sulcus intermedius primus (of Jensen)",
 "scheme": "destrieux",
 "code": "S_interm_prim-Jensen",
 "ids": [
@@ -6131,7 +6131,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "G_oc-temp_lat-fusifor",
+"name": "Lateral occipitotemporal gyrus (fusiform gyrus)",
 "scheme": "destrieux",
 "code": "G_oc-temp_lat-fusifor",
 "ids": [
@@ -6150,7 +6150,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area FFC",
+"name": "Fusiform Face Complex",
 "scheme": "hcp",
 "code": "FFC_ROI",
 "ids": [
@@ -6169,7 +6169,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area V8",
+"name": "Eighth Visual Area",
 "scheme": "hcp",
 "code": "V8_ROI",
 "ids": [
@@ -6188,7 +6188,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area VVC",
+"name": "Ventral Visual Complex",
 "scheme": "hcp",
 "code": "VVC_ROI",
 "ids": [
@@ -6209,7 +6209,7 @@
 ]
 },
 {
-"name": "S_collat_transv_ant",
+"name": "Anterior transverse collateral sulcus",
 "scheme": "destrieux",
 "code": "S_collat_transv_ant",
 "ids": [
@@ -6249,7 +6249,7 @@
 ]
 },
 {
-"name": "S_collat_transv_post",
+"name": "Posterior transverse collateral sulcus",
 "scheme": "destrieux",
 "code": "S_collat_transv_post",
 "ids": [
@@ -6269,7 +6269,7 @@
 "children": []
 },
 {
-"name": "S_oc-temp_lat",
+"name": "Lateral occipitotemporal sulcus",
 "scheme": "destrieux",
 "code": "S_oc-temp_lat",
 "ids": [
@@ -6307,7 +6307,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area TE2p",
+"name": "Area TE2 posterior",
 "scheme": "hcp",
 "code": "TE2p_ROI",
 "ids": [
@@ -6328,7 +6328,7 @@
 ]
 },
 {
-"name": "S_oc-temp_med_and_Lingual",
+"name": "Medial occipitotemporal sulcus (collateral sulcus) and lingual sulcus",
 "scheme": "destrieux",
 "code": "S_oc-temp_med_and_Lingual",
 "ids": [
@@ -6347,7 +6347,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area PHA2",
+"name": "ParaHippocampal Area 2",
 "scheme": "hcp",
 "code": "PHA2_ROI",
 "ids": [
@@ -6366,7 +6366,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area PHA3",
+"name": "ParaHippocampal Area 3",
 "scheme": "hcp",
 "code": "PHA3_ROI",
 "ids": [
@@ -6385,7 +6385,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area VMV2",
+"name": "VentroMedial Visual Area 2",
 "scheme": "hcp",
 "code": "VMV2_ROI",
 "ids": [
@@ -6404,7 +6404,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area VMV3",
+"name": "VentroMedial Visual Area 3",
 "scheme": "hcp",
 "code": "VMV3_ROI",
 "ids": [
@@ -6446,7 +6446,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "G_temporal_inf",
+"name": "Inferior temporal gyrus",
 "scheme": "destrieux",
 "code": "G_temporal_inf",
 "ids": [
@@ -6465,7 +6465,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area TE2a",
+"name": "Area TE2 anterior",
 "scheme": "hcp",
 "code": "TE2a_ROI",
 "ids": [
@@ -6486,7 +6486,7 @@
 ]
 },
 {
-"name": "S_temporal_inf",
+"name": "Inferior temporal sulcus",
 "scheme": "destrieux",
 "code": "S_temporal_inf",
 "ids": [
@@ -6527,7 +6527,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "G_temporal_middle",
+"name": "Middle temporal gyrus",
 "scheme": "destrieux",
 "code": "G_temporal_middle",
 "ids": [
@@ -6565,7 +6565,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area TE1a",
+"name": "Area TE1 anterior",
 "scheme": "hcp",
 "code": "TE1a_ROI",
 "ids": [
@@ -6584,7 +6584,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area TE1m",
+"name": "Area TE1 Middle",
 "scheme": "hcp",
 "code": "TE1m_ROI",
 "ids": [
@@ -6603,7 +6603,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area TE1p",
+"name": "Area TE1 posterior",
 "scheme": "hcp",
 "code": "TE1p_ROI",
 "ids": [
@@ -6645,7 +6645,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "G_temp_sup-Lateral",
+"name": "Superior temporal gyrus, lateral aspect",
 "scheme": "destrieux",
 "code": "G_temp_sup-Lateral",
 "ids": [
@@ -6664,7 +6664,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area A4",
+"name": "Auditory 4 Complex",
 "scheme": "hcp",
 "code": "A4_ROI",
 "ids": [
@@ -6683,7 +6683,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area A5",
+"name": "Auditory 5 Complex",
 "scheme": "hcp",
 "code": "A5_ROI",
 "ids": [
@@ -6723,7 +6723,7 @@
 ]
 },
 {
-"name": "G_temp_sup-Plan_polar",
+"name": "Planum polare (superior temporal gyrus)",
 "scheme": "destrieux",
 "code": "G_temp_sup-Plan_polar",
 "ids": [
@@ -6742,7 +6742,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area Pir",
+"name": "Piriform Cortex",
 "scheme": "hcp",
 "code": "Pir_ROI",
 "ids": [
@@ -6763,7 +6763,7 @@
 ]
 },
 {
-"name": "G_temp_sup-Plan_tempo",
+"name": "Planum temporale (superior temporal gyrus)",
 "scheme": "destrieux",
 "code": "G_temp_sup-Plan_tempo",
 "ids": [
@@ -6782,7 +6782,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area PBelt",
+"name": "ParaBelt Complex",
 "scheme": "hcp",
 "code": "PBelt_ROI",
 "ids": [
@@ -6801,7 +6801,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area PSL",
+"name": "PeriSylvian Language Area",
 "scheme": "hcp",
 "code": "PSL_ROI",
 "ids": [
@@ -6822,7 +6822,7 @@
 ]
 },
 {
-"name": "S_circular_insula_inf",
+"name": "Circular sulcus of the insula, inferior segment",
 "scheme": "destrieux",
 "code": "S_circular_insula_inf",
 "ids": [
@@ -6860,7 +6860,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area MBelt",
+"name": "Medial Belt Complex",
 "scheme": "hcp",
 "code": "MBelt_ROI",
 "ids": [
@@ -6879,7 +6879,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area PI",
+"name": "Para-Insular Area",
 "scheme": "hcp",
 "code": "PI_ROI",
 "ids": [
@@ -6898,7 +6898,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area PoI1",
+"name": "Area Posterior Insular 1",
 "scheme": "hcp",
 "code": "PoI1_ROI",
 "ids": [
@@ -6938,7 +6938,7 @@
 ]
 },
 {
-"name": "S_temporal_transverse",
+"name": "Transverse temporal sulcus",
 "scheme": "destrieux",
 "code": "S_temporal_transverse",
 "ids": [
@@ -6957,7 +6957,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area LBelt",
+"name": "Lateral Belt Complex",
 "scheme": "hcp",
 "code": "LBelt_ROI",
 "ids": [
@@ -6999,7 +6999,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Pole_temporal",
+"name": "Temporal pole",
 "scheme": "destrieux",
 "code": "Pole_temporal",
 "ids": [
@@ -7018,7 +7018,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area TGd",
+"name": "Area TG dorsal",
 "scheme": "hcp",
 "code": "TGd_ROI",
 "ids": [
@@ -7037,7 +7037,7 @@
 "cat": "cortex"
 },
 {
-"name": "Area TGv",
+"name": "Area TG Ventral",
 "scheme": "hcp",
 "code": "TGv_ROI",
 "ids": [
@@ -7079,7 +7079,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "G_temp_sup-G_T_transv",
+"name": "Transverse temporal gyri (Heschl)",
 "scheme": "destrieux",
 "code": "G_temp_sup-G_T_transv",
 "ids": [
@@ -7098,7 +7098,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area A1",
+"name": "Primary Auditory Cortex",
 "scheme": "hcp",
 "code": "A1_ROI",
 "ids": [
@@ -8757,7 +8757,7 @@
 "name": "Functional networks (Yeo)",
 "children": [
 {
-"name": "7Networks_1",
+"name": "Visual",
 "scheme": "yeo7",
 "code": "7Networks_1",
 "ids": [
@@ -8776,7 +8776,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "17Networks_1",
+"name": "Visual A (central)",
 "scheme": "yeo17",
 "code": "17Networks_1",
 "ids": [
@@ -8795,7 +8795,7 @@
 "cat": "cortex"
 },
 {
-"name": "17Networks_2",
+"name": "Visual B (peripheral)",
 "scheme": "yeo17",
 "code": "17Networks_2",
 "ids": [
@@ -8816,7 +8816,7 @@
 ]
 },
 {
-"name": "7Networks_2",
+"name": "Somatomotor",
 "scheme": "yeo7",
 "code": "7Networks_2",
 "ids": [
@@ -8835,7 +8835,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "17Networks_3",
+"name": "Somatomotor A",
 "scheme": "yeo17",
 "code": "17Networks_3",
 "ids": [
@@ -8854,7 +8854,7 @@
 "cat": "cortex"
 },
 {
-"name": "17Networks_4",
+"name": "Somatomotor B",
 "scheme": "yeo17",
 "code": "17Networks_4",
 "ids": [
@@ -8875,7 +8875,7 @@
 ]
 },
 {
-"name": "7Networks_3",
+"name": "Dorsal attention",
 "scheme": "yeo7",
 "code": "7Networks_3",
 "ids": [
@@ -8894,7 +8894,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "17Networks_5",
+"name": "Dorsal attention A",
 "scheme": "yeo17",
 "code": "17Networks_5",
 "ids": [
@@ -8913,7 +8913,7 @@
 "cat": "cortex"
 },
 {
-"name": "17Networks_6",
+"name": "Dorsal attention B",
 "scheme": "yeo17",
 "code": "17Networks_6",
 "ids": [
@@ -8934,7 +8934,7 @@
 ]
 },
 {
-"name": "7Networks_4",
+"name": "Ventral attention",
 "scheme": "yeo7",
 "code": "7Networks_4",
 "ids": [
@@ -8953,7 +8953,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "17Networks_7",
+"name": "Salience / ventral attention A",
 "scheme": "yeo17",
 "code": "17Networks_7",
 "ids": [
@@ -8972,7 +8972,7 @@
 "cat": "cortex"
 },
 {
-"name": "17Networks_8",
+"name": "Salience / ventral attention B",
 "scheme": "yeo17",
 "code": "17Networks_8",
 "ids": [
@@ -8993,7 +8993,7 @@
 ]
 },
 {
-"name": "7Networks_5",
+"name": "Limbic",
 "scheme": "yeo7",
 "code": "7Networks_5",
 "ids": [
@@ -9012,7 +9012,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "17Networks_10",
+"name": "Limbic B (orbitofrontal)",
 "scheme": "yeo17",
 "code": "17Networks_10",
 "ids": [
@@ -9031,7 +9031,7 @@
 "cat": "cortex"
 },
 {
-"name": "17Networks_9",
+"name": "Limbic A (temporal pole)",
 "scheme": "yeo17",
 "code": "17Networks_9",
 "ids": [
@@ -9052,7 +9052,7 @@
 ]
 },
 {
-"name": "7Networks_6",
+"name": "Frontoparietal control",
 "scheme": "yeo7",
 "code": "7Networks_6",
 "ids": [
@@ -9071,7 +9071,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "17Networks_11",
+"name": "Control C",
 "scheme": "yeo17",
 "code": "17Networks_11",
 "ids": [
@@ -9090,7 +9090,7 @@
 "cat": "cortex"
 },
 {
-"name": "17Networks_12",
+"name": "Control A",
 "scheme": "yeo17",
 "code": "17Networks_12",
 "ids": [
@@ -9109,7 +9109,7 @@
 "cat": "cortex"
 },
 {
-"name": "17Networks_13",
+"name": "Control B",
 "scheme": "yeo17",
 "code": "17Networks_13",
 "ids": [
@@ -9130,7 +9130,7 @@
 ]
 },
 {
-"name": "7Networks_7",
+"name": "Default mode",
 "scheme": "yeo7",
 "code": "7Networks_7",
 "ids": [
@@ -9149,7 +9149,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "17Networks_14",
+"name": "Temporal-parietal",
 "scheme": "yeo17",
 "code": "17Networks_14",
 "ids": [
@@ -9168,7 +9168,7 @@
 "cat": "cortex"
 },
 {
-"name": "17Networks_15",
+"name": "Default C",
 "scheme": "yeo17",
 "code": "17Networks_15",
 "ids": [
@@ -9187,7 +9187,7 @@
 "cat": "cortex"
 },
 {
-"name": "17Networks_16",
+"name": "Default A",
 "scheme": "yeo17",
 "code": "17Networks_16",
 "ids": [
@@ -9206,7 +9206,7 @@
 "cat": "cortex"
 },
 {
-"name": "17Networks_17",
+"name": "Default B",
 "scheme": "yeo17",
 "code": "17Networks_17",
 "ids": [
@@ -9253,17 +9253,17 @@
 "Area 10r",
 "Area 10v",
 "Area 25",
-"Area 33pr",
+"Area 33 prime",
 "Area 8BM",
-"Area 9m",
+"Area 9 Middle",
 "Area a24",
-"Area a24pr",
-"Area a32pr",
-"Area d32",
-"Area p24",
-"Area p24pr",
+"Anterior 24 prime",
+"Area anterior 32 prime",
+"Area dorsal 32",
+"Area posterior 24",
+"Area Posterior 24 prime",
 "Area p32",
-"Area p32pr",
+"Area p32 prime",
 "Area s32"
 ]
 },
@@ -9286,13 +9286,13 @@
 ],
 "cat": "cortex",
 "refs": [
-"Area A4",
-"Area A5",
+"Auditory 4 Complex",
+"Auditory 5 Complex",
 "Area STGa",
-"Area STSda",
-"Area STSdp",
-"Area STSva",
-"Area STSvp",
+"Area STSd anterior",
+"Area STSd posterior",
+"Area STSv anterior",
+"Area STSv posterior",
 "Area TA2"
 ]
 },
@@ -9315,12 +9315,12 @@
 ],
 "cat": "cortex",
 "refs": [
-"Area IPS1",
+"IntraParietal Sulcus Area 1",
 "Area V3A",
 "Area V3B",
 "Area V6A",
-"Area V6",
-"Area V7"
+"Sixth Visual Area",
+"Seventh Visual Area"
 ]
 },
 {
@@ -9345,16 +9345,16 @@
 "Area 46",
 "Area 8Ad",
 "Area 8Av",
-"Area 8BL",
+"Area 8B Lateral",
 "Area 8C",
 "Area 9-46d",
-"Area 9a",
-"Area 9p",
-"Area SFL",
-"Area a9-46v",
-"Area i6-8",
-"Area p9-46v",
-"Area s6-8"
+"Area 9 anterior",
+"Area 9 Posterior",
+"Superior Frontal Language Area",
+"Area anterior 9-46v",
+"Inferior 6-8 Transitional Area",
+"Area posterior 9-46v",
+"Superior 6-8 Transitional Area"
 ]
 },
 {
@@ -9376,11 +9376,11 @@
 ],
 "cat": "cortex",
 "refs": [
-"Area A1",
-"Area LBelt",
-"Area MBelt",
-"Area PBelt",
-"Area RI"
+"Primary Auditory Cortex",
+"Lateral Belt Complex",
+"Medial Belt Complex",
+"ParaBelt Complex",
+"RetroInsular Cortex"
 ]
 },
 {
@@ -9402,9 +9402,9 @@
 ],
 "cat": "cortex",
 "refs": [
-"Area V2",
-"Area V3",
-"Area V4"
+"Second Visual Area",
+"Third Visual Area",
+"Fourth Visual Area"
 ]
 },
 {
@@ -9428,12 +9428,12 @@
 "refs": [
 "Area 44",
 "Area 45",
-"Area 47l",
+"Area 47l (47 lateral)",
 "Area IFJa",
 "Area IFJp",
 "Area IFSa",
 "Area IFSp",
-"Area p47r"
+"Area posterior 47r"
 ]
 },
 {
@@ -9455,12 +9455,12 @@
 ],
 "cat": "cortex",
 "refs": [
-"Area IP0",
-"Area IP1",
-"Area IP2",
-"Area PF",
-"Area PFm",
-"Area PFop",
+"Area IntraParietal 0",
+"Area IntraParietal 1",
+"Area IntraParietal 2",
+"Area PF Complex",
+"Area PFm Complex",
+"Area PF opercular",
 "Area PFt",
 "Area PGi",
 "Area PGp",
@@ -9487,18 +9487,18 @@
 "cat": "cortex",
 "refs": [
 "Area 52",
-"Area AAIC",
-"Area AVI",
-"Area FOP2",
-"Area FOP3",
-"Area FOP4",
-"Area FOP5",
-"Area Ig",
-"Area MI",
-"Area PI",
-"Area Pir",
-"Area PoI1",
-"Area PoI2"
+"Anterior Agranular Insula Complex",
+"Anterior Ventral Insular Area",
+"Frontal OPercular Area 2",
+"Frontal OPercular Area 3",
+"Frontal OPercular Area 4",
+"Area Frontal Opercular 5",
+"Insular Granular Complex",
+"Middle Insular Area",
+"Para-Insular Area",
+"Piriform Cortex",
+"Area Posterior Insular 1",
+"Posterior Insular Area 2"
 ]
 },
 {
@@ -9521,14 +9521,14 @@
 "cat": "cortex",
 "refs": [
 "Area PHT",
-"Area TE1a",
-"Area TE1m",
-"Area TE1p",
-"Area TE2a",
-"Area TE2p",
+"Area TE1 anterior",
+"Area TE1 Middle",
+"Area TE1 posterior",
+"Area TE2 anterior",
+"Area TE2 posterior",
 "Area TF",
-"Area TGd",
-"Area TGv"
+"Area TG dorsal",
+"Area TG Ventral"
 ]
 },
 {
@@ -9551,11 +9551,11 @@
 "cat": "cortex",
 "refs": [
 "Area FST",
-"Area LO1",
-"Area LO2",
-"Area LO3",
-"Area MST",
-"Area MT",
+"Area Lateral Occipital 1",
+"Area Lateral Occipital 2",
+"Area Lateral Occipital 3",
+"Medial Superior Temporal Area",
+"Middle Temporal Area",
 "Area PH",
 "Area V3CD",
 "Area V4t"
@@ -9580,13 +9580,13 @@
 ],
 "cat": "cortex",
 "refs": [
-"Area EC",
-"Area H",
-"Area PHA1",
-"Area PHA2",
-"Area PHA3",
-"Area PeEc",
-"Area PreS"
+"Entorhinal Cortex",
+"Hippocampus",
+"ParaHippocampal Area 1",
+"ParaHippocampal Area 2",
+"ParaHippocampal Area 3",
+"Perirhinal Ectorhinal Cortex",
+"PreSubiculum"
 ]
 },
 {
@@ -9609,16 +9609,16 @@
 "cat": "cortex",
 "refs": [
 "Area 10d",
-"Area 10pp",
+"Polar 10p",
 "Area 11l",
 "Area 13l",
 "Area 47m",
 "Area 47s",
-"Area OFC",
-"Area a10p",
-"Area a47r",
-"Area p10p",
-"Area pOFC"
+"Orbital Frontal Complex",
+"Area anterior 10p",
+"Area anterior 47r",
+"Area posterior 10p",
+"Posterior OFC Complex"
 ]
 },
 {
@@ -9640,14 +9640,14 @@
 ],
 "cat": "cortex",
 "refs": [
-"Area 24dd",
-"Area 24dv",
+"Dorsal Area 24d",
+"Ventral Area 24d",
 "Area 5L",
 "Area 5m",
-"Area 5mv",
-"Area 6ma",
+"Area 5m ventral",
+"Area 6m anterior",
 "Area 6mp",
-"Area SCEF"
+"Supplementary and Cingulate Eye Field"
 ]
 },
 {
@@ -9673,16 +9673,16 @@
 "Area 23d",
 "Area 31a",
 "Area 31pd",
-"Area 31pv",
+"Area 31p ventral",
 "Area 7m",
-"Area DVT",
-"Area PCV",
-"Area POS1",
-"Area POS2",
-"Area ProS",
-"Area RSC",
-"Area d23ab",
-"Area v23ab"
+"Dorsal Transitional Visual Area",
+"PreCuneus Visual Area",
+"Parieto-Occipital Sulcus Area 1",
+"Parieto-Occipital Sulcus Area 2",
+"ProStriate Area",
+"RetroSplenial Complex",
+"Area dorsal 23 a+b",
+"Area ventral 23 a+b"
 ]
 },
 {
@@ -9705,10 +9705,10 @@
 "cat": "cortex",
 "refs": [
 "Area 43",
-"Area FOP1",
-"Area OP1",
-"Area OP2-3",
-"Area OP4",
+"Frontal OPercular Area 1",
+"Area OP1/SII",
+"Area OP2-3/VS",
+"Area OP4/PV",
 "Area PFcm"
 ]
 },
@@ -9732,12 +9732,12 @@
 "cat": "cortex",
 "refs": [
 "Area 55b",
-"Area 6a",
-"Area 6d",
-"Area 6r",
-"Area 6v",
-"Area FEF",
-"Area PEF"
+"Area 6 anterior",
+"Dorsal area 6",
+"Rostral Area 6",
+"Ventral Area 6",
+"Frontal Eye Fields",
+"Premotor Eye Field"
 ]
 },
 {
@@ -9759,7 +9759,7 @@
 ],
 "cat": "cortex",
 "refs": [
-"Area V1"
+"Primary Visual Cortex"
 ]
 },
 {
@@ -9784,8 +9784,8 @@
 "Area 1",
 "Area 2",
 "Area 3a",
-"Area 3b",
-"Area 4"
+"Primary Sensory Cortex",
+"Primary Motor Cortex"
 ]
 },
 {
@@ -9807,16 +9807,16 @@
 ],
 "cat": "cortex",
 "refs": [
-"Area 7AL",
-"Area 7Am",
+"Lateral Area 7A",
+"Medial Area 7A",
 "Area 7PC",
-"Area 7PL",
-"Area 7Pm",
-"Area AIP",
-"Area LIPd",
-"Area LIPv",
-"Area MIP",
-"Area VIP"
+"Lateral Area 7P",
+"Medial Area 7P",
+"Anterior IntraParietal Area",
+"Area Lateral IntraParietal dorsal",
+"Area Lateral IntraParietal ventral",
+"Medial IntraParietal Area",
+"Ventral IntraParietal Complex"
 ]
 },
 {
@@ -9838,11 +9838,11 @@
 ],
 "cat": "cortex",
 "refs": [
-"Area PSL",
-"Area STV",
-"Area TPOJ1",
-"Area TPOJ2",
-"Area TPOJ3"
+"PeriSylvian Language Area",
+"Superior Temporal Visual Area",
+"Area TemporoParietoOccipital Junction 1",
+"Area TemporoParietoOccipital Junction 2",
+"Area TemporoParietoOccipital Junction 3"
 ]
 },
 {
@@ -9864,13 +9864,13 @@
 ],
 "cat": "cortex",
 "refs": [
-"Area FFC",
-"Area PIT",
-"Area V8",
-"Area VMV1",
-"Area VMV2",
-"Area VMV3",
-"Area VVC"
+"Fusiform Face Complex",
+"Posterior InferoTemporal complex",
+"Eighth Visual Area",
+"VentroMedial Visual Area 1",
+"VentroMedial Visual Area 2",
+"VentroMedial Visual Area 3",
+"Ventral Visual Complex"
 ]
 }
 ]

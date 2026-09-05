@@ -1,0 +1,586 @@
+{
+ "Anterior cerebral artery": {
+  "summary": "The anterior cerebral artery is one of the two end branches of the internal carotid artery. It runs forward and medially above the optic nerve, meets its partner from the other side through the anterior communicating artery, and then curves up and back along the inner (medial) surface of the hemisphere, hugging the corpus callosum.",
+  "why": "It feeds the medial wall of the frontal and parietal lobes, which is where the leg and foot are represented in the motor and sensory maps, and where the supplementary motor area and anterior cingulate sit. It also supplies most of the corpus callosum and, through the recurrent artery of Heubner, the head of the caudate and the anterior limb of the internal capsule. Its short connecting segment, the anterior communicating artery, is the single most common site of intracranial aneurysm.",
+  "function": "As a vessel it has no function of its own beyond delivering oxygenated blood, but its territory defines a coherent set of behaviours: voluntary movement and sensation of the contralateral leg (paracentral lobule), initiation and sequencing of self-generated actions (supplementary motor area and pre-SMA), motivation and drive (anterior cingulate), bladder control (medial frontal micturition areas), and the transfer of information between hemispheres (anterior four-fifths of the corpus callosum). The pericallosal and callosomarginal branches run in the interhemispheric fissure; cortical branches climb over the superior edge of the hemisphere to supply a narrow strip of the lateral convexity, creating a watershed zone with the middle cerebral artery. The proximal A1 segment, before the anterior communicating artery, gives off medial lenticulostriate perforators and usually the recurrent artery of Heubner.",
+  "lesion": "Anterior cerebral artery infarction is uncommon, roughly 1 to 3 percent of ischaemic strokes, partly because emboli prefer the larger middle cerebral artery and partly because the anterior communicating artery provides a ready collateral. The classic picture is weakness and sensory loss that is worst in the contralateral leg and foot with the face and hand relatively spared, urinary incontinence, and a grasp reflex. Left-sided infarcts often produce transcortical motor aphasia (reduced spontaneous speech with preserved repetition) from supplementary motor area involvement; callosal damage can cause apraxia of the left hand or the alien hand syndrome, in which the hand acts as if it has its own intentions. Bilateral infarction, which happens when both A2 segments arise from a single A1 (an azygos or hypoplastic-A1 configuration) or after vasospasm from a ruptured anterior communicating aneurysm, produces akinetic mutism: the patient is awake, follows with the eyes, but neither moves nor speaks. Anterior communicating artery aneurysm rupture is also the classic cause of a memory and confabulation syndrome from basal forebrain damage. Occlusion of the recurrent artery of Heubner gives a contralateral face and arm weakness from caudate and capsular involvement.",
+  "connections": {
+   "inputs": [
+    "Internal carotid artery",
+    "Anterior communicating artery"
+   ],
+   "outputs": [
+    "Orbitofrontal branches of anterior cerebral artery",
+    "Callosomarginal artery",
+    "Pericallosal artery",
+    "Frontal branches of callosomarginal artery",
+    "Corpus callosum",
+    "Paracentral gyrus and sulcus",
+    "Superior frontal gyrus",
+    "Caudate nucleus"
+   ]
+  },
+  "facts": [
+   "About one person in ten has a hypoplastic A1 segment on one side, so both anterior cerebral arteries are fed mainly through one internal carotid; in about 1 to 2 percent a single midline azygos trunk supplies both hemispheres, which is why a single occlusion can paralyse both legs.",
+   "The recurrent artery of Heubner is named after the German paediatrician Otto Heubner, who described it in 1872; it doubles back on the A1 segment before diving into the anterior perforated substance.",
+   "Aneurysms of the anterior communicating artery account for roughly a third of all intracranial aneurysms, making this short bridge the most common source of aneurysmal subarachnoid haemorrhage.",
+   "Because the leg area of the motor cortex lies on the medial surface, an anterior cerebral artery stroke is one of the few causes of a stroke that weakens the leg more than the arm; the reverse pattern points to the middle cerebral artery.",
+   "Bogousslavsky and Regli's Lausanne registry analysis showed that most anterior cerebral artery infarcts are embolic or due to intracranial atherosclerosis, and that vasospasm after aneurysmal haemorrhage is a major cause in younger patients."
+  ],
+  "related": [
+   "Anterior communicating artery",
+   "Internal carotid artery",
+   "Callosomarginal artery",
+   "Pericallosal artery",
+   "Orbitofrontal branches of anterior cerebral artery",
+   "Paracentral gyrus and sulcus",
+   "Corpus callosum",
+   "Superior frontal gyrus"
+  ],
+  "refs": [
+   {
+    "title": "Spectrum of anterior cerebral artery territory infarction: clinical and MRI findings",
+    "authors": "Kumral E et al.",
+    "year": 2002,
+    "pmid": "12453077"
+   },
+   {
+    "title": "Anterior cerebral artery territory infarction in the Lausanne Stroke Registry. Clinical and etiologic patterns",
+    "authors": "Bogousslavsky J et al.",
+    "year": 1990,
+    "pmid": "2302085"
+   }
+  ]
+ },
+ "Insular branches of middle cerebral artery (M2)": {
+  "summary": "After the middle cerebral artery divides at the limen insulae, its trunks run across the surface of the insula deep inside the Sylvian fissure; this is the M2 or insular segment. Along the way the trunks throw off many small insular branches that dive into the insular cortex and the white matter just beneath it.",
+  "why": "The insular segment is the hidden engine room of the middle cerebral artery: most of the named cortical branches to the frontal, parietal and temporal lobes originate here before climbing out over the opercula. The small insular perforators are end arteries, so this cortex is among the first to fail when the M1 or M2 trunk is blocked, which is why loss of the insular ribbon is an early CT sign of a large stroke.",
+  "function": "The M2 trunks, usually a superior and an inferior one (sometimes three), fan across the insular surface and turn sharply at the circular sulcus to become the opercular M3 segment. The insular branches proper are short perforators, on average close to a hundred per hemisphere, that supply the insular cortex, the extreme capsule and the claustrum; a few longer ones reach the corona radiata. Through this cortex they sustain functions that the insula serves: interoception and the sense of the body's internal state, taste, visceral and cardiovascular regulation, pain affect, and, on the left, aspects of speech articulation. The superior trunk carries blood to the frontal operculum, including Broca's area and the face and arm of the motor strip; the inferior trunk supplies the temporal lobe including Wernicke's area and the optic radiation.",
+  "lesion": "Isolated infarction of the insula is rare; far more often the insular cortex is part of a larger middle cerebral artery stroke. When it is involved, particularly on the right, patients show autonomic instability: arrhythmias, blood pressure swings, raised troponin and a higher risk of sudden cardiac death after stroke, consistent with Oppenheimer's stimulation studies showing sympathetic responses from the right insula and parasympathetic from the left. Occlusion of the superior division gives contralateral face and arm weakness with Broca-type nonfluent aphasia when on the left; occlusion of the inferior division gives Wernicke-type fluent aphasia or, on the right, neglect and a superior quadrantanopia, often with little weakness. M2 occlusions are now treated as medium-vessel occlusions and are increasingly targeted by mechanical thrombectomy. The M2 segment is also the standard corridor for surgical access to insular gliomas and to aneurysms of the MCA bifurcation, where injury to a perforator can produce an unexpected capsular deficit.",
+  "connections": {
+   "inputs": [
+    "Middle cerebral artery (M1-segment)"
+   ],
+   "outputs": [
+    "Middle cerebral artery (M3 segment)",
+    "Insula",
+    "Circular sulcus of insula",
+    "Temporal branches of middle cerebral artery",
+    "Parietal branches of middle cerebral artery"
+   ]
+  },
+  "facts": [
+   "In Türe and Yaşargil's dissection study the insula received on average about 96 arteries per hemisphere, the large majority from the M2 segment, with most being short perforators that stop in the insular cortex and extreme capsule.",
+   "Loss of the insular ribbon, the normal grey-white contrast of the insular cortex on CT, was described by Truwit in 1990 as one of the earliest visible signs of middle cerebral artery infarction, sometimes within hours.",
+   "Stimulating the human insula at surgery changes heart rate and blood pressure, with a sidedness: right insular stimulation tends to raise them, left tends to lower them, a finding that explains why right MCA strokes carry more cardiac complications.",
+   "About 80 percent of middle cerebral arteries bifurcate at the limen insulae, about 12 percent trifurcate, and the rest split into more trunks; the point of division is where most MCA aneurysms form.",
+   "The insula is completely hidden by the frontal, parietal and temporal opercula, so the M2 segment is the only part of the MCA that cannot be seen at all from the surface of the brain."
+  ],
+  "related": [
+   "Middle cerebral artery (M1-segment)",
+   "Middle cerebral artery (M3 segment)",
+   "Insula",
+   "Circular sulcus of insula",
+   "Temporal branches of middle cerebral artery",
+   "Parietal branches of middle cerebral artery",
+   "Proximal lateral striate branches"
+  ],
+  "refs": [
+   {
+    "title": "Microsurgical anatomy of the middle cerebral artery",
+    "authors": "Gibo H et al.",
+    "year": 1981,
+    "pmid": "7452329"
+   },
+   {
+    "title": "Arteries of the insula",
+    "authors": "Türe U et al.",
+    "year": 2000,
+    "pmid": "10761659"
+   },
+   {
+    "title": "Loss of the insular ribbon: another early CT sign of acute middle cerebral artery infarction",
+    "authors": "Truwit CL et al.",
+    "year": 1990,
+    "pmid": "2389039"
+   },
+   {
+    "title": "Cardiovascular effects of human insular cortex stimulation",
+    "authors": "Oppenheimer SM et al.",
+    "year": 1992,
+    "pmid": "1513461"
+   }
+  ]
+ },
+ "Middle cerebral artery (M3 segment)": {
+  "summary": "The M3 or opercular segment is the part of the middle cerebral artery that runs from the circular sulcus of the insula outward along the inner faces of the frontal, parietal and temporal opercula until it reaches the surface of the Sylvian fissure. Beyond that point the branches are called M4 or cortical.",
+  "why": "It is the transition between the deep insular trunks and the cortical arteries that everyone knows by name. Its sharp looping course under the opercula is what gives the MCA its candelabra shape on angiograms, and it is the level at which neuroradiologists judge how well collateral vessels from the anterior and posterior cerebral arteries are filling a blocked territory.",
+  "function": "Each M3 branch follows a hairpin route: it climbs the insula, folds nearly 180 degrees under the lip of an operculum, and runs back out along the opercular surface before emerging onto the convexity. The segment gives off small branches to the opercular cortex, which includes Broca's area in the frontal operculum, the lower motor and sensory strip, the parietal operculum with secondary somatosensory cortex, and the temporal operculum with primary auditory cortex on Heschl's gyri. It therefore carries the blood for speech production, face and hand movement and sensation, hearing and language comprehension.",
+  "lesion": "Occlusion at the M3 level typically comes from a small embolus that has passed through the M1 and M2 trunks. The result is a branch-territory cortical stroke rather than a hemiplegia: on the left, nonfluent aphasia with facial weakness when the frontal operculum is hit, or fluent aphasia when the temporal opercular branches are involved; on the right, neglect or dysprosody. Motor deficits are usually limited to the face and hand because the internal capsule is fed from M1 perforators, not from M3. Opercular infarcts on both sides cause the Foix-Chavany-Marie syndrome, a loss of voluntary control of the face, tongue, jaw and swallowing with preserved automatic movements such as laughing and yawning. M3 occlusions are hard to reach with thrombectomy devices, so intravenous thrombolysis remains the main acute treatment. Surgically, the M3 branches are what the surgeon encounters first when splitting the Sylvian fissure.",
+  "connections": {
+   "inputs": [
+    "Insular branches of middle cerebral artery (M2)"
+   ],
+   "outputs": [
+    "Parietal branches of middle cerebral artery",
+    "Temporal branches of middle cerebral artery",
+    "Opercular part of inferior frontal gyrus",
+    "Precentral gyrus",
+    "Postcentral gyrus",
+    "Transverse temporal gyri"
+   ]
+  },
+  "facts": [
+   "Gibo and Rhoton's 1981 dissections defined the four MCA segments still used today: M1 sphenoidal, M2 insular, M3 opercular and M4 cortical.",
+   "The M3 branches make some of the sharpest turns of any artery in the brain, folding back on themselves under the opercular lips, which is why they produce the 'candelabra' or 'Sylvian triangle' pattern on lateral angiograms.",
+   "Leptomeningeal anastomoses between M4 branches and the anterior or posterior cerebral arteries determine how much cortex survives an M1 occlusion; good collateral filling seen at the M3 level is one of the strongest predictors of a good outcome after thrombectomy.",
+   "Bilateral opercular infarcts produce a striking dissociation, first described by Foix, Chavany and Marie in 1926, in which patients cannot open the mouth or protrude the tongue on command but do so spontaneously while yawning."
+  ],
+  "related": [
+   "Insular branches of middle cerebral artery (M2)",
+   "Middle cerebral artery (M1-segment)",
+   "Parietal branches of middle cerebral artery",
+   "Temporal branches of middle cerebral artery",
+   "Lat Fis-post",
+   "Opercular part of inferior frontal gyrus",
+   "Insula"
+  ],
+  "refs": [
+   {
+    "title": "Microsurgical anatomy of the middle cerebral artery",
+    "authors": "Gibo H et al.",
+    "year": 1981,
+    "pmid": "7452329"
+   },
+   {
+    "title": "Microsurgical anatomy of the insula and the sylvian fissure",
+    "authors": "Tanriover N et al.",
+    "year": 2004,
+    "pmid": "15137609"
+   },
+   {
+    "title": "Microsurgical anatomy of the middle cerebral artery",
+    "authors": "Pai SB et al.",
+    "year": 2005,
+    "pmid": "16010057"
+   }
+  ]
+ },
+ "Parietal branches of middle cerebral artery": {
+  "summary": "These are the cortical branches of the middle cerebral artery that leave the posterior part of the Sylvian fissure and spread over the parietal lobe: the anterior parietal artery to the postcentral gyrus, the posterior parietal artery to the superior and inferior parietal lobules, and the angular artery to the angular gyrus and the back of the superior temporal gyrus.",
+  "why": "They supply the cortex that turns raw touch into recognition of objects, that links vision with reaching and reading, and that holds the body and near space in a spatial map. On the left this territory houses much of the language network beyond Broca's and Wernicke's areas; on the right it is central to attention to the opposite side of space.",
+  "function": "The anterior parietal artery usually arises from the superior trunk and runs along the postcentral sulcus to primary somatosensory cortex. The posterior parietal artery and the angular artery more often come from the inferior trunk; the angular artery is typically the largest and most constant terminal branch of the MCA and emerges from the very end of the Sylvian fissure. The cortex they feed supports discriminative touch and proprioception, tactile object recognition (stereognosis), the integration of vision and touch for skilled hand movements, reading and writing, calculation, and the ability to attend to and act in the space on the opposite side of the body. The optic radiation passes through the parietal white matter beneath them on its way to the calcarine cortex.",
+  "lesion": "Infarction in these branches produces cortical rather than capsular signs. Contralateral cortical sensory loss is typical: the patient feels touch but cannot identify objects by feel (astereognosis), cannot recognise numbers traced on the palm (agraphaesthesia) and extinguishes the contralateral stimulus on double simultaneous stimulation. Damage to the optic radiation gives a contralateral inferior quadrantanopia. Left-sided lesions, especially of the angular gyrus, produce Gerstmann syndrome (agraphia, acalculia, finger agnosia and right-left confusion), alexia with agraphia, conduction aphasia when the supramarginal gyrus and arcuate fasciculus are hit, and ideomotor apraxia. Right-sided lesions cause hemispatial neglect, anosognosia, dressing and constructional apraxia, and impaired drawing. The parietal branches also form the outer edge of the MCA territory, so their cortex is the watershed zone that suffers in global hypoperfusion, producing bilateral parieto-occipital infarcts with Balint syndrome.",
+  "connections": {
+   "inputs": [
+    "Middle cerebral artery (M3 segment)",
+    "Insular branches of middle cerebral artery (M2)"
+   ],
+   "outputs": [
+    "Postcentral gyrus",
+    "Supramarginal gyrus",
+    "Angular gyrus",
+    "Superior parietal lobule",
+    "Intraparietal sulcus",
+    "Superior temporal gyrus (Lateral part)"
+   ]
+  },
+  "facts": [
+   "The angular artery is the usual end point of the MCA on an angiogram: it is the branch that exits the posterior tip of the Sylvian fissure and its position is used to locate the fissure on lateral views.",
+   "Josef Gerstmann described the tetrad of agraphia, acalculia, finger agnosia and left-right confusion in 1924 and localised it to the left angular gyrus; whether the four signs really form a unitary syndrome is still debated.",
+   "The MCA supplies roughly two-thirds of the lateral surface of each hemisphere, and its parietal branches share border zones with both the anterior cerebral artery above and the posterior cerebral artery behind.",
+   "Because the somatosensory hand and face areas lie low on the postcentral gyrus near the fissure, an anterior parietal artery stroke spares leg sensation, which is supplied by the anterior cerebral artery on the medial surface."
+  ],
+  "related": [
+   "Middle cerebral artery (M3 segment)",
+   "Temporal branches of middle cerebral artery",
+   "Postcentral gyrus",
+   "Angular gyrus",
+   "Supramarginal gyrus",
+   "Superior parietal lobule",
+   "Optic radiation",
+   "Posterior cerebral artery"
+  ],
+  "refs": [
+   {
+    "title": "Microsurgical anatomy of the middle cerebral artery",
+    "authors": "Gibo H et al.",
+    "year": 1981,
+    "pmid": "7452329"
+   },
+   {
+    "title": "Microsurgical anatomy of the middle cerebral artery",
+    "authors": "Pai SB et al.",
+    "year": 2005,
+    "pmid": "16010057"
+   },
+   {
+    "title": "Microsurgical anatomy of the insula and the sylvian fissure",
+    "authors": "Tanriover N et al.",
+    "year": 2004,
+    "pmid": "15137609"
+   }
+  ]
+ },
+ "Subclavian artery": {
+  "summary": "The subclavian artery is the great artery of the upper limb and the root of the brain's posterior circulation. On the right it springs from the brachiocephalic trunk, on the left directly from the aortic arch; each arches over the top of the lung behind the anterior scalene muscle and becomes the axillary artery at the outer border of the first rib.",
+  "why": "Its first and largest branch is the vertebral artery, so the subclavian is the upstream source for the brainstem, cerebellum, occipital lobes and much of the thalamus, about one-fifth of cerebral blood flow. Disease at the origin of the subclavian therefore shows up as neurological symptoms, and the reversal of flow it can cause in the vertebral artery is one of the neatest demonstrations of cerebral haemodynamics in clinical medicine.",
+  "function": "In its short course the subclavian gives off the vertebral artery, the internal thoracic artery, the thyrocervical trunk and the costocervical trunk, and often the dorsal scapular artery. For the nervous system what matters is the vertebral branch, which climbs through the transverse foramina of the cervical vertebrae and joins its partner to form the basilar artery. The subclavian also supplies the anterior spinal artery indirectly through vertebral and segmental branches, so cervical cord perfusion depends on it too. Blood pressure measured in the arm is, in effect, subclavian pressure.",
+  "lesion": "Subclavian steal is the signature disorder. When the subclavian is narrowed or blocked before the vertebral origin, usually by atherosclerosis and about three to four times more often on the left, pressure in the arm falls below pressure in the basilar system and blood runs backwards down the vertebral artery to feed the arm. Most such reversals seen on ultrasound are silent; the syndrome proper adds arm claudication, a blood pressure difference of more than 15 to 20 mmHg between arms, a weak or absent radial pulse, and vertebrobasilar symptoms such as dizziness, diplopia or drop attacks provoked by exercising the arm. Takayasu arteritis, the 'pulseless disease' of young women, and thoracic outlet compression by a cervical rib are other causes; the latter can produce a post-stenotic aneurysm that embolises to the hand. After a coronary bypass using the internal mammary artery, a proximal subclavian stenosis can steal blood from the heart instead (coronary-subclavian steal). An aberrant right subclavian artery arising last from the arch and passing behind the oesophagus (about 1 percent of people) can cause dysphagia lusoria.",
+  "connections": {
+   "inputs": [],
+   "outputs": [
+    "Vertebral artery",
+    "Basilar artery",
+    "Anterior spinal artery",
+    "Posterior inferior cerebellar artery"
+   ]
+  },
+  "facts": [
+   "Reivich and colleagues showed reversal of vertebral artery flow in 1961 in the New England Journal of Medicine; an accompanying editorial by C. Miller Fisher coined the phrase 'subclavian steal', which stuck.",
+   "An aberrant right subclavian artery is the commonest congenital arch anomaly, found in about one in a hundred people; David Bayford described the swallowing difficulty it produced in 1794 and called it dysphagia lusoria, 'a trick of nature'.",
+   "Left-sided lesions predominate because the left subclavian leaves the arch at a sharper angle and is more exposed to turbulent flow; the left vertebral artery is also usually the larger of the two.",
+   "The subclavian artery is one of the few vessels routinely compressed on purpose: pressing it against the first rib at the root of the neck is a classical way to control bleeding from the upper limb."
+  ],
+  "related": [
+   "Vertebral artery",
+   "Basilar artery",
+   "Anterior spinal artery",
+   "Posterior inferior cerebellar artery",
+   "Internal carotid artery"
+  ],
+  "refs": [
+   {
+    "title": "A review of subclavian steal syndrome with clinical correlation",
+    "authors": "Osiro S et al.",
+    "year": 2012,
+    "pmid": "22534720"
+   },
+   {
+    "title": "Reversal of blood flow through the vertebral artery and its effect on cerebral circulation",
+    "authors": "Reivich M et al.",
+    "year": 1961,
+    "pmid": "14491362"
+   }
+  ]
+ },
+ "Medial pontine branches of basilar artery": {
+  "summary": "These are the paramedian perforating arteries: seven to ten pairs of small vessels that leave the back of the basilar artery and dive straight into the pons on either side of the midline. They feed the medial part of the basis pontis and reach back into the medial tegmentum.",
+  "why": "Tiny as they are, they supply the corticospinal fibres for the opposite half of the body, the pontine nuclei that relay cortical commands to the cerebellum, the abducens nucleus and the neighbouring circuits for horizontal gaze, and the medial lemniscus. Paramedian pontine infarction is the most common type of pontine stroke and the source of several eponymous brainstem syndromes.",
+  "function": "The perforators enter through the basilar sulcus and run dorsally. Their ventral territory contains the descending corticospinal and corticobulbar bundles, scattered among the pontine nuclei and the transverse pontocerebellar fibres. Their deeper territory, when the branch is long, includes the medial lemniscus, the medial longitudinal fasciculus, the abducens nucleus with the facial nerve fibres looping around it, and the paramedian pontine reticular formation that generates horizontal saccades. In everyday terms this handful of vessels keeps one side of the body moving, keeps the eyes turning together toward one side, and keeps fine touch signals flowing to the thalamus.",
+  "lesion": "Occlusion is usually from atheroma in the basilar wall blocking the mouth of the perforator (branch atheromatous disease, described by Caplan) or from small-vessel lipohyalinosis in hypertensive patients; embolism is less common. Ventral infarcts give lacunar-type syndromes that are hard to distinguish from capsular strokes: pure motor hemiparesis, ataxic hemiparesis, or dysarthria with a clumsy hand. When the tegmentum is involved, cranial nerve signs appear on the side of the lesion with body signs on the other: Millard-Gubler syndrome (ipsilateral facial and abducens palsy with contralateral hemiparesis), Raymond syndrome (abducens palsy with contralateral hemiparesis), and Foville syndrome (conjugate gaze palsy toward the lesion with facial palsy and contralateral hemiparesis). A lesion catching both the medial longitudinal fasciculus and the abducens nucleus produces the one-and-a-half syndrome, in which only one eye can still move horizontally and only outward. Paramedian pontine infarcts often worsen in steps over the first day or two. Bilateral paramedian infarction from basilar occlusion causes locked-in syndrome. Kataoka's correlation study showed that the ventral extent of the infarct predicts weakness and the dorsal extent predicts gaze and sensory deficits.",
+  "connections": {
+   "inputs": [
+    "Basilar artery"
+   ],
+   "outputs": [
+    "Pons",
+    "Nucleus of abducens nerve",
+    "Motor nucleus of facial nerve",
+    "Corticospinal tract",
+    "Medial lemniscus"
+   ]
+  },
+  "facts": [
+   "In Bassetti and Bogousslavsky's series of isolated pontine infarcts, paramedian lesions made up the majority, and most were attributed to disease of the small perforators rather than to cardiac embolism.",
+   "Paramedian pontine infarcts from branch atheromatous disease characteristically extend to the ventral surface of the pons on MRI, whereas true lacunes from lipohyalinosis sit deep inside without touching the surface.",
+   "The perforators are end arteries with almost no collateral supply, which is why a lesion only a few millimetres across can paralyse half the body.",
+   "Achille Foville described his gaze palsy syndrome in 1858 and Auguste Millard and Adolphe Gubler theirs in 1856 to 1858, decades before the arterial basis was understood.",
+   "A pontine stroke can present as a hemiparesis that fluctuates or progresses over 24 to 48 hours, a pattern much more typical here than in cortical strokes."
+  ],
+  "related": [
+   "Basilar artery",
+   "Lateral pontine branches of basilar artery",
+   "Pons",
+   "Nucleus of abducens nerve",
+   "Motor nucleus of facial nerve",
+   "Corticospinal tract",
+   "Medial lemniscus",
+   "Middle cerebellar peduncle"
+  ],
+  "refs": [
+   {
+    "title": "Isolated infarcts of the pons",
+    "authors": "Bassetti C et al.",
+    "year": 1996,
+    "pmid": "8559368"
+   },
+   {
+    "title": "Paramedian pontine infarction. Neurological/topographical correlation",
+    "authors": "Kataoka S et al.",
+    "year": 1997,
+    "pmid": "9099201"
+   }
+  ]
+ },
+ "Vertebral artery": {
+  "summary": "The vertebral arteries arise from the subclavian arteries, climb the neck through the bony transverse foramina of the sixth to first cervical vertebrae, loop around the atlas, pierce the dura and enter the skull through the foramen magnum. On the front of the medulla the two join to form the basilar artery.",
+  "why": "Together the vertebral arteries are the sole feeders of the vertebrobasilar system: the medulla, pons, cerebellum, midbrain, thalamus and occipital lobes. The intracranial segment gives off the posterior inferior cerebellar artery and the anterior spinal artery, and directly perfuses the lateral medulla, so vertebral disease is the usual cause of Wallenberg syndrome. Vertebral dissection is one of the leading causes of stroke in young adults.",
+  "function": "By convention the artery has four segments: V1 from the subclavian to the C6 transverse foramen, V2 inside the foramina from C6 to C2, V3 from C2 around the lateral mass of the atlas to the dura, and V4 intracranially up to the basilar junction. In the neck it sends muscular and radicular branches, some of which reach the spinal cord. Intracranially it gives the posterior and anterior spinal arteries, the posterior inferior cerebellar artery, small medullary perforators and the posterior meningeal artery. Its territory therefore includes the swallowing, vocal, cardiovascular and respiratory centres of the medulla, the vestibular nuclei, the spinal trigeminal nucleus, the inferior cerebellar peduncle and the lower cerebellum. The two arteries are rarely equal; the left is dominant in about half of people.",
+  "lesion": "Occlusion of the intracranial vertebral artery, more often than occlusion of the posterior inferior cerebellar artery itself, causes the lateral medullary (Wallenberg) syndrome: vertigo, nystagmus, hoarseness and dysphagia, ipsilateral Horner syndrome, ipsilateral facial loss of pain and temperature, contralateral loss of pain and temperature on the body, and ipsilateral limb ataxia, with strength preserved. Medial medullary (Dejerine) syndrome from anterior spinal or vertebral perforator occlusion gives contralateral hemiparesis and loss of position sense with ipsilateral tongue weakness. Bilateral vertebral occlusion or occlusion of a dominant vertebral artery can cause basilar thrombosis with coma or locked-in syndrome. Vertebral artery dissection, spontaneous or after minor neck trauma or manipulation, presents with neck pain and occipital headache followed by posterior circulation stroke; the V3 segment around the atlas is the usual site because it is mobile. Bow hunter's syndrome is rotational occlusion of the artery at C1 to C2 on turning the head. Subclavian stenosis reverses flow in the vessel (subclavian steal). The V2 segment can be injured during cervical spine surgery.",
+  "connections": {
+   "inputs": [
+    "Subclavian artery"
+   ],
+   "outputs": [
+    "Basilar artery",
+    "Posterior inferior cerebellar artery",
+    "Anterior spinal artery",
+    "Medulla oblongata",
+    "Olive",
+    "Pyramid of medulla oblongata",
+    "Inferior cerebellar peduncle"
+   ]
+  },
+  "facts": [
+   "Adolf Wallenberg described the lateral medullary syndrome in 1895 from a single patient and correctly predicted the vascular lesion, which he confirmed at autopsy years later.",
+   "Kim's series of 130 patients with pure lateral medullary infarction found vertebral artery disease, not PICA disease, in the majority, and dissection in a substantial share of younger patients.",
+   "The vertebral artery is unusual in running through bone for most of its cervical course, enclosed in the transverse foramina; this protects it from compression but exposes it to stretch and tearing when the neck is forcibly rotated.",
+   "Roughly 4 to 6 percent of people have a left vertebral artery arising directly from the aortic arch rather than from the subclavian, and hypoplasia of one vertebral artery (under 2 mm) is found in about one person in ten.",
+   "Cervical artery dissection accounts for only about 2 percent of all ischaemic strokes but for as many as a quarter of strokes in people under 45."
+  ],
+  "related": [
+   "Subclavian artery",
+   "Basilar artery",
+   "Posterior inferior cerebellar artery",
+   "Anterior spinal artery",
+   "Medulla oblongata",
+   "Inferior cerebellar peduncle",
+   "Vestibular nuclei"
+  ],
+  "refs": [
+   {
+    "title": "Pure lateral medullary infarction: clinical-radiological correlation of 130 acute, consecutive patients",
+    "authors": "Kim JS",
+    "year": 2003,
+    "pmid": "12805095"
+   },
+   {
+    "title": "Vertebrobasilar disease",
+    "authors": "Savitz SI et al.",
+    "year": 2005,
+    "pmid": "15972868"
+   },
+   {
+    "title": "Medial medullary syndrome. Report of 18 new patients and a review of the literature",
+    "authors": "Kim JS et al.",
+    "year": 1995,
+    "pmid": "7660396"
+   }
+  ]
+ },
+ "Systemic veins": {
+  "summary": "In this atlas the systemic veins are the venous channels that drain the brain: the dural venous sinuses, which are rigid blood-filled spaces between the two layers of the dura, and the cerebral veins that empty into them. Everything eventually funnels into the internal jugular veins in the neck.",
+  "why": "Venous drainage sets the pressure inside the skull. The sinuses receive the cerebral veins, absorb cerebrospinal fluid through the arachnoid granulations, and provide the only exit for the roughly 700 ml of blood that enters the brain each minute. When a sinus clots the result is a stroke that looks like no arterial stroke, and the valveless connections with the face and scalp turn a skin infection into a route to the brain.",
+  "function": "Superficial cortical veins drain upward into the superior sagittal sinus and downward into the transverse and cavernous sinuses. The deep structures drain through the internal cerebral veins and basal veins of Rosenthal into the great vein of Galen, then the straight sinus. Superior sagittal and straight sinuses meet at the confluence (torcular) at the back of the head, from which the transverse sinuses run laterally, become the sigmoid sinuses and exit through the jugular foramina. The cavernous sinuses beside the pituitary receive the ophthalmic veins and drain backward through the petrosal sinuses. None of these channels has valves, so flow direction depends only on pressure gradients, and emissary veins through the skull connect them to the scalp. Arachnoid granulations projecting into the superior sagittal sinus return cerebrospinal fluid to the blood.",
+  "lesion": "Cerebral venous sinus thrombosis makes up under 1 percent of strokes but strikes young adults, especially women taking oral contraceptives or in the weeks around childbirth, and people with thrombophilia, dehydration, cancer or infection. Headache is nearly universal and often the only symptom for days; seizures, focal deficits, papilloedema and reduced consciousness follow as venous pressure rises. Venous infarcts are typically haemorrhagic and cross arterial boundaries, a clue to the diagnosis. Thrombosis of the deep veins produces swelling of both thalami and coma. Treatment is anticoagulation even when there is haemorrhage, and about four in five patients recover well. Septic cavernous sinus thrombosis follows infection in the 'danger triangle' of the face, causing proptosis, chemosis and palsies of the ocular nerves. Dural arteriovenous fistulas form in the wall of a sinus, often after thrombosis, and cause pulsatile tinnitus or haemorrhage. Stenosis of the transverse sinuses is found in most cases of idiopathic intracranial hypertension and can be stented. Surgeons must respect the sinuses when removing parasagittal or tentorial meningiomas.",
+  "connections": {
+   "inputs": [
+    "Superior sagittal sinus",
+    "Inferior sagittal sinus",
+    "Straight sinus",
+    "Cavernous sinus",
+    "Superior petrosal sinus",
+    "Inferior petrosal sinus",
+    "Occipital sinus"
+   ],
+   "outputs": [
+    "Transverse sinus",
+    "Sigmoid sinus"
+   ]
+  },
+  "facts": [
+   "The confluence of the sinuses is still called the torcular Herophili after Herophilus of Chalcedon, the Alexandrian anatomist of about 300 BC who first described it; torcular means wine press.",
+   "The venous sinuses have no valves and connect to the scalp and face through emissary veins, which is why squeezing a boil on the nose was historically feared as a cause of cavernous sinus thrombosis.",
+   "On contrast CT a clot in the superior sagittal sinus shows as the 'empty delta sign': a triangular sinus with enhancing walls and a dark centre.",
+   "The International Study on Cerebral Vein and Dural Sinus Thrombosis (624 patients) found a death or dependency rate of only about 13 percent, far better than had been believed before anticoagulation became routine.",
+   "The brain has no lymphatics in the classical sense, but dural lymphatic vessels running alongside the sinuses, rediscovered in 2015, drain interstitial fluid and immune cells to the cervical lymph nodes."
+  ],
+  "related": [
+   "Superior sagittal sinus",
+   "Transverse sinus",
+   "Sigmoid sinus",
+   "Straight sinus",
+   "Cavernous sinus",
+   "Inferior petrosal sinus",
+   "Superior petrosal sinus",
+   "Choroid plexus"
+  ],
+  "refs": [
+   {
+    "title": "Thrombosis of the cerebral veins and sinuses",
+    "authors": "Stam J",
+    "year": 2005,
+    "pmid": "15858188"
+   },
+   {
+    "title": "Prognosis of cerebral vein and dural sinus thrombosis: results of the International Study on Cerebral Vein and Dural Sinus Thrombosis (ISCVT)",
+    "authors": "Ferro JM et al.",
+    "year": 2004,
+    "pmid": "14976332"
+   },
+   {
+    "title": "Anatomy of cerebral veins and sinuses",
+    "authors": "Kiliç T et al.",
+    "year": 2008,
+    "pmid": "18004050"
+   }
+  ]
+ },
+ "Inferior petrosal sinus": {
+  "summary": "The inferior petrosal sinus is a short venous channel that runs from the back of the cavernous sinus down the groove between the petrous temporal bone and the occipital bone to the jugular foramen, where it joins the beginning of the internal jugular vein. It is one of the main exits for blood from the cavernous sinus.",
+  "why": "Anatomically it is a minor sinus, but clinically it is the doorway to the pituitary: because it drains the cavernous sinus, which in turn drains the pituitary gland, a catheter passed up the jugular vein into this sinus can sample pituitary venous blood directly. Bilateral inferior petrosal sinus sampling is the definitive test for distinguishing a pituitary source of ACTH from an ectopic tumour in Cushing's syndrome.",
+  "function": "It carries blood from the cavernous sinus, the veins of the internal ear (via the labyrinthine veins), and veins of the pons and medulla, and it links with the basilar venous plexus on the clivus and with the contralateral sinus. It passes through the jugular foramen in the anteromedial compartment together with the glossopharyngeal nerve, in front of the vagus and accessory nerves. Its drainage pattern is variable: it may enter the jugular bulb, join the internal jugular vein below the skull, or drain into the vertebral venous plexus.",
+  "lesion": "Isolated disease is rare; the sinus is involved when cavernous sinus thrombosis spreads backward or when tumours of the jugular foramen (glomus jugulare paraganglioma, schwannoma, meningioma) or petroclival meningiomas occupy the region, in which case the accompanying lower cranial nerves fail (Vernet syndrome: IX, X and XI). The procedure of petrosal sinus sampling has its own risks: transient abducens palsy, and rarely brainstem infarction or subarachnoid haemorrhage from venous injury. Interpretation depends on anatomy: a hypoplastic sinus or one that drains into the vertebral plexus rather than the jugular can produce a false negative, which is why venography is done first and why lateralisation of the adenoma from sampling is right only about two-thirds of the time.",
+  "connections": {
+   "inputs": [
+    "Cavernous sinus",
+    "Basilar venous plexus",
+    "Pons",
+    "Medulla oblongata"
+   ],
+   "outputs": [
+    "Sigmoid sinus"
+   ]
+  },
+  "facts": [
+   "In Oldfield's 1991 study, a central-to-peripheral ACTH ratio of at least 2 before, or 3 after, corticotropin-releasing hormone identified pituitary Cushing's disease with near-perfect accuracy, and the test remains the reference standard.",
+   "The sinus offers an endovascular route into the cavernous sinus: neurointerventionists navigate up through it to close carotid-cavernous fistulas with coils.",
+   "Its passage through the jugular foramen alongside the glossopharyngeal nerve is the reason the foramen is described as having a nerve compartment (pars nervosa) and a venous compartment (pars vascularis).",
+   "Asymmetric or absent inferior petrosal sinuses are common enough that sampling from only one side is considered unreliable."
+  ],
+  "related": [
+   "Cavernous sinus",
+   "Superior petrosal sinus",
+   "Basilar venous plexus",
+   "Sigmoid sinus",
+   "Adenohypophysis",
+   "Systemic veins"
+  ],
+  "refs": [
+   {
+    "title": "Petrosal sinus sampling with and without corticotropin-releasing hormone for the differential diagnosis of Cushing's syndrome",
+    "authors": "Oldfield EH et al.",
+    "year": 1991,
+    "pmid": "1652686"
+   },
+   {
+    "title": "Petrosal sinus sampling: technique and rationale",
+    "authors": "Miller DL et al.",
+    "year": 1991,
+    "pmid": "1845785"
+   },
+   {
+    "title": "Anatomy of cerebral veins and sinuses",
+    "authors": "Kiliç T et al.",
+    "year": 2008,
+    "pmid": "18004050"
+   }
+  ]
+ },
+ "Sigmoid sinus": {
+  "summary": "The sigmoid sinus is the S-shaped continuation of the transverse sinus. It curves down and forward in a deep groove on the inner surface of the mastoid part of the temporal bone, just behind the middle ear, and leaves the skull through the jugular foramen as the jugular bulb, the start of the internal jugular vein.",
+  "why": "It is the final common channel for nearly all venous blood leaving the brain, and its wall is separated from the mastoid air cells by only a thin plate of bone. That proximity made it the classic site of infective thrombosis in the days before antibiotics and still makes it the most vulnerable structure in ear and posterior fossa surgery.",
+  "function": "The sinus receives the transverse sinus, the superior petrosal sinus at its upper end, cerebellar veins, and the mastoid and condylar emissary veins that connect it to the scalp and suboccipital veins. At the jugular foramen it is joined by the inferior petrosal sinus. Because the superior sagittal sinus usually drains into the right transverse sinus, the right sigmoid sinus and right jugular vein are typically the larger. Its position relative to the mastoid antrum and the facial nerve canal defines the surgical landmarks of the temporal bone.",
+  "lesion": "Otogenic lateral sinus thrombosis follows acute or chronic otitis media and mastoiditis; the infection erodes the bony plate and the sinus clots. Classical signs are swinging 'picket-fence' fevers from septic emboli, headache, and tenderness and oedema over the mastoid (Griesinger's sign); spread can cause raised intracranial pressure without focal signs, which Symonds called otitic hydrocephalus. Treatment is antibiotics, mastoidectomy and often anticoagulation. Aseptic thrombosis of the transverse and sigmoid sinuses is a common pattern in cerebral venous thrombosis and presents with headache, sometimes with temporal lobe haemorrhage. Dural arteriovenous fistulas most often form at the transverse-sigmoid junction and cause a pulsatile bruit heard behind the ear. Dehiscence or a diverticulum of the sigmoid sinus wall is a recognised and surgically treatable cause of pulsatile tinnitus. The sinus can be torn during mastoidectomy or retrosigmoid craniotomy for acoustic neuroma; a high-riding jugular bulb is a further trap for the ear surgeon.",
+  "connections": {
+   "inputs": [
+    "Transverse sinus",
+    "Superior petrosal sinus",
+    "Inferior petrosal sinus",
+    "Cerebellum"
+   ],
+   "outputs": []
+  },
+  "facts": [
+   "Wilhelm Griesinger's sign, oedema over the mastoid from thrombosis of the mastoid emissary vein, was described in 1862 and remains a bedside clue to sigmoid sinus thrombosis.",
+   "Charles Symonds coined 'otitic hydrocephalus' in 1931 for raised intracranial pressure after ear infection; it is now understood as venous outflow obstruction rather than true hydrocephalus.",
+   "Sigmoid sinus dehiscence is one of the few causes of pulsatile tinnitus that can be cured: rebuilding the sinus wall stops the sound.",
+   "Transverse and sigmoid sinus thrombosis together accounted for over 40 percent of cases in the International Study on Cerebral Vein and Dural Sinus Thrombosis.",
+   "The sinus groove bounds Trautmann's triangle, the surgeon's window into the posterior fossa through the mastoid."
+  ],
+  "related": [
+   "Transverse sinus",
+   "Superior petrosal sinus",
+   "Inferior petrosal sinus",
+   "Systemic veins",
+   "Cerebellum",
+   "Vestibulocochlear nerve (VIII)"
+  ],
+  "refs": [
+   {
+    "title": "Management of otogenic lateral sinus thrombosis",
+    "authors": "Seven H et al.",
+    "year": 2004,
+    "pmid": "15334397"
+   },
+   {
+    "title": "Sinus wall reconstruction for sigmoid sinus diverticulum and dehiscence: a standardized surgical procedure for a range of radiographic findings",
+    "authors": "Eisenman DJ",
+    "year": 2011,
+    "pmid": "21799456"
+   },
+   {
+    "title": "Prognosis of cerebral vein and dural sinus thrombosis: results of the International Study on Cerebral Vein and Dural Sinus Thrombosis (ISCVT)",
+    "authors": "Ferro JM et al.",
+    "year": 2004,
+    "pmid": "14976332"
+   }
+  ]
+ },
+ "Transverse sinus": {
+  "summary": "The transverse sinuses are the paired channels that run sideways from the confluence of the sinuses at the back of the skull, along the attached edge of the tentorium cerebelli, to the base of the petrous bone where each becomes the sigmoid sinus. They carry most of the blood leaving the cerebral hemispheres.",
+  "why": "One transverse sinus, usually the right, carries the flow of the superior sagittal sinus and so most of the drainage of the cortex; the other usually carries the straight sinus and the deep venous system. Narrowing of these sinuses is closely tied to idiopathic intracranial hypertension, and their asymmetry is a common trap on imaging.",
+  "function": "Each transverse sinus lies in a groove of the occipital bone within the tentorial attachment, receiving the inferior cerebral veins from the temporal and occipital lobes, inferior cerebellar veins, diploic veins and often the superior petrosal sinus near its end. At the confluence the superior sagittal sinus most commonly turns into the right transverse sinus while the straight sinus turns into the left, though every combination exists and the two sides are unequal in most people. The sinus also marks the surgical boundary between supratentorial and infratentorial compartments.",
+  "lesion": "Thrombosis of a transverse sinus is one of the commonest patterns of cerebral venous thrombosis and, if the sinus is a dominant one, produces raised intracranial pressure with headache, papilloedema and sixth nerve palsies, or a venous haemorrhagic infarct of the temporal lobe with seizures and aphasia on the left. Otogenic thrombosis can spread here from the sigmoid sinus. Stenosis of the transverse sinuses is seen in most patients with idiopathic intracranial hypertension; whether it is cause or consequence of the raised pressure is still debated, but stenting relieves symptoms in selected cases. Dural arteriovenous fistulas at the transverse-sigmoid junction cause pulsatile tinnitus. A hypoplastic or absent transverse sinus is a normal variant that is frequently misread as thrombosis on MR venography. Tentorial meningiomas can invade the sinus, which limits how completely they can be removed.",
+  "connections": {
+   "inputs": [
+    "Superior sagittal sinus",
+    "Straight sinus",
+    "Occipital sinus",
+    "Superior petrosal sinus",
+    "Temporal lobe",
+    "Occipital lobe",
+    "Cerebellum"
+   ],
+   "outputs": [
+    "Sigmoid sinus"
+   ]
+  },
+  "facts": [
+   "Farb and colleagues found substantial stenosis of the transverse sinuses in over 90 percent of patients with idiopathic intracranial hypertension and in under 10 percent of controls, one of the strongest imaging associations in neurology.",
+   "Roughly 60 percent of people have a larger right transverse sinus, and in about one in five the smaller sinus is hypoplastic enough to look like a clot on venography.",
+   "The transverse sinus is the reason the tentorium is such an important surgical landmark: the sinus runs inside its posterior attachment, so a craniotomy that crosses the transverse sinus must expose bone above and below it.",
+   "Because the two sinuses carry different streams, a thrombosis of the left transverse sinus can selectively obstruct the deep venous system when the straight sinus drains to the left."
+  ],
+  "related": [
+   "Superior sagittal sinus",
+   "Straight sinus",
+   "Sigmoid sinus",
+   "Occipital sinus",
+   "Superior petrosal sinus",
+   "Tentorium cerebelli",
+   "Systemic veins"
+  ],
+  "refs": [
+   {
+    "title": "Idiopathic intracranial hypertension: the prevalence and morphology of sinovenous stenosis",
+    "authors": "Farb RI et al.",
+    "year": 2003,
+    "pmid": "12743224"
+   },
+   {
+    "title": "Importance of anatomical asymmetries of transverse sinuses: an MR venographic study",
+    "authors": "Alper F et al.",
+    "year": 2004,
+    "pmid": "15273441"
+   },
+   {
+    "title": "Thrombosis of the cerebral veins and sinuses",
+    "authors": "Stam J",
+    "year": 2005,
+    "pmid": "15858188"
+   }
+  ]
+ }
+}
