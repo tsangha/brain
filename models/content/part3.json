@@ -2165,5 +2165,1270 @@
     "pmid": "28104909"
    }
   ]
+ },
+ "Anterior commissure": {
+  "summary": "The anterior commissure is a compact bundle of crossing fibres, about the thickness of a pencil lead, that runs through the front wall of the third ventricle just in front of the columns of the fornix. It links the temporal lobes, amygdalae and olfactory regions of the two hemispheres and is the second largest of the forebrain commissures after the corpus callosum.",
+  "why": "Long before the corpus callosum evolved, the anterior commissure was the main bridge between the hemispheres, and in marsupials and monotremes it still is. In humans it carries the crossing connections of the anterior temporal lobes and the amygdala, provides a back-up route for interhemispheric transfer when the callosum is cut, and, with the posterior commissure, defines the coordinate axis used by every stereotactic atlas.",
+  "function": "The commissure has two limbs. The small anterior limb curves forward to connect the olfactory bulbs and anterior olfactory nuclei of the two sides. The much larger posterior limb sweeps laterally and backward under the lentiform nucleus, through the canal of Gratiolet, to fan out into the anterior and inferior temporal cortex, the amygdala, the temporal pole and parts of the occipitotemporal cortex; Peltier's dissections with tractography confirmed this course in humans, and LaMantia and Rakic counted about 3 million axons in the monkey commissure, with a higher proportion of unmyelinated fibres than the callosum. The commissure allows olfactory, emotional and visual object information to be shared between the temporal lobes, and it carries some fibres between the two nuclei accumbens and the bed nuclei of the stria terminalis. In split-brain patients whose anterior commissure was spared, Risse and Gazzaniga found limited transfer of visual and olfactory information, though the extent is variable from person to person.",
+  "lesion": "Isolated damage to the anterior commissure is very uncommon; it is usually cut deliberately as part of commissurotomy for epilepsy or injured during surgery for tumours of the anterior third ventricle. Complete callosotomy that also divides the anterior commissure produces the full disconnection syndrome studied by Sperry and Gazzaniga: each hemisphere sees only half the world and only the left can speak about what it sees. Sparing the commissure permits some cross-transfer, especially of smell and of emotional tone, and a few patients with callosal agenesis rely on an enlarged anterior commissure for interhemispheric integration. The commissure is a landmark rather than a target in stereotactic surgery: the anterior capsulotomy for obsessive-compulsive disorder and the nucleus accumbens stimulation target lie close to it, and coordinates for the subthalamic nucleus and pallidum are defined relative to the anterior commissure to posterior commissure line. Small strokes of the recurrent artery of Heubner and lenticulostriate branches can include it, and it is a common site of demyelinating plaques in multiple sclerosis.",
+  "connections": {
+   "inputs": [
+    "Temporal pole",
+    "Inferior temporal gyrus",
+    "Middle temporal gyrus",
+    "Amygdaloid body",
+    "Olfactory nerve (I)",
+    "Nucleus accumbens"
+   ],
+   "outputs": [
+    "Temporal pole",
+    "Inferior temporal gyrus",
+    "Middle temporal gyrus",
+    "Amygdaloid body",
+    "Nucleus accumbens"
+   ]
+  },
+  "facts": [
+   "The anterior commissure is the principal interhemispheric bridge in marsupials such as kangaroos, which have no corpus callosum; it carries the fibres that placental mammals send through the callosum.",
+   "Jean Talairach chose the anterior and posterior commissures as the anchors of his stereotactic coordinate system in 1957, and the AC-PC line still orients almost every brain atlas and neuroimaging template.",
+   "In the monkey the commissure contains about 3 million axons, roughly one-twentieth of the corpus callosum, but a larger share of them are thin and unmyelinated, suggesting slower, more diffuse signalling.",
+   "Some people born without a corpus callosum show surprisingly little disconnection, and imaging suggests their anterior commissure has taken over part of the job.",
+   "The commissure passes through a tunnel in the base of the lentiform nucleus, the canal of Gratiolet, named for the anatomist who also gave his name to the optic radiation."
+  ],
+  "related": [
+   "Corpus callosum",
+   "Hippocampal commissure",
+   "Posterior commissure",
+   "Temporal pole",
+   "Amygdaloid body",
+   "Nucleus accumbens",
+   "Third ventricle",
+   "Commissural fibres of telencephalon"
+  ],
+  "refs": [
+   {
+    "title": "Cytological and quantitative characteristics of four cerebral commissures in the rhesus monkey",
+    "authors": "Lamantia AS et al.",
+    "year": 1990,
+    "pmid": "2329189"
+   },
+   {
+    "title": "Microsurgical anatomy of the anterior commissure: correlations with diffusion tensor imaging fiber tracking and clinical relevance",
+    "authors": "Peltier J et al.",
+    "year": 2011,
+    "pmid": "21499149"
+   },
+   {
+    "title": "The anterior commissure in man: functional variation in a multisensory system",
+    "authors": "Risse GL et al.",
+    "year": 1978,
+    "pmid": "634460"
+   },
+   {
+    "title": "Evolution and development of interhemispheric connections in the vertebrate forebrain",
+    "authors": "Suárez R et al.",
+    "year": 2014,
+    "pmid": "25071525"
+   }
+  ]
+ },
+ "Fornix": {
+  "summary": "The fornix is the arching white-matter bundle that carries the main output of the hippocampus. Fibres gather on the surface of each hippocampus as the fimbria, sweep up and forward as the crus under the corpus callosum, join briefly as the body beneath the septum pellucidum, and then dive down as the columns behind the anterior commissure to end in the mammillary bodies, septum and hypothalamus.",
+  "why": "The fornix is the cable through which the hippocampus talks to the rest of the memory circuit. Cutting it or compressing it produces amnesia, its shrinkage on MRI tracks memory decline in ageing and Alzheimer's disease, and it has become a target for deep brain stimulation intended to boost memory. It is also a surgical landmark that every approach to the third ventricle must respect.",
+  "function": "Each fornix contains around 1.2 million axons. Most arise from the subiculum and the CA1 and CA3 fields of the hippocampus; a smaller number run in the opposite direction, carrying cholinergic and GABAergic fibres from the medial septum and diagonal band into the hippocampus, which drive the theta rhythm. At the anterior commissure the columns split. The precommissural fornix goes to the septal nuclei, nucleus accumbens and prefrontal cortex; the postcommissural fornix goes to the mammillary bodies, the anterior thalamic nuclei directly, and the hypothalamus. Through the mammillary bodies and anterior thalamus the pathway reaches the cingulate cortex and returns to the parahippocampal region, the loop that Aggleton calls the extended hippocampal system for episodic memory. The hippocampal commissure (psalterium) crosses between the two crura and links the two hippocampi. Gaffan's fornix-transected monkeys could not learn which objects were where in a scene, and human studies by Tsivilis and Aggleton show that fornix damage impairs recall of episodes more than recognition of familiar items, mirroring the mammillary bodies.",
+  "lesion": "Bilateral fornix damage causes anterograde amnesia. The clearest evidence comes from colloid cysts of the third ventricle: Aggleton's patients whose cysts or their surgery had compressed the fornix were amnesic, those whose fornix was spared were not. Surgery through the fornix to reach third-ventricular tumours, penetrating injuries and anterior cerebral artery strokes have produced the same syndrome, with confabulation in some. Unilateral lesions cause milder, material-specific deficits, verbal on the left and visuospatial on the right. Fornix atrophy is one of the earliest MRI changes in Alzheimer's disease, appears in temporal lobe epilepsy with hippocampal sclerosis and after traumatic brain injury, and diffusion imaging of the fornix predicts progression from mild cognitive impairment to dementia. Laxton and Lozano's trials of fornix deep brain stimulation for Alzheimer's disease showed increased hippocampal metabolism and a hint of slower decline in older patients but no overall benefit, and Senova's review lays out the anatomy on which further attempts rest. The fornix is also involved in Wernicke's encephalopathy and in the callosal disconnection syndromes when the hippocampal commissure is cut.",
+  "connections": {
+   "inputs": [
+    "Hippocampus",
+    "Septal nuclei",
+    "Medial occipitotemporal gyrus (Parahippocampal)"
+   ],
+   "outputs": [
+    "Mamillary body",
+    "Anterior nuclei of thalamus",
+    "Septal nuclei",
+    "Nucleus accumbens",
+    "Hypothalamus",
+    "Hippocampus",
+    "Hippocampal commissure"
+   ]
+  },
+  "facts": [
+   "Fornix means arch in Latin; the bundle arches under the corpus callosum from the temporal lobe to the hypothalamus, describing almost a full semicircle in the sagittal plane.",
+   "Each fornix carries about 1.2 million fibres, comparable to the optic nerve, and its cross-sectional area is one of the most reliable MRI predictors of memory performance in healthy older people.",
+   "Gaffan's monkeys with fornix transection could remember objects but not where in a scene they had seen them, a pattern that anticipated the 'episodic' versus 'familiarity' distinction in human amnesia.",
+   "The first modern deep brain stimulation trial for Alzheimer's disease grew out of a serendipitous finding: an obese patient having hypothalamic stimulation for appetite suddenly experienced vivid autobiographical memories when the current spread to the fornix.",
+   "The body of the fornix runs along the lower edge of the septum pellucidum and forms the medial wall of the lateral ventricle, which is why endoscopic surgeons entering the third ventricle must avoid it."
+  ],
+  "related": [
+   "Hippocampus",
+   "Mamillary body",
+   "Anterior nuclei of thalamus",
+   "Septal nuclei",
+   "Hippocampal commissure",
+   "Septum pellucidum",
+   "Third ventricle",
+   "Lateral ventricle"
+  ],
+  "refs": [
+   {
+    "title": "Hippocampal-anterior thalamic pathways for memory: uncovering a network of direct and indirect actions",
+    "authors": "Aggleton JP et al.",
+    "year": 2010,
+    "pmid": "20550571"
+   },
+   {
+    "title": "Differential cognitive effects of colloid cysts in the third ventricle that spare or compromise the fornix",
+    "authors": "Aggleton JP et al.",
+    "year": 2000,
+    "pmid": "10734011"
+   },
+   {
+    "title": "Scene-specific memory for objects: a model of episodic memory impairment in monkeys with fornix transection",
+    "authors": "Gaffan D",
+    "year": 1994,
+    "pmid": "23961727"
+   },
+   {
+    "title": "A phase I trial of deep brain stimulation of memory circuits in Alzheimer's disease",
+    "authors": "Laxton AW et al.",
+    "year": 2010,
+    "pmid": "20687206"
+   },
+   {
+    "title": "Anatomy and function of the fornix in the context of its potential as a therapeutic target",
+    "authors": "Senova S et al.",
+    "year": 2020,
+    "pmid": "32132227"
+   }
+  ]
+ },
+ "Anterior thalamic radiation": {
+  "summary": "The anterior thalamic radiation is the fan of fibres that connects the front of the thalamus, chiefly the mediodorsal and anterior nuclei, with the prefrontal cortex and the anterior cingulate. It passes through the anterior limb of the internal capsule, between the head of the caudate and the lentiform nucleus, and spreads into the frontal white matter.",
+  "why": "This is the wiring that brings emotion, memory and motivation to the frontal lobe and carries the frontal lobe's plans back to the thalamus and striatum. It was the tract that early psychosurgeons cut in prefrontal leucotomy, it is the target of modern capsulotomy and deep brain stimulation for obsessive-compulsive disorder and depression, and its integrity is reduced in schizophrenia.",
+  "function": "The radiation is a two-way street. Ascending fibres carry mediodorsal thalamic output, which itself relays amygdala, olfactory, ventral pallidal and prefrontal signals, to the dorsolateral and ventromedial prefrontal cortex and orbitofrontal cortex; the anterior nuclei contribute fibres to the anterior cingulate and retrosplenial cortex, and the ventral anterior nucleus sends basal ganglia output to premotor and prefrontal areas. Descending fibres return from all of these cortical regions to the same nuclei and to the thalamic reticular nucleus. Behrens's diffusion tractography demonstrated that the human prefrontal cortex connects preferentially with the anterior and mediodorsal thalamus through this radiation, matching the primate anatomy. Through it the frontal lobe receives the signals it needs for working memory, decision making, the evaluation of reward and punishment, and the regulation of mood and drive. The anterior limb of the internal capsule, where the radiation is bundled with frontopontine fibres, is also the corridor through which limbic cortex reaches the striatum, so lesions here disrupt several loops at once.",
+  "lesion": "Infarction of the anterior limb of the internal capsule, or of the tuberothalamic artery supplying the anterior thalamus, causes apathy, poor initiative, disorganised thinking, perseveration and impaired memory, sometimes with transcortical aphasia on the left, without significant weakness. The history of psychosurgery is the history of this tract: Moniz's leucotomy and Freeman's transorbital lobotomy severed frontothalamic fibres and produced emotional blunting and apathy along with any therapeutic effect. Its stereotactic descendant, anterior capsulotomy, makes small lesions in the anterior limb and remains an effective treatment for severe, refractory obsessive-compulsive disorder (Rück's 25-patient follow-up); Nuttin's 1999 report of capsular deep brain stimulation for the same condition began the era of psychiatric neuromodulation. Riva-Posse showed that successful subcallosal cingulate stimulation for depression depends on engaging fibres of this system. Diffusion imaging finds reduced integrity of the radiation in schizophrenia (Mamah), bipolar disorder and after traumatic brain injury, and it degenerates with the prefrontal cortex in frontotemporal dementia.",
+  "connections": {
+   "inputs": [
+    "Mediodorsal nucleus",
+    "Anterior nuclei of thalamus",
+    "Ventral anterior nucleus",
+    "Superior frontal gyrus",
+    "Middle frontal gyrus",
+    "Orbital gyri",
+    "Cingulate gyrus and sulcus (Middle anterior part)"
+   ],
+   "outputs": [
+    "Superior frontal gyrus",
+    "Middle frontal gyrus",
+    "Orbital gyri",
+    "Straight gyrus (Gyrus rectus)",
+    "Cingulate gyrus and sulcus (Middle anterior part)",
+    "Mediodorsal nucleus",
+    "Anterior nuclei of thalamus"
+   ]
+  },
+  "facts": [
+   "Egas Moniz won the 1949 Nobel Prize for prefrontal leucotomy, an operation whose main effect was to sever the anterior thalamic radiation; more than 40,000 lobotomies were done in the United States before the procedure was abandoned.",
+   "Anterior capsulotomy for obsessive-compulsive disorder, performed with a gamma knife or radiofrequency probe, brings lasting relief to about half of patients who have failed every other treatment.",
+   "In diffusion tractography atlases the anterior thalamic radiation is one of the most reproducible tracts, and its fractional anisotropy correlates with executive function in healthy adults.",
+   "The anterior limb of the internal capsule is the only capsular segment through which limbic, associative and motor loops all pass together, which is why lesions there affect emotion and thought rather than strength."
+  ],
+  "related": [
+   "Mediodorsal nucleus",
+   "Anterior nuclei of thalamus",
+   "Ventral anterior nucleus",
+   "Superior thalamic radiation",
+   "Posterior thalamic radiation",
+   "Superior frontal gyrus",
+   "Orbital gyri",
+   "Cingulate gyrus and sulcus (Middle anterior part)"
+  ],
+  "refs": [
+   {
+    "title": "Non-invasive mapping of connections between human thalamus and cortex using diffusion imaging",
+    "authors": "Behrens TE et al.",
+    "year": 2003,
+    "pmid": "12808459"
+   },
+   {
+    "title": "Anterior thalamic radiation integrity in schizophrenia: a diffusion-tensor imaging study",
+    "authors": "Mamah D et al.",
+    "year": 2010,
+    "pmid": "20619618"
+   },
+   {
+    "title": "Capsulotomy for obsessive-compulsive disorder: long-term follow-up of 25 patients",
+    "authors": "Rück C et al.",
+    "year": 2008,
+    "pmid": "18678796"
+   },
+   {
+    "title": "Electrical stimulation in anterior limbs of internal capsules in patients with obsessive-compulsive disorder",
+    "authors": "Nuttin B et al.",
+    "year": 1999,
+    "pmid": "10551504"
+   },
+   {
+    "title": "A diffusion tensor imaging tractography atlas for virtual in vivo dissections",
+    "authors": "Catani M et al.",
+    "year": 2008,
+    "pmid": "18619589"
+   }
+  ]
+ },
+ "Corticopontine tract (occipital)": {
+  "summary": "The occipital corticopontine tract carries fibres from the visual cortex of the occipital lobe, together with neighbouring parietal and temporal visual areas, down through the posterior limb of the internal capsule and the lateral part of the cerebral peduncle to the pontine nuclei. From there the information is relayed across the midline to the cerebellum.",
+  "why": "It is the route by which what we see reaches the cerebellum, allowing the cerebellum to guide eye movements and limb movements toward visual targets. Its curious selectivity, coming mainly from motion-sensitive extrastriate cortex rather than primary visual cortex, tells us that the cerebellum wants to know where things are moving, not what they look like.",
+  "function": "Brodal's and Glickstein's tracing studies in monkeys showed that the primary visual cortex sends almost nothing to the pons; the corticopontine fibres come instead from the peripheral visual field representations of extrastriate areas, especially the motion-processing areas MT and MST in the superior temporal sulcus, the parieto-occipital region and the posterior parietal cortex (Schmahmann and Pandya). The fibres descend behind the corticospinal tract, occupying the lateral fifth of the crus cerebri with the temporopontine fibres (the tract of Türck), and end in the dorsolateral and lateral pontine nuclei. Pontine neurons then project through the middle cerebellar peduncle to the contralateral cerebellum, mainly to the dorsal paraflocculus, the uvula and lobules VI and VII of the vermis, the regions that control smooth pursuit, the vestibulo-ocular reflex and visually guided reaching. Thier and Möck showed that the nucleus reticularis tegmenti pontis, a related relay, carries saccade and pursuit signals. The tract thereby closes a loop that lets the cerebellum compare the visual motion of a target with the eye and hand movement being made toward it.",
+  "lesion": "Because the fibres are dispersed among the corticospinal and other corticopontine bundles, isolated lesions are not seen clinically, and the effect of interrupting them is inferred from experiments. Lesions of the visual pontine relay in monkeys impair smooth pursuit and the adaptation of saccades, and lesions of the dorsolateral pontine nuclei in humans, usually from small infarcts, cause a directional defect of pursuit toward the side of the lesion, one of the few localising signs of the pathway. Cortical lesions upstream (area MT) cause the same pursuit deficit, and cerebellar lesions downstream do too. In degenerative ataxias and in diseases of the pons such as multiple system atrophy, loss of these fibres contributes to the broken pursuit and impaired visually guided limb movements that patients show. The lateral peduncle carrying these fibres is spared in most midbrain strokes, which strike the medial and middle thirds, and compression of the peduncle in herniation affects the corticospinal fibres more than these.",
+  "connections": {
+   "inputs": [
+    "Cuneus",
+    "Lingual gyrus",
+    "Lateral occipital gyrus (Middle occipital gyrus)",
+    "Superior occipital gyri",
+    "Superior parietal lobule",
+    "Middle temporal gyrus"
+   ],
+   "outputs": [
+    "Pons",
+    "Middle cerebellar peduncle",
+    "Cerebellum"
+   ]
+  },
+  "facts": [
+   "Primary visual cortex, the area that receives the retinal image, sends almost no fibres to the pons; the corticopontine visual projection comes from motion-sensitive areas, a selectivity Glickstein called one of the clearest hints that the cerebellum works with visual motion rather than form.",
+   "The corticopontine system as a whole, with about 20 million fibres a side, is larger than the corticospinal tract, and the pontine nuclei are the largest single source of input to the cerebellum.",
+   "The lateral fifth of the cerebral peduncle carrying temporo-occipito-pontine fibres is known as the tract of Türck, after the Viennese neurologist Ludwig Türck who described it in the 1850s.",
+   "Pontine relay neurons for the visual system are concentrated in the dorsolateral pontine nucleus, and a lesion there produces a smooth pursuit deficit toward the side of the lesion, identical to that produced by a cerebellar floccular lesion."
+  ],
+  "related": [
+   "Corticopontine tract (frontal)",
+   "Corticopontine tract (parietal)",
+   "Middle cerebellar peduncle",
+   "Pons",
+   "Cerebellum",
+   "Flocculus",
+   "Cerebral peduncle",
+   "Occipital lobe"
+  ],
+  "refs": [
+   {
+    "title": "Corticopontine visual projections in macaque monkeys",
+    "authors": "Glickstein M et al.",
+    "year": 1980,
+    "pmid": "7381057"
+   },
+   {
+    "title": "Prelunate, occipitotemporal, and parahippocampal projections to the basis pontis in rhesus monkey",
+    "authors": "Schmahmann JD et al.",
+    "year": 1993,
+    "pmid": "8276995"
+   },
+   {
+    "title": "The corticopontine projection in the rhesus monkey. Origin and principles of organization",
+    "authors": "Brodal P",
+    "year": 1978,
+    "pmid": "96910"
+   },
+   {
+    "title": "Visual pontocerebellar projections in the macaque",
+    "authors": "Glickstein M et al.",
+    "year": 1994,
+    "pmid": "7852626"
+   }
+  ]
+ },
+ "Corticostriatal tract (posterior)": {
+  "summary": "The posterior corticostriatal tract collects fibres from the parietal, occipital and posterior temporal cortex and carries them forward and downward, through the external and internal capsules and beneath the lateral ventricle, to the body and tail of the caudate nucleus and the posterior putamen. It is the sensory and visual half of the cortex's projection to the striatum.",
+  "why": "The basal ganglia can only select actions on the basis of what the cortex tells them about the world, and the posterior corticostriatal tract is how visual, spatial, tactile and auditory information reaches the striatum. Its organisation shows that the striatum is not merely a motor structure, and its disruption is part of what goes wrong in Huntington's disease, Tourette syndrome and visual-hallucination syndromes.",
+  "function": "Yeterian and Pandya traced projections from the parietal association areas to the dorsal caudate and putamen along their length, with somatosensory areas ending in the putamen near the motor cortex terminals, and from extrastriate visual areas of the occipital and temporal lobes to the tail of the caudate and the ventral putamen. Saint-Cyr, Ungerleider and Desimone showed that the inferior temporal 'what' stream and the posterior parietal 'where' stream keep their separation inside the striatum. Selemon and Goldman-Rakic found that projections from functionally related cortical areas interdigitate in longitudinal bands, so that parietal and prefrontal areas connected to each other converge on the same striatal territory. The tract's fibres mainly form excitatory glutamatergic synapses on the spines of medium spiny neurons, where dopamine modulates their strength. The information it carries supports the learning of stimulus-response habits (for example that a visual cue calls for a particular action), the striatal component of visual attention and eye movement selection via the caudate tail, and the sensory feedback that the putamen uses during ongoing movement. Choi, Yeo and Buckner's functional connectivity map of the human striatum reproduces this posterior sensory-visual territory.",
+  "lesion": "No discrete syndrome is tied to cutting this tract; its fibres are disrupted by lesions of the parietal and temporal white matter, where they contribute to the neglect, apraxia and visual agnosia produced mainly by the cortical damage. Its striatal targets are, however, clinically important: the tail of the caudate is atrophied early in Huntington's disease along with the head, and in Tourette syndrome and obsessive-compulsive disorder there are alterations in sensorimotor striatal territories that receive parietal input. Strokes of the posterior putamen and caudate body cause contralateral sensory-motor neglect-like deficits and hemidystonia. In Parkinson's disease with visual hallucinations and in dementia with Lewy bodies, reduced visual input to the striatum through this pathway is one of several proposed contributors. Diffusion imaging shows loss of posterior corticostriatal connectivity in schizophrenia and in autism, in proportion to sensorimotor and repetitive-behaviour symptoms.",
+  "connections": {
+   "inputs": [
+    "Superior parietal lobule",
+    "Supramarginal gyrus",
+    "Angular gyrus",
+    "Postcentral gyrus",
+    "Inferior temporal gyrus",
+    "Middle temporal gyrus",
+    "Lateral occipital gyrus (Middle occipital gyrus)"
+   ],
+   "outputs": [
+    "Caudate nucleus",
+    "Putamen"
+   ]
+  },
+  "facts": [
+   "The tail of the caudate nucleus, which curls into the temporal lobe next to the amygdala, exists chiefly to receive visual input from the inferior temporal cortex; its neurons respond to the sight of familiar objects and their learned value.",
+   "In Selemon and Goldman-Rakic's classic study, injections in two cortical areas that were interconnected produced overlapping striatal labelling, while unconnected areas labelled separate bands, suggesting the striatum integrates what the cortex already treats as related.",
+   "Corticostriatal synapses show long-term potentiation and depression that depend on dopamine, which is how a reward can strengthen the link between a sensory cue arriving on this tract and the action it should trigger.",
+   "The corticostriatal projection is the largest single input to the striatum, outnumbering thalamic and dopaminergic inputs several-fold; each medium spiny neuron receives thousands of cortical synapses."
+  ],
+  "related": [
+   "Corticostriatal tract (anterior)",
+   "Corticostriatal tract (superior)",
+   "Caudate nucleus",
+   "Putamen",
+   "Corpus striatum",
+   "Superior parietal lobule",
+   "Inferior temporal gyrus",
+   "Superior longitudinal fasciculus II"
+  ],
+  "refs": [
+   {
+    "title": "Striatal connections of the parietal association cortices in rhesus monkeys",
+    "authors": "Yeterian EH et al.",
+    "year": 1993,
+    "pmid": "8331211"
+   },
+   {
+    "title": "Longitudinal topography and interdigitation of corticostriatal projections in the rhesus monkey",
+    "authors": "Selemon LD et al.",
+    "year": 1985,
+    "pmid": "2983048"
+   },
+   {
+    "title": "Organization of visual cortical inputs to the striatum and subsequent outputs to the pallido-nigral complex in the monkey",
+    "authors": "Saint-Cyr JA et al.",
+    "year": 1990,
+    "pmid": "1698830"
+   },
+   {
+    "title": "Corticostriatal circuitry",
+    "authors": "Haber SN",
+    "year": 2016,
+    "pmid": "27069376"
+   },
+   {
+    "title": "The organization of the human striatum estimated by intrinsic functional connectivity",
+    "authors": "Choi EY et al.",
+    "year": 2012,
+    "pmid": "22832566"
+   }
+  ]
+ },
+ "Inferior cerebellar peduncle": {
+  "summary": "The inferior cerebellar peduncle, or restiform body, is the thick rope of fibres that runs up the back of the medulla and turns sharply into the cerebellum on each side. It carries information from the spinal cord, the inferior olive and the vestibular system into the cerebellum, and cerebellar output back to the vestibular nuclei.",
+  "why": "It is the cerebellum's channel for sensing the body and correcting its errors: the spinal fibres tell the cerebellum what the muscles and joints are doing, and the olivary fibres deliver the climbing fibre teaching signal that drives motor learning. It is damaged in the lateral medullary stroke, and its loss is what makes those patients lurch to one side.",
+  "function": "The peduncle has two parts. The large restiform body is purely afferent. It carries the dorsal spinocerebellar tract from Clarke's column, relaying muscle spindle and tendon organ information from the leg and trunk; the cuneocerebellar tract with the same information from the arm; the olivocerebellar fibres, the largest single component, which cross from the contralateral inferior olive and end as climbing fibres on Purkinje cells of the whole cerebellum, with a precise topography that Sugihara and Shinoda mapped onto molecular compartments; reticulocerebellar fibres; and trigeminocerebellar fibres from the face. The smaller juxtarestiform body, lying medially, is the two-way link with the vestibular system: primary vestibular afferents and secondary fibres from the vestibular nuclei enter the flocculonodular lobe and vermis, and Purkinje cell and fastigial nucleus axons leave to reach the vestibular nuclei and reticular formation. Oscarsson's work showed that the spinocerebellar tracts convey not raw sensation but information about the activity of spinal reflex circuits. In sum, the peduncle brings the cerebellum the current state of the body and the vestibular sense of head motion, and gives it the error signal to update its internal models.",
+  "lesion": "The peduncle is infarcted in the lateral medullary (Wallenberg) syndrome from vertebral or posterior inferior cerebellar artery occlusion; the resulting ipsilateral limb and gait ataxia, with lateropulsion (a sense of being pulled toward the lesion side), is the peduncle's contribution to that syndrome, alongside vertigo and nystagmus from the vestibular nuclei next door. Kim's study of 130 patients found ataxia in over 90 percent. Experimental section of the peduncle in animals produces the same ipsilateral ataxia and abolishes the climbing fibre input, so that the cerebellum can no longer learn from errors; the olivocerebellar fibres are also lost in the olivopontocerebellar form of multiple system atrophy and in some spinocerebellar ataxias, and the dorsal spinocerebellar fibres degenerate in Friedreich's ataxia, which is why those patients lose position sense as well as coordination. Tumours of the fourth ventricle, Chiari malformation and demyelinating plaques in multiple sclerosis involve the peduncle and produce nystagmus with ataxia. Surgery for lateral medullary or fourth-ventricular lesions must avoid it.",
+  "connections": {
+   "inputs": [
+    "Olive",
+    "Vestibular nerve",
+    "Vestibular nuclei",
+    "Medulla oblongata",
+    "Trigeminal nerve (V)"
+   ],
+   "outputs": [
+    "Cerebellum",
+    "Flocculus",
+    "Nodule of vermis",
+    "Uvula of vermis",
+    "Lingula of cerebellum",
+    "Vestibular nuclei"
+   ]
+  },
+  "facts": [
+   "The peduncle is named the restiform body, 'rope-like body', because on the back of the medulla it looks like a thick cord running up into the cerebellum.",
+   "Every Purkinje cell in the cerebellum, about 15 million in humans, receives its single climbing fibre through this peduncle from the opposite inferior olive; the olive's crossing fibres make up most of the bundle.",
+   "Climbing fibres fire only about once a second, but each impulse produces a complex spike in the Purkinje cell that can rewrite the strength of thousands of parallel fibre synapses, a mechanism Ito proposed and De Zeeuw's group confirmed.",
+   "Unlike the middle and superior peduncles, the inferior peduncle carries fibres in both directions, so a single lesion cuts the cerebellum off from the spinal cord and disconnects its output to the vestibular nuclei at the same time.",
+   "Lateropulsion, the compulsion to fall or veer toward the side of the lesion, is one of the most specific signs of lateral medullary infarction and reflects the loss of this peduncle together with the vestibular nuclei."
+  ],
+  "related": [
+   "Middle cerebellar peduncle",
+   "Superior cerebellar peduncle",
+   "Olive",
+   "Vestibular nuclei",
+   "Medulla oblongata",
+   "Cerebellum",
+   "Flocculus",
+   "Posterior inferior cerebellar artery"
+  ],
+  "refs": [
+   {
+    "title": "Functional organization of the spino- and cuneocerebellar tracts",
+    "authors": "Oscarsson O",
+    "year": 1965,
+    "pmid": "14337566"
+   },
+   {
+    "title": "Microcircuitry and function of the inferior olive",
+    "authors": "De Zeeuw CI et al.",
+    "year": 1998,
+    "pmid": "9735947"
+   },
+   {
+    "title": "Molecular, topographic, and functional organization of the cerebellar cortex: a study with combined aldolase C and olivocerebellar labeling",
+    "authors": "Sugihara I et al.",
+    "year": 2004,
+    "pmid": "15470143"
+   },
+   {
+    "title": "Pure lateral medullary infarction: clinical-radiological correlation of 130 acute, consecutive patients",
+    "authors": "Kim JS",
+    "year": 2003,
+    "pmid": "12805095"
+   }
+  ]
+ },
+ "Middle cerebellar peduncle": {
+  "summary": "The middle cerebellar peduncle, or brachium pontis, is the largest of the three peduncles, a broad bundle that sweeps from the side of the pons into the cerebellar hemisphere. It consists almost entirely of the axons of pontine nuclei crossing to the opposite cerebellum, and it is the only purely afferent peduncle.",
+  "why": "This is how the cerebral cortex talks to the cerebellum. Every plan formed in the motor, premotor, parietal and prefrontal cortex is copied to the pontine nuclei and relayed through this peduncle, so that the cerebellum can predict the consequences of the plan and adjust it. With about 20 million fibres a side it is one of the largest tracts in the brain, and its degeneration is a signature of several diseases.",
+  "function": "Cortical axons from the frontal, parietal, occipital and temporal lobes descend through the internal capsule and cerebral peduncle and end on pontine neurons; these send their axons across the midline as the transverse pontine fibres, which gather laterally into the peduncle and fan out over the cerebellar hemisphere and vermis as mossy fibres. Brodal and Bjaalie showed that the topography is not a simple map: each cortical area projects to several patches of pontine nuclei, and the cerebellar cortex receives converging patches, allowing integration of related cortical signals. Motor and premotor inputs reach the anterior lobe and lobule VIII; parietal and prefrontal inputs reach the posterior lobe (Crus I and II), which Strick's work shows forms closed loops with prefrontal cortex; visual motion inputs reach the paraflocculus and vermis. Through this route the cerebellum receives the efference copy it needs to build forward models of movement, timing and, increasingly it seems, thought and language. A few fibres from the reticular formation and the nucleus reticularis tegmenti pontis join the bundle.",
+  "lesion": "Infarction of the peduncle, usually from occlusion of the anterior inferior cerebellar artery or of a long circumferential branch of the basilar, causes ipsilateral limb ataxia, dysarthria and nystagmus, often with deafness and facial weakness from the neighbouring nerves and nuclei (Lee and colleagues noted sudden deafness as a presenting sign). Bilateral symmetric signal change in the peduncles on MRI is the 'middle cerebellar peduncle sign', characteristic of fragile X-associated tremor/ataxia syndrome, a late-onset disorder in carriers of the fragile X premutation that Hagerman and Jacquemont described in 2001 to 2003, and also seen in multiple system atrophy (with the 'hot cross bun' sign in the pons), in spinocerebellar ataxias, and in some toxic and metabolic disorders. Multiple sclerosis plaques and adult-onset demyelinating diseases frequently involve the peduncle. Tumours of the cerebellopontine angle press on it, and vestibular schwannoma surgery through the retrosigmoid approach passes just behind it. Section of the peduncle in animals reproduces the deficits of cerebellar hemisphere lesions, confirming that the cortex has no other major route into the cerebellum.",
+  "connections": {
+   "inputs": [
+    "Pons",
+    "Corticopontine tract (frontal)",
+    "Corticopontine tract (parietal)",
+    "Corticopontine tract (occipital)"
+   ],
+   "outputs": [
+    "Cerebellum",
+    "Anterior quadrangular lobule",
+    "Posterior quadrangular lobule",
+    "Superior semilunar lobule",
+    "Inferior semilunar lobule",
+    "Biventral lobule"
+   ]
+  },
+  "facts": [
+   "The middle cerebellar peduncle contains about 20 million fibres on each side, far more than the roughly one million of the corticospinal tract; the cortex sends more information to the cerebellum than it does to the spinal cord.",
+   "Because pontine fibres cross before entering the peduncle, and cerebellar output crosses again in the superior peduncle, each cerebellar hemisphere works with the opposite cerebral cortex and the same-side body.",
+   "The 'MCP sign' of high T2 signal in both peduncles on MRI led to the recognition of fragile X-associated tremor/ataxia syndrome, a condition affecting grandfathers of children with fragile X syndrome that had been mistaken for Parkinson's or essential tremor.",
+   "Brodal's dissections showed that the pontine nuclei receive from almost the entire cerebral cortex, including prefrontal and temporal areas with no obvious motor role, an early anatomical hint that the cerebellum contributes to cognition."
+  ],
+  "related": [
+   "Pons",
+   "Inferior cerebellar peduncle",
+   "Superior cerebellar peduncle",
+   "Corticopontine tract (frontal)",
+   "Corticopontine tract (parietal)",
+   "Cerebellum",
+   "Anterior inferior cerebellar artery",
+   "Cerebellar peduncles"
+  ],
+  "refs": [
+   {
+    "title": "Salient anatomic features of the cortico-ponto-cerebellar pathway",
+    "authors": "Brodal P et al.",
+    "year": 1997,
+    "pmid": "9193147"
+   },
+   {
+    "title": "Fragile X premutation tremor/ataxia syndrome: molecular, clinical, and neuroimaging correlates",
+    "authors": "Jacquemont S et al.",
+    "year": 2003,
+    "pmid": "12638084"
+   },
+   {
+    "title": "Sudden deafness and anterior inferior cerebellar artery infarction",
+    "authors": "Lee H et al.",
+    "year": 2002,
+    "pmid": "12468774"
+   },
+   {
+    "title": "Cerebellum: connections and functions",
+    "authors": "Glickstein M et al.",
+    "year": 2008,
+    "pmid": "19002543"
+   }
+  ]
+ },
+ "Reticulospinal tract": {
+  "summary": "The reticulospinal tracts descend from the reticular formation of the pons and medulla through the spinal cord to end on interneurons and motor neurons at every level. The pontine (medial) tract runs in the ventral funiculus and favours extensor and axial muscles; the medullary (lateral) tract runs in the ventrolateral funiculus and has broader, often inhibitory, effects.",
+  "why": "Long overshadowed by the corticospinal tract, the reticulospinal system is the brain's main pathway for posture, locomotion, gross limb movements and the anticipatory adjustments that keep us from falling when we reach for something. It also carries the startle response and the muscle paralysis of dreaming sleep, and after a stroke it is the pathway through which much of the recovery of arm strength occurs.",
+  "function": "Reticulospinal neurons receive convergent input from the motor and premotor cortex (corticoreticular fibres), the cerebellum via the fastigial nucleus, the vestibular nuclei, the superior colliculus and the basal ganglia through the pedunculopontine nucleus. Their axons branch widely, often to both sides of the cord and to several segments, and end on the interneurons and motor neurons that control axial and proximal muscles; Riddle, Edgley and Baker found in monkeys that they also make direct connections with the motor neurons of hand muscles. In the classic experiments of Lawrence and Kuypers, monkeys whose pyramidal tracts had been cut could still walk, climb and reach using the reticulospinal and other brainstem pathways; only individual finger movements were permanently lost. Matsuyama and Drew showed that the pathway carries the rhythmic commands for stepping from the mesencephalic locomotor region and that it produces the postural adjustments that precede a voluntary limb movement. Reticulospinal neurons in the caudal pontine reticular nucleus mediate the acoustic startle reflex, while a separate medullary population, driven from the pons during REM sleep, inhibits motor neurons to produce the atonia of dreams. Sherrington's decerebrate rigidity results when the inhibitory medullary component is cut off from its cortical drive while the pontine excitatory component keeps going.",
+  "lesion": "Spinal cord lesions that damage the reticulospinal tracts along with the corticospinal tract produce the spasticity, hyperreflexia and loss of postural control of upper motor neuron syndromes; the balance between the pontine (excitatory) and medullary (inhibitory) components determines whether the picture is flexor or extensor. Lesions above the vestibular nuclei release decerebrate posturing, with rigid extension of all four limbs, a grave sign of midbrain or pontine damage in comatose patients. Loss of the REM atonia pathway in the pontomedullary reticular formation, seen in REM sleep behaviour disorder, lets patients act out their dreams and predicts synucleinopathies such as Parkinson's disease. Exaggerated startle in hyperekplexia and in some brainstem lesions reflects the startle circuit. Zaaimi and Baker found that after corticospinal lesions in monkeys the reticulospinal connections to arm motor neurons strengthen, and human work suggests that recovered grip strength after stroke, often accompanied by unwanted flexor synergies, comes largely from this pathway. Damage to the pathway's brainstem origin in lateral medullary infarction contributes to the ipsilateral limb ataxia and to the hiccups and autonomic disturbance of that syndrome.",
+  "connections": {
+   "inputs": [
+    "Precentral gyrus",
+    "Superior frontal gyrus",
+    "Cerebellum",
+    "Vestibular nuclei",
+    "Superior colliculus",
+    "Pons",
+    "Medulla oblongata",
+    "Central nucleus"
+   ],
+   "outputs": []
+  },
+  "facts": [
+   "Lawrence and Kuypers's 1968 monkeys with both pyramidal tracts cut recovered walking, climbing and reaching within weeks, proving that the reticulospinal and other brainstem pathways can run most of the motor repertoire; only fractionated finger movements were lost for good.",
+   "The acoustic startle reflex, the whole-body jump to a sudden noise, runs through only a handful of synapses: cochlear nucleus to reticular formation to spinal motor neurons, with a latency of under 10 milliseconds in rats.",
+   "The muscle paralysis of REM sleep, which stops us acting out dreams, is generated by reticulospinal neurons in the ventromedial medulla releasing glycine and GABA onto motor neurons; cats with this circuit destroyed by Jouvet stalked imaginary prey while asleep.",
+   "Sherrington's decerebrate cat of 1898, with its rigidly extended limbs, remains the standard demonstration that the brainstem alone can generate powerful antigravity tone.",
+   "In humans, a loud noise can shorten reaction time and increase the force of a prepared movement (the StartReact effect), which is taken as evidence that the reticulospinal system holds a copy of the motor plan."
+  ],
+  "related": [
+   "Corticospinal tract",
+   "Vestibular nuclei",
+   "Pons",
+   "Medulla oblongata",
+   "Superior colliculus",
+   "Cerebellum",
+   "Precentral gyrus",
+   "Brainstem"
+  ],
+  "refs": [
+   {
+    "title": "The primate reticulospinal tract, hand function and functional recovery",
+    "authors": "Baker SN",
+    "year": 2011,
+    "pmid": "21878519"
+   },
+   {
+    "title": "The functional organization of the motor system in the monkey. II. The effects of lesions of the descending brain-stem pathways",
+    "authors": "Lawrence DG et al.",
+    "year": 1968,
+    "pmid": "4966860"
+   },
+   {
+    "title": "Direct and indirect connections with upper limb motoneurons from the primate reticulospinal tract",
+    "authors": "Riddle CN et al.",
+    "year": 2009,
+    "pmid": "19369568"
+   },
+   {
+    "title": "Locomotor role of the corticoreticular-reticulospinal-spinal interneuronal system",
+    "authors": "Matsuyama K et al.",
+    "year": 2004,
+    "pmid": "14653169"
+   },
+   {
+    "title": "Reticulospinal systems for tuning motor commands",
+    "authors": "Brownstone RM et al.",
+    "year": 2018,
+    "pmid": "29720934"
+   }
+  ]
+ },
+ "Superior thalamic radiation": {
+  "summary": "The superior thalamic radiation is the bundle of fibres that connects the ventral nuclei of the thalamus with the precentral and postcentral gyri. It rises through the posterior limb of the internal capsule and the corona radiata to reach the motor and somatosensory cortex, carrying touch and proprioception up and motor-related thalamic signals to the motor strip.",
+  "why": "It is the last leg of the sensory pathway from the body to the brain and the route through which the cerebellum and basal ganglia reach the motor cortex. A small lesion here causes a pure sensory stroke; a slightly larger one abolishes sensation over half the body and can leave the patient with a burning central pain that never resolves.",
+  "function": "Ascending fibres come from the ventral posterolateral nucleus, which receives the medial lemniscus and spinothalamic tract from the body, and the ventral posteromedial nucleus, which receives the trigeminal pathways from the face; they end in the postcentral gyrus in strict somatotopic order, with Jones and Friedman showing that the different submodalities (skin, deep, muscle) project to different cytoarchitectonic strips of the sensory cortex. Fibres from the ventral lateral nucleus, which relays cerebellar output, and from the ventral anterior nucleus, which relays pallidal and nigral output, end in the precentral gyrus and premotor cortex, delivering the cerebellum's timing corrections and the basal ganglia's action selection to the neurons that drive the corticospinal tract. Descending corticothalamic fibres, which outnumber the ascending ones, return from layer VI of these cortices to the same nuclei and to the thalamic reticular nucleus, sharpening and gating the relay. Behrens's diffusion imaging in humans reproduced this pattern, with the precentral and postcentral gyri connected preferentially to the ventral thalamus. Through this radiation a touch on the finger reaches consciousness, and the intention to move it is refined before it becomes a command.",
+  "lesion": "Infarction of the posterior limb of the internal capsule or the ventral posterior thalamus (inferolateral or thalamogeniculate artery) causes contralateral hemianaesthesia of the face, arm and leg, sometimes as a pure sensory stroke without weakness; when the lesion is small it may affect only the hand and mouth (the cheiro-oral syndrome). Dejerine and Roussy described in 1906 the thalamic syndrome that can follow: after the sensory loss partially recovers, patients develop a severe spontaneous burning pain and exaggerated, unpleasant responses to light touch on the affected side; central post-stroke pain of this kind occurs in about 8 percent of stroke patients and is notoriously hard to treat (Klit, Finnerup and Jensen). Involvement of the motor fibres adds hemiparesis and, when the ventral lateral nucleus is damaged, an ataxic hemiparesis or the 'thalamic hand' with dystonic posturing. Bogousslavsky's series of thalamic infarcts mapped these syndromes to the thalamic arterial territories. Thalamotomy of the ventral intermediate nucleus, and now focused ultrasound, deliberately interrupt the cerebellar fibres of this radiation to abolish essential tremor.",
+  "connections": {
+   "inputs": [
+    "Ventral lateroventral nucleus",
+    "Ventral laterodorsal nucleus",
+    "Ventral anterior nucleus",
+    "Precentral gyrus",
+    "Postcentral gyrus",
+    "Paracentral gyrus and sulcus"
+   ],
+   "outputs": [
+    "Precentral gyrus",
+    "Postcentral gyrus",
+    "Paracentral gyrus and sulcus",
+    "Ventral lateroventral nucleus",
+    "Ventral laterodorsal nucleus"
+   ]
+  },
+  "facts": [
+   "The fibres from cortex back to thalamus outnumber those going up by nearly ten to one, so most of this radiation is the cortex talking to the thalamus rather than the other way round.",
+   "Jules Dejerine and Gustave Roussy's 1906 description of the thalamic syndrome, with its intolerable pain after a stroke that had seemed to be improving, remains one of the most feared complications of a small thalamic infarct.",
+   "Somatotopy is preserved in the radiation so faithfully that a millimetre-scale lesion can numb only the thumb and the corner of the mouth, the cheiro-oral syndrome.",
+   "Focused ultrasound thalamotomy, approved in 2016 for essential tremor, burns a few millimetres of the ventral intermediate nucleus and its outgoing fibres in this radiation without opening the skull."
+  ],
+  "related": [
+   "Ventral lateroventral nucleus",
+   "Ventral laterodorsal nucleus",
+   "Ventral anterior nucleus",
+   "Postcentral gyrus",
+   "Precentral gyrus",
+   "Medial lemniscus",
+   "Anterior thalamic radiation",
+   "Posterior thalamic radiation"
+  ],
+  "refs": [
+   {
+    "title": "Non-invasive mapping of connections between human thalamus and cortex using diffusion imaging",
+    "authors": "Behrens TE et al.",
+    "year": 2003,
+    "pmid": "12808459"
+   },
+   {
+    "title": "Projection pattern of functional components of thalamic ventrobasal complex on monkey somatosensory cortex",
+    "authors": "Jones EG et al.",
+    "year": 1982,
+    "pmid": "7119861"
+   },
+   {
+    "title": "Central post-stroke pain: clinical characteristics, pathophysiology, and management",
+    "authors": "Klit H et al.",
+    "year": 2009,
+    "pmid": "19679277"
+   },
+   {
+    "title": "Thalamic infarcts: clinical syndromes, etiology, and prognosis",
+    "authors": "Bogousslavsky J et al.",
+    "year": 1988,
+    "pmid": "3368064"
+   }
+  ]
+ },
+ "Meninges": {
+  "summary": "The meninges are the three membranes that wrap the brain and spinal cord: the tough outer dura mater lining the skull, the delicate arachnoid beneath it, and the thin pia mater clinging to the surface of the brain. Between arachnoid and pia is the subarachnoid space, filled with cerebrospinal fluid, through which the brain's arteries and veins travel.",
+  "why": "The meninges cushion the brain in fluid, hold its blood vessels, return cerebrospinal fluid to the blood, and form a barrier and immune checkpoint between the brain and the rest of the body. They are also where some of the most dramatic emergencies in medicine happen: meningitis, subarachnoid haemorrhage from a burst aneurysm, and the subdural and extradural haematomas of head injury.",
+  "function": "The dura has two layers; the outer one is the periosteum of the skull and the inner one folds inward to form the falx cerebri and tentorium cerebelli, which partition the cranial cavity and limit brain movement, while the venous sinuses run between the layers. The dura is innervated by the trigeminal nerve and is the only intracranial structure whose stretching or inflammation produces headache. The arachnoid is a thin, avascular layer joined to the pia by a web of trabeculae; its barrier cell layer, sealed by tight junctions, is the true barrier between blood in the dura and cerebrospinal fluid. Arachnoid granulations protrude into the venous sinuses and return cerebrospinal fluid to the blood. The pia follows every fold of the brain, sheathes the vessels as they enter the cortex, and defines the perivascular spaces through which fluid and solutes move. Weller's work traced how interstitial fluid drains along basement membranes of arteries to the cervical lymph nodes, and the rediscovery of dural lymphatic vessels by Louveau and Aspelund in 2015 revealed a route for immune cells and antigens. In development the meninges secrete retinoic acid and other signals that regulate cortical neurogenesis and vascular growth. Haines showed that the 'subdural space' is not a real space but a plane of weak cells at the dura-arachnoid interface that opens only in injury.",
+  "lesion": "Bacterial meningitis, most often from pneumococcus or meningococcus, inflames the pia-arachnoid and cerebrospinal fluid, producing fever, headache, neck stiffness and clouded consciousness within hours; even with antibiotics about one in five adults dies and survivors may be left deaf or with cognitive deficits. Tuberculous and fungal meningitis settle at the base of the brain and strangle the cranial nerves and arteries. Subarachnoid haemorrhage from a ruptured aneurysm fills the subarachnoid space with blood, producing a thunderclap headache and, days later, vasospasm and hydrocephalus. Tearing of bridging veins in the subdural plane, common in the elderly and in infants who are shaken, causes subdural haematoma; tearing of the middle meningeal artery in a skull fracture causes extradural haematoma with a lucid interval before collapse. Meningiomas, arising from arachnoid cap cells, are the most common primary intracranial tumour and are usually benign but can compress the brain and invade the sinuses. Leptomeningeal spread of cancer seeds the subarachnoid space with tumour cells. Loss of cerebrospinal fluid through a dural tear causes low-pressure headache, while impaired absorption causes communicating hydrocephalus. Dural puncture for spinal anaesthesia or lumbar puncture, and pachymeningeal thickening in IgG4 disease and sarcoidosis, are other meningeal problems.",
+  "connections": {
+   "inputs": [
+    "Trigeminal nerve (V)",
+    "Ophthalmic nerve",
+    "Meningeal branch of maxillary nerve",
+    "Vagus nerve (X)"
+   ],
+   "outputs": [
+    "Superior sagittal sinus",
+    "Transverse sinus",
+    "Cavernous sinus",
+    "Choroid plexus"
+   ]
+  },
+  "facts": [
+   "The names come from medieval Arabic-to-Latin translations: dura mater, 'hard mother', and pia mater, 'tender mother', reflect the Arabic idiom of calling a protective covering a mother.",
+   "There is normally no subdural space; Haines showed in 1991 that subdural haematomas form by splitting a layer of fragile 'dural border cells', not by filling a pre-existing gap.",
+   "Dural lymphatic vessels running alongside the venous sinuses, first described by Mascagni in 1787 and forgotten, were rediscovered in 2015 and have reshaped ideas about brain immunity and waste clearance.",
+   "Brain tissue itself cannot feel pain; the headache of meningitis, migraine and brain tumours arises from the trigeminal nerve endings in the dura and its vessels.",
+   "Meningiomas make up more than a third of all primary brain tumours, are two to three times more common in women, and are sometimes found incidentally in about 1 percent of adults on MRI."
+  ],
+  "related": [
+   "Dura",
+   "Pia",
+   "Falx cerebri",
+   "Tentorium cerebelli",
+   "Choroid plexus",
+   "Superior sagittal sinus",
+   "Trigeminal nerve (V)",
+   "Ventricular system"
+  ],
+  "refs": [
+   {
+    "title": "The meninges as barriers and facilitators for the movement of fluid, cells and pathogens related to the rodent and human CNS",
+    "authors": "Weller RO et al.",
+    "year": 2018,
+    "pmid": "29368214"
+   },
+   {
+    "title": "Structural and functional features of central nervous system lymphatic vessels",
+    "authors": "Louveau A et al.",
+    "year": 2015,
+    "pmid": "26030524"
+   },
+   {
+    "title": "On the question of a subdural space",
+    "authors": "Haines DE",
+    "year": 1991,
+    "pmid": "2064027"
+   },
+   {
+    "title": "Community-acquired bacterial meningitis in adults",
+    "authors": "van de Beek D et al.",
+    "year": 2006,
+    "pmid": "16394301"
+   },
+   {
+    "title": "EANO guidelines for the diagnosis and treatment of meningiomas",
+    "authors": "Goldbrunner R et al.",
+    "year": 2016,
+    "pmid": "27599143"
+   }
+  ]
+ },
+ "Pia": {
+  "summary": "The pia mater is the innermost of the three meninges, a translucent film only a cell or two thick that clings to the surface of the brain and spinal cord and follows every gyrus into the depths of every sulcus. It carries the small blood vessels that enter the brain and, with the arachnoid, forms the leptomeninges.",
+  "why": "Thin as it is, the pia is the interface between the brain and its fluid environment. It sheathes each artery as it dives into the cortex, creating the perivascular spaces along which cerebrospinal fluid enters the brain and waste leaves, the 'glymphatic' route that may matter for clearing the proteins that accumulate in Alzheimer's disease. It also gives rise to the choroid plexus that makes cerebrospinal fluid in the first place.",
+  "function": "The pia is composed of flattened fibroblast-like cells resting on a basement membrane that abuts the glia limitans, the layer of astrocyte endfeet that seals the surface of the brain. Zhang, Inman and Weller showed that the pia is reflected onto the arteries and veins of the subarachnoid space, so that vessels entering the cortex carry a pial sleeve with them, and the perivascular (Virchow-Robin) space between this sleeve and the vessel wall communicates with the subarachnoid space around arteries but is open to the brain's interstitial fluid around veins. Iliff and Nedergaard's tracer studies in mice showed cerebrospinal fluid moving into the brain along arterial perivascular spaces, driven partly by arterial pulsation (Mestre), exchanging with interstitial fluid via astrocyte water channels, and leaving along veins, and proposed this as the brain's waste-clearance system, which is most active in sleep. Weller's group has traced a complementary outward route for solutes along the basement membranes of artery walls to the cervical lymph nodes. The pia also contributes signals during development: Siegenthaler found that retinoic acid from the meninges controls the switch of cortical progenitors to neuron production. Where the pia and its vessels invaginate into the ventricles they form the choroid plexus, the source of most cerebrospinal fluid.",
+  "lesion": "Leptomeningitis, whether bacterial, viral, tuberculous or fungal, is inflammation of the pia and arachnoid; the exudate collects in the subarachnoid space and along pial vessels, causing the cortical vein thrombosis and infarction that account for much of the damage in bacterial meningitis. Leptomeningeal carcinomatosis, the seeding of the pia by breast, lung, melanoma or lymphoma cells, causes cranial nerve palsies, radicular pain and hydrocephalus and carries a poor prognosis. Superficial siderosis, the deposition of iron in the pia and outer brain after chronic subarachnoid bleeding, produces progressive deafness and ataxia. Enlarged perivascular spaces are common on MRI, mostly harmless, but their number correlates with small-vessel disease and possibly with impaired glymphatic clearance in dementia. Cerebral amyloid angiopathy deposits amyloid in the walls of pial and cortical arteries, causing lobar haemorrhages and, Weller argues, blocking the perivascular drainage route so that more amyloid accumulates. In the spinal cord, the pia thickens into the denticulate ligaments and the filum terminale, and a tethered filum can cause neurological deficits in children. Pial arteriovenous fistulas and the surface bleeding of cortical contusions are further pial pathologies; the pia is also what surgeons preserve when removing a tumour subpially to protect the underlying cortex.",
+  "connections": {
+   "inputs": [],
+   "outputs": [
+    "Choroid plexus",
+    "Neo-cortex",
+    "Cerebellum",
+    "Brainstem"
+   ]
+  },
+  "facts": [
+   "The pia is so thin and adherent that it cannot be peeled from the brain; anatomists remove the arachnoid and its vessels together and the pia stays behind as a glistening surface.",
+   "Perivascular spaces were described by Rudolf Virchow in 1851 and Charles Robin in 1859; a century and a half later they turned out to be the highways of the glymphatic system.",
+   "The glymphatic clearance of tracers from the mouse brain is roughly doubled during sleep, one of the strongest experimental hints as to why sleep is necessary.",
+   "The choroid plexus, which makes about half a litre of cerebrospinal fluid a day, is simply pia and its capillaries pushed into the ventricles and covered by ependyma.",
+   "Cerebrospinal fluid can enter the brain along arteries and leave along veins, but solutes also travel outward within the artery walls themselves, in the opposite direction to blood flow, a route that Weller's group showed is blocked by amyloid in Alzheimer's disease."
+  ],
+  "related": [
+   "Meninges",
+   "Dura",
+   "Choroid plexus",
+   "Lateral ventricle",
+   "Fourth ventricle",
+   "Superior sagittal sinus",
+   "Neo-cortex",
+   "Ventricular system"
+  ],
+  "refs": [
+   {
+    "title": "Interrelationships of the pia mater and the perivascular (Virchow-Robin) spaces in the human cerebrum",
+    "authors": "Zhang ET et al.",
+    "year": 1990,
+    "pmid": "2254158"
+   },
+   {
+    "title": "The cranial arachnoid and pia mater in man: anatomical and ultrastructural observations",
+    "authors": "Alcolado R et al.",
+    "year": 1988,
+    "pmid": "3374751"
+   },
+   {
+    "title": "A paravascular pathway facilitates CSF flow through the brain parenchyma and the clearance of interstitial solutes, including amyloid beta",
+    "authors": "Iliff JJ et al.",
+    "year": 2012,
+    "pmid": "22896675"
+   },
+   {
+    "title": "Retinoic acid from the meninges regulates cortical neuron generation",
+    "authors": "Siegenthaler JA et al.",
+    "year": 2009,
+    "pmid": "19879845"
+   },
+   {
+    "title": "The glymphatic pathway in neurological disorders",
+    "authors": "Rasmussen MK et al.",
+    "year": 2018,
+    "pmid": "30353860"
+   }
+  ]
+ },
+ "Septum pellucidum": {
+  "summary": "The septum pellucidum is a thin, translucent double membrane that stretches vertically between the underside of the corpus callosum and the top of the fornix, separating the frontal horns and bodies of the two lateral ventricles. It is made of two glial and neuronal leaflets that fuse in most people during infancy, sometimes leaving a fluid-filled gap called the cavum septi pellucidi.",
+  "why": "Though it has little function of its own, the septum pellucidum is a sensitive indicator of how the front of the brain formed and what has happened to it since. Its absence points to serious malformations of the forebrain and optic nerves, and a persistent or enlarged cavum is a marker of disturbed development and, in boxers and footballers, of repeated head trauma.",
+  "function": "The septum forms the medial wall of each frontal horn and body of the lateral ventricle, closing the gap between callosum and fornix; it has no direct neural function, but its base is continuous with the septal nuclei of the basal forebrain, which are part of the limbic system and cholinergic supply to the hippocampus, and it carries a few fibres between the fornix and the callosum. In the fetus the two leaflets are separated by the cavum septi pellucidi, a cerebrospinal-fluid-filled space that communicates with the ventricles; from about the sixth month before birth to the first months after, the leaflets fuse from back to front, driven, it is thought, by growth of the corpus callosum and hippocampus that pulls them together. Its posterior extension, the cavum vergae, closes first. A small cavum persists in a fair proportion of healthy adults and is harmless.",
+  "lesion": "Absence of the septum pellucidum is a red flag on prenatal ultrasound or infant MRI: Barkovich and Norman showed it accompanies septo-optic dysplasia (with hypoplastic optic nerves and pituitary hormone deficiencies, described by de Morsier), holoprosencephaly, agenesis of the corpus callosum, schizencephaly and severe hydrocephalus, so a missing septum demands a search for these conditions (Webb and Dattani). A wide cavum septi pellucidi, by contrast, indicates that the leaflets never fused, which Bodensteiner linked to disturbed brain development in children with developmental delay, and which Nopoulos and Kwon found more often in schizophrenia, suggesting an early disruption of limbic maturation. In adults a cavum can be acquired: Bogdanoff and Natter found it in boxers, where the septum has been repeatedly torn and fenestrated by the pressure waves of blows, and Gardner and colleagues found it in retired professional American football players; a large or fenestrated cavum is a recognised feature of chronic traumatic encephalopathy in McKee's pathological series. Rarely, a cyst of the septum enlarges to block the foramina of Monro and cause hydrocephalus with headaches, requiring endoscopic fenestration. Tumours (septal gliomas, central neurocytomas) and lymphoma can arise in or invade it, and surgeons pass through it when approaching the third ventricle from one lateral ventricle to the other.",
+  "connections": {
+   "inputs": [
+    "Septal nuclei",
+    "Fornix"
+   ],
+   "outputs": [
+    "Septal nuclei"
+   ]
+  },
+  "facts": [
+   "The name means 'transparent wall'; the membrane is thin enough to see through, which is why its absence on an ultrasound is judged by the ventricles running together rather than by seeing the septum itself.",
+   "A cavum septi pellucidi is present in almost every premature infant, in most newborns, and in about 10 to 20 percent of healthy adults, in whom it is a normal variant.",
+   "The cavum is sometimes called the 'fifth ventricle' and the cavum vergae behind it the 'sixth', but neither is lined by ependyma or connected to the ventricular circulation in the normal adult.",
+   "Georges de Morsier coined the term septo-optic dysplasia in 1956 to link the missing septum with small optic nerves; the association with pituitary failure was added later and is now the main clinical concern.",
+   "In boxers the septum can be torn into a fenestrated sheet, and Bogdanoff and Natter proposed the resulting cavum as a marker of the 'punch-drunk' syndrome long before chronic traumatic encephalopathy was defined pathologically."
+  ],
+  "related": [
+   "Lateral ventricle",
+   "Fornix",
+   "Corpus callosum",
+   "Septal nuclei",
+   "Third ventricle",
+   "Walls of lateral ventricle",
+   "Optic chiasm",
+   "Ventricular system"
+  ],
+  "refs": [
+   {
+    "title": "The septum pellucidum: normal and abnormal",
+    "authors": "Sarwar M",
+    "year": 1989,
+    "pmid": "2505543"
+   },
+   {
+    "title": "Absence of the septum pellucidum: a useful sign in the diagnosis of congenital brain malformations",
+    "authors": "Barkovich AJ et al.",
+    "year": 1989,
+    "pmid": "2783514"
+   },
+   {
+    "title": "Wide cavum septum pellucidum: a marker of disturbed brain development",
+    "authors": "Bodensteiner JB et al.",
+    "year": 1990,
+    "pmid": "1705800"
+   },
+   {
+    "title": "Incidence of cavum septum pellucidum in adults: a sign of boxer's encephalopathy",
+    "authors": "Bogdanoff B et al.",
+    "year": 1989,
+    "pmid": "2739929"
+   },
+   {
+    "title": "Cavum Septum Pellucidum in Retired American Pro-Football Players",
+    "authors": "Gardner RC et al.",
+    "year": 2016,
+    "pmid": "25970145"
+   }
+  ]
+ },
+ "Cranial nerves": {
+  "summary": "The cranial nerves are the twelve pairs of nerves that arise directly from the brain rather than the spinal cord and leave the skull through its foramina. They carry smell, sight, eye movement, facial sensation and movement, hearing and balance, taste, swallowing, voice, and the parasympathetic supply to the head, chest and abdomen.",
+  "why": "The cranial nerves are the brain's own interface with the head and, through the vagus, with the viscera. Their examination is the fastest way to localise a lesion in the brainstem or skull base, because each nerve has a known nucleus, course and exit, and a combination of palsies points to a specific place. Their disorders range from the commonest facial palsy to the most severe facial pain known.",
+  "function": "The nerves are conventionally numbered from front to back. The olfactory (I) and optic (II) are really extensions of the brain, carrying smell and vision. The oculomotor (III), trochlear (IV) and abducens (VI) move the eyes and, through III, lift the lid and constrict the pupil. The trigeminal (V) carries sensation from the face, mouth and dura and drives the muscles of chewing. The facial (VII) moves the face, carries taste from the front of the tongue and supplies the tear and salivary glands. The vestibulocochlear (VIII) brings hearing and balance. The glossopharyngeal (IX) supplies taste and sensation to the back of the tongue and throat, the parotid gland, and the carotid sinus baroreceptors. The vagus (X) supplies the larynx and pharynx, and the parasympathetic innervation of the heart, lungs and gut. The accessory (XI) turns the head and shrugs the shoulders; the hypoglossal (XII) moves the tongue. Their nuclei sit in columns in the brainstem inherited from the segmental organisation of the spinal cord, with motor columns medial and sensory columns lateral, and cranial nerves III to XII are arranged in order from midbrain to medulla. Developmentally, Northcutt and Gans argued that the sensory ganglia of the cranial nerves arise from neural crest and ectodermal placodes, structures that appeared with the vertebrate head, and Cordes reviewed the genes that pattern each nerve in the hindbrain's rhombomeres.",
+  "lesion": "Single nerve palsies are common: Bell's palsy of the facial nerve, microvascular palsies of III, IV and VI in diabetes, trigeminal neuralgia, vestibular neuritis, and hypoglossal palsy from carotid dissection or tumours at the skull base. Multiple cranial neuropathies localise by their combination. III, IV, VI and the ophthalmic division of V together indicate the cavernous sinus or superior orbital fissure; V, VII and VIII the cerebellopontine angle, typically a vestibular schwannoma; IX, X and XI the jugular foramen (Vernet syndrome), often a glomus tumour; IX to XII the retroparotid space (Collet-Sicard syndrome). Bilateral lower cranial nerve palsies with weakness of the tongue and palate constitute bulbar palsy, seen in motor neuron disease, myasthenia and Guillain-Barré syndrome; the same weakness from upper motor neuron lesions is pseudobulbar palsy, with brisk jaw jerk and emotional lability. Basal meningitis, leptomeningeal cancer, sarcoidosis and skull base fractures pick off several nerves at once. Brainstem lesions produce crossed syndromes, with the cranial nerve palsy on the side of the lesion and the body weakness opposite. Loss of all brainstem cranial nerve reflexes is the clinical basis of brain death. Neurovascular compression at the root entry zone causes trigeminal neuralgia, hemifacial spasm and glossopharyngeal neuralgia, each treatable by microvascular decompression.",
+  "connections": {
+   "inputs": [
+    "Brainstem",
+    "Midbrain",
+    "Pons",
+    "Medulla oblongata",
+    "Corticobulbar tract"
+   ],
+   "outputs": [
+    "Brainstem",
+    "Thalamus",
+    "Cerebellum",
+    "Meninges"
+   ]
+  },
+  "facts": [
+   "Galen described seven cranial nerves in the second century, Vesalius kept seven in 1543, and the modern count of twelve comes from Samuel Thomas von Soemmerring's thesis of 1778; Davis and colleagues traced the naming history.",
+   "The trochlear nerve is the thinnest cranial nerve, the only one to exit from the back of the brainstem, and the only one whose fibres cross completely before leaving.",
+   "The vagus is the longest cranial nerve, running from the medulla to the colon; its name means 'wandering', and stimulating it in the neck is an approved treatment for epilepsy and depression.",
+   "The olfactory nerve is the only cranial nerve whose neurons are replaced throughout life, from stem cells in the nasal lining, and the only sensory pathway that reaches the cortex without passing through the thalamus.",
+   "The facial nerve is the most commonly paralysed cranial nerve, with Bell's palsy affecting roughly one person in 60 over a lifetime, and the recurrent laryngeal branch of the vagus is the nerve most at risk in thyroid surgery.",
+   "Cranial nerves I and II are covered by meninges and are technically tracts of the central nervous system, which is why they never regenerate after injury while the other ten, being peripheral nerves, can."
+  ],
+  "related": [
+   "Nerves",
+   "Trigeminal nerve (V)",
+   "Facial nerve (VII)",
+   "Vestibulocochlear nerve (VIII)",
+   "Vagus nerve (X)",
+   "Hypoglossal nerve (XII)",
+   "Oculomotor nerve (III)",
+   "Brainstem"
+  ],
+  "refs": [
+   {
+    "title": "The naming of the cranial nerves: a historical review",
+    "authors": "Davis MC et al.",
+    "year": 2014,
+    "pmid": "24323823"
+   },
+   {
+    "title": "Imaging of cranial nerves: a pictorial overview",
+    "authors": "Romano N et al.",
+    "year": 2019,
+    "pmid": "30877408"
+   },
+   {
+    "title": "Molecular genetics of cranial nerve development in mouse",
+    "authors": "Cordes SP",
+    "year": 2001,
+    "pmid": "11533729"
+   },
+   {
+    "title": "The genesis of neural crest and epidermal placodes: a reinterpretation of vertebrate origins",
+    "authors": "Northcutt RG et al.",
+    "year": 1983,
+    "pmid": "6346380"
+   }
+  ]
+ },
+ "Vestibulocochlear nerve (VIII)": {
+  "summary": "The vestibulocochlear nerve is the eighth cranial nerve, a purely sensory nerve made of two bundles: the cochlear nerve carrying hearing from the organ of Corti and the vestibular nerve carrying balance from the semicircular canals and otolith organs. Both run from the inner ear through the internal acoustic meatus alongside the facial nerve and enter the brainstem at the cerebellopontine angle.",
+  "why": "It is the only route by which sound and head motion reach the brain. Its cochlear part gives us hearing and speech understanding, its vestibular part keeps our gaze and posture stable; the nerve is the origin of the most common tumour of the cerebellopontine angle, and it is the nerve that cochlear implants stimulate to restore hearing to the deaf.",
+  "function": "The cochlear nerve is formed by the central processes of about 30,000 bipolar spiral ganglion neurons in the modiolus of the cochlea, whose peripheral processes contact the inner hair cells; about 95 percent innervate inner hair cells, one hair cell per fibre, while a small population of thin fibres innervates the outer hair cells. Each fibre is tuned to a characteristic frequency, and the nerve keeps the cochlea's tonotopic order all the way to the cochlear nuclei of the medulla, low frequencies at the core and high on the outside. Fibres encode intensity by firing rate and low frequencies by phase locking to the sound wave, with cycle-by-cycle precision up to a few kilohertz. The vestibular nerve, from the vestibular (Scarpa's) ganglion, has a superior division serving the anterior and horizontal canals and the utricle, and an inferior division serving the posterior canal and the saccule; its fibres fire tonically at around 90 spikes per second and modulate up and down with head acceleration, projecting to the vestibular nuclei and directly to the cerebellum. Efferent fibres from the superior olive travel with the nerve to the outer hair cells and dampen the cochlea's amplifier in loud sound. The nerve is unusual in being myelinated by central oligodendrocytes for most of its short course, so that the transition to Schwann cells (the Obersteiner-Redlich zone) lies well out in the meatus.",
+  "lesion": "Vestibular schwannoma, formerly called acoustic neuroma, arises from the Schwann cells of the vestibular nerve and is the commonest tumour of the cerebellopontine angle; it causes gradual one-sided hearing loss and tinnitus, then unsteadiness, and as it grows it compresses the trigeminal nerve (loss of corneal reflex), the facial nerve, the cerebellum and eventually the brainstem. Bilateral schwannomas define neurofibromatosis type 2. Treatment is observation, radiosurgery or microsurgery, in which preservation of the facial nerve and, when possible, hearing is the main challenge (Carlson and Link; Goldbrunner's EANO guideline). Vestibular neuritis, probably from reactivation of herpes simplex in the ganglion and usually affecting the superior division, causes days of severe vertigo with nystagmus and a positive head impulse test but no deafness. Sensorineural hearing loss from noise, ageing (presbycusis) and ototoxic drugs is mostly loss of hair cells, but the spiral ganglion neurons follow, and 'hidden hearing loss' after noise reflects loss of the cochlear synapses; Spoendlin's counts of human auditory nerve fibres documented the decline with age. Cochlear implants bypass the hair cells and stimulate the surviving nerve fibres directly, and where the nerve itself is absent or destroyed an auditory brainstem implant on the cochlear nucleus is used. Fractures of the temporal bone, meningitis and Ramsay Hunt syndrome can all damage the nerve, as can basal meningitis and leptomeningeal cancer. Neurovascular compression of the nerve is a debated cause of vestibular paroxysmia, brief attacks of vertigo relieved by carbamazepine.",
+  "connections": {
+   "inputs": [],
+   "outputs": [
+    "Vestibular nuclei",
+    "Medulla oblongata",
+    "Pons",
+    "Flocculus",
+    "Nodule of vermis",
+    "Uvula of vermis",
+    "Inferior cerebellar peduncle"
+   ]
+  },
+  "facts": [
+   "The human cochlear nerve contains only about 30,000 fibres, roughly a fortieth of the optic nerve, yet it supports the discrimination of thousands of pitches and the understanding of speech in noise.",
+   "Auditory nerve fibres can lock their firing to the phase of a sound wave up to about 3 to 4 kilohertz, a timing precision of tens of microseconds that the brainstem uses to locate sounds.",
+   "Cochlear implants, first approved in the 1980s, are the most successful neural prosthesis ever built; more than a million people hear through electrodes stimulating this nerve.",
+   "Vestibular schwannomas grow so slowly, typically a millimetre or two a year, that many are simply watched with serial MRI; only about a third of small ones grow enough to need treatment.",
+   "The vestibular nerve fires continuously at rest, so cutting it does not produce silence but a violent illusion of spinning toward the other side, which is why an acute loss is far more disabling than a slow one."
+  ],
+  "related": [
+   "Vestibular nerve",
+   "Vestibular nuclei",
+   "Facial nerve (VII)",
+   "Flocculus",
+   "Medial geniculate body",
+   "Inferior colliculus",
+   "Pons",
+   "Anterior inferior cerebellar artery"
+  ],
+  "refs": [
+   {
+    "title": "Vestibular Schwannomas",
+    "authors": "Carlson ML et al.",
+    "year": 2021,
+    "pmid": "33826821"
+   },
+   {
+    "title": "EANO guideline on the diagnosis and treatment of vestibular schwannoma",
+    "authors": "Goldbrunner R et al.",
+    "year": 2020,
+    "pmid": "31504802"
+   },
+   {
+    "title": "Analysis of the human auditory nerve",
+    "authors": "Spoendlin H et al.",
+    "year": 1989,
+    "pmid": "2613564"
+   },
+   {
+    "title": "Vestibular neuritis",
+    "authors": "Strupp M et al.",
+    "year": 2009,
+    "pmid": "19834862"
+   },
+   {
+    "title": "Cochlear implants: a remarkable past and a brilliant future",
+    "authors": "Wilson BS et al.",
+    "year": 2008,
+    "pmid": "18616994"
+   }
+  ]
+ },
+ "Hypoglossal nerve (XII)": {
+  "summary": "The hypoglossal nerve is the twelfth cranial nerve, a purely motor nerve to the tongue. It arises from the hypoglossal nucleus in the medulla, emerges as a row of rootlets between the pyramid and the olive, leaves the skull through its own hypoglossal canal, and descends through the neck to enter the tongue from below.",
+  "why": "Everything the tongue does, speaking, chewing, swallowing and keeping the airway open during sleep, depends on this nerve. Its palsy is easy to spot because the protruded tongue deviates toward the weak side, and its long course makes it a marker of disease from the medulla to the skull base and the carotid sheath. It is now also a target for implanted stimulators that treat obstructive sleep apnoea.",
+  "function": "The hypoglossal nucleus is a column of motor neurons in the floor of the fourth ventricle beneath the hypoglossal trigone, and it receives corticobulbar fibres mainly from the opposite motor cortex, with a bilateral supply to most muscles. The nerve supplies all the intrinsic muscles of the tongue, which change its shape, and three of the four extrinsic muscles: genioglossus, which protrudes the tongue and pulls it forward off the back of the throat; hyoglossus, which depresses it; and styloglossus, which retracts it. Palatoglossus is supplied by the vagus. In the neck the nerve loops around the occipital artery and crosses the internal and external carotid arteries lateral to them before running forward above the hyoid bone; fibres from the first cervical nerve hitch a ride on it to form the descending branch that joins the ansa cervicalis and supplies the strap muscles, and to reach geniohyoid and thyrohyoid. Genioglossus activity during inspiration keeps the airway open in sleep, which is why stimulating the nerve helps sleep apnoea.",
+  "lesion": "A lower motor neuron lesion of the nerve or nucleus causes wasting and fasciculation of the same side of the tongue, which deviates toward the weak side when protruded because the healthy genioglossus pushes it across; speech becomes slurred for lingual consonants and swallowing is clumsy. Keane's analysis of 100 cases found tumours (especially at the skull base and in the carotid space), trauma, stroke and surgery to be the leading causes, and the nerve is at risk in carotid endarterectomy and neck dissection, and from internal carotid artery dissection, which can present as an isolated twelfth nerve palsy. In the medulla, the medial medullary (Dejerine) syndrome from anterior spinal or vertebral artery occlusion combines ipsilateral tongue weakness with contralateral hemiparesis and loss of position sense. Bilateral wasting and fasciculation of the tongue is the classic sign of motor neuron disease and of bulbar poliomyelitis, and bilateral palsies also occur in Guillain-Barré syndrome and basilar skull fractures. Upper motor neuron lesions from a hemispheric stroke cause deviation away from the lesion without wasting, usually with a mild and transient effect because of the bilateral cortical supply. The nerve is used in reconstruction: transferring it to the facial nerve after facial nerve loss (Conley and Baker) restores facial tone at the cost of tongue function, and the STAR trial of implanted hypoglossal stimulation (Strollo) reduced sleep apnoea severity by about two-thirds in selected patients.",
+  "connections": {
+   "inputs": [
+    "Medulla oblongata",
+    "Corticobulbar tract",
+    "Precentral gyrus"
+   ],
+   "outputs": []
+  },
+  "facts": [
+   "The name means 'under the tongue'; the nerve enters the tongue from beneath after a long loop down the neck, and it is the last cranial nerve to leave the skull, through a canal of its own in the occipital condyle.",
+   "Tongue deviation is toward the weak side for a nerve lesion but away from the lesion side for a cortical stroke, a rule that trips up generations of students.",
+   "Hypoglossal nerve stimulation for obstructive sleep apnoea, approved in 2014, works by firing the genioglossus with each breath to pull the tongue forward, and its success confirmed that the tongue, not the palate, is the main site of airway collapse in most patients.",
+   "Hypoglossal-to-facial nerve transfer, used since the 1900s and refined by Conley in the 1970s, allows patients with a destroyed facial nerve to smile by thinking about moving their tongue.",
+   "Because the hypoglossal canal lies immediately above the occipital condyle, a fracture there, or a metastasis in the condyle, is a classic cause of a painful isolated twelfth nerve palsy."
+  ],
+  "related": [
+   "Medulla oblongata",
+   "Pyramid of medulla oblongata",
+   "Olive",
+   "Corticobulbar tract",
+   "Vagus nerve (X)",
+   "Accessory nerve (XI)",
+   "Anterior spinal artery",
+   "Cranial nerves"
+  ],
+  "refs": [
+   {
+    "title": "Twelfth-nerve palsy. Analysis of 100 cases",
+    "authors": "Keane JR",
+    "year": 1996,
+    "pmid": "8660159"
+   },
+   {
+    "title": "Cranial nerve XII: the hypoglossal nerve",
+    "authors": "Lin HC et al.",
+    "year": 2009,
+    "pmid": "19214932"
+   },
+   {
+    "title": "Upper-airway stimulation for obstructive sleep apnea",
+    "authors": "Strollo PJ et al.",
+    "year": 2014,
+    "pmid": "24401051"
+   },
+   {
+    "title": "Hypoglossal-facial nerve anastomosis for reinnervation of the paralyzed face",
+    "authors": "Conley J et al.",
+    "year": 1979,
+    "pmid": "432325"
+   },
+   {
+    "title": "Medial medullary syndrome. Report of 18 new patients and a review of the literature",
+    "authors": "Kim JS et al.",
+    "year": 1995,
+    "pmid": "7660396"
+   }
+  ]
+ },
+ "Trigeminal nerve (V)": {
+  "summary": "The trigeminal nerve is the fifth and largest cranial nerve, the sensory nerve of the face and the motor nerve of chewing. It leaves the side of the pons as a large sensory root and a small motor root, expands into the trigeminal (Gasserian) ganglion in Meckel's cave in the middle cranial fossa, and splits into three divisions: ophthalmic, maxillary and mandibular.",
+  "why": "Almost everything felt in the face, eyes, mouth, teeth, sinuses and the lining of the skull travels in this nerve, and it is the nerve that makes headache hurt. Its brainstem nuclei stretch from the midbrain to the upper spinal cord, so its signs localise lesions along the whole brainstem, and its irritation produces trigeminal neuralgia, often described as the worst pain a human can experience.",
+  "function": "Touch, pain, temperature and proprioception from the face enter through the three divisions: ophthalmic (V1) for the forehead, upper eyelid, cornea, nose and the dura of the anterior and posterior fossae; maxillary (V2) for the cheek, lower eyelid, upper lip, upper teeth, palate and nasal cavity; mandibular (V3) for the lower face, lower teeth, front two-thirds of the tongue, floor of mouth and the temporomandibular joint. The cell bodies of these sensory neurons lie in the trigeminal ganglion (except for the proprioceptors of the jaw, whose cell bodies sit inside the brainstem in the mesencephalic nucleus, unique in the nervous system). Central processes end in three nuclei: the principal sensory nucleus in the pons for discriminative touch; the spinal trigeminal nucleus running down into the upper cervical cord for pain and temperature, arranged so that the face is mapped in onion-skin rings around the mouth; and the mesencephalic nucleus for jaw proprioception. Second-order fibres cross to form the trigeminal lemniscus to the ventral posteromedial thalamus and hence the face area of the somatosensory cortex. The motor root, from the trigeminal motor nucleus in the pons, joins the mandibular division to supply the masseter, temporalis, pterygoids, mylohyoid, anterior belly of digastric, tensor tympani and tensor veli palatini. The nerve also carries the corneal reflex afferents, the jaw jerk, and the sensory arm of sneezing, and its meningeal branches surrounding the cerebral vessels are the trigeminovascular system that Goadsby's work places at the centre of migraine.",
+  "lesion": "Trigeminal neuralgia is the nerve's signature disease: paroxysms of electric, stabbing pain lasting seconds, usually in the maxillary or mandibular territory, triggered by touching the face, chewing or a breeze, most often in people over 50 and more often in women. In the great majority the cause is a loop of the superior cerebellar artery compressing the root entry zone, an idea Jannetta established in 1967 and treated by microvascular decompression, which Barker's long-term series showed gives lasting relief in about 70 percent; carbamazepine is the first-line drug, and radiofrequency, glycerol or balloon lesions of the ganglion and gamma knife radiosurgery are alternatives. Multiple sclerosis plaques in the root entry zone cause the neuralgia in younger patients, sometimes bilaterally. Loss of trigeminal function produces facial numbness with a lost corneal reflex, leading to neurotrophic keratitis and ulceration of the eye and, occasionally, self-inflicted ulceration of the nose (trigeminal trophic syndrome). A lesion in the lateral medulla or upper cervical cord causes loss of pain and temperature on the same side of the face (Wallenberg syndrome), sparing touch, with the onion-skin pattern of the spinal nucleus; a pontine lesion affects touch as well. Motor root lesions cause the jaw to deviate toward the weak side on opening, with wasting of the temporalis; a brisk jaw jerk marks bilateral upper motor neuron disease. Tumours at the cerebellopontine angle (schwannoma of VIII or, rarely, of V itself), skull base meningiomas, perineural spread of skin and head-and-neck cancers along the nerve, and herpes zoster (especially of the ophthalmic division) are the other common causes of trigeminal disease. Numb chin syndrome from the mental branch can be the first sign of a metastasis.",
+  "connections": {
+   "inputs": [
+    "Ophthalmic nerve",
+    "Maxillary nerve",
+    "Anterior division of mandibular nerve",
+    "Posterior division of mandibular nerve",
+    "Sensory root of trigeminal nerve",
+    "Corticobulbar tract"
+   ],
+   "outputs": [
+    "Pons",
+    "Medulla oblongata",
+    "Thalamus",
+    "Postcentral gyrus",
+    "Motor root of trigeminal nerve",
+    "Cerebellum"
+   ]
+  },
+  "facts": [
+   "The trigeminal ganglion is named after Johann Gasser, an eighteenth-century Viennese anatomist, at the request of a student who published its description in 1765; Gasser himself wrote almost nothing.",
+   "Jaw proprioceptive neurons of the mesencephalic nucleus are the only primary sensory neurons in the body whose cell bodies lie inside the central nervous system rather than in a ganglion.",
+   "The spinal trigeminal nucleus maps the face in concentric 'onion-skin' rings, with the mouth represented highest in the pons and the outer face lowest in the cervical cord, as Dejerine deduced from patients with syringomyelia.",
+   "Trigeminal neuralgia was called tic douloureux by Nicolas André in 1756 for the wince it provokes, and John Fothergill's 1773 description remains recognisable today.",
+   "About 90 percent of the pain-sensitive innervation of the intracranial dura and its vessels comes from the trigeminal nerve, which is why nearly every kind of headache, whatever its cause, is ultimately trigeminal pain.",
+   "Peter Jannetta's operation of lifting an artery off the trigeminal root, done through a coin-sized opening behind the ear, was initially met with disbelief but is now performed thousands of times a year."
+  ],
+  "related": [
+   "Ophthalmic nerve",
+   "Maxillary nerve",
+   "Anterior division of mandibular nerve",
+   "Posterior division of mandibular nerve",
+   "Sensory root of trigeminal nerve",
+   "Motor root of trigeminal nerve",
+   "Pons",
+   "Superior cerebellar artery"
+  ],
+  "refs": [
+   {
+    "title": "Trigeminal Neuralgia",
+    "authors": "Cruccu G et al.",
+    "year": 2020,
+    "pmid": "32813951"
+   },
+   {
+    "title": "Arterial compression of the trigeminal nerve at the pons in patients with trigeminal neuralgia",
+    "authors": "Jannetta PJ",
+    "year": 1967,
+    "pmid": "6018932"
+   },
+   {
+    "title": "The long-term outcome of microvascular decompression for trigeminal neuralgia",
+    "authors": "Barker FG et al.",
+    "year": 1996,
+    "pmid": "8598865"
+   },
+   {
+    "title": "The trigeminal system in man",
+    "authors": "Usunoff KG et al.",
+    "year": 1997,
+    "pmid": "9257459"
+   },
+   {
+    "title": "Pathophysiology of Migraine: A Disorder of Sensory Processing",
+    "authors": "Goadsby PJ et al.",
+    "year": 2017,
+    "pmid": "28179394"
+   }
+  ]
+ },
+ "Anterior division of mandibular nerve": {
+  "summary": "The anterior division is the smaller of the two trunks into which the mandibular nerve splits just below the foramen ovale, in the infratemporal fossa. It is mainly motor, supplying the muscles of mastication, and carries one sensory branch, the buccal nerve, to the cheek.",
+  "why": "This bundle of branches is what lets us bite and chew: it drives the masseter, temporalis and pterygoid muscles, whose combined force is the greatest any muscles in the body produce. Its masseteric branch has become one of the most useful donor nerves for restoring a smile after facial paralysis, and its passage through the infratemporal fossa makes it vulnerable to entrapment and to tumours of the skull base.",
+  "function": "The mandibular nerve, the only trigeminal division with a motor component, gives off the nerve to medial pterygoid and a meningeal branch from its undivided trunk, then divides. The anterior division sends the masseteric nerve laterally through the mandibular notch to the masseter, deep temporal nerves (usually two) upward to the temporalis, and the nerve to lateral pterygoid, which often travels with the buccal nerve. These muscles close the jaw (masseter, temporalis, medial pterygoid), protrude it and swing it from side to side (lateral pterygoid) during grinding. The buccal (long buccal) nerve passes between the two heads of the lateral pterygoid, runs down under the anterior border of the masseter and supplies sensation to the skin of the cheek, the mucous membrane inside the cheek and the buccal gum of the lower molars; it must not be confused with the buccal branch of the facial nerve, which is motor to the cheek muscles. Motor fibres originate in the trigeminal motor nucleus in the pons, which receives bilateral corticobulbar input, and the jaw jerk reflex loops through the mesencephalic nucleus and this motor supply.",
+  "lesion": "Damage to the anterior division, or to the mandibular nerve above it, weakens the chewing muscles on that side: the jaw deviates toward the weak side on opening because the healthy lateral pterygoid pushes it across, the bite is weak, and the temporalis hollows with wasting. Causes include tumours of the infratemporal fossa and skull base, perineural spread of head-and-neck cancers along the nerve toward the foramen ovale, fractures of the mandibular condyle and zygomatic arch, and, rarely, entrapment of the branches as they pass through the lateral pterygoid, which Loughner and Piagkou have proposed as a cause of facial pain and temporomandibular joint symptoms. The buccal nerve can be injured in third molar surgery and in mandibular osteotomies, leaving numbness of the cheek. Dental anaesthesia of the lower molars often requires a separate buccal nerve block because the inferior alveolar block does not reach it. In reconstructive surgery the masseteric nerve is deliberately sacrificed: Coombs and Borschel showed it can be joined to the facial nerve or used to power a transplanted gracilis muscle, restoring a strong smile within months with little loss of chewing because the other elevators compensate. Bilateral weakness of mastication is seen in myasthenia, motor neuron disease and myotonic dystrophy; masticatory spasm and trismus are seen in tetanus and in hemimasticatory spasm.",
+  "connections": {
+   "inputs": [
+    "Trigeminal nerve (V)",
+    "Motor root of trigeminal nerve"
+   ],
+   "outputs": [
+    "Buccal nerve"
+   ]
+  },
+  "facts": [
+   "The masseter is the strongest muscle in the body for its size, producing bite forces of well over 500 newtons at the molars, all of it commanded by the small masseteric branch of this division.",
+   "The masseteric nerve became a preferred donor for facial reanimation because it carries a large number of motor axons, lies close to the facial nerve, and its loss is barely noticed.",
+   "The buccal nerve of the trigeminal is sensory while the buccal branch of the facial nerve is motor; both reach the cheek, and confusing them is a classic examination error.",
+   "The muscles of mastication and this nerve derive from the first pharyngeal arch, the same embryonic structure that gives rise to the malleus and incus of the middle ear and to the tensor tympani muscle that the mandibular nerve also supplies.",
+   "Jaw deviation on opening is a sign of lateral pterygoid weakness, not of the closing muscles: the pterygoid on each side pulls the condyle forward, and without one the jaw swings toward the paralysed side."
+  ],
+  "related": [
+   "Trigeminal nerve (V)",
+   "Posterior division of mandibular nerve",
+   "Buccal nerve",
+   "Motor root of trigeminal nerve",
+   "Inferior alveolar nerve",
+   "Lingual nerve",
+   "Facial nerve (VII)",
+   "Maxillary nerve"
+  ],
+  "refs": [
+   {
+    "title": "A review of the mandibular and maxillary nerve supplies and their clinical relevance",
+    "authors": "Rodella LF et al.",
+    "year": 2012,
+    "pmid": "21996489"
+   },
+   {
+    "title": "Mandibular nerve entrapment in the infratemporal fossa",
+    "authors": "Piagkou MN et al.",
+    "year": 2011,
+    "pmid": "20697711"
+   },
+   {
+    "title": "Nerve entrapment in the lateral pterygoid muscle",
+    "authors": "Loughner BA et al.",
+    "year": 1990,
+    "pmid": "2314856"
+   },
+   {
+    "title": "The motor nerve to the masseter muscle: an anatomic and histomorphometric study to facilitate its use in facial reanimation",
+    "authors": "Borschel GH et al.",
+    "year": 2012,
+    "pmid": "21992936"
+   },
+   {
+    "title": "Masseteric-facial nerve coaptation--an alternative technique for facial nerve reinnervation",
+    "authors": "Coombs CJ et al.",
+    "year": 2009,
+    "pmid": "18842469"
+   }
+  ]
+ },
+ "Maxillary nerve": {
+  "summary": "The maxillary nerve is the second division of the trigeminal nerve, a purely sensory nerve for the middle third of the face. It leaves the trigeminal ganglion, runs forward in the lateral wall of the cavernous sinus below the ophthalmic nerve, exits the skull through the foramen rotundum into the pterygopalatine fossa, and continues through the orbit floor as the infraorbital nerve to emerge onto the cheek.",
+  "why": "It carries sensation from the cheek, upper lip, upper teeth, palate, nose and sinuses, which makes it the nerve dentists block for the upper jaw, the nerve shingles most often attacks after the ophthalmic, and the route along which sinus and skin cancers creep toward the skull base. The parasympathetic ganglion hanging from it supplies tears and nasal secretion, tying it to lacrimation and to some headache syndromes.",
+  "function": "In the cavernous sinus the nerve gives a meningeal branch to the middle fossa dura. In the pterygopalatine fossa it gives the zygomatic nerve, which supplies the skin over the cheekbone and temple and carries the parasympathetic secretomotor fibres from the pterygopalatine ganglion onward to the lacrimal gland (Ruskell traced this route); the posterior superior alveolar nerves to the upper molars and maxillary sinus; and the ganglionic branches that suspend the pterygopalatine ganglion, through which pass, without synapsing, the sensory fibres for the palate (greater and lesser palatine nerves), the nasal cavity and septum (nasopalatine and posterior nasal nerves) and the nasopharynx. Continuing as the infraorbital nerve through the infraorbital groove and canal, it gives middle and anterior superior alveolar nerves to the premolars, canine and incisors, then emerges at the infraorbital foramen to supply the lower eyelid, side of the nose, cheek and upper lip. The pterygopalatine ganglion, though attached to this nerve, receives its preganglionic fibres from the facial nerve via the greater petrosal nerve; its postganglionic fibres drive tearing and nasal secretion and dilate the cerebral and facial vessels, which is why Piagkou and others link it to cluster headache and why blocking it is used for headache and facial pain.",
+  "lesion": "Damage to the maxillary nerve produces numbness of the cheek, upper lip, side of the nose and upper teeth and gum on that side, with loss of the sneeze reflex from the nasal mucosa. The most frequent causes are fractures of the orbital floor and zygoma, which bruise or trap the infraorbital nerve and leave persistent cheek numbness; sinus and dental surgery; and tumours of the maxillary sinus or nasopharynx, which can invade the pterygopalatine fossa and grow along the nerve to the foramen rotundum and cavernous sinus, a spread that MRI now looks for specifically. Lesions in the cavernous sinus (meningioma, pituitary tumour, carotid aneurysm, Tolosa-Hunt inflammation) affect the maxillary nerve along with the ophthalmic nerve and the ocular motor nerves, and involvement of V2 helps distinguish a cavernous sinus lesion from one in the superior orbital fissure, which V2 does not enter. Trigeminal neuralgia most often strikes this division, with pain in the cheek and upper teeth that sends patients first to the dentist; unnecessary extractions are common. Herpes zoster of the maxillary division produces a rash on the cheek and palate. Maxillary nerve blocks in the pterygopalatine fossa, via the greater palatine canal or from above the zygomatic arch, anaesthetise the whole upper jaw for surgery and are increasingly used for cleft palate repair in children.",
+  "connections": {
+   "inputs": [],
+   "outputs": [
+    "Trigeminal nerve (V)",
+    "Sensory root of trigeminal nerve",
+    "Meningeal branch of maxillary nerve",
+    "Cavernous sinus"
+   ]
+  },
+  "facts": [
+   "The maxillary nerve is the only trigeminal division to pass through its own round opening, the foramen rotundum, and the only one that can be blocked in the pterygopalatine fossa to numb an entire jaw.",
+   "Sensory fibres from the palate and nose pass straight through the pterygopalatine ganglion without synapsing, while the ganglion's true synapses belong to the facial nerve's parasympathetic supply to the tear glands; the two systems share a scaffold but not a function.",
+   "The infraorbital foramen lies on a vertical line with the supraorbital notch and the mental foramen, a rule that lets surgeons and anaesthetists find all three trigeminal exit points on the face by palpation.",
+   "Perineural spread of squamous and adenoid cystic carcinomas along the maxillary nerve can carry tumour from the cheek to the cavernous sinus with no visible mass, and is one of the reasons MRI of the skull base is required in staging facial cancers.",
+   "Pain in the upper teeth without dental cause is a classic presentation of maxillary trigeminal neuralgia and of maxillary sinusitis, and both have led to healthy teeth being pulled."
+  ],
+  "related": [
+   "Trigeminal nerve (V)",
+   "Ophthalmic nerve",
+   "Anterior division of mandibular nerve",
+   "Meningeal branch of maxillary nerve",
+   "Sensory root of trigeminal nerve",
+   "Cavernous sinus",
+   "Facial nerve (VII)",
+   "Posterior division of mandibular nerve"
+  ],
+  "refs": [
+   {
+    "title": "A review of the mandibular and maxillary nerve supplies and their clinical relevance",
+    "authors": "Rodella LF et al.",
+    "year": 2012,
+    "pmid": "21996489"
+   },
+   {
+    "title": "The pterygopalatine ganglion and its role in various pain syndromes: from anatomy to clinical practice",
+    "authors": "Piagkou M et al.",
+    "year": 2012,
+    "pmid": "21956040"
+   },
+   {
+    "title": "The trigeminal nerve. Part III: The maxillary division",
+    "authors": "Shankland WE",
+    "year": 2001,
+    "pmid": "11842868"
+   },
+   {
+    "title": "The distribution of autonomic post-ganglionic nerve fibres to the lacrimal gland in monkeys",
+    "authors": "Ruskell GL",
+    "year": 1971,
+    "pmid": "4997622"
+   },
+   {
+    "title": "The lateral wall of the cavernous sinus. With special reference to the nerves related to it",
+    "authors": "Umansky F et al.",
+    "year": 1982,
+    "pmid": "7054432"
+   }
+  ]
+ },
+ "Ophthalmic nerve": {
+  "summary": "The ophthalmic nerve is the first and smallest division of the trigeminal nerve, a purely sensory nerve for the eye, forehead, upper eyelid, nose and much of the dura. It runs forward in the lateral wall of the cavernous sinus, enters the orbit through the superior orbital fissure and divides into the lacrimal, frontal and nasociliary nerves.",
+  "why": "It is the nerve of the eye's surface: the cornea's exquisite sensitivity, the blink that protects it, the reflex tearing that washes it, all depend on the ophthalmic nerve. It also innervates the tentorium and much of the dura, so it is a major conduit of headache. Shingles in its territory threatens sight, and its involvement is the key to diagnosing lesions of the cavernous sinus and orbital apex.",
+  "function": "Before leaving the sinus wall the nerve gives the tentorial (recurrent meningeal) branch to the tentorium cerebelli and falx, a source of pain referred to the eye and forehead in posterior fossa and tentorial disease. Of its three orbital branches, the lacrimal nerve supplies the lacrimal gland (sensory), the conjunctiva and the outer upper eyelid; the frontal nerve divides into the supraorbital and supratrochlear nerves, which pass over the orbital rim to supply the upper eyelid, forehead and scalp back to the vertex; and the nasociliary nerve supplies the eye itself through the long ciliary nerves (cornea, iris, ciliary body, carrying the sympathetic dilator fibres too) and the sensory root to the ciliary ganglion, then continues as the anterior ethmoidal nerve to the nasal cavity and the tip of the nose (external nasal branch) and gives the infratrochlear nerve to the inner canthus and lacrimal sac. The cornea is the most densely innervated tissue in the body, and its nerves signal pain from the slightest touch and drive the corneal blink reflex (afferent V1, efferent VII) and reflex lacrimation. Nasociliary fibres are the afferent limb of the oculocardiac reflex, which slows the heart when the eye is pressed or the muscles pulled. Meningeal branches of the ophthalmic nerve are central to the trigeminovascular pathway of migraine.",
+  "lesion": "Herpes zoster ophthalmicus is shingles of this division, accounting for 10 to 20 percent of all zoster; the rash on the forehead and upper lid is followed in about half of patients by keratitis, uveitis or other ocular complications, and post-herpetic neuralgia is common in the elderly. Vesicles on the tip of the nose (Hutchinson's sign) indicate involvement of the nasociliary nerve and predict a higher risk of eye disease (Zaal; Liesegang). Loss of ophthalmic nerve function, whether from zoster, trigeminal surgery or a cavernous sinus lesion, abolishes the corneal reflex and corneal sensation and leads to neurotrophic keratitis: the numb cornea dries, ulcerates and can perforate because the nerve also supplies trophic factors that keep the epithelium healthy (Bonini; Sacchetti and Lambiase). In the cavernous sinus the nerve is affected with III, IV and VI, giving a painful ophthalmoplegia with forehead numbness (Tolosa-Hunt syndrome, carotid-cavernous fistula, meningioma, pituitary apoplexy); in the superior orbital fissure or orbital apex, trauma or tumour produces the same nerves' palsy with the maxillary nerve spared (Chen's series of traumatic superior orbital fissure syndrome). Supraorbital nerve injury in forehead lacerations and craniotomies leaves a numb patch of scalp; entrapment of the supraorbital or supratrochlear nerves is a treatable cause of some frontal headaches. Trigeminal neuralgia affects V1 in only about 5 percent of cases, and ophthalmic pain should prompt a search for other causes.",
+  "connections": {
+   "inputs": [],
+   "outputs": [
+    "Trigeminal nerve (V)",
+    "Sensory root of trigeminal nerve",
+    "Cavernous sinus",
+    "Tentorium cerebelli",
+    "Falx cerebri"
+   ]
+  },
+  "facts": [
+   "The cornea contains several hundred times more nerve endings per square millimetre than the skin of the fingertip, all belonging to the ophthalmic nerve, which is why a single eyelash on the eye feels intolerable.",
+   "Jonathan Hutchinson noted in 1866 that shingles vesicles on the tip of the nose foretold eye involvement; his sign still guides whether a patient with facial zoster needs an ophthalmologist.",
+   "The oculocardiac reflex, first described in 1908, can drop the heart rate by a fifth or more when eye muscles are pulled during strabismus surgery, and has caused cardiac arrest; anaesthetists block it with atropine.",
+   "Pain in the eye or forehead from a tumour in the posterior fossa is explained by the tentorial branch of the ophthalmic nerve, which supplies the tentorium and refers pain forward.",
+   "Neurotrophic keratitis was first recognised in patients who had the trigeminal ganglion destroyed for neuralgia in the early 1900s, and it remains the reason surgeons try to spare the ophthalmic fibres during trigeminal procedures."
+  ],
+  "related": [
+   "Trigeminal nerve (V)",
+   "Maxillary nerve",
+   "Sensory root of trigeminal nerve",
+   "Cavernous sinus",
+   "Tentorium cerebelli",
+   "Oculomotor nerve (III)",
+   "Abducens nerve (VI)",
+   "Ophthalmic artery"
+  ],
+  "refs": [
+   {
+    "title": "Herpes zoster ophthalmicus natural history, risk factors, clinical presentation, and morbidity",
+    "authors": "Liesegang TJ",
+    "year": 2008,
+    "pmid": "18243930"
+   },
+   {
+    "title": "Prognostic value of Hutchinson's sign in acute herpes zoster ophthalmicus",
+    "authors": "Zaal MJ et al.",
+    "year": 2003,
+    "pmid": "12644941"
+   },
+   {
+    "title": "Neurotrophic keratitis",
+    "authors": "Bonini S et al.",
+    "year": 2003,
+    "pmid": "14631406"
+   },
+   {
+    "title": "Traumatic superior orbital fissure syndrome: assessment of cranial nerve recovery in 33 cases",
+    "authors": "Chen CT et al.",
+    "year": 2010,
+    "pmid": "20595868"
+   },
+   {
+    "title": "The trigeminal nerve. Part II: the ophthalmic division",
+    "authors": "Shankland WE",
+    "year": 2001,
+    "pmid": "11842844"
+   }
+  ]
  }
 }

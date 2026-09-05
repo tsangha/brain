@@ -74,7 +74,15 @@ def collect(n):
 cortex_names = set(collect(cx['cortex'])) | set(collect(cx['views']))
 json.dump(tree, open('models/tree.json', 'w'), indent=0)
 
-# validate pathways
+# merge pathway parts (models/pathways/part*.json, curated by agents) -> models/pathways.json, then validate
+import glob
+parts = sorted(glob.glob('models/pathways/part*.json'))
+if parts:
+    merged, seen = [], set()
+    for f in parts:
+        for p in json.load(open(f)):
+            if p['name'] not in seen: merged.append(p); seen.add(p['name'])
+    json.dump(merged, open('models/pathways.json', 'w'), indent=0, ensure_ascii=False)
 labels = set(leaves) | set(members) | cortex_names | {'Cerebral cortex'}
 bad = [(p['name'], s) for p in json.load(open('models/pathways.json')) for s in p['stations'] if s.split('|')[0] not in labels]
 if bad: print('unknown stations:', bad); sys.exit(1)

@@ -626,7 +626,7 @@
  "Medulla oblongata": {
   "summary": "The medulla oblongata is the lowest part of the brainstem, a thumb-sized cone that continues the spinal cord upward through the foramen magnum and joins the pons. It contains the nuclei of the last four cranial nerves, the relay nuclei for touch and proprioception, the inferior olive, and the circuits that keep breathing, heartbeat and blood pressure going without thought.",
   "why": "It is the part of the brain a person cannot live without. Its neurons generate the respiratory rhythm, set sympathetic tone, and run the reflexes for swallowing, coughing, vomiting and gagging, so damage here kills or leaves patients dependent on a ventilator. Because motor and sensory pathways cross here, it is also where a single small stroke produces symptoms on both sides of the body.",
-  "function": "On its front surface the pyramids carry the corticospinal tract, which crosses at the pyramidal decussation at the medulla's lower end, the reason the left hemisphere controls the right hand. Behind them the gracile and cuneate nuclei receive fine touch and joint sense from the body, and their axons cross to form the medial lemniscus. The inferior olive sends climbing fibres to the opposite cerebellum. Cranial nerve nuclei include the hypoglossal (tongue), the nucleus ambiguus (pharynx, larynx and palate), the dorsal motor nucleus of the vagus (heart, lungs, gut), the nucleus of the solitary tract (taste and all visceral sensation), the spinal trigeminal nucleus (facial pain), and the lower vestibular and cochlear nuclei.\n\nIn the ventrolateral medulla lies the respiratory rhythm generator, the pre-Botzinger complex, whose bursts drive inspiration, and next to it the rostral ventrolateral medulla, whose neurons set the baseline level of sympathetic outflow to blood vessels. The nucleus of the solitary tract receives baroreceptor and chemoreceptor input and closes the reflex loops that adjust heart rate and breathing. The area postrema, a small patch lacking a blood-brain barrier, samples the blood for toxins and triggers vomiting.",
+  "function": "On its front surface the pyramids carry the corticospinal tract, which crosses at the pyramidal decussation at the medulla's lower end, the reason the left hemisphere controls the right hand. Behind them the gracile and cuneate nuclei receive fine touch and joint sense from the body, and their axons cross to form the medial lemniscus. The inferior olive sends climbing fibres to the opposite cerebellum. Cranial nerve nuclei include the hypoglossal (tongue), the nucleus ambiguus (pharynx, larynx and palate), the dorsal motor nucleus of the vagus (heart, lungs, gut), the nucleus of the solitary tract (taste and all visceral sensation), the spinal trigeminal nucleus (facial pain), and the lower vestibular and cochlear nuclei.\n\nIn the ventrolateral medulla lies the respiratory rhythm generator, the pre-Bötzinger complex, whose bursts drive inspiration, and next to it the rostral ventrolateral medulla, whose neurons set the baseline level of sympathetic outflow to blood vessels. The nucleus of the solitary tract receives baroreceptor and chemoreceptor input and closes the reflex loops that adjust heart rate and breathing. The area postrema, a small patch lacking a blood-brain barrier, samples the blood for toxins and triggers vomiting.",
   "lesion": "The lateral medullary (Wallenberg) syndrome follows occlusion of the vertebral or posterior inferior cerebellar artery and is the classic crossed brainstem stroke: loss of pain and temperature sense on the same side of the face but the opposite side of the body, hoarseness and difficulty swallowing from the nucleus ambiguus, an ipsilateral Horner syndrome, vertigo and nystagmus, ipsilateral limb ataxia, hiccups, and a tendency to fall toward the side of the lesion. Adolf Wallenberg described it in 1895 and confirmed the anatomy at autopsy years later. The medial medullary (Dejerine) syndrome, from anterior spinal or vertebral branch occlusion, gives contralateral arm and leg weakness sparing the face, contralateral loss of position sense, and a tongue that deviates toward the lesion.\n\nBilateral damage to the ventrolateral medulla abolishes automatic breathing while leaving voluntary breathing intact, so patients stop breathing when they fall asleep (Ondine's curse). Downward herniation of the cerebellar tonsils compresses the medulla and is the final common pathway of death from raised intracranial pressure; the apnoea test that confirms brain death is a test of medullary function. The medulla is also damaged early in multiple system atrophy and in some brainstem tumours, and its autonomic nuclei degenerate in Parkinson disease before the substantia nigra does.",
   "connections": {
    "inputs": [
@@ -650,7 +650,7 @@
    ]
   },
   "facts": [
-   "The pre-Botzinger complex, the breathing pacemaker discovered in 1991, was named at a conference after a bottle of Botzinger wine on the dinner table.",
+   "The pre-Bötzinger complex, the breathing pacemaker discovered in 1991, was named at a conference after a bottle of Bötzinger wine on the dinner table.",
    "The area postrema has no blood-brain barrier so that it can detect poisons in the blood and trigger vomiting, which is why many drugs cause nausea.",
    "Because the corticospinal tract crosses at the bottom of the medulla, a medullary stroke can weaken the opposite side of the body while numbing the same side of the face.",
    "Wallenberg published his syndrome in 1895 from a single patient he followed for years, then verified the lesion at autopsy in 1901, a landmark in brainstem localisation.",
@@ -674,7 +674,7 @@
     "pmid": "12805095"
    },
    {
-    "title": "Pre-Botzinger complex: a brainstem region that may generate respiratory rhythm in mammals",
+    "title": "Pre-Bötzinger complex: a brainstem region that may generate respiratory rhythm in mammals",
     "authors": "Smith JC et al.",
     "year": 1991,
     "pmid": "1683005"
@@ -1279,6 +1279,1994 @@
     "authors": "Manni E, Petrosini L",
     "year": 2004,
     "pmid": "14976523"
+   }
+  ]
+ },
+ "Pituitary gland": {
+  "summary": "The pituitary is a pea-sized gland hanging from the base of the hypothalamus by a thin stalk, cradled in a bony cup (the sella turcica) just behind the bridge of the nose and directly below the optic chiasm. It has two unrelated halves: a front lobe of hormone-secreting gland cells that grew up from the roof of the embryonic mouth, and a back lobe that is really a downward extension of the brain.",
+  "why": "It is the master switch of the endocrine system. Through six front-lobe hormones it governs growth, metabolism, stress responses, fertility and lactation, and through two back-lobe hormones it controls water balance and childbirth. Tumours here are among the commonest brain tumours and produce both hormonal syndromes and, by pressing on the chiasm above, loss of vision.",
+  "function": "The front lobe (adenohypophysis) is run by the hypothalamus through a private blood supply: releasing and inhibiting hormones secreted into capillaries at the base of the hypothalamus travel down portal veins in the stalk and instruct the gland cells. Those cells release growth hormone, prolactin, adrenocorticotropin (which drives cortisol), thyrotropin, and the two gonadotropins that drive the ovaries and testes. Each axis is closed by negative feedback from the target gland's hormone. The back lobe (neurohypophysis) has no gland cells of its own; it is a bundle of axon endings from hypothalamic neurons that release vasopressin, which tells the kidney to conserve water, and oxytocin, which contracts the uterus in labour and expels milk in nursing. Both lobes respond within minutes to stress, feeding, sleep and light through hypothalamic circuits.",
+  "lesion": "Pituitary adenomas are found in about one adult in ten at autopsy, though most are silent. Functioning tumours produce recognisable syndromes: prolactinomas cause milk production and loss of periods or libido; growth-hormone tumours cause gigantism in children and acromegaly in adults, with enlarging hands, jaw and heart; corticotroph tumours cause Cushing disease, with central obesity, purple striae, hypertension and diabetes, first described by Harvey Cushing in 1912. Large non-functioning tumours press upward on the optic chiasm and produce bitemporal hemianopia, the loss of both outer visual fields, and squeeze the normal gland into hypopituitarism. Sudden haemorrhage into an adenoma (pituitary apoplexy) causes abrupt headache, visual loss and adrenal crisis. Severe postpartum blood loss can infarct the gland enlarged by pregnancy (Sheehan syndrome).\n\nDamage to the stalk or back lobe, from surgery, trauma or a craniopharyngioma, causes diabetes insipidus: litres of dilute urine and unquenchable thirst. Transsphenoidal surgery through the nose, pioneered by Cushing and now done endoscopically, is the standard treatment for most tumours, with dopamine agonists preferred for prolactinomas.",
+  "connections": {
+   "inputs": [
+    "Hypothalamus",
+    "Tuberal hypothalamus",
+    "Anterior hypothalamus",
+    "hypophyseal portal veins",
+    "Internal carotid artery"
+   ],
+   "outputs": [
+    "systemic circulation",
+    "Cavernous sinus",
+    "Anterior intercavernous sinus",
+    "Posterior intercavernous sinus"
+   ]
+  },
+  "facts": [
+   "The name comes from the Latin pituita, phlegm: for centuries anatomists believed the gland drained waste mucus from the brain into the nose.",
+   "The gland weighs about half a gram but nearly doubles in size during pregnancy as prolactin cells multiply, which is why it is vulnerable to infarction if blood pressure collapses at delivery.",
+   "Geoffrey Harris proved in the 1950s that the hypothalamus controls the anterior pituitary by chemicals carried in the portal blood, a discovery that led to Schally and Guillemin's Nobel Prize in 1977 for isolating those releasing hormones.",
+   "Cushing's first well-documented patient, Minnie G, was described in 1912, and the disease was linked to a pituitary tumour twenty years later.",
+   "The two lobes have different embryological origins, tissue types and blood supplies and sit together only because the mouth-roof pouch and the brain's floor happened to meet."
+  ],
+  "related": [
+   "Adenohypophysis",
+   "Neurohypophysis",
+   "Hypothalamus",
+   "Tuberal hypothalamus",
+   "Optic chiasm",
+   "Cavernous sinus",
+   "Endocrine glands",
+   "Internal carotid artery"
+  ],
+  "refs": [
+   {
+    "title": "Diagnosis and Treatment of Pituitary Adenomas: A Review",
+    "authors": "Molitch ME",
+    "year": 2017,
+    "pmid": "28170483"
+   },
+   {
+    "title": "Pathogenesis of pituitary tumors",
+    "authors": "Melmed S",
+    "year": 2011,
+    "pmid": "21423242"
+   },
+   {
+    "title": "Pituitary anatomy and physiology",
+    "authors": "Amar AP, Weiss MH",
+    "year": 2003,
+    "pmid": "12690976"
+   }
+  ]
+ },
+ "Hypothalamus": {
+  "summary": "The hypothalamus is a cluster of small nuclei forming the floor and lower walls of the third ventricle, below the thalamus and above the pituitary gland. It weighs about four grams, less than half a percent of the brain, and extends from the optic chiasm at the front to the mammillary bodies at the back.",
+  "why": "It is the brain's regulator of the body's internal state. It keeps temperature, fluid balance, blood pressure, energy stores and hormone levels within limits, sets the daily rhythm of sleep and waking, and generates the drives, hunger, thirst, sex, fear, parenting, that motivate behaviour. Almost every other brain system ultimately serves goals the hypothalamus defines.",
+  "function": "Each function has a home. The preoptic region senses body temperature and triggers sweating or shivering, and it contains the sleep-promoting neurons of the ventrolateral preoptic nucleus. The suprachiasmatic nucleus, sitting on the optic chiasm and reset by light from the retina, is the body's master clock. The paraventricular and supraoptic nuclei make vasopressin and oxytocin and send them to the posterior pituitary, and the paraventricular nucleus also drives the stress axis through corticotropin-releasing hormone. The arcuate nucleus in the floor holds two opposed populations that read leptin and insulin from the blood: one drives eating, the other suppresses it. The ventromedial nucleus contributes to satiety and defensive and sexual behaviour, while the lateral hypothalamus houses the orexin neurons that maintain wakefulness and the circuits that energise seeking of food and reward. The mammillary bodies at the back are a relay in the memory circuit from the hippocampus to the thalamus. The whole structure acts through three outputs: hormones via the pituitary, the autonomic nervous system via the brainstem and spinal cord, and behaviour via the limbic forebrain.",
+  "lesion": "Small lesions cause large syndromes. Loss of the orexin neurons in the lateral hypothalamus, thought to be autoimmune, causes narcolepsy with cataplexy: irresistible sleep attacks and sudden loss of muscle tone with laughter. Craniopharyngiomas and their surgery damage the medial hypothalamus and cause intractable obesity, temperature instability, sleepiness and hormone failure. Thiamine deficiency destroys the mammillary bodies in Wernicke-Korsakoff syndrome, leaving a dense amnesia with confabulation. A hamartoma of the tuber cinereum causes fits of laughter (gelastic seizures) and early puberty. Damage to the front of the hypothalamus produces insomnia and hyperthermia; damage to the back, hypersomnia and hypothermia. Diabetes insipidus follows injury to the vasopressin neurons or their axons.\n\nThe classic animal experiments of the 1940s and 1950s mapped these effects: ventromedial lesions produced grossly obese rats, lateral lesions produced rats that starved beside food, and electrodes in the lateral hypothalamus were among the sites rats would work to stimulate in Olds and Milner's discovery of brain reward. In humans, the Frohlich syndrome of obesity and delayed puberty from a hypothalamic tumour was described in 1901, and Prader-Willi syndrome, with its insatiable appetite, involves hypothalamic dysfunction.",
+  "connections": {
+   "inputs": [
+    "Amygdaloid body",
+    "Hippocampus",
+    "Fornix",
+    "Septal nuclei",
+    "Stria terminalis",
+    "Optic tract",
+    "Nucleus of the solitary tract",
+    "Medulla oblongata",
+    "Orbital gyri",
+    "Cingulate gyrus and sulcus (Middle anterior part)"
+   ],
+   "outputs": [
+    "Pituitary gland",
+    "Adenohypophysis",
+    "Neurohypophysis",
+    "Anterior nuclei of thalamus",
+    "Mediodorsal nucleus",
+    "Central mesencephalic structures",
+    "Medulla oblongata",
+    "spinal cord",
+    "Basal forebrain",
+    "Habenula"
+   ]
+  },
+  "facts": [
+   "The hypothalamus is only about four grams, yet it controls body weight, temperature, blood pressure, thirst, the sleep cycle and the entire endocrine system.",
+   "The suprachiasmatic nucleus keeps a roughly 24-hour rhythm even in a dish; in people kept in constant dim light the cycle drifts to a little over 24 hours.",
+   "Rats with lesions of the ventromedial hypothalamus in Hetherington and Ranson's 1940 experiments became enormously obese, while rats with lateral lesions in the 1950s starved to death beside food.",
+   "Narcolepsy is caused by loss of about 90 percent of the roughly 70,000 orexin neurons in the lateral hypothalamus, one of the most specific cell losses in any brain disease.",
+   "Fever is a hypothalamic decision: the preoptic thermostat is reset upward by prostaglandin E2, and aspirin lowers fever by blocking its synthesis there."
+  ],
+  "related": [
+   "Preoptic hypothalamus",
+   "Anterior hypothalamus",
+   "Tuberal hypothalamus",
+   "Lateral hypothalamus",
+   "Posterior hypothalamus",
+   "Mamillary body",
+   "Pituitary gland",
+   "Optic chiasm"
+  ],
+  "refs": [
+   {
+    "title": "The hypothalamus",
+    "authors": "Saper CB, Lowell BB",
+    "year": 2014,
+    "pmid": "25465326"
+   },
+   {
+    "title": "Hypothalamic regulation of sleep and circadian rhythms",
+    "authors": "Saper CB et al.",
+    "year": 2005,
+    "pmid": "16251950"
+   },
+   {
+    "title": "Hypothalamic survival circuits: blueprints for purposive behaviors",
+    "authors": "Sternson SM",
+    "year": 2013,
+    "pmid": "23473313"
+   }
+  ]
+ },
+ "Preoptic hypothalamus": {
+  "summary": "The preoptic area is the most anterior part of the hypothalamus, a strip of grey matter in front of and above the optic chiasm lining the front wall of the third ventricle. Embryologically it arises from the telencephalon rather than the diencephalon, but it works as hypothalamus and is grouped with it.",
+  "why": "This small region holds the body's thermostat, its main sleep switch, its salt-and-water sensor, and the neurons that command sexual and parental behaviour. It is where fever is generated, where anaesthetics and sleeping pills act, and one of the few places in the human brain with a clear anatomical difference between the sexes.",
+  "function": "Warm-sensitive neurons in the medial preoptic area monitor local brain temperature and receive skin temperature from the spinal cord; when the body warms they drive sweating and skin vasodilation, and when it cools they release shivering and brown-fat heat production. Fever is produced when prostaglandin E2, made in response to infection, inhibits these warm-sensitive cells and raises the set point. The ventrolateral preoptic nucleus contains inhibitory neurons that fire during sleep and silence the arousal systems of the brainstem and hypothalamus; together with the wake-promoting orexin and histamine neurons it forms a flip-flop switch that produces sharp transitions between sleeping and waking. The median preoptic nucleus, lying against the front wall of the ventricle next to a sensory organ that lacks a blood-brain barrier, tastes the saltiness of the blood and generates thirst and vasopressin release. The medial preoptic area also contains the neurons that release gonadotropin-releasing hormone into the pituitary portal blood, and, in animals, the circuits for mounting, nest building and pup retrieval.",
+  "lesion": "Destruction of the anterior hypothalamus in humans, as in some cases of the encephalitis lethargica epidemic that Constantin von Economo studied in the 1920s, or from stroke, tumour or surgery, causes severe insomnia, sometimes with hyperthermia because heat-loss responses fail; this was the first clinical evidence for a sleep-promoting centre. Rats with preoptic lesions likewise barely sleep and cannot regulate temperature in a warm environment. Loss of the ventrolateral preoptic neurons with age has been proposed as one reason sleep fragments in older adults, though the evidence is still being weighed. Preoptic damage also blunts thirst, so patients may become dangerously dehydrated without feeling it (adipsic diabetes insipidus), and in animals it abolishes maternal and male sexual behaviour. Hypothalamic hamartomas and craniopharyngiomas in this region disturb temperature control and puberty.",
+  "connections": {
+   "inputs": [
+    "Optic tract",
+    "organum vasculosum of the lamina terminalis",
+    "Septal nuclei",
+    "Amygdaloid body",
+    "Stria terminalis",
+    "spinal cord",
+    "Medulla oblongata",
+    "Basal forebrain"
+   ],
+   "outputs": [
+    "Tuberal hypothalamus",
+    "Lateral hypothalamus",
+    "Posterior hypothalamus",
+    "Adenohypophysis",
+    "Central mesencephalic structures",
+    "Medulla oblongata",
+    "Habenula"
+   ]
+  },
+  "facts": [
+   "In 1996 Sherin and colleagues found a tight cluster of preoptic neurons that switch on only during sleep, confirming von Economo's prediction from encephalitis patients seventy years earlier.",
+   "Aspirin, ibuprofen and paracetamol reduce fever by blocking prostaglandin production; the prostaglandin acts on receptors in the median and medial preoptic area.",
+   "One of the interstitial nuclei of the anterior hypothalamus is on average larger in men than in women, one of the best documented sex differences in human brain anatomy, though its functional meaning remains debated.",
+   "Many general anaesthetics and the sleeping pill zolpidem act partly by boosting the inhibitory output of sleep-active preoptic neurons.",
+   "Local warming of the preoptic area by a fraction of a degree in animals is enough to trigger panting and sleep, showing that these cells read brain temperature directly."
+  ],
+  "related": [
+   "Hypothalamus",
+   "Anterior hypothalamus",
+   "Optic chiasm",
+   "Septal nuclei",
+   "Lateral hypothalamus",
+   "Third ventricle",
+   "Anterior communicating artery",
+   "Basal forebrain"
+  ],
+  "refs": [
+   {
+    "title": "Hypothalamic regulation of sleep and circadian rhythms",
+    "authors": "Saper CB et al.",
+    "year": 2005,
+    "pmid": "16251950"
+   },
+   {
+    "title": "Activation of ventrolateral preoptic neurons during sleep",
+    "authors": "Sherin JE et al.",
+    "year": 1996,
+    "pmid": "8539624"
+   },
+   {
+    "title": "Regulation of Body Temperature by the Nervous System",
+    "authors": "Tan CL, Knight ZA",
+    "year": 2018,
+    "pmid": "29621489"
+   },
+   {
+    "title": "Role of the preoptic-anterior hypothalamus in thermoregulation and fever",
+    "authors": "Boulant JA",
+    "year": 2000,
+    "pmid": "11113018"
+   }
+  ]
+ },
+ "Intralaminar and lateral posterior nuclei": {
+  "summary": "The intralaminar nuclei are clusters of cells embedded in the Y-shaped sheet of white matter (the internal medullary lamina) that divides the thalamus into its medial and lateral parts; the largest are the centromedian and parafascicular nuclei at the back and the central lateral and paracentral nuclei further forward. The lateral posterior nucleus is a separate association nucleus on the upper surface of the thalamus behind the ventral nuclei, merging into the pulvinar.",
+  "why": "The intralaminar nuclei are the thalamic core of the arousal system: they take input from the brainstem and broadcast it to the striatum and to the whole cortex, and their loss is a common denominator of the vegetative state. The lateral posterior nucleus, with the pulvinar, is the thalamus's link with the parietal cortex that directs visual attention in space.",
+  "function": "Intralaminar neurons receive collaterals from ascending pain and arousal pathways, from the reticular formation, the superior colliculus and the cerebellum, and from the cortex itself. The rostral group projects to widespread cortical areas, ending in the superficial layers where they can raise the excitability of whole regions at once, and to prefrontal and parietal cortex specifically; this is the anatomical basis of the recruiting response, a cortex-wide rhythm evoked by stimulating them. The caudal centromedian-parafascicular complex is the largest thalamic input to the striatum, targeting its cholinergic interneurons and signalling salient, unexpected events to the basal ganglia. Together these nuclei set the level of alertness, mark stimuli worth attending to, and help hold information active during a task. The lateral posterior nucleus receives visual input from the superior colliculus and visual cortex and projects to the posterior parietal association cortex, contributing to the shifting of attention and the guidance of reaching and eye movements toward targets.",
+  "lesion": "Bilateral paramedian thalamic infarction, which takes the intralaminar nuclei together with the dorsomedial nucleus, produces sudden coma or deep sleepiness, followed on waking by amnesia, apathy and a paralysis of vertical gaze. In patients who remain vegetative after head injury or cardiac arrest, neuron loss in the intralaminar nuclei is among the most consistent findings at autopsy, even when the cortex looks relatively intact. Building on this, Schiff and colleagues in 2007 implanted a stimulator in the central thalamus of a man six years into a minimally conscious state and restored his ability to speak a few words, name objects and feed himself, effects that followed the stimulator being switched on and off. The centromedian nucleus is now an approved target for deep brain stimulation in generalised epilepsy, including Lennox-Gastaut syndrome, and is under study for Tourette syndrome, while thalamotomy here was once used for intractable pain.\n\nThe centromedian-parafascicular complex loses a large fraction of its neurons in Parkinson disease and in progressive supranuclear palsy, which may contribute to the attentional and gait problems of those conditions. Lesions of the lateral posterior nucleus and pulvinar on the right can produce spatial neglect of the left side, in keeping with their parietal connections.",
+  "connections": {
+   "inputs": [
+    "Central mesencephalic structures",
+    "Medulla oblongata",
+    "Superior colliculus",
+    "Cerebellum",
+    "spinal cord",
+    "Globus pallidus internal",
+    "Substantia nigra",
+    "Occipital lobe",
+    "Frontal lobe",
+    "Parietal lobe"
+   ],
+   "outputs": [
+    "Caudate nucleus",
+    "Putamen",
+    "Dorsal striatum",
+    "Frontal lobe",
+    "Parietal lobe",
+    "Superior parietal lobule",
+    "Inferior parietal lobe",
+    "Cingulate gyrus and sulcus (Middle anterior part)",
+    "Insula",
+    "Amygdaloid body"
+   ]
+  },
+  "facts": [
+   "Dempsey and Morison showed in 1942 that rhythmic stimulation of these midline thalamic cells produced growing waves across the entire cortex, the recruiting response, which gave them the label of nonspecific nuclei.",
+   "The centromedian and parafascicular nuclei together provide the largest single thalamic input to the striatum, rivalling the cortex in the number of synapses they make on cholinergic interneurons.",
+   "In the 2007 Nature report, the patient's improvements in speech, feeding and limb control tracked periods when central thalamic stimulation was on, and reversed when it was off in a blinded crossover phase.",
+   "The centromedian nucleus is one of the few thalamic nuclei that is far larger in primates than in rodents, in step with the expansion of the striatum and frontal cortex."
+  ],
+  "related": [
+   "Thalamus",
+   "Pulvinar",
+   "Mediodorsal nucleus",
+   "Central mesencephalic structures",
+   "Caudate nucleus",
+   "Putamen",
+   "Superior parietal lobule",
+   "Posterior thalamic radiation"
+  ],
+  "refs": [
+   {
+    "title": "The intralaminar and midline nuclei of the thalamus. Anatomical and functional evidence for participation in processes of arousal and awareness",
+    "authors": "Van der Werf YD et al.",
+    "year": 2002,
+    "pmid": "12423763"
+   },
+   {
+    "title": "Behavioural improvements with thalamic stimulation after severe traumatic brain injury",
+    "authors": "Schiff ND et al.",
+    "year": 2007,
+    "pmid": "17671503"
+   },
+   {
+    "title": "Intralaminar and medial thalamic influence on cortical synchrony, information transmission and cognition",
+    "authors": "Saalmann YB",
+    "year": 2014,
+    "pmid": "24847225"
+   }
+  ]
+ },
+ "Ventral laterodorsal nucleus": {
+  "summary": "The ventral lateral nucleus is the motor relay of the thalamus, and this is its dorsal division: the upper part of the posterior ventral lateral nucleus, lying beneath the lateral dorsal nucleus and above the ventral (Vim) division that borders the somatosensory relay. It receives fibres from the cerebellum and, to a lesser degree, from the globus pallidus, and it projects to the motor and premotor cortex.",
+  "why": "It is one of the two thalamic doors through which the cerebellum speaks to the motor cortex, and so it sits in the loop that generates action tremor. Its neighbour immediately below is the target of thalamic deep brain stimulation for tremor, and the two are often affected together in thalamic strokes that produce ataxia and tremor.",
+  "function": "Cerebellar output from the dentate and interposed nuclei crosses in the midbrain and ends here as fast, driver-type synapses; a smaller contribution arrives from the internal segment of the globus pallidus. Thalamic neurons of the nucleus in turn project to the primary motor cortex, the supplementary motor area and dorsal premotor cortex, ending in the middle cortical layers, and receive massive feedback from those same areas. The information carried is the cerebellum's real-time correction of ongoing movement: timing, force scaling and the coordination of joints. In monkeys, cells in this region fire before and during movement in relation to velocity and direction of the limb. Naming varies between atlases; in the widely used Hirai and Jones scheme this territory corresponds to the dorsal part of the posterior ventral lateral nucleus, and in Hassler's surgical nomenclature to parts of ventro-oralis posterior and the dorsal intermediate nucleus.",
+  "lesion": "Infarction of the ventral lateral nucleus, usually in the territory of the thalamogeniculate or tuberothalamic arteries, produces contralateral incoordination of the arm and leg that looks cerebellar, sometimes with a delayed action tremor or dystonic posturing of the hand (the thalamic hand). Because the cerebellar fibres have already crossed, the deficit is on the side opposite the thalamic lesion, unlike a lesion of the cerebellum itself. Surgeons have exploited this region for a century: thalamotomy of the ventral lateral nucleus, introduced in the 1950s by Hassler and by Cooper, abolished parkinsonian and essential tremor, and from 1987 Benabid replaced the lesion with a chronically implanted electrode, the beginning of modern deep brain stimulation. The optimal contact usually lies in the ventral (Vim) division, but stimulation spreading into the dorsal division and the adjacent fibres contributes to both benefit and side effects such as dysarthria and imbalance. The nucleus is also a target in focused ultrasound thalamotomy for essential tremor.",
+  "connections": {
+   "inputs": [
+    "Dentatorubrothalamic tract",
+    "Superior cerebellar peduncle",
+    "Globus pallidus internal",
+    "Precentral gyrus",
+    "supplementary motor area",
+    "Reticular thalamic nucleus"
+   ],
+   "outputs": [
+    "Precentral gyrus",
+    "supplementary motor area",
+    "Superior frontal gyrus",
+    "Middle frontal gyrus",
+    "Superior thalamic radiation"
+   ]
+  },
+  "facts": [
+   "The cerebellar and pallidal territories of the motor thalamus interdigitate rather than overlap, so a single nucleus by one atlas may be two by another; the disagreement between Hassler's and Jones's nomenclatures still complicates surgical targeting.",
+   "Thalamic stimulation for tremor began as a chance observation: in 1987 Benabid noticed that high-frequency test stimulation before making a thalamotomy lesion stopped the tremor on its own.",
+   "Cerebellothalamic fibres end in large driver terminals that dominate their target neurons, which is why cerebellar signals pass through this relay with little dilution.",
+   "The dorsal division is more strongly linked to the supplementary motor area and premotor cortex, whereas the ventral division below it projects chiefly to primary motor cortex."
+  ],
+  "related": [
+   "Ventral lateroventral nucleus",
+   "Ventral anterior nucleus",
+   "Thalamus",
+   "Dentatorubrothalamic tract",
+   "Superior cerebellar peduncle",
+   "Globus pallidus internal",
+   "Precentral gyrus",
+   "Superior thalamic radiation"
+  ],
+  "refs": [
+   {
+    "title": "A new parcellation of the human thalamus on the basis of histochemical staining",
+    "authors": "Hirai T, Jones EG",
+    "year": 1989,
+    "pmid": "2720229"
+   },
+   {
+    "title": "Motor thalamus integration of cortical, cerebellar and basal ganglia information: implications for normal and parkinsonian conditions",
+    "authors": "Bosch-Bouju C et al.",
+    "year": 2013,
+    "pmid": "24273509"
+   },
+   {
+    "title": "Long-term suppression of tremor by chronic stimulation of the ventral intermediate thalamic nucleus",
+    "authors": "Benabid AL et al.",
+    "year": 1991,
+    "pmid": "1671433"
+   }
+  ]
+ },
+ "Stria medullaris thalami": {
+  "summary": "The stria medullaris is a slender bundle of white matter that runs along the upper inner edge of each thalamus, where the roof of the third ventricle attaches, from the front of the thalamus back to the habenula next to the pineal stalk. It is visible on the ventricular surface as a fine white ridge.",
+  "why": "It is the main input cable of the habenula, a small nucleus that turns out to be a central brake on the brain's dopamine and serotonin systems. Signals about disappointment, punishment and aversive outcomes reach the habenula through this bundle, making it a structure of great interest in depression research and a target for experimental deep brain stimulation.",
+  "function": "Fibres in the stria medullaris arise from the septal nuclei and the diagonal band, the lateral preoptic area and lateral hypothalamus, the ventral pallidum and, importantly, the border region of the internal segment of the globus pallidus. They end in the medial and lateral habenula, which project onward through the fasciculus retroflexus to the interpeduncular nucleus and to the rostromedial tegmental nucleus, a cluster of inhibitory cells that silences dopamine neurons of the midbrain. In primates the pallidal input carries a signal that fires when a reward is smaller than expected or when punishment is predicted, and the lateral habenula passes this on so that dopamine neurons pause. The system thus provides the negative half of reward learning, the teaching signal that says this was worse than expected, and also modulates serotonin release from the raphe. The whole chain, stria medullaris, habenula and fasciculus retroflexus, is known as the dorsal diencephalic conduction system.",
+  "lesion": "Isolated damage to the stria medullaris in humans is rarely recognised, but the pathway is implicated in several conditions. Overactivity of the lateral habenula has been proposed as a mechanism of major depression, based on animal models of helplessness and on imaging in patients, and deep brain stimulation aimed at the stria medullaris where it enters the habenula produced sustained remission in a first patient with treatment-resistant depression in 2010, with small trials following. The habenula-interpeduncular pathway carries nicotinic receptors that mediate the aversive effects of high doses of nicotine and is being studied in addiction. Habenular calcification is common and harmless, but tumours of the pineal region can compress the habenular commissure and stria. Disruption of dopamine signalling in schizophrenia and the pauses in dopamine firing after negative outcomes have both been traced in part to this bundle.",
+  "connections": {
+   "inputs": [
+    "Septal nuclei",
+    "Basal forebrain",
+    "Lateral hypothalamus",
+    "Preoptic hypothalamus",
+    "Globus pallidus internal",
+    "ventral pallidum",
+    "Anterior nuclei of thalamus"
+   ],
+   "outputs": [
+    "Habenula",
+    "Pineal gland",
+    "fasciculus retroflexus",
+    "Interpeduncular fossa",
+    "Substantia nigra",
+    "rostromedial tegmental nucleus"
+   ]
+  },
+  "facts": [
+   "The habenula it feeds is one of the most evolutionarily conserved structures in the vertebrate brain, and in fish and amphibians the left and right habenulae differ strikingly in size and connections.",
+   "Monkey habenular neurons fire when an expected reward fails to arrive, and their activity precedes and predicts the pause in dopamine neurons by a few milliseconds.",
+   "The first patient to receive stimulation of this bundle for depression in 2010 relapsed within days each time the device battery ran down, and recovered when it was replaced.",
+   "The pineal stalk attaches to the thalamus exactly where the two striae medullares meet in the habenular commissure, which is why pineal tumours so often involve this pathway."
+  ],
+  "related": [
+   "Habenula",
+   "Pineal gland",
+   "Thalamus",
+   "Septal nuclei",
+   "Globus pallidus internal",
+   "Interpeduncular fossa",
+   "White matter of diencephalon",
+   "Third ventricle"
+  ],
+  "refs": [
+   {
+    "title": "The habenula: from stress evasion to value-based decision-making",
+    "authors": "Hikosaka O",
+    "year": 2010,
+    "pmid": "20559337"
+   },
+   {
+    "title": "Untangling the dorsal diencephalic conduction system: a review of structure and function of the stria medullaris, habenula and fasciculus retroflexus",
+    "authors": "Roman E et al.",
+    "year": 2020,
+    "pmid": "32367265"
+   },
+   {
+    "title": "The dorsal diencephalic conduction system: a review of the anatomy and functions of the habenular complex",
+    "authors": "Sutherland RJ",
+    "year": 1982,
+    "pmid": "7041014"
+   }
+  ]
+ },
+ "Medial geniculate body": {
+  "summary": "The medial geniculate body is a small oval swelling on the underside of the back of the thalamus, just inside the lateral geniculate body and above the midbrain. It is the auditory relay of the thalamus: every sound signal on its way from the ear to the auditory cortex passes through it.",
+  "why": "It is the last station before hearing becomes conscious perception, and it does more than relay. It sharpens the timing information speech depends on, passes filtered sound onward to different parts of auditory cortex, and sends a fast side branch to the amygdala that lets a frightening sound trigger fear before the cortex has identified it.",
+  "function": "Three divisions do three jobs. The ventral division receives the tonotopic output of the inferior colliculus, preserves the frequency map, and projects precisely to the primary auditory cortex in Heschl's gyrus; its neurons follow the rapid amplitude and frequency changes of consonants and syllables with millisecond fidelity. The dorsal division receives less strictly tonotopic input and projects to the surrounding belt cortex, contributing to the analysis of complex sounds and to attention. The medial (magnocellular) division carries broadly tuned, fast signals to all of auditory cortex and to the lateral amygdala; it is this pathway that Joseph LeDoux showed is sufficient for a rat to learn to fear a tone paired with shock even after auditory cortex is removed. The nucleus also receives a very large feedback projection from cortex and is gated by the inhibitory thalamic reticular nucleus, so what it transmits depends on attention and expectation.",
+  "lesion": "Damage confined to one medial geniculate body is uncommon and produces surprisingly little: because each ear projects to both sides, pure-tone hearing is preserved, but the patient may have trouble locating sounds and understanding speech in noisy rooms, and may show subtle deficits in processing rapid acoustic changes. Bilateral lesions, usually from bilateral posterior thalamic strokes or haemorrhages, cause cortical-type deafness or auditory agnosia. Thalamic strokes involving the region can also produce auditory hallucinations or distorted hearing. Abnormal thalamocortical rhythms involving the medial geniculate have been proposed as a mechanism of tinnitus, and the structure is being examined in developmental dyslexia, where post-mortem and imaging studies have reported fewer large neurons on the left, though the evidence is limited.",
+  "connections": {
+   "inputs": [
+    "Inferior colliculus",
+    "Transverse temporal gyri",
+    "Superior temporal gyrus",
+    "Superior colliculus",
+    "Reticular thalamic nucleus",
+    "spinal cord"
+   ],
+   "outputs": [
+    "Acoustic radiation",
+    "Transverse temporal gyri",
+    "Superior temporal gyrus",
+    "Temporal plane",
+    "Amygdaloid body",
+    "Basolateral complex",
+    "Insula"
+   ]
+  },
+  "facts": [
+   "LeDoux's rats learned to freeze to a tone paired with shock even without auditory cortex, but not when the medial geniculate body was destroyed, defining the low road from thalamus to amygdala.",
+   "Some ventral division neurons can lock their firing to the phase of sounds at hundreds of cycles per second, a precision that allows the brain to compare the arrival time of a sound at the two ears.",
+   "Of all the senses only smell bypasses the thalamus; sound, like sight and touch, must be relayed through the geniculate before reaching the cortex.",
+   "The medial geniculate receives more fibres coming back down from auditory cortex than it sends up, a ratio that has made it a favoured model for studying how the cortex edits its own input."
+  ],
+  "related": [
+   "Inferior colliculus",
+   "Acoustic radiation",
+   "Transverse temporal gyri",
+   "Lateral geniculate body",
+   "Thalamus",
+   "Superior temporal gyrus",
+   "Amygdaloid body",
+   "Vestibulocochlear nerve (VIII)"
+  ],
+  "refs": [
+   {
+    "title": "The organization and physiology of the auditory thalamus and its role in processing acoustic features important for speech perception",
+    "authors": "Bartlett EL",
+    "year": 2013,
+    "pmid": "23725661"
+   },
+   {
+    "title": "Emotion circuits in the brain",
+    "authors": "LeDoux JE",
+    "year": 2000,
+    "pmid": "10845062"
+   },
+   {
+    "title": "Thalamic and cortical pathways supporting auditory processing",
+    "authors": "Lee CC",
+    "year": 2013,
+    "pmid": "22728130"
+   }
+  ]
+ },
+ "Basal forebrain": {
+  "summary": "The basal forebrain is a loose collection of grey matter on the underside of the front of the brain, beneath the striatum and in front of the hypothalamus: the septal nuclei, the diagonal band of Broca, the nucleus basalis of Meynert within the substantia innominata, the ventral pallidum and the bed nucleus of the stria terminalis. Its best-known cells are large neurons that make acetylcholine and send their axons to the entire cortex and hippocampus.",
+  "why": "These cholinergic neurons are the brain's attention and plasticity system: their transmitter makes cortical circuits more responsive and more able to learn. They die in Alzheimer disease, which is why drugs that boost acetylcholine are the standard treatment, and the region is also injured in the amnesia that follows anterior communicating artery aneurysms.",
+  "function": "Mesulam mapped the cholinergic cells into four groups: the medial septum (Ch1) and the vertical limb of the diagonal band (Ch2) innervate the hippocampus and drive its theta rhythm during exploration and memory encoding; the horizontal limb (Ch3) innervates the olfactory bulb; and the nucleus basalis (Ch4), with its several hundred thousand neurons, innervates the entire neocortex and amygdala in a mosaic in which each part of the nucleus serves a related set of cortical areas. Acetylcholine released in cortex sharpens sensory responses, suppresses background chatter, favours attention to external input over internal recall, and permits the map changes that underlie learning; pairing a tone with stimulation of the nucleus basalis in animals is enough to expand the cortical territory tuned to that tone. Interleaved with the cholinergic cells are GABA and glutamate neurons that project to the same targets and some of which are active during sleep, so the basal forebrain also participates in the sleep-wake switch. The ventral pallidum handles output of the limbic basal ganglia loop from the nucleus accumbens and is a hub for hedonic responses.",
+  "lesion": "In 1982 Whitehouse and colleagues counted the neurons of the nucleus basalis in Alzheimer brains and found losses of up to three-quarters, launching the cholinergic hypothesis of dementia and the development of cholinesterase inhibitors such as donepezil, which modestly improve attention and memory. Loss is even more severe in dementia with Lewy bodies and in Parkinson disease dementia, which respond somewhat better to the same drugs. Volume loss in the nucleus basalis on MRI precedes and predicts cortical degeneration in early Alzheimer disease. Rupture or clipping of an anterior communicating artery aneurysm can infarct the septal nuclei and diagonal band, producing amnesia with confabulation and personality change. Drugs that block acetylcholine, from atropine to some sleep aids and bladder medications, cause confusion and hallucinations in the elderly, a pharmacological reminder of what this system does. Deep brain stimulation of the nucleus basalis has been tried in small numbers of patients with Alzheimer and Parkinson dementia, with modest and inconsistent results.",
+  "connections": {
+   "inputs": [
+    "Amygdaloid body",
+    "Hypothalamus",
+    "Nucleus accumbens",
+    "Hippocampus",
+    "Fornix",
+    "Orbital gyri",
+    "Insula",
+    "Central mesencephalic structures",
+    "Anterior communicating artery"
+   ],
+   "outputs": [
+    "Neo-cortex",
+    "Hippocampus",
+    "Amygdaloid body",
+    "Olfactory nerve (I)",
+    "Fornix",
+    "Mediodorsal nucleus",
+    "Reticular thalamic nucleus",
+    "Habenula",
+    "Stria medullaris thalami"
+   ]
+  },
+  "facts": [
+   "Theodor Meynert described the large basal neurons in 1872; a century later they were shown to be the source of nearly all the acetylcholine in the cerebral cortex.",
+   "Substantia innominata means the unnamed substance, a label the anatomist Reil attached in 1809 because he could not decide what the region was, and it has stuck for two centuries.",
+   "A single cholinergic neuron of the nucleus basalis can have an axon over a metre in total length in the human brain, branching to cover a large patch of cortex.",
+   "Pairing a sound with electrical stimulation of the nucleus basalis in rats remaps auditory cortex within hours, proof that acetylcholine gates cortical plasticity.",
+   "The medial septum acts as the pacemaker of the hippocampal theta rhythm, the 4 to 10 cycle-per-second oscillation that organises place cell firing and memory encoding."
+  ],
+  "related": [
+   "Septal nuclei",
+   "Nucleus accumbens",
+   "Amygdaloid body",
+   "Hippocampus",
+   "Fornix",
+   "Anterior communicating artery",
+   "Hypothalamus",
+   "Corpus striatum"
+  ],
+  "refs": [
+   {
+    "title": "Cholinergic innervation of cortex by the basal forebrain: cytochemistry and cortical connections of the septal area, diagonal band nuclei, nucleus basalis (substantia innominata), and hypothalamus in the rhesus monkey",
+    "authors": "Mesulam MM et al.",
+    "year": 1983,
+    "pmid": "6841683"
+   },
+   {
+    "title": "Alzheimer's disease and senile dementia: loss of neurons in the basal forebrain",
+    "authors": "Whitehouse PJ et al.",
+    "year": 1982,
+    "pmid": "7058341"
+   },
+   {
+    "title": "Basal Forebrain Cholinergic Circuits and Signaling in Cognition and Cognitive Decline",
+    "authors": "Ballinger EC et al.",
+    "year": 2016,
+    "pmid": "27657448"
+   },
+   {
+    "title": "Neurons in the basal forebrain project to the cortex in a complex topographic organization that reflects corticocortical connectivity patterns: an experimental study based on retrograde tracing and 3D reconstruction",
+    "authors": "Zaborszky L et al.",
+    "year": 2015,
+    "pmid": "23964066"
+   }
+  ]
+ },
+ "Corticomedial group": {
+  "summary": "The corticomedial group is the older, inner division of the amygdala, lying along its upper and medial surface next to the optic tract: the medial nucleus, the anterior and posterior cortical nuclei, the nucleus of the lateral olfactory tract and the periamygdaloid cortex. Unlike the basolateral complex beside it, much of it is built like a thin, primitive cortex and receives the sense of smell directly.",
+  "why": "It is the amygdala's link between odours and instinct. In most mammals it reads pheromones and food smells and drives mating, aggression, parenting and avoidance of predators; in humans it retains the direct olfactory input and, through its output to the hypothalamus, ties smell and emotional arousal to hormonal and autonomic responses. It also helps explain why smells evoke emotion and memory so powerfully.",
+  "function": "The cortical nuclei and periamygdaloid cortex receive fibres straight from the olfactory bulb, making the amygdala one of the few structures to get sensory input that has not passed through the thalamus. In rodents the medial nucleus is the principal target of the accessory olfactory system, which detects pheromones, and its neurons are rich in receptors for sex steroids; distinct populations trigger mounting, maternal care, fighting or freezing depending on what is smelled and the animal's hormonal state. Experiments that silenced the cortical amygdala in mice abolished innate attraction to food odours and avoidance of predator odours without affecting learned responses, showing that this region handles inborn odour meanings. Output leaves chiefly by the stria terminalis to the medial preoptic area, the ventromedial hypothalamus and the bed nucleus of the stria terminalis, and via the ventral amygdalofugal pathway to the brainstem. The medial nucleus is continuous with the bed nucleus of the stria terminalis as part of the extended amygdala, a system for slower, sustained states such as anxiety.",
+  "lesion": "In humans the corticomedial nuclei are rarely damaged in isolation; they share in the fate of the whole amygdala. Bilateral amygdala destruction produces the Kluver-Bucy picture of placidity, hyperorality, altered sexual behaviour and visual agnosia in monkeys, and in humans a loss of fear recognition and personal space, as in patient S.M., whose amygdalae were calcified by Urbach-Wiethe disease. The corticomedial region sits at the uncus, so seizures arising in the medial temporal lobe often begin with an unpleasant smell or taste, the uncinate fits Hughlings Jackson described, and surgical removal for epilepsy is followed by impaired odour identification and memory for odours. Early tau pathology in Alzheimer disease and alpha-synuclein pathology in Parkinson disease involve the cortical and medial amygdala, which may contribute to the loss of smell that precedes both conditions. In animals, medial amygdala lesions abolish mating and maternal behaviour and blunt aggression.",
+  "connections": {
+   "inputs": [
+    "Olfactory nerve (I)",
+    "olfactory bulb",
+    "Basolateral complex",
+    "Hypothalamus",
+    "Preoptic hypothalamus",
+    "Stria terminalis",
+    "Medial occipitotemporal gyrus (Parahippocampal)"
+   ],
+   "outputs": [
+    "Stria terminalis",
+    "Preoptic hypothalamus",
+    "Tuberal hypothalamus",
+    "Central nucleus",
+    "Basal forebrain",
+    "Central mesencephalic structures",
+    "Septal nuclei"
+   ]
+  },
+  "facts": [
+   "The cortical nuclei of the amygdala have a layered structure and are, by strict definition, a piece of cortex, which is why the division carries cortical in its name.",
+   "The olfactory input arrives directly from the bulb without a thalamic relay, so the amygdala can register a smell before any other sensory cortex has processed it.",
+   "In mice, silencing the cortical amygdala removes the instinctive attraction to the smell of food and the instinctive fear of fox odour, while leaving the ability to learn new odour associations intact.",
+   "The medial nucleus is one of the most sexually dimorphic regions of the mammalian brain and shrinks after castration in rodents, reflecting its dense population of steroid receptors.",
+   "The division into corticomedial and basolateral groups was proposed by Johnston in 1923 on comparative grounds and, with refinements, has survived a century of anatomy."
+  ],
+  "related": [
+   "Amygdaloid body",
+   "Basolateral complex",
+   "Central nucleus",
+   "Stria terminalis",
+   "Olfactory nerve (I)",
+   "Hypothalamus",
+   "Medial occipitotemporal gyrus (Parahippocampal)",
+   "Hippocampus"
+  ],
+  "refs": [
+   {
+    "title": "The amygdaloid complex: anatomy and physiology",
+    "authors": "Sah P et al.",
+    "year": 2003,
+    "pmid": "12843409"
+   },
+   {
+    "title": "What is the amygdala?",
+    "authors": "Swanson LW, Petrovich GD",
+    "year": 1998,
+    "pmid": "9720596"
+   },
+   {
+    "title": "The participation of cortical amygdala in innate, odour-driven behaviour",
+    "authors": "Root CM et al.",
+    "year": 2014,
+    "pmid": "25383519"
+   }
+  ]
+ },
+ "Dorsal striatum": {
+  "summary": "The dorsal striatum is the caudate nucleus and the putamen taken together, a single mass of grey matter deep in each hemisphere that the fibres of the internal capsule split into two, giving its cut surface a striped look. It is the main entry point of the basal ganglia, receiving input from nearly the whole cerebral cortex and from the dopamine neurons of the substantia nigra.",
+  "why": "It is where the brain selects actions and, with repetition, turns them into habits. Its dopamine supply is what is lost in Parkinson disease, its neurons are what die in Huntington disease, and its circuits are implicated in Tourette syndrome, obsessive-compulsive disorder and addiction. Few structures link so directly to both movement and motivation.",
+  "function": "About 95 percent of its neurons are medium spiny projection neurons, each collecting thousands of cortical synapses and firing only when many agree. Half of them carry D1 dopamine receptors and project to the output nuclei by the direct pathway, which releases a chosen action; the other half carry D2 receptors and project by the indirect pathway through the external globus pallidus, which suppresses competing actions. Dopamine from the substantia nigra tips the balance between the two and, by signalling whether an outcome was better or worse than expected, adjusts the strength of the cortical synapses so that rewarded actions become more likely. The striatum is organised into parallel channels: the caudate and front of the putamen, connected with prefrontal and parietal cortex, support flexible, goal-directed choices, while the back of the putamen, connected with motor and premotor cortex, executes well-practised sequences. As a skill is learned, control shifts from the first territory to the second, which is the neural version of a behaviour becoming automatic. A second organisation into striosomes and matrix links the same tissue to the limbic and sensorimotor systems respectively.",
+  "lesion": "Parkinson disease is a striatal disorder at the level of dopamine: loss of nigral neurons drains dopamine first from the back of the putamen, producing slowness, rigidity and rest tremor and making habitual movements such as walking and handwriting effortful while attention-guided movement is relatively preserved. Huntington disease destroys the striatal neurons themselves, beginning with the indirect-pathway cells of the caudate, so that unwanted movements escape as chorea; George Huntington described the hereditary chorea in 1872, and the caudate atrophy that hollows the frontal horns of the ventricles is graded on the Vonsattel scale. Small strokes in the caudate cause abulia, a loss of drive and initiative, and sometimes neglect or confusion, while lesions of the putamen or its connections cause dystonia or hemichorea on the opposite side. Wilson disease and carbon monoxide poisoning target the putamen; Sydenham chorea after streptococcal infection attacks the striatum immunologically.\n\nBeyond movement, striatal dysfunction underlies compulsions and tics: Tourette syndrome involves loss of striatal interneurons and hyperactive motor loops, and obsessive-compulsive disorder involves overactive loops through the caudate and orbitofrontal cortex, which deep brain stimulation of the ventral striatum can quiet. Drugs of abuse act by flooding the striatum with dopamine, and the transition to compulsive use is thought to be the same shift from caudate to dorsolateral putamen that turns any action into a habit.",
+  "connections": {
+   "inputs": [
+    "Neo-cortex",
+    "Precentral gyrus",
+    "Frontal lobe",
+    "Parietal lobe",
+    "Corticostriatal tract (anterior)",
+    "Corticostriatal tract (superior)",
+    "Corticostriatal tract (posterior)",
+    "Substantia nigra",
+    "Intralaminar and lateral posterior nuclei",
+    "Amygdaloid body",
+    "Hippocampus"
+   ],
+   "outputs": [
+    "Globus pallidus external",
+    "Globus pallidus internal",
+    "Substantia nigra"
+   ]
+  },
+  "facts": [
+   "Striatum means striped, from the bands of grey matter that bridge the caudate and putamen across the internal capsule and show that they are really one nucleus.",
+   "Almost every area of cortex sends fibres to the striatum, but the striatum sends none back directly; its influence returns to cortex only through the pallidum and thalamus.",
+   "Medium spiny neurons rest at a very negative membrane potential and need converging input from many cortical cells at once to fire, which makes the striatum a detector of agreement across the cortex.",
+   "In Huntington disease the striatum can lose more than half its volume before death, while the cerebral cortex is relatively spared until late.",
+   "Rats trained on a maze first use hippocampus-dependent place strategies and later switch to striatum-dependent response habits, and lesions of the dorsolateral striatum keep them flexible for longer."
+  ],
+  "related": [
+   "Caudate nucleus",
+   "Putamen",
+   "Corpus striatum",
+   "Globus pallidus external",
+   "Globus pallidus internal",
+   "Substantia nigra",
+   "Nucleus accumbens",
+   "Subthalamic nucleus"
+  ],
+  "refs": [
+   {
+    "title": "Habits, rituals, and the evaluative brain",
+    "authors": "Graybiel AM",
+    "year": 2008,
+    "pmid": "18558860"
+   },
+   {
+    "title": "The role of the dorsal striatum in reward and decision-making",
+    "authors": "Balleine BW et al.",
+    "year": 2007,
+    "pmid": "17670959"
+   },
+   {
+    "title": "The role of the basal ganglia in habit formation",
+    "authors": "Yin HH, Knowlton BJ",
+    "year": 2006,
+    "pmid": "16715055"
+   },
+   {
+    "title": "Neuropathological classification of Huntington's disease",
+    "authors": "Vonsattel JP et al.",
+    "year": 1985,
+    "pmid": "2932539"
+   }
+  ]
+ },
+ "Globus pallidus external": {
+  "summary": "The external (lateral) segment of the globus pallidus is the outer of the two pale wedges of grey matter that sit against the inner face of the putamen, separated from it by a thin sheet of white matter and from the internal segment by another. It is made almost entirely of large, fast-firing inhibitory neurons.",
+  "why": "It is the central relay of the indirect pathway, the basal ganglia circuit that stops unwanted movements, and its reciprocal loop with the subthalamic nucleus is the pacemaker whose abnormal rhythms are thought to produce the slowness of Parkinson disease. Recent work has also shown it to be far more than a relay, with distinct cell types that talk back to the striatum.",
+  "function": "The external pallidum receives inhibitory input from the D2-receptor striatal neurons of the indirect pathway and excitatory input from the subthalamic nucleus, and its own neurons fire tonically at around 60 impulses per second. Its main projections inhibit the subthalamic nucleus and the internal pallidum, so a burst of striatal activity that silences the external pallidum releases the subthalamic nucleus, which then excites the internal pallidum and shuts down the thalamus: a pathway for braking action. Two populations have been distinguished. Prototypic neurons, the majority, project downstream to the subthalamic nucleus and output nuclei; arkypallidal neurons, discovered in 2012, project back up to the striatum and fire in bursts when an animal must abruptly cancel a planned movement, providing a stop signal at the input stage. Other axons reach the thalamic reticular nucleus, the substantia nigra and even the cortex. The nucleus thus regulates the gain of the entire basal ganglia and is where dopamine loss is first expressed as abnormal synchrony.",
+  "lesion": "In Parkinson disease the loss of dopamine leaves the indirect pathway overactive, so the external pallidum is inhibited too much, the subthalamic nucleus is released, and the output nuclei over-inhibit the thalamus, the classic rate model of Albin, Young and Penney that has since been enriched by the finding of pathological beta-frequency oscillations arising in the loop between external pallidum and subthalamic nucleus. In Huntington disease the striatal neurons projecting to the external pallidum die first, releasing it and producing chorea. Bilateral pallidal damage from carbon monoxide poisoning, kernicterus or hypoxia causes parkinsonism or dystonia, and pallidal lesions are seen in the rare disorders of brain iron accumulation. The internal rather than the external segment is the usual target of deep brain stimulation and pallidotomy for Parkinson disease and dystonia, but the external segment has been stimulated experimentally, and since the two lie a few millimetres apart, current spread affects both.",
+  "connections": {
+   "inputs": [
+    "Dorsal striatum",
+    "Putamen",
+    "Caudate nucleus",
+    "Subthalamic nucleus",
+    "Substantia nigra",
+    "Intralaminar and lateral posterior nuclei"
+   ],
+   "outputs": [
+    "Subthalamic nucleus",
+    "Globus pallidus internal",
+    "Substantia nigra",
+    "Dorsal striatum",
+    "Reticular thalamic nucleus",
+    "Neo-cortex"
+   ]
+  },
+  "facts": [
+   "Pallidus means pale: the segments look lighter than the neighbouring putamen because they are threaded with myelinated fibres.",
+   "The external segment of primates corresponds to the entire globus pallidus of rodents, while the internal segment corresponds to the rodent entopeduncular nucleus, a detail that matters when translating animal studies.",
+   "External pallidal neurons fire spontaneously at around 60 times per second even in a dish, one of the highest resting rates in the brain, so their influence is exerted by pausing rather than by firing.",
+   "The 2012 discovery of arkypallidal neurons, named from the Greek for net because their axons form a net over the striatum, overturned the textbook picture of the external pallidum as a one-way relay.",
+   "Together with the subthalamic nucleus it can generate rhythmic activity on its own, a property first shown in cultured brain slices and now thought to underlie the excessive beta rhythms of Parkinson disease."
+  ],
+  "related": [
+   "Globus pallidus internal",
+   "Globus pallidus",
+   "Subthalamic nucleus",
+   "Putamen",
+   "Dorsal striatum",
+   "Substantia nigra",
+   "Corpus striatum",
+   "Caudate nucleus"
+  ],
+  "refs": [
+   {
+    "title": "Globus pallidus external segment",
+    "authors": "Kita H",
+    "year": 2007,
+    "pmid": "17499111"
+   },
+   {
+    "title": "Dichotomous organization of the external globus pallidus",
+    "authors": "Mallet N et al.",
+    "year": 2012,
+    "pmid": "22726837"
+   },
+   {
+    "title": "The external globus pallidus: progress and perspectives",
+    "authors": "Hegeman DJ et al.",
+    "year": 2016,
+    "pmid": "26841063"
+   },
+   {
+    "title": "The functional anatomy of basal ganglia disorders",
+    "authors": "Albin RL et al.",
+    "year": 1989,
+    "pmid": "2479133"
+   }
+  ]
+ },
+ "Subthalamic nucleus": {
+  "summary": "The subthalamic nucleus is a small lens-shaped mass of grey matter on the underside of the thalamus, just above the substantia nigra and against the inner edge of the internal capsule as it descends toward the midbrain. It is the only nucleus of the basal ganglia whose neurons are excitatory.",
+  "why": "It is the accelerator of the basal ganglia's braking system: it drives the output nuclei that hold movement in check, and it receives a direct, fast line from the frontal cortex that can stop an action in its tracks. Damage releases wild flinging movements, while electrical stimulation of it has become the most widely used surgical treatment for Parkinson disease.",
+  "function": "Glutamatergic neurons here receive inhibitory input from the external pallidum, excitatory input from the motor, premotor and prefrontal cortex by the hyperdirect pathway, and modulatory input from the intralaminar thalamus, the brainstem and the dopamine system. They project to both output nuclei, the internal pallidum and the substantia nigra pars reticulata, and back to the external pallidum. Because the cortical signal reaches it faster than it reaches the striatum, the nucleus can raise inhibition of the thalamus globally an instant before the striatum selects the intended action, a broad brake that sharpens selection. The same route lets the right inferior frontal cortex abort a movement already under way, the mechanism engaged in stop-signal tasks, and it slows decisions when choices conflict. The nucleus has motor, cognitive and limbic sectors from top-lateral to bottom-medial, which is why stimulation can affect mood and impulse control as well as movement.",
+  "lesion": "A stroke that destroys the subthalamic nucleus on one side, classically from a small branch of the posterior cerebral artery in a hypertensive patient, produces contralateral hemiballismus: violent, involuntary flinging of the arm and leg that usually eases over weeks. This was recognised from the body of Luys in the nineteenth century and reproduced experimentally in monkeys in 1949. In Parkinson disease the nucleus becomes overactive and its firing pattern shifts to bursts and beta-frequency oscillations synchronised with the pallidum. In 1990 Bergman, Wichmann and DeLong showed that destroying the nucleus reversed parkinsonism in monkeys made parkinsonian with the toxin MPTP, and in 1993 Benabid and Pollak in Grenoble began stimulating it with implanted electrodes in patients. Deep brain stimulation of the subthalamic nucleus improves tremor, rigidity and slowness, allows medication to be cut by about half, and abolishes many of the dyskinesias caused by levodopa; well over a hundred thousand people have been implanted. Its side effects trace its non-motor territory: impulsivity and pathological gambling, apathy, mania, weight gain and speech problems can follow if current spreads to the limbic sector or the surrounding fibres.",
+  "connections": {
+   "inputs": [
+    "Globus pallidus external",
+    "Precentral gyrus",
+    "supplementary motor area",
+    "Inferior frontal gyrus",
+    "Intralaminar and lateral posterior nuclei",
+    "Substantia nigra",
+    "pedunculopontine nucleus"
+   ],
+   "outputs": [
+    "Globus pallidus internal",
+    "Substantia nigra",
+    "Globus pallidus external",
+    "pedunculopontine nucleus",
+    "Dorsal striatum"
+   ]
+  },
+  "facts": [
+   "Jules Bernard Luys described the nucleus in 1865, and for a century it was known chiefly as the corpus Luysi whose destruction caused hemiballismus.",
+   "The nucleus contains only a few hundred thousand neurons, tiny beside the striatum's tens of millions, yet stimulating it transforms the life of a person with advanced Parkinson disease.",
+   "The hyperdirect pathway from cortex to subthalamic nucleus delivers its signal to the output nuclei several milliseconds before the direct pathway through the striatum, allowing a stop before a go.",
+   "In stop-signal experiments, people with faster and more reliable braking of a movement show stronger activation of the subthalamic nucleus, and stimulating it in Parkinson patients can make them more impulsive on the same task.",
+   "The two subthalamic nuclei are about 10 millimetres long and 4 millimetres thick, so a stimulating electrode a millimetre or two off target may land in the fibres for eye movement, speech or mood beside it."
+  ],
+  "related": [
+   "Globus pallidus external",
+   "Globus pallidus internal",
+   "Substantia nigra",
+   "Dorsal striatum",
+   "Putamen",
+   "Thalamus",
+   "Corpus striatum",
+   "Cerebral peduncle"
+  ],
+  "refs": [
+   {
+    "title": "The subthalamic nucleus in the context of movement disorders",
+    "authors": "Hamani C et al.",
+    "year": 2004,
+    "pmid": "14607789"
+   },
+   {
+    "title": "Functional significance of the cortico-subthalamo-pallidal 'hyperdirect' pathway",
+    "authors": "Nambu A et al.",
+    "year": 2002,
+    "pmid": "12067746"
+   },
+   {
+    "title": "Deep-brain stimulation of the subthalamic nucleus or the pars interna of the globus pallidus in Parkinson's disease",
+    "authors": "Deep-Brain Stimulation for Parkinson's Disease Study Group",
+    "year": 2001,
+    "pmid": "11575287"
+   },
+   {
+    "title": "Electrical stimulation of the subthalamic nucleus in advanced Parkinson's disease",
+    "authors": "Limousin P et al.",
+    "year": 1998,
+    "pmid": "9770557"
+   },
+   {
+    "title": "Cortical and subcortical contributions to Stop signal response inhibition: role of the subthalamic nucleus",
+    "authors": "Aron AR, Poldrack RA",
+    "year": 2006,
+    "pmid": "16510720"
+   }
+  ]
+ },
+ "Corpus callosum": {
+  "summary": "The corpus callosum is the thick arched plate of white matter that joins the two cerebral hemispheres, lying at the bottom of the midline fissure and forming the roof of the lateral ventricles. Some 200 million axons cross in it, arranged front to back: the genu links the prefrontal cortices, the body the motor and sensory areas, and the splenium the parietal, temporal and visual cortices.",
+  "why": "It is the largest fibre tract in the brain and the reason the two hemispheres work as one mind. Cutting it, as was done for epilepsy, produced the split-brain patients whose behaviour revealed that each hemisphere can perceive, decide and act on its own and that the left hemisphere's talking self is not the whole person.",
+  "function": "Callosal fibres connect mostly matching points in the two hemispheres, with a smaller set connecting non-matching areas, and they can be excitatory or, through local interneurons, inhibitory. Their work is to share what each hemisphere knows: what the left half of the visual field contains, what the left hand is touching, which side of space attention is aimed at. They allow the two hands to be coordinated in a single act, let language areas on the left name things perceived on the right, and let the hemispheres divide labour without duplicating effort by suppressing the mirror-image activity of the other side. The thin, slow fibres of the genu and splenium suit the abstract exchanges of association cortex; the fast, thick fibres of the body match the millisecond timing needed between the two motor and sensory strips. The tract forms between the tenth and twentieth week of gestation and its myelination continues into the third decade.",
+  "lesion": "Complete surgical section produces the split-brain syndrome studied by Sperry and Gazzaniga from the 1960s: in daily life the patients seem normal, but in the laboratory an object shown only to the right hemisphere cannot be named, though the left hand can pick it out by touch; the left hand cannot carry out verbal commands or write, and in the weeks after surgery it may undo what the right hand does, a callosal form of alien hand. Sperry received the Nobel Prize in 1981 for this work. Partial lesions give partial disconnections: a stroke of the splenium together with the left visual cortex produces alexia without agraphia, in which a patient can write but cannot read what was just written, because visual information from the intact right occipital lobe can no longer reach the left hemisphere language areas.\n\nThe corpus callosum fails to form in about one in four thousand births. People with agenesis are often surprisingly capable, because information crosses by other routes, but they show slowed transfer, poor bimanual coordination and difficulties with humour, social inference and complex problem solving. Diseases with a callosal predilection include multiple sclerosis, whose plaques radiate from its undersurface, Marchiafava-Bignami disease in alcoholics, glioblastoma and lymphoma spreading across it in a butterfly pattern, and diffuse axonal injury in head trauma. Callosotomy remains a palliative operation for drop attacks in severe epilepsy.",
+  "connections": {
+   "inputs": [
+    "Neo-cortex",
+    "Frontal lobe",
+    "Parietal lobe",
+    "Temporal lobe",
+    "Occipital lobe",
+    "Cingulate gyrus and sulcus (Middle anterior part)"
+   ],
+   "outputs": [
+    "Neo-cortex",
+    "Frontal lobe",
+    "Parietal lobe",
+    "Temporal lobe",
+    "Occipital lobe"
+   ]
+  },
+  "facts": [
+   "Roughly 200 million axons cross the corpus callosum, but that is still under three percent of all cortical neurons, so most cortical processing stays within a hemisphere.",
+   "Marsupials and monotremes have no corpus callosum and connect their hemispheres through the anterior commissure; the callosum is an invention of placental mammals.",
+   "The first human callosotomies for epilepsy were performed by Van Wagenen in 1940, two decades before anyone tested what the operation did to the mind.",
+   "Kim Peek, the savant who inspired the film Rain Man, was born without a corpus callosum, though his abilities cannot be attributed to that alone.",
+   "Claims of a sex difference in the shape of the splenium were widely publicised in the 1980s but have not held up in large studies once brain size is accounted for."
+  ],
+  "related": [
+   "Commissural fibres of telencephalon",
+   "Anterior commissure",
+   "Hippocampal commissure",
+   "Pericallosal artery",
+   "Lateral ventricle",
+   "Septum pellucidum",
+   "Cingulate gyrus and sulcus (Middle anterior part)",
+   "White matter of telencephalon"
+  ],
+  "refs": [
+   {
+    "title": "Forty-five years of split-brain research and still going strong",
+    "authors": "Gazzaniga MS",
+    "year": 2005,
+    "pmid": "16062172"
+   },
+   {
+    "title": "Agenesis of the corpus callosum: genetic, developmental and functional aspects of connectivity",
+    "authors": "Paul LK et al.",
+    "year": 2007,
+    "pmid": "17375041"
+   },
+   {
+    "title": "Fiber composition of the human corpus callosum",
+    "authors": "Aboitiz F et al.",
+    "year": 1992,
+    "pmid": "1486477"
+   },
+   {
+    "title": "Topography of the human corpus callosum revisited--comprehensive fiber tractography using diffusion tensor magnetic resonance imaging",
+    "authors": "Hofer S, Frahm J",
+    "year": 2006,
+    "pmid": "16854598"
+   },
+   {
+    "title": "Disconnexion syndromes in animals and man. I",
+    "authors": "Geschwind N",
+    "year": 1965,
+    "pmid": "5318481"
+   }
+  ]
+ },
+ "Stria terminalis": {
+  "summary": "The stria terminalis is a slender C-shaped bundle of fibres that leaves the back of the amygdala, arches up and around behind the thalamus in the groove between the thalamus and the tail of the caudate nucleus, and descends in front of the thalamus to end in the hypothalamus, the septal area and its own bed nucleus. It runs alongside the thalamostriate vein and mirrors the course of the fornix.",
+  "why": "It is one of the two outflow tracts of the amygdala and the one that carries its messages to the hypothalamus, so it links emotional appraisal to hormones, autonomic responses, sexual behaviour and feeding. The bed nucleus in which it ends has emerged as the brain's centre for sustained anxiety, distinct from the brief fear the amygdala itself signals.",
+  "function": "Fibres in the stria arise mainly from the corticomedial and central nuclei of the amygdala and end in the bed nucleus of the stria terminalis, the medial preoptic area, the anterior and ventromedial hypothalamus, and the septal nuclei; a smaller return flow carries hypothalamic and brainstem signals up to the amygdala. Through this route the amygdala drives the stress axis, releasing corticotropin from the pituitary, adjusts heart rate and blood pressure via hypothalamic autonomic centres, and modulates reproductive behaviour through the steroid-sensitive medial nuclei. The bed nucleus, part of the extended amygdala, integrates these signals with input from the hippocampus and prefrontal cortex and produces slow, long-lasting states of vigilance when threat is uncertain or distant, as opposed to the sharp startle and freezing the central amygdala produces to an imminent threat. It also participates in drug withdrawal and relapse, in feeding, and in social and maternal behaviour.",
+  "lesion": "Isolated lesions of the stria terminalis in humans are essentially unknown, since it is too slender and deep to be selectively damaged; its functions are inferred from animal work and from imaging. In rats, cutting the stria or lesioning the bed nucleus abolishes the sustained anxiety produced by a long unpredictable threat but spares fear conditioned to a brief tone, the dissociation that Davis and colleagues established. In humans the bed nucleus is hyperactive during anticipation of unpredictable shock and in people with anxiety disorders, and its connections are altered in post-traumatic stress and addiction. Deep brain stimulation aimed at the bed nucleus has been used for severe obsessive-compulsive disorder with results comparable to stimulation of the neighbouring internal capsule. The bed nucleus is one of the human brain regions with a documented sex difference in size, and its volume has been reported to follow gender identity rather than birth sex in small post-mortem series, a finding still debated.",
+  "connections": {
+   "inputs": [
+    "Amygdaloid body",
+    "Corticomedial group",
+    "Central nucleus",
+    "Basolateral complex",
+    "Hippocampus",
+    "Hypothalamus",
+    "Medulla oblongata"
+   ],
+   "outputs": [
+    "bed nucleus of the stria terminalis",
+    "Preoptic hypothalamus",
+    "Anterior hypothalamus",
+    "Tuberal hypothalamus",
+    "Septal nuclei",
+    "Nucleus accumbens",
+    "Central mesencephalic structures"
+   ]
+  },
+  "facts": [
+   "The bundle is named for the terminal sulcus, the groove between thalamus and caudate in which it runs, and it marks the embryological boundary between the diencephalon and the telencephalon.",
+   "Its bed nucleus is roughly twice as large in men as in women, one of the larger sex differences in the human forebrain, and is rich in receptors for sex steroids and stress hormones.",
+   "In classic rodent experiments a light paired with shock produces startle that depends on the central amygdala, while bright light alone for many minutes produces anxiety that depends on the bed nucleus of the stria terminalis.",
+   "The stria terminalis and the fornix both make the same C-shaped journey around the thalamus because both grew with the temporal lobe as it rotated downward and forward during development."
+  ],
+  "related": [
+   "Amygdaloid body",
+   "Corticomedial group",
+   "Central nucleus",
+   "Hypothalamus",
+   "Septal nuclei",
+   "Fornix",
+   "Caudate nucleus",
+   "Thalamus"
+  ],
+  "refs": [
+   {
+    "title": "Overshadowed by the amygdala: the bed nucleus of the stria terminalis emerges as key to psychiatric disorders",
+    "authors": "Lebow MA, Chen A",
+    "year": 2016,
+    "pmid": "26878891"
+   },
+   {
+    "title": "The Human BNST: Functional Role in Anxiety and Addiction",
+    "authors": "Avery SN et al.",
+    "year": 2016,
+    "pmid": "26105138"
+   },
+   {
+    "title": "Role of the bed nucleus of the stria terminalis versus the amygdala in fear, stress, and anxiety",
+    "authors": "Walker DL et al.",
+    "year": 2003,
+    "pmid": "12600711"
+   }
+  ]
+ },
+ "Arcuate fasciculus": {
+  "summary": "The arcuate fasciculus is a bundle of long association fibres that arches around the back end of the lateral fissure, running from the posterior superior and middle temporal gyri up through the white matter beneath the supramarginal gyrus and forward to the inferior frontal gyrus and adjacent premotor cortex. It is the deep, arching part of the superior longitudinal fasciculus system and is larger on the left in most people.",
+  "why": "It is the classical wire between Wernicke's and Broca's areas, the pathway that lets us repeat what we hear, learn new words by ear and keep speech sounds in mind while we plan an utterance. Its damage was predicted to cause a specific aphasia before the tract was ever seen in a patient, and its unusual size in humans is one of the clearest anatomical correlates of language.",
+  "function": "The tract is the backbone of the dorsal language stream, which maps the sound of speech onto the motor programs that produce it. Auditory-phonological representations in the posterior temporal cortex are sent forward to inferior frontal and ventral premotor cortex where articulation is planned, and corresponding predictions return. This supports repetition of words and nonsense syllables, the rehearsal loop of verbal short-term memory, learning to pronounce new vocabulary, and aspects of syntactic processing. Catani's dissections showed a long direct segment between temporal and frontal cortex and two indirect segments that relay through the inferior parietal lobule, a region Geschwind associated with linking words to meanings. On the right the homologous bundle contributes to prosody, the melody of speech, and to visuospatial processing.",
+  "lesion": "Damage to the left arcuate fasciculus produces conduction aphasia: speech is fluent and comprehension is good, but the patient makes sound-based errors, substituting or transposing phonemes, and cannot repeat sentences, often struggling most with nonsense words and long phrases. Wernicke predicted this syndrome in 1874 from the anatomy, and Lichtheim and Geschwind refined it, but whether the tract alone is responsible is contested: many cases also involve the supramarginal gyrus or posterior temporal cortex, and stimulation of the tract during awake surgery produces phonemic errors but not always lasting aphasia when the cortex is spared. Damage to the arcuate fasciculus in the perinatal period, or its underdevelopment, has been implicated in developmental dyslexia and specific language impairment, and its degeneration contributes to the non-fluent form of primary progressive aphasia. In adults recovering from stroke, the integrity of the left arcuate on diffusion imaging predicts how well repetition and naming will recover, and preserved right-sided fibres may support compensation.",
+  "connections": {
+   "inputs": [
+    "Superior temporal gyrus",
+    "Middle temporal gyrus",
+    "Temporal plane",
+    "Supramarginal gyrus",
+    "Angular gyrus"
+   ],
+   "outputs": [
+    "Inferior frontal gyrus",
+    "Opercular part of inferior frontal gyrus",
+    "Triangular part of inferior frontal gyrus",
+    "Precentral gyrus",
+    "Middle frontal gyrus"
+   ]
+  },
+  "facts": [
+   "Comparative diffusion imaging shows that the arcuate reaches far into the middle and inferior temporal gyri in humans, less so in chimpanzees and hardly at all in macaques, a pattern that tracks the evolution of language.",
+   "Johann Christian Reil first noticed the fibres around 1809 and Karl Burdach named the bundle arcuate in 1822, decades before Broca or Wernicke gave its endpoints their meaning.",
+   "In most right-handed people the left arcuate is much larger than the right, and in a sizeable minority the direct segment on the right cannot be found at all.",
+   "Musicians have a larger arcuate fasciculus than non-musicians, and people born unable to perceive musical pitch show reduced connectivity in the right arcuate.",
+   "Carl Wernicke described conduction aphasia purely from theory, reasoning that a break in the connection between his sensory speech centre and Broca's motor centre must produce a patient who understands and speaks but cannot repeat."
+  ],
+  "related": [
+   "Superior longitudinal fasciculus II",
+   "Superior longitudinal fasciculus III",
+   "Superior temporal gyrus",
+   "Inferior frontal gyrus",
+   "Supramarginal gyrus",
+   "Angular gyrus",
+   "Temporal plane",
+   "Inferior fronto-occipital fasciculus"
+  ],
+  "refs": [
+   {
+    "title": "Perisylvian language networks of the human brain",
+    "authors": "Catani M et al.",
+    "year": 2005,
+    "pmid": "15597383"
+   },
+   {
+    "title": "The role of the arcuate fasciculus in conduction aphasia",
+    "authors": "Bernal B, Ardila A",
+    "year": 2009,
+    "pmid": "19690094"
+   },
+   {
+    "title": "The evolution of the arcuate fasciculus revealed with comparative DTI",
+    "authors": "Rilling JK et al.",
+    "year": 2008,
+    "pmid": "18344993"
+   },
+   {
+    "title": "Beyond the arcuate fasciculus: consensus and controversy in the connectional anatomy of language",
+    "authors": "Dick AS, Tremblay P",
+    "year": 2012,
+    "pmid": "23107648"
+   }
+  ]
+ },
+ "Corticopontine tract (parietal)": {
+  "summary": "The parietal corticopontine tract is the set of axons that arise in the parietal lobe, chiefly the superior parietal lobule and the somatosensory cortex, and descend through the posterior part of the internal capsule and the outer part of the cerebral peduncle to end in the pontine nuclei on the same side. From there, pontine neurons send their axons across the midline and into the opposite cerebellar hemisphere through the middle cerebellar peduncle.",
+  "why": "It is the parietal lobe's contribution to the enormous cerebro-cerebellar loop, carrying the brain's maps of body position and visual space to the cerebellum so that reaching, grasping and eye movements can be corrected on the fly. Together with its frontal, temporal and occipital companions it makes up one of the largest descending systems in the human brain.",
+  "function": "Corticopontine axons are collaterals or dedicated fibres from layer V pyramidal cells. Those from the parietal lobe end in the lateral and dorsolateral pontine nuclei, in patches that keep the cortical origins segregated, and the pontine cells relay to the posterior cerebellar hemisphere and to lobules VI and VII. The parietal signals concern where the limbs are, where objects are in space relative to the body, and the intended target of a movement; the cerebellum compares these with a copy of the motor command coming down the frontal corticopontine fibres and with sensory feedback arriving from the spinal cord, and returns a correction through the thalamus to the motor cortex. This loop is what makes reaching smooth and accurately timed and what lets the eyes track a moving object. Because the parietal cortex also feeds spatial attention and working memory into the loop, the tract is part of the substrate for the cerebellum's role in cognition.",
+  "lesion": "No pure human syndrome of the parietal corticopontine tract is described; it is damaged with its neighbours. In the pons a small paramedian infarct that takes corticopontine and corticospinal fibres together produces ataxic hemiparesis, the combination of weakness and clumsiness on the same side that Miller Fisher described, and lesions of the basis pontis account for many cases of ataxia without cerebellar damage. When a hemisphere is infarcted, the loss of corticopontine drive causes the opposite cerebellar hemisphere to fall silent metabolically, a phenomenon called crossed cerebellar diaschisis that is visible on PET and perfusion imaging and can mislead the unwary into diagnosing a second stroke. In multiple system atrophy the pontine nuclei and their transverse fibres degenerate, producing the hot cross bun pattern on MRI and cerebellar ataxia. Pontine gliomas in children silence the pathway progressively.",
+  "connections": {
+   "inputs": [
+    "Superior parietal lobule",
+    "Postcentral gyrus",
+    "Inferior parietal lobe",
+    "Precuneus",
+    "Intraparietal sulcus"
+   ],
+   "outputs": [
+    "Pons",
+    "pontine nuclei",
+    "Middle cerebellar peduncle",
+    "Superior semilunar lobule",
+    "Inferior semilunar lobule",
+    "Cerebellum"
+   ]
+  },
+  "facts": [
+   "The corticopontine system as a whole contains around twenty million fibres per side, roughly twenty times the number in the corticospinal tract, making it the largest descending pathway from the cortex.",
+   "In the cerebral peduncle the fibres are arranged in an orderly fan: frontal fibres run medially, corticospinal fibres in the middle, and parietal, temporal and occipital fibres on the outer side.",
+   "Tracing studies in monkeys showed that the dorsal parietal areas concerned with space and reaching send heavy projections to the pons, while the inferior temporal areas concerned with object identity send almost none, so the cerebellum hears about where but not what.",
+   "The pontine relay is ipsilateral and the pontocerebellar step crosses, so each cerebellar hemisphere receives the parietal lobe of the opposite side and, after the output crosses again, serves the limbs on its own side."
+  ],
+  "related": [
+   "Corticopontine tract (frontal)",
+   "Corticopontine tract (occipital)",
+   "Pons",
+   "Middle cerebellar peduncle",
+   "Superior parietal lobule",
+   "Cerebral peduncle",
+   "Corticospinal tract",
+   "Cerebellum"
+  ],
+  "refs": [
+   {
+    "title": "Anatomical investigation of projections to the basis pontis from posterior parietal association cortices in rhesus monkey",
+    "authors": "Schmahmann JD, Pandya DN",
+    "year": 1989,
+    "pmid": "2478597"
+   },
+   {
+    "title": "The corticopontine projection in the rhesus monkey. Origin and principles of organization",
+    "authors": "Brodal P",
+    "year": 1978,
+    "pmid": "96910"
+   },
+   {
+    "title": "Anatomic organization of the basilar pontine projections from prefrontal cortices in rhesus monkey",
+    "authors": "Schmahmann JD, Pandya DN",
+    "year": 1997,
+    "pmid": "8987769"
+   }
+  ]
+ },
+ "Corticostriatal tract (superior)": {
+  "summary": "The superior corticostriatal tract is the set of fibres that descend from the cortex on the upper convexity of the hemisphere, the precentral and postcentral gyri, the supplementary motor area and the superior parietal cortex, through the corona radiata and internal capsule to the dorsal striatum, mainly the putamen and body of the caudate nucleus. It is one of three corticostriatal bundles distinguished by their origin, alongside the anterior (prefrontal) and posterior (parietal-temporal-occipital) sets.",
+  "why": "These fibres are the input to the sensorimotor loop of the basal ganglia, the circuit that turns rehearsed movements into automatic ones and that goes wrong in Parkinson disease, dystonia and Tourette syndrome. Everything the striatum does begins with the cortical excitation these axons deliver.",
+  "function": "Pyramidal neurons in layer V of motor, premotor and somatosensory cortex send axons or collaterals of their descending axons into the striatum, where they make excitatory synapses on the spines of medium spiny neurons. The projection preserves a body map: fibres from the leg, arm and face regions of the motor and sensory strips end in corresponding zones of the posterior putamen, and each zone receives converging input from the motor, premotor and sensory areas representing the same body part. This is the sensorimotor territory of the striatum, the part that stores and executes well-learned motor sequences and habits. Dopamine arriving at the same spines adjusts the strength of these synapses according to whether the movement paid off, so the tract is the site where motor learning is written into the basal ganglia. Diffusion tractography in humans confirms the segregation of these motor fibres from the prefrontal and posterior sets, matching the parallel-circuit organisation first described in monkeys.",
+  "lesion": "The tract is not damaged in isolation, but its interruption contributes to several clinical pictures. Strokes in the corona radiata or internal capsule that spare the corticospinal fibres can still disconnect the cortex from the putamen and produce dystonia or clumsiness out of proportion to weakness, and disconnection of motor cortex from striatum is one of the mechanisms proposed for post-stroke dystonia and for the slowed, effortful movement of subcortical vascular disease. In Parkinson disease the synapses these fibres make are the ones deprived of dopamine, and the loss falls first on the posterior putamen where they end, which is why automatic movements such as walking, writing and blinking suffer most while consciously directed actions are relatively spared. In Huntington disease the striatal neurons receiving the tract degenerate and the corticostriatal synapses show early dysfunction. Tourette syndrome and some forms of dystonia are associated with overactive or poorly focused sensorimotor corticostriatal signalling.",
+  "connections": {
+   "inputs": [
+    "Precentral gyrus",
+    "Postcentral gyrus",
+    "supplementary motor area",
+    "Superior frontal gyrus",
+    "Superior parietal lobule",
+    "Paracentral gyrus and sulcus"
+   ],
+   "outputs": [
+    "Putamen",
+    "Caudate nucleus",
+    "Dorsal striatum"
+   ]
+  },
+  "facts": [
+   "Most corticostriatal input to the motor putamen comes from collateral branches of the same pyramidal cells whose main axons continue to the brainstem and spinal cord, so the striatum eavesdrops on the commands being sent to the muscles.",
+   "The body map in the putamen is preserved so faithfully that stimulation of a hand zone in monkeys produces hand movements, and the same zones show hand-specific activity in human imaging.",
+   "The cortex sends fibres to the striatum but receives none directly back; the sensorimotor loop closes only after passing through the pallidum and thalamus.",
+   "A single medium spiny neuron receives roughly ten thousand cortical synapses, each contributing a tiny excitation, so striatal output reflects agreement across large swathes of sensorimotor cortex."
+  ],
+  "related": [
+   "Corticostriatal tract (anterior)",
+   "Corticostriatal tract (posterior)",
+   "Putamen",
+   "Caudate nucleus",
+   "Dorsal striatum",
+   "Precentral gyrus",
+   "Postcentral gyrus",
+   "Projection fibers of telencephalon"
+  ],
+  "refs": [
+   {
+    "title": "Corticostriatal circuitry",
+    "authors": "Haber SN",
+    "year": 2016,
+    "pmid": "27069376"
+   },
+   {
+    "title": "Parallel organization of functionally segregated circuits linking basal ganglia and cortex",
+    "authors": "Alexander GE et al.",
+    "year": 1986,
+    "pmid": "3085570"
+   },
+   {
+    "title": "Corticostriatal connectivity and its role in disease",
+    "authors": "Shepherd GM",
+    "year": 2013,
+    "pmid": "23511908"
+   },
+   {
+    "title": "Diffusion tensor fiber tracking shows distinct corticostriatal circuits in humans",
+    "authors": "Lehéricy S et al.",
+    "year": 2004,
+    "pmid": "15048891"
+   }
+  ]
+ },
+ "Inferior fronto-occipital fasciculus": {
+  "summary": "The inferior fronto-occipital fasciculus is the longest association bundle in the brain. It runs from the occipital lobe and the back of the temporal and parietal lobes forward beneath the insula, where it narrows to pass through the temporal stem alongside the uncinate fasciculus, and then fans out into the inferior frontal gyrus, the orbitofrontal cortex and the dorsolateral prefrontal cortex.",
+  "why": "It is the direct ventral highway between what we see and what we decide, and in the left hemisphere it is the anatomical core of the ventral language stream that carries meaning. Stimulating it during brain surgery makes patients say the wrong word rather than the wrong sound, which is how surgeons learned to protect it.",
+  "function": "The bundle links visual and posterior temporal cortex, where objects, words and faces are recognised, with prefrontal regions that use that information for language, judgement and behaviour. In awake surgery, electrical stimulation of its left frontal or temporal portion produces semantic paraphasias, the patient naming a picture of a lion as tiger, while stimulation of the arcuate fasciculus above produces sound-based errors; this dissociation established the tract as the deep part of the semantic system. Dissection studies distinguish a superficial component to the inferior frontal gyrus and deeper components to the middle and superior frontal gyri and orbitofrontal cortex, suggesting parallel channels for language, attention and visual-emotional evaluation. In the right hemisphere it contributes to face recognition, visuospatial attention and reading of emotional expressions. Because it can carry visual information to the frontal lobe in a single hop, it is also thought to support fast, automatic responses to what is seen.",
+  "lesion": "Transient disruption at surgery causes semantic errors and, when combined with resection of the ventral temporal cortex, lasting trouble in understanding and producing meaningful words; awake mapping now treats the left tract as a boundary not to be crossed, and postoperative language outcomes are much better when it is spared. Strokes that cut the tract beneath the insula contribute to the transcortical sensory aphasias in which words are repeated but not understood. The bundle degenerates in semantic dementia, the temporal variant of frontotemporal degeneration, alongside the uncinate and inferior longitudinal fasciculi. On the right, damage is associated with hemispatial neglect and impaired recognition of faces and emotions, and altered microstructure of the tract has been reported in developmental dyslexia and in schizophrenia. Its narrow passage through the temporal stem makes it vulnerable in temporal lobe surgery and in insular gliomas.",
+  "connections": {
+   "inputs": [
+    "Occipital lobe",
+    "Cuneus",
+    "Lateral occipital gyrus (Middle occipital gyrus)",
+    "Lateral occipitotemporal gyrus",
+    "Inferior temporal gyrus",
+    "Superior parietal lobule"
+   ],
+   "outputs": [
+    "Inferior frontal gyrus",
+    "Orbital gyri",
+    "Middle frontal gyrus",
+    "Superior frontal gyrus",
+    "Straight gyrus (Gyrus rectus)"
+   ]
+  },
+  "facts": [
+   "Edward Curran first described the bundle in 1909, but for most of the twentieth century its very existence was doubted because a matching tract could not be found in monkeys; blunt dissection and diffusion imaging in the 2000s settled the question.",
+   "Under the insula it is squeezed into a stalk only a centimetre or so across, together with the uncinate fasciculus, so a small lesion there can disconnect the whole occipital lobe from the frontal lobe.",
+   "Awake stimulation of the left tract produces semantic errors within a fraction of a second, while stimulation of the arcuate fasciculus a few centimetres away produces phonological ones, a rare case of two cognitive functions being dissociated with an electrode.",
+   "Comparative studies suggest the bundle is either absent or very small in macaques and chimpanzees, making it a candidate for one of the connections that expanded specifically in the human lineage, though this remains debated."
+  ],
+  "related": [
+   "Uncinate fasciculus",
+   "Inferior longitudinal fasciculus",
+   "Arcuate fasciculus",
+   "Inferior frontal gyrus",
+   "Orbital gyri",
+   "Occipital lobe",
+   "Insula",
+   "Temporal pole"
+  ],
+  "refs": [
+   {
+    "title": "Anatomic dissection of the inferior fronto-occipital fasciculus revisited in the lights of brain stimulation data",
+    "authors": "Martino J et al.",
+    "year": 2010,
+    "pmid": "19775684"
+   },
+   {
+    "title": "New insights into the anatomo-functional connectivity of the semantic system: a study using cortico-subcortical electrostimulations",
+    "authors": "Duffau H et al.",
+    "year": 2005,
+    "pmid": "15705610"
+   },
+   {
+    "title": "Frontal terminations for the inferior fronto-occipital fascicle: anatomical dissection, DTI study and functional considerations on a multi-component bundle",
+    "authors": "Sarubbo S et al.",
+    "year": 2013,
+    "pmid": "22200882"
+   },
+   {
+    "title": "The anatomy of fronto-occipital connections from early blunt dissections to contemporary tractography",
+    "authors": "Forkel SJ et al.",
+    "year": 2014,
+    "pmid": "23137651"
+   }
+  ]
+ },
+ "Middle longitudinal fasciculus": {
+  "summary": "The middle longitudinal fasciculus is an association bundle running lengthwise through the white matter of the superior temporal gyrus, from the temporal pole back to the angular gyrus and the superior parietal and parieto-occipital cortex. It lies between the arcuate fasciculus above and the inferior longitudinal fasciculus below, hence its name.",
+  "why": "It connects the auditory and language cortex of the temporal lobe with the parietal regions that handle space and attention, and so is a candidate for how the brain knows where a sound comes from and how spoken words are linked to their referents in space. It was identified in humans only in 2009 and its function is still being worked out, which makes it a good example of how much of the brain's wiring remains unsettled.",
+  "function": "Seltzer and Pandya first traced the bundle in monkeys in the 1980s, where it links the superior temporal gyrus with the inferior parietal lobule. Human diffusion imaging shows two components: one from the temporal pole and superior temporal gyrus to the angular gyrus, and another to the superior parietal lobule and parieto-occipital region. Given its endpoints, it is thought to carry auditory information into the dorsal pathway for spatial hearing and attention and to contribute to the integration of heard language with visual and spatial context, for example in following spoken directions or attending to a speaker in a crowd. Its temporal portions overlap the cortex that processes voices and speech sounds, and imaging finds its microstructure related to performance on tasks of attention and language in some studies. Whether it is a necessary part of the language network is doubtful.",
+  "lesion": "The clearest human evidence comes from awake surgery: when the left middle longitudinal fasciculus was stimulated or removed during resection of temporal and insular gliomas, patients showed no lasting language deficit, which argues that it is not essential for speech comprehension or production, presumably because the arcuate and inferior fronto-occipital fasciculi carry the critical traffic. Damage to its parietal end has been implicated in some cases of spatial neglect and in difficulties with auditory spatial attention. Changes in its diffusion properties have been reported in schizophrenia, where auditory hallucinations and impaired auditory processing are prominent, and in primary progressive aphasia, but the evidence is mixed and the tract is hard to isolate from its neighbours on imaging. There is no named syndrome of the middle longitudinal fasciculus.",
+  "connections": {
+   "inputs": [
+    "Superior temporal gyrus",
+    "Temporal pole",
+    "Temporal plane",
+    "Superior temporal gyrus (Lateral part)"
+   ],
+   "outputs": [
+    "Angular gyrus",
+    "Superior parietal lobule",
+    "Inferior parietal lobe",
+    "Parieto-occipital sulcus",
+    "Precuneus"
+   ]
+  },
+  "facts": [
+   "Although it was described in monkeys in 1984, the bundle was not delineated in the living human brain until 2009, making it one of the most recently mapped major tracts.",
+   "It runs so closely alongside the arcuate fasciculus and the inferior longitudinal fasciculus that earlier anatomists probably included its fibres in those bundles.",
+   "The tract's connection to the angular gyrus places it at the meeting point of hearing, vision and body sense, one of the most multimodal regions of cortex.",
+   "The surgical finding that it can be removed on the left without lasting aphasia is one of the few direct tests of the necessity of any association bundle for language."
+  ],
+  "related": [
+   "Arcuate fasciculus",
+   "Inferior longitudinal fasciculus",
+   "Superior temporal gyrus",
+   "Angular gyrus",
+   "Superior parietal lobule",
+   "Temporal pole",
+   "Superior longitudinal fasciculus II",
+   "Temporal plane"
+  ],
+  "refs": [
+   {
+    "title": "Delineation of the middle longitudinal fascicle in humans: a quantitative, in vivo, DT-MRI study",
+    "authors": "Makris N et al.",
+    "year": 2009,
+    "pmid": "18669591"
+   },
+   {
+    "title": "Is the human left middle longitudinal fascicle essential for language? A brain electrostimulation study",
+    "authors": "De Witt Hamer PC et al.",
+    "year": 2011,
+    "pmid": "20578169"
+   },
+   {
+    "title": "Further observations on parieto-temporal connections in the rhesus monkey",
+    "authors": "Seltzer B, Pandya DN",
+    "year": 1984,
+    "pmid": "6745368"
+   },
+   {
+    "title": "Human middle longitudinal fascicle: segregation and behavioral-clinical implications of two distinct fiber connections linking temporal pole and superior temporal gyrus with the angular gyrus or superior parietal lobule using multi-tensor tractography",
+    "authors": "Makris N et al.",
+    "year": 2013,
+    "pmid": "23686576"
+   }
+  ]
+ },
+ "Superior longitudinal fasciculus I": {
+  "summary": "The first branch of the superior longitudinal fasciculus is the uppermost and most medial of the long front-to-back bundles in the hemisphere. It runs in the white matter of the superior parietal lobule and superior frontal gyrus, just above the cingulum, linking the precuneus and superior parietal cortex with the supplementary motor area, dorsal premotor cortex and the front of the superior frontal gyrus.",
+  "why": "It connects the parietal cortex that computes where the body and its targets are with the frontal cortex that plans movements, so it is the wiring for guiding the hand and eye through space. It is also a component of the dorsal attention network that keeps the mind's spotlight on a location, and the least lateralised of the three superior longitudinal branches.",
+  "function": "Tracing studies in monkeys show that the superior parietal lobule projects to dorsal premotor and supplementary motor cortex through this bundle, and human diffusion imaging confirms the same route. The signals concern the position of the limbs and the location of targets in body-centred coordinates, which the frontal targets use to plan reaching and to coordinate eye and hand. The tract is active in imaging studies of visually guided reaching, motor imagery, mental rotation and spatial working memory, and its microstructure correlates with performance in some of these tasks. As part of the dorsal attention network it links the intraparietal and superior parietal cortex to the frontal eye fields and premotor cortex, supporting voluntary, goal-directed shifts of attention rather than the reflexive capture of attention that depends on the more ventral and right-lateralised branches.",
+  "lesion": "Pure lesions are rare, but the bundle is cut in tumours and surgery of the medial frontal and parietal lobes and in strokes of the anterior cerebral artery territory. Disconnection between superior parietal and premotor cortex is one route to optic ataxia, in which a patient sees an object clearly but reaches for it inaccurately, and to disorders of spatial working memory and of planning movement sequences. Damage to the tract on either side may contribute to neglect, though the right second and third branches are the ones most consistently implicated. Surgery in the supplementary motor area that also removes the underlying tract produces a more prolonged supplementary motor area syndrome of transient mutism and contralateral akinesia. Degeneration of the parietal-frontal fibres is described in corticobasal degeneration, in which limb apraxia and alien limb phenomena are prominent.",
+  "connections": {
+   "inputs": [
+    "Superior parietal lobule",
+    "Precuneus",
+    "Intraparietal sulcus",
+    "Paracentral gyrus and sulcus"
+   ],
+   "outputs": [
+    "Superior frontal gyrus",
+    "supplementary motor area",
+    "Precentral gyrus",
+    "Middle frontal gyrus"
+   ]
+  },
+  "facts": [
+   "The three branches of the superior longitudinal fasciculus were separated in monkeys by Petrides and Pandya in the 1980s and first shown in living humans by Makris and colleagues in 2005.",
+   "Of the three branches, the first is roughly symmetric between hemispheres, the second tends to be larger on the right, and the third is clearly larger on the right, and the degree of rightward asymmetry predicts how strongly people favour the left side of space in attention tests.",
+   "Because it lies just above the cingulum and shares its front-to-back direction, some anatomists argue that parts of what tractography labels SLF I are really fibres of the cingulum, and the debate has not been resolved.",
+   "Bimanual coordination tasks recruit the medial frontal and parietal areas this bundle connects, and its integrity has been linked to how well the two hands can work together."
+  ],
+  "related": [
+   "Superior longitudinal fasciculus II",
+   "Superior longitudinal fasciculus III",
+   "Superior parietal lobule",
+   "Superior frontal gyrus",
+   "Precuneus",
+   "Paracentral gyrus and sulcus",
+   "Arcuate fasciculus",
+   "Intraparietal sulcus"
+  ],
+  "refs": [
+   {
+    "title": "Segmentation of subcomponents within the superior longitudinal fascicle in humans: a quantitative, in vivo, DT-MRI study",
+    "authors": "Makris N et al.",
+    "year": 2005,
+    "pmid": "15590909"
+   },
+   {
+    "title": "A lateralized brain network for visuospatial attention",
+    "authors": "Thiebaut de Schotten M et al.",
+    "year": 2011,
+    "pmid": "21926985"
+   },
+   {
+    "title": "Projections to the frontal cortex from the posterior parietal region in the rhesus monkey",
+    "authors": "Petrides M, Pandya DN",
+    "year": 1984,
+    "pmid": "6480903"
+   },
+   {
+    "title": "Subcomponents and connectivity of the superior longitudinal fasciculus in the human brain",
+    "authors": "Wang X et al.",
+    "year": 2016,
+    "pmid": "25782434"
+   }
+  ]
+ },
+ "Uncinate fasciculus": {
+  "summary": "The uncinate fasciculus is a short, hook-shaped bundle that curls from the front of the temporal lobe, the temporal pole, amygdala and anterior parahippocampal region, upward and forward through the narrow stem of white matter at the threshold of the insula into the orbitofrontal and ventral prefrontal cortex. Its whole course is only a few centimetres, but it is one of the thickest connections between temporal and frontal lobes.",
+  "why": "It joins the temporal lobe's stores of memories, names and the emotional value of people and objects to the frontal cortex that makes decisions. That makes it central to how experience guides behaviour, to recalling the names of people, and to disorders in which knowledge and emotion come apart, from temporal lobe epilepsy to psychopathy.",
+  "function": "The bundle carries two-way traffic between the anterior temporal lobe, where the memory and semantic systems converge on knowledge about specific people and things, and the orbitofrontal cortex, which assigns value to options and regulates social behaviour. Through it, seeing a face can summon a name and a feeling, and the reward history of an object can inform a choice. Studies of patients and of resections suggest that the left uncinate is especially involved in retrieving proper names and in learning associations between names and faces, while the right is involved in memory for episodes and in social and emotional processing. The tract also supports the interaction between amygdala and prefrontal cortex that governs the extinction of learned fear and the regulation of emotional responses. It matures unusually slowly, continuing to gain in myelination and coherence into the fourth decade of life, in step with the maturation of judgement.",
+  "lesion": "The uncinate fasciculus is routinely cut in anterior temporal lobectomy for epilepsy with little gross consequence, which long suggested it was dispensable; more careful testing shows that patients afterward have specific difficulty retrieving proper names of famous people and in learning new face-name pairs, more so after left-sided surgery. Degeneration of the tract, most on the left, is a hallmark of semantic dementia, in which patients lose the meanings of words and the identity of familiar people while other cognition is spared. Reduced integrity of the right uncinate has been repeatedly found in adults with psychopathy and in antisocial youths, consistent with a disconnection between the amygdala's emotional signals and orbitofrontal control, though these are group differences and not diagnostic. Changes are also reported in social anxiety, post-traumatic stress disorder and schizophrenia. Modelling of the skull and iron bar of Phineas Gage suggests his injury in 1848 severed the left uncinate among other frontal connections, offering a wiring explanation for the personality change that followed.",
+  "connections": {
+   "inputs": [
+    "Temporal pole",
+    "Amygdaloid body",
+    "Basolateral complex",
+    "Medial occipitotemporal gyrus (Parahippocampal)",
+    "Hippocampus",
+    "Superior temporal gyrus"
+   ],
+   "outputs": [
+    "Orbital gyri",
+    "Straight gyrus (Gyrus rectus)",
+    "Orbital part of inferior frontal gyrus",
+    "Inferior frontal gyrus",
+    "Cingulate gyrus and sulcus (Middle anterior part)"
+   ]
+  },
+  "facts": [
+   "Uncinate comes from the Latin for hook, describing the sharp bend the fibres make as they turn from the temporal lobe into the frontal lobe beneath the insula.",
+   "It is one of the last white matter tracts in the brain to finish developing, with diffusion measures still improving in people in their thirties.",
+   "The bundle is generally larger on the right than the left in adults, one of the few tracts with a rightward asymmetry.",
+   "Where it passes through the temporal stem it lies against the inferior fronto-occipital fasciculus and just lateral to the amygdala, so surgeons approaching the medial temporal lobe pass within millimetres of it.",
+   "A 2012 computational reconstruction of Phineas Gage's injury concluded that the tamping iron destroyed about eleven percent of his frontal white matter, with the left uncinate among the bundles most affected."
+  ],
+  "related": [
+   "Inferior fronto-occipital fasciculus",
+   "Temporal pole",
+   "Amygdaloid body",
+   "Orbital gyri",
+   "Straight gyrus (Gyrus rectus)",
+   "Inferior longitudinal fasciculus",
+   "Insula",
+   "Hippocampus"
+  ],
+  "refs": [
+   {
+    "title": "Dissecting the uncinate fasciculus: disorders, controversies and a hypothesis",
+    "authors": "Von Der Heide RJ et al.",
+    "year": 2013,
+    "pmid": "23649697"
+   },
+   {
+    "title": "What is the role of the uncinate fasciculus? Surgical removal and proper name retrieval",
+    "authors": "Papagno C et al.",
+    "year": 2011,
+    "pmid": "20959310"
+   },
+   {
+    "title": "Topography of the uncinate fascicle and adjacent temporal fiber tracts",
+    "authors": "Ebeling U, von Cramon D",
+    "year": 1992,
+    "pmid": "1605083"
+   },
+   {
+    "title": "Diffusion tensor imaging of white matter tract evolution over the lifespan",
+    "authors": "Lebel C et al.",
+    "year": 2012,
+    "pmid": "22178809"
+   }
+  ]
+ },
+ "Dura": {
+  "summary": "The dura mater is the tough outer membrane of the three coverings of the brain, a thick sheet of collagen lining the inside of the skull and continuing down the spinal canal. Inside the head it has two layers, an outer one that serves as the skull's periosteum and an inner one that folds inward to form the falx between the hemispheres and the tentorium over the cerebellum; where the layers part they enclose the venous sinuses.",
+  "why": "It is the brain's mechanical shell and the container whose fixed volume makes intracranial pressure the central problem of neurosurgery. It is where the commonest brain tumours and the commonest traumatic bleeds arise, it is the only part of the intracranial contents that hurts, and its recently rediscovered lymphatic vessels are changing ideas about brain immunity.",
+  "function": "Mechanically the dura anchors the brain, and its folds keep the hemispheres and cerebellum from shifting under acceleration; the falx and tentorium partition the skull into compartments. Its inner layer forms the walls of the dural venous sinuses through which the brain's venous blood and cerebrospinal fluid, absorbed at the arachnoid granulations, return to the circulation. The dura is richly supplied with sensory fibres from the trigeminal nerve over the front and middle of the skull and from the upper cervical nerves over the back; these nerve endings around the meningeal arteries and sinuses are the source of most headache, including migraine and the headache of meningitis and raised pressure. The middle meningeal artery, entering through the foramen spinosum, supplies most of its surface and grooves the inside of the skull. Along the sinuses the dura contains lymphatic vessels that drain fluid, macromolecules and immune cells from the brain to the deep cervical lymph nodes, providing an exit route that was thought not to exist until 2015.",
+  "lesion": "A skull fracture across the middle meningeal artery tears it and blood collects between skull and dura as an epidural haematoma, lens-shaped on CT because the dura's tight attachment at the sutures confines it; the classic story is a blow to the temple, a lucid interval, then rapid deterioration, and it is a surgical emergency. Bleeding beneath the dura from torn bridging veins gives a subdural haematoma, crescent-shaped, common in the elderly and in people on anticoagulants, and often chronic and insidious. Meningiomas, the most frequent primary intracranial tumour, arise from arachnoid cells but attach to the dura and are named for it. A tear in the spinal dura, from a lumbar puncture or spontaneously, lets cerebrospinal fluid leak and produces a headache that appears on standing and disappears on lying down.\n\nThe dural folds become weapons when the brain swells: the medial temporal lobe is forced under the tentorium and crushes the third nerve and midbrain, and the cingulate gyrus is pushed under the falx. Infection of the dura and its sinuses causes empyema and septic sinus thrombosis; inflammatory thickening (hypertrophic pachymeningitis) compresses cranial nerves; and dural arteriovenous fistulas can bleed or cause pulsatile tinnitus. Because the dura and skull are rigid, the Monro-Kellie principle holds: any addition of blood, tumour or oedema must be compensated by displacement of fluid or blood, and beyond that limit pressure rises steeply.",
+  "connections": {
+   "inputs": [
+    "Ophthalmic nerve",
+    "Meningeal branch of maxillary nerve",
+    "Trigeminal nerve (V)",
+    "Vagus nerve (X)",
+    "upper cervical nerves",
+    "middle meningeal artery",
+    "Internal carotid artery"
+   ],
+   "outputs": [
+    "Superior sagittal sinus",
+    "Transverse sinus",
+    "Straight sinus",
+    "Cavernous sinus",
+    "Sigmoid sinus",
+    "deep cervical lymph nodes"
+   ]
+  },
+  "facts": [
+   "The name means hard mother, a literal translation into Latin of the Arabic term used by medieval physicians, who saw the membranes as the mothers that nurture the brain.",
+   "Lymphatic vessels in the dura were drawn by the Italian anatomist Mascagni in 1787, forgotten, and rediscovered with modern imaging in 2015, reopening the question of how the brain drains and is patrolled by the immune system.",
+   "The brain itself has no pain receptors; a surgeon can cut cortex in an awake patient without causing pain, but touching or stretching the dura hurts, which is why the dura is anaesthetised in awake craniotomies.",
+   "Alexander Monro and George Kellie observed around 1800 that the cranium is a closed box of fixed volume, the principle that still governs how neurosurgeons think about intracranial pressure.",
+   "The middle meningeal artery leaves a branching groove on the inside of the skull that, in fossil skulls, gives palaeoanthropologists a record of the dural blood supply of extinct humans."
+  ],
+  "related": [
+   "Meninges",
+   "Falx cerebri",
+   "Tentorium cerebelli",
+   "Pia",
+   "Superior sagittal sinus",
+   "Cavernous sinus",
+   "Meningeal branch of maxillary nerve",
+   "Ophthalmic nerve"
+  ],
+  "refs": [
+   {
+    "title": "The cranial dura mater: a review of its history, embryology, and anatomy",
+    "authors": "Adeeb N et al.",
+    "year": 2012,
+    "pmid": "22526439"
+   },
+   {
+    "title": "Structural and functional features of central nervous system lymphatic vessels",
+    "authors": "Louveau A et al.",
+    "year": 2015,
+    "pmid": "26030524"
+   },
+   {
+    "title": "A dural lymphatic vascular system that drains brain interstitial fluid and macromolecules",
+    "authors": "Aspelund A et al.",
+    "year": 2015,
+    "pmid": "26077718"
+   },
+   {
+    "title": "The Monro-Kellie hypothesis: applications in CSF volume depletion",
+    "authors": "Mokri B",
+    "year": 2001,
+    "pmid": "11425944"
+   }
+  ]
+ },
+ "Choroid plexus": {
+  "summary": "The choroid plexus is a frilly, blood-rich tissue that hangs into the ventricles of the brain: along the floor of the body and temporal horn of each lateral ventricle, in the roof of the third ventricle, and in the roof of the fourth ventricle where tufts poke out through the lateral openings. It is a single layer of specialised epithelium wrapped around a core of leaky capillaries.",
+  "why": "It makes most of the cerebrospinal fluid, about half a litre a day, that cushions the brain, carries away waste and delivers hormones and growth factors. It is also the blood-cerebrospinal fluid barrier and a gateway for immune cells, and when its outflow is blocked the result is hydrocephalus, one of the most common problems in paediatric neurosurgery.",
+  "function": "The epithelial cells pump sodium, bicarbonate and chloride into the ventricle and water follows, producing fluid at roughly 0.4 millilitres a minute, enough to replace the entire 150 millilitre volume three or four times a day. Tight junctions between the epithelial cells, rather than in the capillaries beneath, form the barrier that keeps plasma proteins out and controls which drugs enter the fluid. The plexus secretes its own products, including transthyretin, which carries thyroid hormone, and a range of growth factors that regulate neural stem cells in the developing and adult brain, and it transports out metabolites and some drugs. Its stroma contains macrophages and dendritic cells and serves as one of the sites where circulating immune cells enter the nervous system under surveillance. The plexus has its own circadian clock, and its secretion varies with the sleep-wake cycle and with age, declining in the elderly. Blood arrives through the anterior choroidal artery from the internal carotid and the posterior choroidal arteries from the posterior cerebral, and leaves through choroidal veins into the internal cerebral veins.",
+  "lesion": "Tumours of the choroid plexus, papillomas and the rarer carcinomas, occur mostly in young children and present with hydrocephalus caused both by overproduction of fluid and by obstruction; papillomas are cured by removal. Choroid plexus cysts seen on prenatal ultrasound are usually harmless but are more common in fetuses with trisomy 18, so they prompt a search for other anomalies. Calcification of the plexus in the lateral ventricles is normal in adults and helps radiologists orient a scan. Inflammation and infection reach the ventricles through the plexus in ventriculitis and it is a site of early inflammation in multiple sclerosis. Walter Dandy removed the plexus in dogs in 1913 to show it made the fluid, and plexectomy was tried for hydrocephalus in humans but failed because fluid production continued elsewhere; endoscopic coagulation of the plexus combined with third ventriculostomy is now used in some infants in place of a shunt. Decline in plexus function with age is thought to impair clearance of amyloid and other waste and has been linked to Alzheimer disease.",
+  "connections": {
+   "inputs": [
+    "Internal carotid artery",
+    "anterior choroidal artery",
+    "Posterior cerebral artery",
+    "sympathetic and parasympathetic fibres"
+   ],
+   "outputs": [
+    "Lateral ventricle",
+    "Third ventricle",
+    "Fourth ventricle",
+    "Ventricular system",
+    "internal cerebral veins",
+    "Straight sinus"
+   ]
+  },
+  "facts": [
+   "The whole choroid plexus weighs only about two grams, yet it produces roughly 500 millilitres of fluid a day, one of the highest secretion rates per gram of any tissue in the body.",
+   "Harvey Cushing called cerebrospinal fluid the third circulation, and the plexus that makes it has been compared to the kidney for the way it filters and secretes.",
+   "The tufts of plexus that protrude from the fourth ventricle through its lateral openings were named Bochdalek's flower basket in the nineteenth century.",
+   "Unlike most brain capillaries, those inside the plexus are leaky; the barrier is instead formed by the epithelial cells on the surface, so the plexus is one of the few places where blood-borne molecules can be sampled by the brain.",
+   "Growth factors secreted by the embryonic plexus into the ventricles regulate how many neurons the cortex makes, so the fluid is a signalling medium as well as a cushion."
+  ],
+  "related": [
+   "Lateral ventricle",
+   "Third ventricle",
+   "Fourth ventricle",
+   "Ventricular system",
+   "Pia",
+   "Posterior cerebral artery",
+   "Internal carotid artery",
+   "Walls of lateral ventricle"
+  ],
+  "refs": [
+   {
+    "title": "Cerebrospinal fluid secretion by the choroid plexus",
+    "authors": "Damkier HH et al.",
+    "year": 2013,
+    "pmid": "24137023"
+   },
+   {
+    "title": "Development and functions of the choroid plexus-cerebrospinal fluid system",
+    "authors": "Lun MP et al.",
+    "year": 2015,
+    "pmid": "26174708"
+   },
+   {
+    "title": "Molecular anatomy and functions of the choroidal blood-cerebrospinal fluid barrier in health and disease",
+    "authors": "Ghersi-Egea JF et al.",
+    "year": 2018,
+    "pmid": "29368213"
+   },
+   {
+    "title": "Choroid plexus: biology and pathology",
+    "authors": "Wolburg H, Paulus W",
+    "year": 2010,
+    "pmid": "20033190"
+   }
+  ]
+ },
+ "Fourth ventricle": {
+  "summary": "The fourth ventricle is a tent-shaped cavity filled with cerebrospinal fluid between the brainstem and the cerebellum. Its floor is the diamond-shaped back surface of the pons and upper medulla, its roof is formed by the cerebellum and two thin membranes, and it receives fluid from the aqueduct above and releases it through three openings into the space around the brain.",
+  "why": "It is the last chamber in the ventricular system and the only exit for the fluid the brain makes, so tumours and malformations that block it cause hydrocephalus. Its floor is packed with cranial nerve nuclei and the centres for breathing and circulation, which makes surgery within it some of the most delicate in neurosurgery.",
+  "function": "Cerebrospinal fluid enters from the third ventricle through the aqueduct, is added to by the choroid plexus in the roof, and leaves through the median aperture of Magendie into the cisterna magna and the two lateral apertures of Luschka into the cerebellopontine angles, from where it circulates over the brain and spinal cord to be absorbed into the venous sinuses. The floor, the rhomboid fossa, displays the anatomy beneath it: the facial colliculus formed by the abducens nucleus and looping facial fibres, the hypoglossal and vagal trigones over their nuclei, the transverse striae medullares, and at the lowest point the area postrema, the vomiting trigger zone, and the obex. Beneath the floor lie the vestibular nuclei laterally and, deeper, the reticular formation with its respiratory and cardiovascular centres. The roof carries the superior cerebellar peduncles and superior medullary velum above and the inferior medullary velum with the nodulus below; the lateral recesses extend around the brainstem toward the flocculi.",
+  "lesion": "Obstruction is the main problem. Medulloblastoma, ependymoma and pilocytic astrocytoma in children, and haemangioblastoma or metastasis in adults, fill the cavity and produce headache worse in the morning, vomiting, papilloedema and unsteadiness; ependymomas arise from the ventricular lining and can extrude through the foramina like toothpaste. Blockage of the outlets by scarring after meningitis or haemorrhage, or by webs, causes hydrocephalus of the whole system, and a fourth ventricle that fills while the ventricles above are drained by a shunt becomes a trapped ventricle that compresses the brainstem. The Dandy-Walker malformation combines a cystic enlargement of the fourth ventricle with an underdeveloped cerebellar vermis, and the Chiari malformations displace its lowest parts through the foramen magnum.\n\nSurgery through the floor risks facial and abducens palsy, loss of gag and swallowing, gaze palsies and dangerous swings in heart rate and breathing, so surgeons approach tumours through the roof between the tonsil and the vermis. Splitting the vermis to reach the cavity, and injuring the superior cerebellar peduncles and dentate nuclei, is the recognised cause of cerebellar mutism syndrome in children, who wake speechless and irritable and recover over weeks to months. Wernicke encephalopathy and some encephalitides preferentially injure the grey matter around the floor.",
+  "connections": {
+   "inputs": [
+    "Aqueduct of midbrain",
+    "Third ventricle",
+    "Choroid plexus"
+   ],
+   "outputs": [
+    "cisterna magna",
+    "cerebellopontine angle cisterns",
+    "central canal of spinal cord",
+    "Superior sagittal sinus"
+   ]
+  },
+  "facts": [
+   "Francois Magendie described the median opening in 1842 and was disbelieved for decades; the lateral openings that Hubert von Luschka described in 1855 settled that fluid does leave the ventricles.",
+   "The lower end of the floor narrows to a point that early anatomists likened to a writing pen and named the calamus scriptorius.",
+   "Galen and medieval physicians located the faculty of memory in the fourth ventricle, and the highest mental functions in the ventricles generally, because the fluid-filled spaces seemed to them the seat of the animal spirit.",
+   "Because the area postrema on the floor lacks a blood-brain barrier, chemotherapy and other drugs can trigger vomiting from the fourth ventricle without ever entering the brain proper.",
+   "The cavity is shaped like a tent whose peak, the fastigium, points straight up into the cerebellum, and the name of the fastigial nucleus above it comes from the same word."
+  ],
+  "related": [
+   "Ventricular system",
+   "Aqueduct of midbrain",
+   "Third ventricle",
+   "Choroid plexus",
+   "Pons",
+   "Medulla oblongata",
+   "Nodule of vermis",
+   "Tonsil of cerebellum"
+  ],
+  "refs": [
+   {
+    "title": "Cerebellum and fourth ventricle",
+    "authors": "Rhoton AL",
+    "year": 2000,
+    "pmid": "10983303"
+   },
+   {
+    "title": "Microsurgery of the fourth ventricle: Part 1. Microsurgical anatomy",
+    "authors": "Matsushima T et al.",
+    "year": 1982,
+    "pmid": "7155330"
+   },
+   {
+    "title": "A contemporary definition and classification of hydrocephalus",
+    "authors": "Rekate HL",
+    "year": 2009,
+    "pmid": "19410151"
+   },
+   {
+    "title": "Consensus paper on post-operative pediatric cerebellar mutism syndrome: the Iceland Delphi results",
+    "authors": "Gudrunardottir T et al.",
+    "year": 2016,
+    "pmid": "27142103"
+   }
+  ]
+ },
+ "Nerves": {
+  "summary": "The cranial nerves are the twelve pairs of nerves that leave the brain directly rather than through the spinal cord, numbered from front to back by the order in which they emerge: olfactory, optic, oculomotor, trochlear, trigeminal, abducens, facial, vestibulocochlear, glossopharyngeal, vagus, accessory and hypoglossal. The first two are really extensions of the brain itself; the remaining ten arise from nuclei in the brainstem and leave the skull through its foramina.",
+  "why": "They carry every special sense (smell, sight, hearing, balance, taste), move the eyes, face, jaw, tongue, throat and larynx, feel the face and the inside of the head, and run the parasympathetic supply to the eye, glands, heart and gut. Because each has a fixed origin, course and exit, the pattern of cranial nerve deficits lets a clinician localise a lesion in the brainstem or skull base to within millimetres.",
+  "function": "Each nerve is a bundle of one or more fibre types. Pure sensory nerves (I, II, VIII) bring smell, vision and hearing and balance. Pure motor nerves (III, IV, VI, XI, XII) move the eyes, the shoulder and neck, and the tongue. Mixed nerves (V, VII, IX, X) carry sensation from the face, mouth, throat and viscera together with motor fibres for chewing, facial expression, swallowing and speaking, and four of them (III, VII, IX, X) also carry parasympathetic fibres that constrict the pupil, produce tears and saliva, slow the heart and drive digestion. Their nuclei are arranged in longitudinal columns in the brainstem, motor columns near the midline and sensory columns laterally, an arrangement inherited from the embryonic neural tube and shared with the spinal cord. Their exits define the anatomy of the skull base: the superior orbital fissure for the eye-movement nerves, the internal acoustic meatus for the facial and vestibulocochlear nerves, and the jugular foramen for the glossopharyngeal, vagus and accessory nerves.",
+  "lesion": "Cranial nerve palsies are read as a map. A lesion inside the brainstem typically pairs a cranial nerve deficit on one side with weakness or sensory loss of the limbs on the other, because the long tracts cross below while the nerves exit locally; Weber, Millard-Gubler and Wallenberg syndromes are examples. A lesion in the cavernous sinus takes III, IV, VI and the upper trigeminal divisions together; one at the jugular foramen takes IX, X and XI (Vernet syndrome); and a tumour of the skull base can pick off all the nerves on one side in sequence (Garcin syndrome). Individual nerves have their own classic disorders: Bell's palsy of VII, trigeminal neuralgia of V, vestibular neuritis and schwannoma of VIII, and a third nerve palsy with a dilated pupil as the warning sign of an aneurysm. Bulbar palsy, weakness of the lower cranial nerve muscles from nuclear or nerve damage as in motor neuron disease, is distinguished from pseudobulbar palsy caused by bilateral damage to the corticobulbar fibres above, in which the same muscles are weak but reflexes are brisk and emotions labile. Multiple cranial neuropathies raise the possibility of meningeal infection, carcinoma, sarcoidosis or the Miller Fisher variant of Guillain-Barre syndrome.",
+  "connections": {
+   "inputs": [
+    "Brainstem",
+    "Midbrain",
+    "Pons",
+    "Medulla oblongata",
+    "Corticobulbar tract",
+    "sensory receptors of the head"
+   ],
+   "outputs": [
+    "Brainstem",
+    "Thalamus",
+    "muscles of the head and neck",
+    "glands of the head",
+    "heart and viscera"
+   ]
+  },
+  "facts": [
+   "Galen counted seven pairs of cranial nerves; the twelve-pair scheme used today was fixed by Samuel Thomas von Soemmerring in 1778.",
+   "A thirteenth nerve, the terminal nerve or nerve zero, runs beside the olfactory nerve in humans and other vertebrates and may carry pheromone-related signals; it was missed by the numbering and remains an anatomical curiosity.",
+   "The olfactory and optic nerves are not true peripheral nerves but outgrowths of the brain, wrapped in meninges and made of central nervous tissue, which is why they cannot regenerate the way other nerves do and why optic nerve inflammation is a hallmark of multiple sclerosis.",
+   "Cranial nerves, along with the skull, jaws and sense organs, are largely built by neural crest and placodal cells, the embryonic tissues whose appearance is thought to have created the vertebrate head.",
+   "The trochlear nerve is the thinnest cranial nerve with around two thousand fibres, while the optic nerve carries over a million."
+  ],
+  "related": [
+   "Cranial nerves",
+   "Olfactory nerve (I)",
+   "Optic nerve (II)",
+   "Oculomotor nerve (III)",
+   "Trigeminal nerve (V)",
+   "Facial nerve (VII)",
+   "Vestibulocochlear nerve (VIII)",
+   "Vagus nerve (X)"
+  ],
+  "refs": [
+   {
+    "title": "Neural crest and the origin of vertebrates: a new head",
+    "authors": "Gans C, Northcutt RG",
+    "year": 1983,
+    "pmid": "17732898"
+   },
+   {
+    "title": "Evolutionary patterns of cranial nerve efferent nuclei in vertebrates",
+    "authors": "Gilland E, Baker R",
+    "year": 2005,
+    "pmid": "16254413"
+   },
+   {
+    "title": "Cranial Nerves: Mind Your Head",
+    "authors": "Trejo JL",
+    "year": 2019,
+    "pmid": "30706670"
+   }
+  ]
+ },
+ "Vestibular nerve": {
+  "summary": "The vestibular nerve is the balance half of the eighth cranial nerve. Its roughly twenty thousand fibres arise from bipolar neurons in Scarpa's ganglion inside the internal acoustic canal, gather signals from the three semicircular canals and the two otolith organs of the inner ear, and travel with the cochlear and facial nerves through the canal and across the cerebellopontine angle to enter the brainstem at the junction of pons and medulla.",
+  "why": "It tells the brain how the head is moving and which way is down, information used every waking moment to hold the eyes steady, keep the body upright and build a sense of where we are. Its sudden failure on one side produces the most violent vertigo a person can experience, and tumours of its sheath are the commonest growths in the cerebellopontine angle.",
+  "function": "The superior division of the nerve carries fibres from the utricle, the superior and lateral semicircular canals and part of the saccule; the inferior division from the saccule and the posterior canal. Canal afferents signal rotation of the head in each of three planes, otolith afferents signal linear acceleration and tilt relative to gravity. All fibres fire spontaneously at high rates, roughly 90 impulses per second, so that movement in one direction is encoded by an increase and in the other by a decrease, and the two ears form a push-pull pair. Central fibres end in the four vestibular nuclei, and a small contingent goes directly to the nodulus and flocculus of the cerebellum. From the nuclei a three-neuron arc drives the eye muscles to produce the vestibulo-ocular reflex, which turns the eyes opposite to the head within about ten milliseconds and keeps the visual world still while we walk or run; other outputs descend to the spinal cord to stabilise posture, and others rise through the thalamus to cortex to provide the perception of self-motion and orientation.",
+  "lesion": "Vestibular neuritis, thought to be a viral or post-viral inflammation and usually confined to the superior division, causes hours to days of severe rotatory vertigo, vomiting and imbalance without hearing loss. The eyes beat away from the affected ear, the head impulse test described by Halmagyi and Curthoys in 1988 shows a corrective saccade when the head is turned quickly toward the bad side, and the patient falls toward it; this triad distinguishes it from a cerebellar stroke, in which the head impulse test is normal. Recovery over weeks relies on the brain recalibrating to the asymmetric input, a process that vestibular exercises speed up. Vestibular schwannomas grow from the Schwann cells of the nerve, more often the inferior division, and present with slowly progressive one-sided hearing loss and tinnitus rather than vertigo because the brain compensates for gradual loss; bilateral tumours define neurofibromatosis type 2. Loss of both nerves, most often from the antibiotic gentamicin, leaves patients with oscillopsia, the world bouncing with every step, and severe unsteadiness in the dark, a condition a physician memorably described from his own experience in 1952. A pulsating artery pressing on the nerve can cause brief attacks of vertigo (vestibular paroxysmia), and the nerve is sometimes cut surgically to stop the attacks of Meniere disease.",
+  "connections": {
+   "inputs": [
+    "semicircular canals",
+    "utricle",
+    "saccule"
+   ],
+   "outputs": [
+    "Vestibular nuclei",
+    "Nodule of vermis",
+    "Flocculus",
+    "Inferior cerebellar peduncle",
+    "Medulla oblongata",
+    "Pons"
+   ]
+  },
+  "facts": [
+   "The vestibulo-ocular reflex responds in about ten milliseconds, faster than any visual reflex, which is why you can read a sign while jogging but cannot read a sign that is being shaken in front of your still head.",
+   "Antonio Scarpa described the ganglion of the nerve in 1789; Robert Barany won the 1914 Nobel Prize for showing that irrigating the ear with warm or cold water drives the vestibular nerve and produces nystagmus, still the basis of the caloric test.",
+   "Because vestibular fibres fire continuously at rest, the brain interprets sudden silence from one ear as violent rotation toward the other, which is why a dead nerve feels like spinning.",
+   "Vestibular neuritis spares the inferior division in most patients, so the posterior canal keeps working and some patients later develop benign positional vertigo from the same ear.",
+   "Astronauts lose their sense of up and down within hours of weightlessness as the otolith signals become meaningless, and many are nauseated for days while the brain reweights vision and touch."
+  ],
+  "related": [
+   "Vestibulocochlear nerve (VIII)",
+   "Vestibular nuclei",
+   "Nodule of vermis",
+   "Flocculus",
+   "Facial nerve (VII)",
+   "Anterior inferior cerebellar artery",
+   "Inferior cerebellar peduncle",
+   "Pons"
+  ],
+  "refs": [
+   {
+    "title": "Vestibular system: the many facets of a multimodal sense",
+    "authors": "Angelaki DE, Cullen KE",
+    "year": 2008,
+    "pmid": "18338968"
+   },
+   {
+    "title": "The vestibular system: multimodal integration and encoding of self-motion for motor control",
+    "authors": "Cullen KE",
+    "year": 2012,
+    "pmid": "22245372"
+   },
+   {
+    "title": "Vestibular neuritis",
+    "authors": "Strupp M, Brandt T",
+    "year": 2009,
+    "pmid": "19834862"
+   },
+   {
+    "title": "A clinical sign of canal paresis",
+    "authors": "Halmagyi GM, Curthoys IS",
+    "year": 1988,
+    "pmid": "3390028"
+   },
+   {
+    "title": "Vestibular neuritis spares the inferior division of the vestibular nerve",
+    "authors": "Fetter M, Dichgans J",
+    "year": 1996,
+    "pmid": "8673488"
+   }
+  ]
+ },
+ "Oculomotor nerve (III)": {
+  "summary": "The oculomotor nerve arises from a nucleus in the upper midbrain beneath the aqueduct, emerges on the front of the brainstem between the cerebral peduncles, and runs forward between the posterior cerebral and superior cerebellar arteries, along the roof and lateral wall of the cavernous sinus, and through the superior orbital fissure into the orbit. It moves four of the six eye muscles, lifts the eyelid, and carries the parasympathetic fibres that constrict the pupil and focus the lens.",
+  "why": "It does most of the work of pointing the eyes, and its failure is unmistakable: a drooping lid over an eye that looks down and out. Because the nerve runs beside the posterior communicating artery and beneath the medial temporal lobe, a third nerve palsy with a dilated pupil is one of the true emergencies of neurology, signalling an aneurysm about to rupture or a brain beginning to herniate.",
+  "function": "The somatic motor fibres innervate the medial rectus (turning the eye inward), the superior and inferior recti (up and down), the inferior oblique (up and out), and the levator of the upper lid. Within the nucleus each muscle has its own subnucleus; the superior rectus is served by the opposite side and the levators by a single midline group, so a lesion of the nucleus itself produces bilateral ptosis and weakness of the opposite superior rectus, a pattern that identifies it. The parasympathetic fibres begin in the Edinger-Westphal nucleus, run on the upper inner surface of the nerve, and synapse in the ciliary ganglion in the orbit, whose fibres constrict the pupil to light and, with convergence of the eyes, contract the ciliary muscle for near focus. Upstream, the nucleus is driven by the vestibular nuclei through the medial longitudinal fasciculus for compensatory eye movements, by the burst neurons of the midbrain for vertical saccades and by the abducens nucleus for conjugate horizontal gaze, so that both eyes move together.",
+  "lesion": "A complete palsy gives ptosis, an eye deviated outward and slightly downward that cannot look up, down or inward, a dilated pupil unresponsive to light, and loss of near focus; with the lid raised the patient sees double. The pupil is the key to cause: compressive lesions, above all an aneurysm of the posterior communicating artery, involve the superficial parasympathetic fibres early and dilate the pupil, while the microvascular infarction of the nerve seen in diabetes and hypertension spares them. The rule has exceptions in both directions, which is why isolated pupil-sparing palsies in older patients are still imaged. The medial temporal lobe pressing the nerve against the tentorial edge during herniation dilates the pupil on the side of the mass, the Hutchinson pupil, and a fixed dilated pupil in a head-injured patient calls for immediate action. In a population study the commonest causes of acquired palsy were microvascular disease, trauma, compression by tumour, surgery and aneurysm.\n\nLesions of the nerve fibres inside the midbrain add other signs: with the crossing cerebellar fibres and red nucleus, contralateral ataxia and tremor (Claude and Benedikt syndromes); with the cerebral peduncle, contralateral hemiparesis (Weber syndrome). In the cavernous sinus the nerve is affected with IV, VI and the ophthalmic division of V by carotid aneurysms, tumours, thrombosis and inflammation. After compressive injury the regenerating fibres often go astray, so that the lid rises when the patient looks down or the pupil constricts on adduction, a sign that the palsy was never ischaemic. Ophthalmoplegic migraine and childhood congenital palsies complete the list.",
+  "connections": {
+   "inputs": [
+    "Nucleus of oculomotor nerve",
+    "Accessory nucleus of oculomotor nerve",
+    "Oculomotor complex",
+    "Vestibular nuclei",
+    "Nucleus of abducens nerve",
+    "Superior colliculus",
+    "pretectal nuclei",
+    "Precentral gyrus"
+   ],
+   "outputs": [
+    "medial rectus",
+    "superior rectus",
+    "inferior rectus",
+    "inferior oblique",
+    "levator palpebrae superioris",
+    "ciliary ganglion"
+   ]
+  },
+  "facts": [
+   "The nerve emerges from the brain a few millimetres from the posterior communicating artery, and an aneurysm there the size of a pea can press on it and dilate the pupil before the aneurysm has bled.",
+   "The two levator muscles are served by one central subnucleus, so a lesion of the oculomotor nucleus droops both lids while a lesion of the nerve droops only one.",
+   "The parasympathetic fibres travel on the outside of the nerve, where compression reaches them first and where the small blood vessels of the nerve's centre, damaged in diabetes, spare them.",
+   "The nerve is the only cranial nerve to carry parasympathetic fibres to the eye, and it shares the cavernous sinus with the sympathetic fibres that dilate the pupil, so a single lesion there can leave a mid-sized pupil that reacts to nothing.",
+   "About three-quarters of oculomotor palsies in adults recover within months when the cause is microvascular; those from aneurysm recover best when treated within days."
+  ],
+  "related": [
+   "Nucleus of oculomotor nerve",
+   "Accessory nucleus of oculomotor nerve",
+   "Oculomotor complex",
+   "Trochlear nerve (IV)",
+   "Abducens nerve (VI)",
+   "Posterior communicating artery",
+   "Cavernous sinus",
+   "Interpeduncular fossa"
+  ],
+  "refs": [
+   {
+    "title": "Third nerve palsies",
+    "authors": "Bruce BB et al.",
+    "year": 2007,
+    "pmid": "17577867"
+   },
+   {
+    "title": "Incidence and Etiologies of Acquired Third Nerve Palsy Using a Population-Based Method",
+    "authors": "Fang C et al.",
+    "year": 2017,
+    "pmid": "27893002"
+   },
+   {
+    "title": "Third nerve palsy and the pupil. Footnotes to the rule",
+    "authors": "Trobe JD",
+    "year": 1988,
+    "pmid": "3358724"
+   },
+   {
+    "title": "Anatomy of the oculomotor system",
+    "authors": "Büttner-Ennever JA",
+    "year": 2007,
+    "pmid": "17314476"
+   }
+  ]
+ },
+ "Trochlear nerve (IV)": {
+  "summary": "The trochlear nerve is the thinnest cranial nerve and has the longest course inside the skull. Its nucleus lies in the lower midbrain at the level of the inferior colliculus; its fibres run backward, cross to the other side in the roof of the fourth ventricle, and leave the back of the brainstem, the only cranial nerve to do so, before curling around the midbrain, running along the edge of the tentorium and through the cavernous sinus to reach a single muscle, the superior oblique.",
+  "why": "The superior oblique pulls the eye down when it is turned inward and rotates the top of the eye toward the nose, so this one small nerve is what lets us read, walk downstairs and keep the horizon level when the head tilts. Its palsy is the commonest cause of vertical double vision, and its delicate course makes it the cranial nerve most often injured in closed head trauma.",
+  "function": "The superior oblique tendon passes through a fibrous pulley (the trochlea) at the upper inner corner of the orbit before inserting on the top of the eye behind its centre, so contraction depresses the eye, especially when it is adducted, and intorts it. The trochlear nucleus receives input from the vestibular nuclei for the counter-rolling of the eyes when the head tilts, from the vertical saccade generator in the midbrain, and from the interstitial nucleus of Cajal for holding vertical gaze. Because the nerve crosses completely in the superior medullary velum, each nucleus drives the muscle of the opposite eye, an arrangement unique among the eye movement nerves and the reason a lesion of the nucleus produces a palsy on the other side from the lesion while a lesion of the nerve produces one on the same side.",
+  "lesion": "Palsy produces vertical and torsional double vision that is worst when looking down and inward, so patients struggle with reading, stairs and pouring tea, and they tilt the head away from the affected side to bring the images together. The affected eye sits slightly higher, and the deviation grows when the head is tilted toward the side of the palsy, the basis of the three-step test that Parks formalised in 1958 and that Bielschowsky's head-tilt sign anticipated. The commonest causes in population studies are congenital weakness that decompensates in adult life, often with a long-standing head tilt visible in childhood photographs and unusually large vertical fusional reserves, microvascular disease in older adults, and head trauma, in which the nerve is stretched where it emerges from the brainstem and along the tentorial edge. Trauma frequently damages both nerves, producing a bilateral palsy recognised by a large torsional tilt, alternating hypertropia and a V-shaped pattern of misalignment. Nuclear lesions in the midbrain cause a contralateral palsy, often with a Horner syndrome on the side of the lesion. In the cavernous sinus and superior orbital fissure the nerve is affected alongside III and VI, and it is at risk in surgery along the tentorium.",
+  "connections": {
+   "inputs": [
+    "Vestibular nuclei",
+    "rostral interstitial nucleus of the medial longitudinal fasciculus",
+    "interstitial nucleus of Cajal",
+    "Superior colliculus",
+    "Precentral gyrus"
+   ],
+   "outputs": [
+    "superior oblique"
+   ]
+  },
+  "facts": [
+   "With only about two thousand axons the trochlear is the smallest cranial nerve, yet it travels around seven and a half centimetres inside the skull, longer than any other.",
+   "It is the only cranial nerve to leave the back of the brainstem and the only one whose fibres cross completely, so the left nucleus moves the right eye.",
+   "Trochlea is Latin for pulley: the muscle's tendon threads through a cartilage loop in the orbit and changes direction, so the muscle pulls the eye down even though it lies above it.",
+   "The head tilt of a long-standing congenital palsy can be so habitual that patients develop facial asymmetry, and the diagnosis is sometimes made from old family photographs.",
+   "Most trochlear palsies after head injury follow relatively minor trauma such as a fall or a football collision, because the nerve is thin and is stretched over the tentorial edge as the brain moves."
+  ],
+  "related": [
+   "Oculomotor nerve (III)",
+   "Abducens nerve (VI)",
+   "Inferior colliculus",
+   "Tentorium cerebelli",
+   "Cavernous sinus",
+   "Midbrain",
+   "Vestibular nuclei",
+   "Nerves"
+  ],
+  "refs": [
+   {
+    "title": "Palsies of the trochlear nerve: diagnosis and localization--recent concepts",
+    "authors": "Brazis PW",
+    "year": 1993,
+    "pmid": "8479214"
+   },
+   {
+    "title": "Isolated cyclovertical muscle palsy",
+    "authors": "Parks MM",
+    "year": 1958,
+    "pmid": "13593934"
+   },
+   {
+    "title": "Incidence and Etiology of Presumed Fourth Cranial Nerve Palsy: A Population-based Study",
+    "authors": "Dosunmu EO et al.",
+    "year": 2018,
+    "pmid": "29102606"
+   }
+  ]
+ },
+ "Buccal nerve": {
+  "summary": "The buccal nerve is a sensory branch of the mandibular division of the trigeminal nerve. It is the one sensory branch of the anterior division of that nerve, leaving it just below the skull base, passing between the two heads of the lateral pterygoid muscle and forward beneath or through the tendon of the temporalis, then running along the front edge of the masseter to reach the cheek, where it supplies the skin, the lining of the cheek and the gum beside the lower molars.",
+  "why": "It is the nerve that dentists must block, in addition to the inferior alveolar nerve, to extract lower molars painlessly, and it is at risk in wisdom tooth surgery and in operations on the jaw. It is also a source of frequent confusion because the facial nerve has a buccal branch too, which moves the cheek rather than feeling it.",
+  "function": "The nerve carries touch, pain and temperature from the skin over the cheek in front of the masseter, from the mucous membrane lining the inside of the cheek, and from the buccal gum of the lower molar and premolar teeth. It contains no motor fibres for the cheek muscle: the buccinator through which it passes is innervated by the facial nerve. A few motor fibres to the lateral pterygoid or temporalis may run with it for part of its course. Along its path it commonly exchanges small communicating branches with the buccal branches of the facial nerve, and these connections are thought to carry proprioceptive fibres from the facial muscles back toward the trigeminal system, which has no muscle spindle afferents of its own for those muscles.",
+  "lesion": "Injury to the buccal nerve produces numbness or tingling of the cheek and of the gum beside the lower molars, which patients notice as altered sensation when chewing or shaving. It is most often damaged during removal of impacted lower third molars, during sagittal split osteotomy of the mandible and in fractures of the coronoid process or zygomatic arch, and, more rarely, by neuromas after such injury. Because the inferior alveolar nerve block used for lower teeth does not reach the buccal gum, a separate long buccal injection along the front of the mandibular ramus is given before molar extraction. Trigeminal neuralgia rarely confines itself to the buccal territory, but pain from the cheek and gum is referred through this nerve, and the nerve can be involved in tumours of the pterygoid region and in perineural spread of oral cancers. Its motor namesake from the facial nerve is what fails in Bell's palsy, when food collects in the cheek because the buccinator is paralysed; the trigeminal buccal nerve is intact and the cheek still feels normal.",
+  "connections": {
+   "inputs": [
+    "skin of the cheek",
+    "buccal mucosa",
+    "buccal gingiva of lower molars"
+   ],
+   "outputs": [
+    "Anterior division of mandibular nerve",
+    "Trigeminal nerve (V)",
+    "Sensory root of trigeminal nerve",
+    "spinal trigeminal nucleus",
+    "Pons"
+   ]
+  },
+  "facts": [
+   "Two different nerves are called buccal: the trigeminal one described here that feels the cheek, and the facial one that moves it, and the two exchange fibres in the cheek.",
+   "In a proportion of people the nerve pierces the temporalis muscle or its tendon rather than passing beneath it, which is why some patients feel pain in the cheek on clenching after jaw surgery.",
+   "The buccal gum of lower molars is one of the few oral areas not covered by the inferior alveolar nerve block, so a dentist who forgets the buccal nerve will hurt the patient when the forceps touch the gum.",
+   "The communicating branches between the trigeminal and facial buccal nerves are thought to be how the brain senses the position of facial muscles, which lack ordinary muscle spindles."
+  ],
+  "related": [
+   "Anterior division of mandibular nerve",
+   "Posterior division of mandibular nerve",
+   "Trigeminal nerve (V)",
+   "Inferior alveolar nerve",
+   "Lingual nerve",
+   "Mental nerve",
+   "Facial nerve (VII)"
+  ],
+  "refs": [
+   {
+    "title": "The course and distribution of the buccal nerve: clinical relevance in dentistry",
+    "authors": "Takezawa K et al.",
+    "year": 2018,
+    "pmid": "28646596"
+   },
+   {
+    "title": "Surgical anatomy of the buccal nerve",
+    "authors": "Hendy CW et al.",
+    "year": 1996,
+    "pmid": "8909743"
+   },
+   {
+    "title": "A review of the mandibular and maxillary nerve supplies and their clinical relevance",
+    "authors": "Rodella LF et al.",
+    "year": 2012,
+    "pmid": "21996489"
+   }
+  ]
+ },
+ "Meningeal branch of maxillary nerve": {
+  "summary": "The meningeal branch of the maxillary nerve, also called the middle meningeal nerve, is a fine sensory twig that leaves the second division of the trigeminal nerve inside the skull, just before the nerve passes through the foramen rotundum. It runs with the middle meningeal artery and supplies the dura mater lining the front part of the middle cranial fossa.",
+  "why": "The brain itself cannot feel pain; the dura can, and this small nerve is one of the wires that make it so. With the other meningeal branches of the trigeminal nerve it is the anatomical basis of headache: migraine, the headache of meningitis and raised pressure, and the pain of a dural tumour all arise from nerves like this one.",
+  "function": "The nerve carries pain and touch fibres from the dura of the anterior middle fossa and from the walls of the middle meningeal artery it accompanies. Its cell bodies sit in the trigeminal ganglion and their central processes end in the spinal trigeminal nucleus, from which pain signals rise to the thalamus and to the cortex, where they are felt as headache and are referred to the skin of the cheek and upper jaw, the cutaneous territory of the same division. The endings around the meningeal vessels contain the peptide CGRP and are the sensory limb of the trigeminovascular system: when activated they release peptides that dilate the meningeal vessels and sensitise the nerve further, the loop that migraine drugs interrupt. The dura of the front of the skull is served by the ophthalmic division and its tentorial branch, the middle fossa by this nerve and the meningeal branch of the mandibular nerve, and the back of the skull by the upper cervical nerves and small branches of the vagus and hypoglossal.",
+  "lesion": "The nerve is too small to have a syndrome of its own, and its importance is in pain and in surgery. Meningiomas and other tumours of the middle fossa dura produce a dull ache referred to the cheek and temple through it before any neurological deficit appears. Stretching or inflammation of the dura it supplies, from raised intracranial pressure, blood in the subarachnoid space, or meningitis, is felt as headache in the trigeminal territory. Direct mapping during awake craniotomy shows that the pain-sensitive parts of the dura are concentrated around the meningeal arteries and the venous sinuses, exactly where these nerves run, while the rest of the dura and the brain surface are insensitive, so surgeons anaesthetise the dura along the vessels. Embolisation of the middle meningeal artery, an increasingly used treatment for chronic subdural haematoma, can cause temporary facial or jaw pain by injuring the meningeal nerves that run with the artery.",
+  "connections": {
+   "inputs": [
+    "Dura",
+    "middle meningeal artery",
+    "Cavernous sinus"
+   ],
+   "outputs": [
+    "Maxillary nerve",
+    "Trigeminal nerve (V)",
+    "Sensory root of trigeminal nerve",
+    "spinal trigeminal nucleus"
+   ]
+  },
+  "facts": [
+   "Ray and Wolff showed in 1940 by stimulating the dura of awake surgical patients that only the dura around the arteries and sinuses is painful, and that touching it produces pain felt in the face and scalp rather than inside the head.",
+   "The meningeal nerve endings release calcitonin gene-related peptide, and antibodies against this peptide or its receptor became the first drugs designed specifically to prevent migraine.",
+   "Headache from a dural lesion in the middle fossa is felt in the cheek and upper teeth because the meningeal fibres share the same trigeminal ganglion cells and the brain cannot tell the two territories apart.",
+   "Some meningeal afferents send collateral branches out through the skull sutures to the periosteum and scalp muscles, which may explain why pressing on the scalp can relieve or worsen some headaches."
+  ],
+  "related": [
+   "Maxillary nerve",
+   "Trigeminal nerve (V)",
+   "Dura",
+   "Ophthalmic nerve",
+   "Meninges",
+   "Cavernous sinus",
+   "Sensory root of trigeminal nerve"
+  ],
+  "refs": [
+   {
+    "title": "The innervation of the cranial dura mater: neurosurgical case correlates and a review of the literature",
+    "authors": "Kemp WJ et al.",
+    "year": 2012,
+    "pmid": "22120554"
+   },
+   {
+    "title": "Dural and pial pain-sensitive structures in humans: new inputs from awake craniotomies",
+    "authors": "Fontaine D et al.",
+    "year": 2018,
+    "pmid": "29390108"
+   },
+   {
+    "title": "Extracranial projections of meningeal afferents and their impact on meningeal nociception and headache",
+    "authors": "Schueler M et al.",
+    "year": 2013,
+    "pmid": "23707274"
+   }
+  ]
+ },
+ "Posterior division of mandibular nerve": {
+  "summary": "The mandibular nerve, the third division of the trigeminal, leaves the skull through the foramen ovale and soon splits into an anterior trunk that is mainly motor and a posterior trunk that is mainly sensory. The posterior division gives rise to three large nerves: the auriculotemporal nerve to the ear, temple and jaw joint, the lingual nerve to the tongue, and the inferior alveolar nerve to the lower teeth, lip and chin, along with one motor branch to the mylohyoid and anterior digastric muscles.",
+  "why": "These are the nerves of the lower face that dentists anaesthetise and surgeons try not to injure. They carry sensation from the lower teeth, the front of the tongue and the chin, taste from the tongue by way of fibres borrowed from the facial nerve, and the secretory supply to the salivary glands, and they are the usual territory of the electric-shock pains of trigeminal neuralgia.",
+  "function": "The auriculotemporal nerve arises by two roots that encircle the middle meningeal artery, receives postganglionic parasympathetic fibres from the otic ganglion, and passes behind the jaw joint to supply the skin of the temple, the outer ear and ear canal, the eardrum and the joint capsule, delivering its parasympathetic fibres to the parotid gland on the way. The lingual nerve descends between the pterygoid muscles, is joined by the chorda tympani of the facial nerve, which brings taste fibres and preganglionic fibres for the submandibular and sublingual glands, and runs forward beneath the floor of the mouth close to the lower third molar to supply general sensation to the front two-thirds of the tongue and the floor of the mouth. The inferior alveolar nerve enters the mandibular canal, supplies the lower teeth and gums, and emerges at the mental foramen as the mental nerve to the lower lip and chin; before entering the canal it gives off the mylohyoid nerve, the only motor branch of the posterior division. All the sensory fibres return to the trigeminal ganglion and end in the trigeminal nuclei of the brainstem.",
+  "lesion": "Injury to the inferior alveolar nerve is the commonest lasting complication of lower wisdom tooth removal, dental implants and sagittal split osteotomy, leaving numbness or painful tingling of the lower lip and chin; fractures through the mandibular canal do the same, and the sudden appearance of a numb chin without trauma (numb chin syndrome) is a recognised sign of cancer metastatic to the jaw or meninges. The lingual nerve lies within a few millimetres of the inner wall of the socket of the lower third molar and is damaged in a small percentage of extractions, producing numbness of half the tongue and loss of taste on that side, with an anaesthetic block occasionally responsible. The auriculotemporal nerve carries the pain of temporomandibular joint disorders and of parotid disease to the ear, and after parotid surgery its parasympathetic fibres can regrow into the sweat glands of the skin so that eating makes the cheek flush and sweat, the gustatory sweating Lucja Frey described in 1923. Trigeminal neuralgia most often strikes the mandibular and maxillary divisions, producing brief stabbing pains triggered by chewing, talking or touching the face, usually because a loop of the superior cerebellar artery pulses against the nerve root; carbamazepine and microvascular decompression are the treatments. Perineural spread of oral cancers along these nerves through the foramen ovale is a route into the skull.",
+  "connections": {
+   "inputs": [
+    "lower teeth and gingiva",
+    "anterior two-thirds of the tongue",
+    "skin of the lower lip, chin, temple and ear",
+    "temporomandibular joint",
+    "chorda tympani",
+    "otic ganglion"
+   ],
+   "outputs": [
+    "Trigeminal nerve (V)",
+    "Sensory root of trigeminal nerve",
+    "spinal trigeminal nucleus",
+    "Pons",
+    "parotid gland",
+    "submandibular ganglion",
+    "mylohyoid and anterior digastric muscles"
+   ]
+  },
+  "facts": [
+   "The lingual nerve carries fibres of two cranial nerves at once: trigeminal touch and pain, and facial nerve taste and salivary fibres that hitch a ride from the chorda tympani, so a lesion of the lingual nerve costs taste as well as feeling.",
+   "In about one in ten people the lingual nerve runs at or above the level of the bone crest beside the lower third molar, where a surgical instrument can reach it.",
+   "The two roots of the auriculotemporal nerve form a loop around the middle meningeal artery, a relationship so constant that anatomists use it to identify the nerve.",
+   "Frey syndrome, sweating and flushing of the cheek at mealtimes after parotid surgery, is a wiring error: parasympathetic fibres meant for the salivary gland grow into sweat glands that also respond to acetylcholine.",
+   "A numb chin appearing without any dental cause is taken seriously in oncology because in the majority of reported cases it signals cancer in the mandible or the meninges."
+  ],
+  "related": [
+   "Anterior division of mandibular nerve",
+   "Inferior alveolar nerve",
+   "Lingual nerve",
+   "Mental nerve",
+   "Buccal nerve",
+   "Trigeminal nerve (V)",
+   "Facial nerve (VII)",
+   "Sensory root of trigeminal nerve"
+  ],
+  "refs": [
+   {
+    "title": "A review of the mandibular and maxillary nerve supplies and their clinical relevance",
+    "authors": "Rodella LF et al.",
+    "year": 2012,
+    "pmid": "21996489"
+   },
+   {
+    "title": "Profiling of patients presenting with posttraumatic neuropathy of the trigeminal nerve",
+    "authors": "Renton T, Yilmaz Z",
+    "year": 2011,
+    "pmid": "22247929"
+   },
+   {
+    "title": "Trigeminal neuralgia: New classification and diagnostic grading for practice and research",
+    "authors": "Cruccu G et al.",
+    "year": 2016,
+    "pmid": "27306631"
    }
   ]
  }

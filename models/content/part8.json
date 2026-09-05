@@ -1,0 +1,1928 @@
+{
+ "Area 47s": {
+  "summary": "Area 47s is a narrow strip of orbitofrontal cortex at the back of the lateral orbital gyrus, hugging the lateral orbital sulcus (the 's' in its name) where the orbital surface of the frontal lobe meets the anterior insula. Glasser's multimodal parcellation split it from the rest of area 47 because it is unusually lightly myelinated and its task and connectivity profile differs from areas 47l and 47m in front of it. It corresponds roughly to the caudal part of Brodmann area 47/12, the region called area 12o in the macaque.",
+  "why": "It marks the border between the orbitofrontal reward system and the insular and olfactory cortex behind it. In the Human Connectome Project task battery it responds during story listening, social reasoning and face viewing rather than during simple sensory or motor tasks, so it belongs to the social and semantic side of the orbitofrontal cortex. Because it is defined by MRI features, most of what is said about its function is inferred from its position and connections rather than from direct recording or lesion evidence.",
+  "function": "The lateral orbitofrontal cortex as a whole evaluates outcomes and updates the value of choices when contingencies change; monkeys with damage to area 12 keep choosing an option that has stopped paying off. Area 47s lies at the caudal, insula-adjacent end of that territory, so it is well placed to combine visceral and gustatory information arriving from the insula with object and social information from the temporal pole and the anterior part of area 47. Its activation during narrative and theory-of-mind contrasts in the HCP data suggests a role in evaluating socially meaningful information, but this is an inference from imaging co-activation rather than an established function.",
+  "lesion": "No syndrome is specific to 47s. Damage to the lateral orbitofrontal surface, whether from head injury against the orbital roof, rupture of an anterior communicating artery aneurysm, an olfactory groove meningioma or the behavioural variant of frontotemporal dementia, produces disinhibition, tactlessness, impulsive choices and impaired reversal learning while leaving intelligence, language and memory largely intact. Seizures arising from the posterior orbitofrontal region can be misattributed to the temporal lobe because they spread rapidly through the insula and amygdala.",
+  "connections": {
+   "inputs": [
+    "Anterior Agranular Insula Complex",
+    "Piriform Cortex",
+    "Area TG dorsal",
+    "Amygdaloid body",
+    "Mediodorsal nucleus"
+   ],
+   "outputs": [
+    "Area 47l (47 lateral)",
+    "Area 13l",
+    "Nucleus accumbens",
+    "Caudate nucleus",
+    "Lateral hypothalamus"
+   ]
+  },
+  "facts": [
+   "Its lower-case 's' refers to the lateral orbital sulcus, unlike the 'l' and 'm' suffixes of its neighbours that mean lateral and medial.",
+   "Its sparse myelination is the single most reliable feature separating it from areas 47l and 13l on MRI myelin maps.",
+   "The macaque equivalent, area 12o, is one of the orbital areas whose lesion impairs reversal learning in classic monkey studies.",
+   "As granular prefrontal cortex it has no cytoarchitectonic counterpart in rodents, one reason rodent models of orbitofrontal function are debated."
+  ],
+  "related": [
+   "Area 47l (47 lateral)",
+   "Area 47m",
+   "Area 13l",
+   "Posterior OFC Complex",
+   "Anterior Agranular Insula Complex",
+   "Orbital gyri",
+   "Lateral orbitofrontal cortex",
+   "Uncinate fasciculus"
+  ],
+  "refs": [
+   {
+    "title": "A multi-modal parcellation of human cerebral cortex",
+    "authors": "Glasser MF et al.",
+    "year": 2016,
+    "pmid": "27437579"
+   },
+   {
+    "title": "Architectonic subdivision of the human orbital and medial prefrontal cortex",
+    "authors": "Ongur D et al.",
+    "year": 2003,
+    "pmid": "12692859"
+   },
+   {
+    "title": "The human orbitofrontal cortex: linking reward to hedonic experience",
+    "authors": "Kringelbach ML",
+    "year": 2005,
+    "pmid": "16136173"
+   },
+   {
+    "title": "The orbitofrontal cortex and emotion in health and disease, including depression",
+    "authors": "Rolls ET",
+    "year": 2019,
+    "pmid": "28951164"
+   }
+  ]
+ },
+ "Area 11l": {
+  "summary": "Area 11l is the lateral part of Brodmann area 11, occupying the middle of the orbital gyri between the arms of the H-shaped orbital sulci on the underside of the frontal lobe. It is granular prefrontal cortex, bounded behind by area 13l, in front by the frontal pole areas and laterally by area 47. It overlaps heavily with the cytoarchitectonic area Fo3 of the Julich atlas.",
+  "why": "The central orbital cortex is where the brain assigns value to expected outcomes: how good a food, a sum of money or a social reward is likely to be. Area 11l is the lateral, sensory-facing part of that territory, receiving visual, taste and smell information that has already passed through the posterior orbital areas.",
+  "function": "Neurons in the central orbitofrontal cortex of monkeys respond to the sight or taste of a reward in proportion to its current value, and stop responding when the animal has eaten that food to satiety. Human imaging places value signals for food, money and pleasant touch in this region, and the HCP data show 11l activating during cued working-memory tasks while quietening during story listening. Its function is therefore best described as representing the expected value of stimuli and options during decision making, with the caveat that the fine border between 11l and its neighbours comes from MRI features rather than from recordings.",
+  "lesion": "Orbitofrontal damage rarely respects area boundaries. Patients with central orbital lesions from head injury, anterior communicating artery aneurysm rupture or olfactory groove meningioma show impulsive decision making, insensitivity to future consequences on gambling tasks, altered food preferences and changes in personality, with preserved memory and reasoning. Phineas Gage's tamping iron passed through the orbital and medial frontal cortex and produced this pattern. The orbital surface is also an early site of atrophy in behavioural-variant frontotemporal dementia.",
+  "connections": {
+   "inputs": [
+    "Area 13l",
+    "Area 47m",
+    "Piriform Cortex",
+    "Amygdaloid body",
+    "Mediodorsal nucleus"
+   ],
+   "outputs": [
+    "Area anterior 10p",
+    "Area 47l (47 lateral)",
+    "Nucleus accumbens",
+    "Caudate nucleus",
+    "Lateral hypothalamus"
+   ]
+  },
+  "facts": [
+   "The H-shaped orbital sulci that frame area 11 are one of the most variable folding patterns in the human brain, so architectonic maps of this region disagree markedly.",
+   "Rolls showed in the 1980s that orbitofrontal neurons stop responding to a food once the monkey is sated on it, the neural basis of sensory-specific satiety.",
+   "Area 11 is thicker and more expanded in humans than in macaques, and has no cytoarchitectonic equivalent in rodents.",
+   "The orbital cortex lies on the roof of the eye socket, which is why it is bruised in deceleration head injuries."
+  ],
+  "related": [
+   "Area 13l",
+   "Area 47m",
+   "Area anterior 10p",
+   "Area 47s",
+   "Orbital Frontal Complex",
+   "Orbital sulci (H-shaped sulci)",
+   "Lateral orbitofrontal cortex",
+   "Medial orbitofrontal cortex"
+  ],
+  "refs": [
+   {
+    "title": "A multi-modal parcellation of human cerebral cortex",
+    "authors": "Glasser MF et al.",
+    "year": 2016,
+    "pmid": "27437579"
+   },
+   {
+    "title": "Cytoarchitecture and probability maps of the human medial orbitofrontal cortex",
+    "authors": "Henssen A et al.",
+    "year": 2016,
+    "pmid": "26735709"
+   },
+   {
+    "title": "The human orbitofrontal cortex: linking reward to hedonic experience",
+    "authors": "Kringelbach ML",
+    "year": 2005,
+    "pmid": "16136173"
+   },
+   {
+    "title": "The organization of networks within the orbital and medial prefrontal cortex of rats, monkeys and humans",
+    "authors": "Ongur D et al.",
+    "year": 2000,
+    "pmid": "10731217"
+   }
+  ]
+ },
+ "Posterior OFC Complex": {
+  "summary": "The posterior orbitofrontal complex is the caudal end of the orbital surface, next to the olfactory sulcus and the olfactory tract, where the frontal lobe meets the anterior insula and the piriform cortex. It is agranular and dysgranular cortex corresponding to the posterior parts of Brodmann areas 13 and 14. Glasser called it a complex because it almost certainly contains several architectonic areas that could not be separated in MRI data suffering signal loss above the air-filled sinuses.",
+  "why": "This is the brain's secondary olfactory and gustatory cortex: the first place where smell, taste, mouth texture and visual appearance of food converge to produce the experience of flavour and its reward value. It is also the orbital gateway to the hypothalamus and amygdala, so it links what we sense to autonomic and motivational responses.",
+  "function": "Piriform cortex sends odour information directly here without a thalamic relay, and the insula sends taste, so single neurons in the monkey posterior orbital cortex respond to combinations of taste and smell and to the sight of food. Their response to a given food falls as the animal eats it to satiety while responses to other foods persist, the mechanism behind choosing dessert after a large meal. In humans, imaging places odour identification and the pleasantness of flavours in the posterior and medial orbital cortex. Beyond food, the same circuitry appears to code the current worth of any primary reward and to pass that value to the medial network that adjusts heart rate, digestion and mood.",
+  "lesion": "Damage to the posterior orbital cortex impairs odour identification and discrimination even though the sense of smell itself survives, and patients may lose the ability to tell when a food is no longer appealing. Orbitofrontal epilepsy can begin here with olfactory or gustatory auras and rapid spread to the insula and temporal lobe. Rupture of an anterior communicating artery aneurysm, olfactory groove meningiomas and orbital contusions commonly injure this region together with the olfactory tract, producing anosmia with disinhibition. The posterior orbital cortex is among the first to atrophy in behavioural-variant frontotemporal dementia.",
+  "connections": {
+   "inputs": [
+    "Piriform Cortex",
+    "Insular Granular Complex",
+    "Middle Insular Area",
+    "Amygdaloid body",
+    "Mediodorsal nucleus"
+   ],
+   "outputs": [
+    "Area 13l",
+    "Area 47s",
+    "Lateral hypothalamus",
+    "Nucleus accumbens",
+    "Anterior Agranular Insula Complex"
+   ]
+  },
+  "facts": [
+   "Olfaction is the only sense whose cortical pathway can bypass the thalamus: piriform cortex projects directly to the posterior orbital cortex.",
+   "Sensory-specific satiety was first recorded in neurons of this region by Rolls and colleagues in the 1980s.",
+   "The tissue sits directly above the frontal and ethmoid sinuses, so it is one of the hardest places in the brain to image with functional MRI.",
+   "Price's anatomical work divided the orbital surface into an 'orbital' sensory network and a 'medial' visceromotor network; this complex is where the two meet."
+  ],
+  "related": [
+   "Piriform Cortex",
+   "Area 13l",
+   "Area 47s",
+   "Anterior Agranular Insula Complex",
+   "Middle Insular Area",
+   "Medial orbital sulcus (olfactory sulcus)",
+   "Olfactory nerve (I)",
+   "Amygdaloid body"
+  ],
+  "refs": [
+   {
+    "title": "A multi-modal parcellation of human cerebral cortex",
+    "authors": "Glasser MF et al.",
+    "year": 2016,
+    "pmid": "27437579"
+   },
+   {
+    "title": "Architectonic subdivision of the human orbital and medial prefrontal cortex",
+    "authors": "Ongur D et al.",
+    "year": 2003,
+    "pmid": "12692859"
+   },
+   {
+    "title": "Central mechanisms of odour object perception",
+    "authors": "Gottfried JA",
+    "year": 2010,
+    "pmid": "20700142"
+   },
+   {
+    "title": "The human orbitofrontal cortex: linking reward to hedonic experience",
+    "authors": "Kringelbach ML",
+    "year": 2005,
+    "pmid": "16136173"
+   }
+  ]
+ },
+ "Area 25": {
+  "summary": "Area 25 is a small patch of agranular cortex tucked beneath the genu of the corpus callosum on the medial surface of the frontal lobe, in the subcallosal region near the suborbital sulcus. It is the most caudal and ventral part of the anterior cingulate and the best-known node of the subgenual cingulate. Brodmann numbered it in 1909; clinicians often call it Cg25 or subcallosal cingulate.",
+  "why": "Area 25 is the cortical area most tightly wired to the machinery of mood: it projects directly to the hypothalamus, amygdala, nucleus accumbens, periaqueductal grey and raphe nuclei. It became famous when Helen Mayberg showed that it is overactive in treatment-resistant depression and that stimulating it with implanted electrodes could relieve symptoms in some patients.",
+  "function": "Area 25 is a visceromotor area. Stimulation in animals changes heart rate, blood pressure and gastric motility, and in humans its activity tracks sadness, autonomic arousal and the affective side of pain. It sits at the interface between the orbitofrontal network that computes the value of events and the brainstem systems that turn value into bodily state, so it is thought to translate emotional appraisal into physiological and motivational responses. Its metabolism rises during induced sadness in healthy people and falls when depression remits after medication, psychotherapy or stimulation.",
+  "lesion": "Area 25 is rarely damaged in isolation, so its clinical story is one of disease and surgery rather than stroke. Drevets found reduced grey-matter volume yet relatively increased activity here in familial depression. Mayberg's 2005 pilot placed deep-brain electrodes in the subcallosal white matter of six patients with treatment-resistant depression and four improved; a multicentre sham-controlled trial in 2017 did not separate active from sham stimulation at six months, although open-label follow-up showed sustained benefit in many patients, and targeting has since shifted to the converging fibre bundles rather than the grey matter itself. Ventromedial frontal lesions that include the subgenual region blunt autonomic responses to emotional stimuli and impair value-based decisions while sparing intellect.",
+  "connections": {
+   "inputs": [
+    "Amygdaloid body",
+    "Hippocampus",
+    "Area 10r",
+    "Area s32",
+    "Mediodorsal nucleus"
+   ],
+   "outputs": [
+    "Lateral hypothalamus",
+    "Anterior hypothalamus",
+    "Nucleus accumbens",
+    "Septal nuclei",
+    "Area a24"
+   ]
+  },
+  "facts": [
+   "It has one of the highest densities of serotonin transporter in the cortex, one reason it is sensitive to antidepressant drugs.",
+   "Mayberg's model treats area 25 as a switch that fails to disengage in depression, which is why the target is stimulated to reduce rather than increase its activity.",
+   "Deep-brain stimulation here can produce an immediate lifting of dread and sharpening of the room's colours in the operating theatre, reported by patients before any change in mood scores.",
+   "It is the only cingulate area with direct projections to the brainstem periaqueductal grey, the hub for defensive and pain-modulating responses."
+  ],
+  "related": [
+   "Area s32",
+   "Area a24",
+   "Area 10r",
+   "Area 10v",
+   "Nucleus accumbens",
+   "Amygdaloid body",
+   "Lateral hypothalamus",
+   "Suborbital sulcus (supraorbital or rostral sulcus)"
+  ],
+  "refs": [
+   {
+    "title": "Deep brain stimulation for treatment-resistant depression",
+    "authors": "Mayberg HS et al.",
+    "year": 2005,
+    "pmid": "15748841"
+   },
+   {
+    "title": "Subgenual prefrontal cortex abnormalities in mood disorders",
+    "authors": "Drevets WC et al.",
+    "year": 1997,
+    "pmid": "9126739"
+   },
+   {
+    "title": "Subcallosal cingulate deep brain stimulation for treatment-resistant depression: a multisite, randomised, sham-controlled trial",
+    "authors": "Holtzheimer PE et al.",
+    "year": 2017,
+    "pmid": "28988904"
+   },
+   {
+    "title": "The subcallosal cingulate gyrus in the context of major depression",
+    "authors": "Hamani C et al.",
+    "year": 2011,
+    "pmid": "21145043"
+   }
+  ]
+ },
+ "Area 23c": {
+  "summary": "Area 23c is the part of area 23 that lies inside the cingulate sulcus rather than on the crown of the gyrus, at the level of the marginal branch where the sulcus turns up toward the paracentral lobule. It is the caudal member of the cingulate motor region, sandwiched between the 24d motor areas in front and the posterior cingulate proper behind. Glasser grouped it with the paracentral and midcingulate areas because of its motor-task activity.",
+  "why": "Together with areas 24dd and 24dv it forms the human counterpart of the cingulate motor areas found in monkeys, a second set of motor maps on the medial wall that contribute their own fibres to the corticospinal tract. It is the caudal cingulate zone that is active during hand and eye movements.",
+  "function": "In the HCP data area 23c is engaged by movement of the hands and by eye-movement demands, and functional imaging by Amiez and Petrides identified a caudal cingulate motor zone in this part of the sulcus that responds to simple movements rather than to conflict or reward. In monkeys the equivalent caudal cingulate motor area contains neurons that fire before self-initiated movements and sends axons directly to the spinal cord. Its function is therefore best described as a medial motor area that helps link posterior cingulate and parietal spatial signals to voluntary limb and eye movement; the precise border with area 23d is an MRI-based inference.",
+  "lesion": "There is no syndrome unique to 23c. Bilateral medial-wall lesions that include the cingulate motor areas, from anterior cerebral artery infarction or a falx meningioma, can produce akinetic mutism or a marked poverty of spontaneous movement, and unilateral damage may cause reduced use of the contralateral limb. Seizures from the cingulate sulcus produce complex bilateral motor automatisms.",
+  "connections": {
+   "inputs": [
+    "Ventral Area 24d",
+    "Area 23d",
+    "Area 7m",
+    "Medial Area 7P",
+    "Ventral laterodorsal nucleus"
+   ],
+   "outputs": [
+    "Primary Motor Cortex",
+    "Area 6mp",
+    "Supplementary and Cingulate Eye Field",
+    "Putamen",
+    "Corticospinal tract"
+   ]
+  },
+  "facts": [
+   "Dum and Strick showed in 1991 that the cingulate motor areas together contribute a substantial share of the corticospinal fibres arising from the frontal lobe, not just the classic motor strip.",
+   "The 'c' in 23c stands for the cingulate sulcus; Vogt used the letters to distinguish sulcal from gyral parts of area 23.",
+   "Its neighbours 24dd and 24dv respond to limb movement in the HCP motor task, which helped fix the anterior border of 23c."
+  ],
+  "related": [
+   "Ventral Area 24d",
+   "Dorsal Area 24d",
+   "Area 23d",
+   "Area 6mp",
+   "Supplementary and Cingulate Eye Field",
+   "Marginal branch of the cingulate sulcus",
+   "Paracentral lobule",
+   "Corticospinal tract"
+  ],
+  "refs": [
+   {
+    "title": "Motor areas of the medial wall: a review of their location and functional activation",
+    "authors": "Picard N et al.",
+    "year": 1996,
+    "pmid": "8670662"
+   },
+   {
+    "title": "Neuroimaging evidence of the anatomo-functional organization of the human cingulate motor areas",
+    "authors": "Amiez C et al.",
+    "year": 2014,
+    "pmid": "23131805"
+   },
+   {
+    "title": "The origin of corticospinal projections from the premotor areas in the frontal lobe",
+    "authors": "Dum RP et al.",
+    "year": 1991,
+    "pmid": "1705965"
+   },
+   {
+    "title": "Cytology and functionally correlated circuits of human posterior cingulate areas",
+    "authors": "Vogt BA et al.",
+    "year": 2006,
+    "pmid": "16140550"
+   }
+  ]
+ },
+ "Frontal OPercular Area 1": {
+  "summary": "Frontal opercular area 1 lies deep in the Sylvian fissure at the posterior end of the frontal operculum, where the underside of the inferior frontal and precentral gyri meets the upper circular sulcus of the insula. Glasser placed it in the posterior opercular group with area 43 and the parietal opercular areas rather than with the anterior frontal opercular areas 2 to 5. It has no exact Brodmann number; it lies between areas 43 and 44 and the insula.",
+  "why": "The posterior frontal operculum is where the motor and somatosensory maps of the mouth, tongue and larynx curl into the Sylvian fissure, and where taste, touch from the mouth and the motor control of speech and swallowing meet. FOP1 is the frontal edge of that oral sensorimotor territory.",
+  "function": "In the HCP task data the area responds during tongue movement and during speech-related language tasks, and its resting connectivity ties it to the somatosensory parietal operculum, area 43 and the granular insula. Rolls and colleagues found effective connectivity between FOP1 and both auditory and somatosensory opercular areas, consistent with a role in sensing and controlling the vocal tract. A function in oral sensorimotor integration for speech, chewing and swallowing is a reasonable inference from this position, but no direct recording or focal lesion evidence defines FOP1 specifically.",
+  "lesion": "Bilateral damage to the anterior opercula produces the Foix-Chavany-Marie syndrome: patients cannot voluntarily move the face, tongue, jaw or pharynx, so they are mute and cannot swallow on command, yet they still smile, yawn and swallow reflexively. Unilateral opercular infarction in the middle cerebral artery territory causes dysarthria, contralateral lower facial weakness and drooling that usually improve. Left-sided lesions of the adjacent precentral insula and operculum are associated with apraxia of speech.",
+  "connections": {
+   "inputs": [
+    "Area 43",
+    "Area OP4/PV",
+    "Insular Granular Complex",
+    "Middle Insular Area",
+    "Ventral Area 6"
+   ],
+   "outputs": [
+    "Ventral Area 6",
+    "Frontal OPercular Area 2",
+    "Area OP1/SII",
+    "Corticobulbar tract",
+    "Putamen"
+   ]
+  },
+  "facts": [
+   "The frontal operculum is the lid ('operculum' is Latin for lid) that covers the insula; FOP1 is its most posterior part.",
+   "Cortical taste responses in humans are found in the neighbouring frontal operculum and anterior insula, so FOP1 sits beside primary gustatory cortex.",
+   "Foix-Chavany-Marie syndrome was described in 1926 and is one of the clearest demonstrations that voluntary and emotional facial movement use different pathways."
+  ],
+  "related": [
+   "Area 43",
+   "Area OP4/PV",
+   "Frontal OPercular Area 2",
+   "Frontal OPercular Area 4",
+   "Insular Granular Complex",
+   "Middle Insular Area",
+   "Ventral Area 6",
+   "Circular sulcus of the insula, superior segment"
+  ],
+  "refs": [
+   {
+    "title": "A multi-modal parcellation of human cerebral cortex",
+    "authors": "Glasser MF et al.",
+    "year": 2016,
+    "pmid": "27437579"
+   },
+   {
+    "title": "Auditory cortical connectivity in humans",
+    "authors": "Rolls ET et al.",
+    "year": 2023,
+    "pmid": "36573464"
+   },
+   {
+    "title": "The contribution(s) of the insula to speech production: a review of the clinical and functional imaging literature",
+    "authors": "Ackermann H et al.",
+    "year": 2010,
+    "pmid": "20512374"
+   },
+   {
+    "title": "The human parietal operculum. I. Cytoarchitectonic mapping of subdivisions",
+    "authors": "Eickhoff SB et al.",
+    "year": 2006,
+    "pmid": "15888607"
+   }
+  ]
+ },
+ "Area 55b": {
+  "summary": "Area 55b is a small, elongated premotor area on the precentral gyrus and adjoining middle frontal gyrus, wedged between the frontal eye field above and the premotor eye field below. It stands out on MRI as a lightly myelinated island inside the heavily myelinated premotor strip, and in the left hemisphere it lights up strongly whenever people listen to or produce language. It was newly described by Glasser and colleagues in 2016.",
+  "why": "Area 55b is the poster child of multimodal parcellation: its architecture, task activity and resting connectivity all draw the same border, and the border does not follow any sulcus. It also revealed that a language-related area lives in the dorsal premotor cortex, far from Broca's area, which matters for anyone mapping language before frontal surgery.",
+  "function": "In the HCP data the left area 55b is activated by the story-listening contrast and by language production, and its resting-state connectivity is with the perisylvian language area, the superior temporal visual area, posterior middle temporal cortex and area 44 rather than with the neighbouring eye fields. Its position matches the dorsal laryngeal motor cortex identified by intracranial recording, where neurons control vocal pitch during speech and song, so a plausible account is that 55b is a premotor area for the larynx and vocal tract that has been recruited into the language network. The right-hemisphere homologue has weaker language responses and a different task profile, an asymmetry the parcellation captured explicitly. These functional claims rest on imaging and a small number of stimulation studies rather than on lesion mapping.",
+  "lesion": "Surgical series show that resecting or injuring the posterior middle frontal gyrus around area 55b is associated with post-operative language deficits, including reduced fluency and word-finding difficulty, and intraoperative stimulation here can arrest speech. Damage to this territory has historically been linked to agraphia, the classic 'Exner's area', and to transcortical motor aphasia when the frontal aslant and superior longitudinal fasciculus fibres beneath it are cut. Because the area is variable in position, group-average maps can misplace it by a centimetre or more in an individual patient.",
+  "connections": {
+   "inputs": [
+    "PeriSylvian Language Area",
+    "Superior Temporal Visual Area",
+    "Area TE1 posterior",
+    "Area 44",
+    "Superior Frontal Language Area"
+   ],
+   "outputs": [
+    "Primary Motor Cortex",
+    "Ventral Area 6",
+    "Area 8Av",
+    "Arcuate fasciculus",
+    "Superior longitudinal fasciculus II"
+   ]
+  },
+  "facts": [
+   "The name was chosen to be new: 55 lies beyond Brodmann's last human number (52), signalling that it corresponds to no classical area.",
+   "About 89 percent of HCP subjects have the typical layout with 55b between FEF and PEF; in roughly 4 percent it is shifted dorsally and in 6 percent it is split into two pieces by a fused eye field.",
+   "It is one of the few areas whose task-fMRI profile differs in colour between hemispheres on Glasser's multimodal maps, alongside PSL, SFL and area 44.",
+   "Tractography shows a left-lateralised bundle from 55b to posterior temporal cortex via the second branch of the superior longitudinal fasciculus that its eye-field neighbours lack."
+  ],
+  "related": [
+   "Frontal Eye Fields",
+   "Premotor Eye Field",
+   "PeriSylvian Language Area",
+   "Superior Frontal Language Area",
+   "Area 44",
+   "Area TE1 posterior",
+   "Precentral gyrus",
+   "Frontal aslant tract"
+  ],
+  "refs": [
+   {
+    "title": "A multi-modal parcellation of human cerebral cortex",
+    "authors": "Glasser MF et al.",
+    "year": 2016,
+    "pmid": "27437579"
+   },
+   {
+    "title": "The Control of Vocal Pitch in Human Laryngeal Motor Cortex",
+    "authors": "Dichter BK et al.",
+    "year": 2018,
+    "pmid": "29958109"
+   },
+   {
+    "title": "Middle Frontal Gyrus and Area 55b: Perioperative Mapping and Language Outcomes",
+    "authors": "Hazem SR et al.",
+    "year": 2021,
+    "pmid": "33776898"
+   },
+   {
+    "title": "The cortical organization of language: distilling human connectome insights for supratentorial neurosurgery",
+    "authors": "Poologaindran A et al.",
+    "year": 2021,
+    "pmid": "32736348"
+   }
+  ]
+ },
+ "Area 3a": {
+  "summary": "Area 3a is a thin band of cortex at the very bottom of the central sulcus, where the motor cortex on the anterior wall gives way to the somatosensory cortex on the posterior wall. It is the first cortical stage for proprioception, the sense of limb position and movement carried from muscle spindles and joint receptors. Like the rest of the sensorimotor strip it is organised as a body map, with the leg at the top of the hemisphere and the face near the Sylvian fissure.",
+  "why": "Area 3a is where the body's feedback about its own movements first reaches the cortex, and it is heavily interconnected with the motor cortex immediately in front of it. That loop is what lets you move accurately without watching your limbs and what keeps posture stable while muscles pull. It is also the clearest example of cortex that is neither purely sensory nor purely motor.",
+  "function": "Muscle spindle signals travel through the dorsal columns and medial lemniscus to the ventral posterior thalamus and arrive in area 3a roughly twenty milliseconds after a stretch. Neurons here respond to passive joint movement and to active muscle contraction, and stimulating 3a does not produce a conscious sensation in the way that stimulating the adjacent tactile area 3b does; instead it modulates ongoing movement. Area 3a projects densely to area 4, forming a transcortical reflex pathway that adds a cortical correction to the spinal stretch reflex, and to area 2 and the superior parietal lobule, where limb position is combined with touch and vision to build a model of the body in space. Some 3a neurons also carry deep pain and vestibular signals. In the HCP data the whole strip shows the same five somatotopic subareas across 3a, 3b, 1, 2 and 4.",
+  "lesion": "Isolated lesions of the sulcal floor are rare, but strokes and tumours of the central sulcus that include 3a cause loss of position sense in the opposite limb: the fingers drift when the eyes are closed (pseudoathetosis), movements become clumsy and poorly scaled, and the hand may be unusable for fine tasks despite normal strength, a picture sometimes called parietal or sensory ataxia. Tactile recognition of objects (astereognosis) accompanies it when 3b, 1 and 2 are involved. Recovery of proprioception is often slower and less complete than recovery of touch.",
+  "connections": {
+   "inputs": [
+    "Medial lemniscus",
+    "Thalamus",
+    "Primary Sensory Cortex",
+    "Area 2",
+    "Vestibular nuclei"
+   ],
+   "outputs": [
+    "Primary Motor Cortex",
+    "Area 2",
+    "Area 5L",
+    "Area OP1/SII",
+    "Corticospinal tract"
+   ]
+  },
+  "facts": [
+   "Oskar and Cecile Vogt introduced the subdivision of Brodmann's area 3 into 3a and 3b on the basis of myeloarchitecture in 1919.",
+   "Area 3a is as heavily myelinated as motor cortex, so on MRI myelin maps the whole depth of the central sulcus looks like one bright ribbon.",
+   "In monkeys, area 3a neurons respond to muscle stretch but not to light touch, whereas 3b neurons do the opposite, one of the cleanest modality boundaries in cortex.",
+   "Proprioceptive signals reaching 3a are the basis of the long-latency stretch reflex, which is exaggerated in spasticity and lost after dorsal column damage."
+  ],
+  "related": [
+   "Primary Motor Cortex",
+   "Primary Sensory Cortex",
+   "Area 1",
+   "Area 2",
+   "Central sulcus (fissure of Rolando)",
+   "Medial lemniscus",
+   "Corticospinal tract",
+   "Area 5L"
+  ],
+  "refs": [
+   {
+    "title": "Areas 3a, 3b, and 1 of human primary somatosensory cortex",
+    "authors": "Geyer S et al.",
+    "year": 1999,
+    "pmid": "10385582"
+   },
+   {
+    "title": "Organization of area 3a in macaque monkeys: contributions to the cortical phenotype",
+    "authors": "Krubitzer L et al.",
+    "year": 2004,
+    "pmid": "14983479"
+   },
+   {
+    "title": "Area 3a: topographic organization and cortical connections in marmoset monkeys",
+    "authors": "Huffman KJ et al.",
+    "year": 2001,
+    "pmid": "11532890"
+   },
+   {
+    "title": "A multi-modal parcellation of human cerebral cortex",
+    "authors": "Glasser MF et al.",
+    "year": 2016,
+    "pmid": "27437579"
+   }
+  ]
+ },
+ "Rostral Area 6": {
+  "summary": "Rostral area 6 is the front part of the ventral premotor cortex, lying in and around the inferior precentral sulcus between area 6v behind it and area 44 of Broca's region in front. It is agranular Brodmann area 6 cortex, and Glasser separated it from 6v by its lower myelination and its stronger response to language tasks.",
+  "why": "The ventral premotor cortex is where plans for hand and mouth actions are assembled, and its rostral part is the human counterpart of the monkey area in which mirror neurons were discovered. Because it abuts Broca's area, 6r is also part of the continuum from action planning to speech production.",
+  "function": "Monkey area F5, the probable homologue, contains neurons that fire for specific grasps such as precision grip and neurons that also fire when the animal watches someone else perform the same grasp. Human 6r is activated by grasping, by observing actions and by speech production, and its connections run to the anterior intraparietal area for grasp, to the parietal operculum for touch from the hand and mouth, and to area 44. The best-supported description is that it selects and sequences goal-directed movements of the hand and vocal tract; whether the mirror-neuron interpretation extends to humans is still debated.",
+  "lesion": "Damage here is usually part of a superior-division middle cerebral artery stroke. On the left this produces non-fluent speech with effortful, distorted articulation (apraxia of speech) and often limb apraxia, the inability to pantomime or imitate gestures despite adequate strength. On the right, limb-kinetic clumsiness and impaired imitation are reported. Fluency generally recovers better than after lesions extending into the underlying white matter.",
+  "connections": {
+   "inputs": [
+    "Anterior IntraParietal Area",
+    "Area PFt",
+    "Area 44",
+    "Area IFJp",
+    "Area OP4/PV"
+   ],
+   "outputs": [
+    "Ventral Area 6",
+    "Primary Motor Cortex",
+    "Area 44",
+    "Putamen",
+    "Corticobulbar tract"
+   ]
+  },
+  "facts": [
+   "Mirror neurons were first reported in the rostral ventral premotor cortex of the macaque (area F5) by Rizzolatti's group in 1992.",
+   "The rostral ventral premotor cortex is the one part of area 6 that sits in front of the precentral sulcus in most people, overlapping the back of pars opercularis.",
+   "Comparative imaging by Neubert and colleagues found that human ventral premotor and inferior frontal areas have connectivity fingerprints matching macaque F5 and 44, supporting the homology."
+  ],
+  "related": [
+   "Ventral Area 6",
+   "Area 44",
+   "Area IFJp",
+   "Anterior IntraParietal Area",
+   "Area PFt",
+   "Precentral sulcus, inferior part",
+   "Pars opercularis",
+   "Frontal OPercular Area 4"
+  ],
+  "refs": [
+   {
+    "title": "The cortical motor system",
+    "authors": "Rizzolatti G et al.",
+    "year": 2001,
+    "pmid": "11580891"
+   },
+   {
+    "title": "Distinctions between dorsal and ventral premotor areas: anatomical connectivity and functional properties",
+    "authors": "Hoshi E et al.",
+    "year": 2007,
+    "pmid": "17317152"
+   },
+   {
+    "title": "Comparison of human ventral frontal cortex areas for cognitive control and language with areas in monkey frontal cortex",
+    "authors": "Neubert FX et al.",
+    "year": 2014,
+    "pmid": "24485097"
+   },
+   {
+    "title": "A multi-modal parcellation of human cerebral cortex",
+    "authors": "Glasser MF et al.",
+    "year": 2016,
+    "pmid": "27437579"
+   }
+  ]
+ },
+ "Area 6 anterior": {
+  "summary": "Area 6 anterior is the front part of the dorsal premotor cortex, lying where the superior frontal sulcus meets the superior precentral sulcus. It sits behind the transitional area s6-8, in front of dorsal area 6 and above the frontal eye field. It is Brodmann area 6 cortex and corresponds to the rostral dorsal premotor region (F7 and part of F2) of the macaque.",
+  "why": "Dorsal premotor cortex is where the brain chooses which movement to make on the basis of a rule or cue rather than the target's location alone, and where reaching is coordinated with eye position. Area 6a is the more abstract, rostral half of that system, bridging prefrontal planning and the motor output areas behind it.",
+  "function": "Monkeys with lesions of the dorsal premotor cortex cannot learn that a red cue means push and a green cue means pull, even though they can perform either movement; the area maps arbitrary sensory cues onto actions. Human 6a activates during cued motor tasks, working memory and the planning of reaches, and its resting connectivity places it in the dorsal attention network with the frontal eye fields and superior parietal cortex. It receives visual and spatial input from the parietal reach areas and sends output to dorsal area 6 and primary motor cortex, so it is well positioned to prepare reaching movements toward remembered or cued targets. The border with s6-8 is drawn from MRI features and functional maps rather than from cytoarchitecture.",
+  "lesion": "Dorsal premotor damage, typically from an anterior cerebral or watershed infarct or a tumour, produces difficulty selecting movements from cues, poor bimanual coordination and slowed initiation of reaching, sometimes with proximal arm weakness because the area contributes to the corticospinal tract. Patients may also show reduced use of the limb opposite the lesion despite adequate strength.",
+  "connections": {
+   "inputs": [
+    "Lateral Area 7A",
+    "Medial IntraParietal Area",
+    "Area V6A",
+    "Frontal Eye Fields",
+    "Area 8Av"
+   ],
+   "outputs": [
+    "Dorsal area 6",
+    "Primary Motor Cortex",
+    "Corticospinal tract",
+    "Putamen",
+    "Corticopontine tract (frontal)"
+   ]
+  },
+  "facts": [
+   "Halsband and Passingham showed in the 1980s that dorsal premotor lesions abolish conditional motor learning in monkeys while sparing the movements themselves.",
+   "Dorsal premotor cortex sends its own axons to the spinal cord, so it can drive movement even when primary motor cortex is damaged, one substrate of recovery after stroke.",
+   "The superior precentral sulcus region that houses 6a is also where the human frontal eye field lies, which is why eye and hand signals mix here."
+  ],
+  "related": [
+   "Dorsal area 6",
+   "Superior 6-8 Transitional Area",
+   "Frontal Eye Fields",
+   "Area 8Av",
+   "Medial IntraParietal Area",
+   "Area V6A",
+   "Precentral sulcus, superior part",
+   "Superior frontal sulcus"
+  ],
+  "refs": [
+   {
+    "title": "Distinctions between dorsal and ventral premotor areas: anatomical connectivity and functional properties",
+    "authors": "Hoshi E et al.",
+    "year": 2007,
+    "pmid": "17317152"
+   },
+   {
+    "title": "The cortical motor system",
+    "authors": "Rizzolatti G et al.",
+    "year": 2001,
+    "pmid": "11580891"
+   },
+   {
+    "title": "The organization of dorsal frontal cortex in humans and macaques",
+    "authors": "Sallet J et al.",
+    "year": 2013,
+    "pmid": "23884933"
+   },
+   {
+    "title": "A multi-modal parcellation of human cerebral cortex",
+    "authors": "Glasser MF et al.",
+    "year": 2016,
+    "pmid": "27437579"
+   }
+  ]
+ },
+ "Area posterior 10p": {
+  "summary": "Area posterior 10p is a small triangular field at the front of the brain where the frontal pole curves onto the orbital surface, among the transverse frontopolar gyri. It is the more caudal of two subdivisions Glasser carved from polar area 10p, bordered by area 10d medially, anterior 10p laterally and area 9-46d behind. It is granular Brodmann area 10 cortex.",
+  "why": "Area 10 is the part of the prefrontal cortex that has grown most in the human lineage, and it sits at the top of the frontal hierarchy: it holds a goal in mind while a subgoal is pursued, and it evaluates our own thinking. Posterior 10p is the interface between that polar cortex and the dorsolateral working-memory areas behind it.",
+  "function": "Imaging places two related abilities in frontopolar cortex. One is cognitive branching: keeping a main task pending while attending to a secondary one and then returning to it, which Koechlin's group localised to the lateral frontal pole. The other is metacognition: the volume of grey matter here predicts how accurately people judge their own perceptual decisions. Burgess's gateway hypothesis casts the region as a switch between attention to the outside world and to internally generated thought. In the HCP data posterior 10p is engaged by cued working-memory tasks and quietens during story listening and gambling, which fits a role on the cognitive rather than the affective side of the pole. Its separation from anterior 10p rests on myelin and connectivity gradients, not on a known functional boundary.",
+  "lesion": "Damage to the frontal pole, most often from head injury, anterior cerebral artery infarction or resection of a frontal tumour, can leave IQ, memory and language intact while wrecking everyday life. Patients fail multitasking tests such as Burgess's Multiple Errands, forget to carry out intended actions after a delay (prospective memory), and misjudge their own performance. Because standard bedside tests miss these deficits, frontal pole lesions are notorious for being under-recognised.",
+  "connections": {
+   "inputs": [
+    "Area anterior 10p",
+    "Area 10d",
+    "Area 9-46d",
+    "Area 11l",
+    "Mediodorsal nucleus"
+   ],
+   "outputs": [
+    "Area 9-46d",
+    "Area 46",
+    "Area 10d",
+    "Caudate nucleus",
+    "Anterior thalamic radiation"
+   ]
+  },
+  "facts": [
+   "Human area 10 is about twice as large relative to the brain as in great apes and has the lowest neuron density of any prefrontal region, leaving more room for connections.",
+   "Frontopolar cortex is the only prefrontal region whose connections are almost entirely with other association areas rather than with sensory or motor cortex.",
+   "Fleming and colleagues found in 2010 that people with more grey matter in anterior prefrontal cortex are better at knowing when their perceptual judgements are right.",
+   "The area lies directly behind the frontal sinus and is bruised in falls onto the forehead."
+  ],
+  "related": [
+   "Area anterior 10p",
+   "Polar 10p",
+   "Area 10d",
+   "Area 9-46d",
+   "Area 46",
+   "Transverse frontopolar gyri and sulci",
+   "Frontal pole",
+   "Orbital and Polar Frontal Cortex"
+  ],
+  "refs": [
+   {
+    "title": "Anterior prefrontal function and the limits of human decision-making",
+    "authors": "Koechlin E et al.",
+    "year": 2007,
+    "pmid": "17962551"
+   },
+   {
+    "title": "The gateway hypothesis of rostral prefrontal cortex (area 10) function",
+    "authors": "Burgess PW et al.",
+    "year": 2007,
+    "pmid": "17548231"
+   },
+   {
+    "title": "Relating introspective accuracy to individual differences in brain structure",
+    "authors": "Fleming SM et al.",
+    "year": 2010,
+    "pmid": "20847276"
+   },
+   {
+    "title": "Prefrontal cortex in humans and apes: a comparative study of area 10",
+    "authors": "Semendeferi K et al.",
+    "year": 2001,
+    "pmid": "11241188"
+   }
+  ]
+ },
+ "Area anterior 9-46v": {
+  "summary": "Area anterior 9-46v is the front part of the ventral half of Petrides' area 9/46, occupying the middle frontal gyrus in the heart of the dorsolateral prefrontal cortex. It lies in front of posterior 9-46v, below area 9-46d and above the inferior frontal sulcus areas. The name records that its architecture is intermediate between Brodmann's areas 9 and 46.",
+  "why": "This is the mid-dorsolateral prefrontal cortex that most people mean by 'the executive brain': the region that keeps several items in mind, monitors them, and applies rules to them. It is also the place on the scalp that is stimulated in transcranial magnetic stimulation for depression.",
+  "function": "Petrides showed that lesions of mid-dorsolateral cortex in monkeys and humans impair monitoring of information in working memory, for example keeping track of which items in a set have already been chosen, rather than simple short-term storage. Human imaging finds the region active whenever information must be manipulated, rules must be applied or a response must be selected among competitors, and Duncan and Owen noted that it is recruited by almost any demanding task. In the HCP battery a9-46v is driven by working-memory and relational-reasoning tasks. Its resting-state connectivity places it in the frontoparietal control network with the intraparietal sulcus and the posterior middle temporal gyrus.",
+  "lesion": "Dorsolateral prefrontal damage from stroke, tumour or trauma produces the dysexecutive syndrome: difficulty planning and organising, perseveration on card-sorting tasks, poor working memory, reduced verbal fluency and apathy, while basic perception, language and long-term memory survive. Reduced activation of this region during working-memory tasks is one of the most replicated findings in schizophrenia. High-frequency repetitive TMS over the left dorsolateral cortex has been an approved treatment for major depression since 2008, and the targets that work best are those most anticorrelated with subgenual area 25.",
+  "connections": {
+   "inputs": [
+    "Area 9-46d",
+    "Area 46",
+    "Area posterior 9-46v",
+    "Area IntraParietal 1",
+    "Mediodorsal nucleus"
+   ],
+   "outputs": [
+    "Area 8C",
+    "Area IFSp",
+    "Area 8Av",
+    "Caudate nucleus",
+    "Superior longitudinal fasciculus II"
+   ]
+  },
+  "facts": [
+   "Petrides and Pandya introduced area 9/46 in 1999 because the human middle frontal gyrus did not map cleanly onto Brodmann's 9 and 46.",
+   "The dorsolateral prefrontal cortex matures last of all cortical regions, with synaptic pruning continuing into the mid twenties.",
+   "Working-memory 'delay activity', neurons that keep firing while an item is held in mind, was first recorded in this region of the monkey by Fuster and by Goldman-Rakic's group.",
+   "The standard rTMS coil position for depression was for years found by measuring 5 cm forward from the motor hot-spot, which lands on this part of the middle frontal gyrus."
+  ],
+  "related": [
+   "Area posterior 9-46v",
+   "Area 9-46d",
+   "Area 46",
+   "Area 8C",
+   "Area IFSp",
+   "Middle frontal gyrus",
+   "DorsoLateral Prefrontal Cortex",
+   "Superior longitudinal fasciculus II"
+  ],
+  "refs": [
+   {
+    "title": "Lateral prefrontal cortex: architectonic and functional organization",
+    "authors": "Petrides M",
+    "year": 2005,
+    "pmid": "15937012"
+   },
+   {
+    "title": "Is the rostro-caudal axis of the frontal lobe hierarchical?",
+    "authors": "Badre D et al.",
+    "year": 2009,
+    "pmid": "19672274"
+   },
+   {
+    "title": "Common regions of the human frontal lobe recruited by diverse cognitive demands",
+    "authors": "Duncan J et al.",
+    "year": 2000,
+    "pmid": "11006464"
+   },
+   {
+    "title": "Efficacy of transcranial magnetic stimulation targets for depression is related to intrinsic functional connectivity with the subgenual cingulate",
+    "authors": "Fox MD et al.",
+    "year": 2012,
+    "pmid": "22658708"
+   }
+  ]
+ },
+ "Area 8C": {
+  "summary": "Area 8C is a newly named area on the posterior middle frontal gyrus and the caudal bank of the inferior frontal sulcus, behind areas 8Av and posterior 9-46v and in front of the inferior frontal junction and premotor cortex. The 'C' marks it as the caudal part of the area 8 territory. Glasser separated it from its neighbours on the basis of myelin, task activation and connectivity rather than any sulcal landmark.",
+  "why": "It sits where the frontal eye-field territory, the dorsolateral working-memory areas and the inferior frontal junction meet, and it is one of the most consistently recruited frontal nodes of the frontoparietal control network. Anyone reading a functional MRI map of a hard cognitive task will see a blob here.",
+  "function": "In the HCP tasks 8C is activated by working memory and relational reasoning, and its resting connectivity is with the intraparietal sulcus areas and posterior 9-46v rather than with the eye fields. This places it in the multiple-demand system that Duncan and Fedorenko describe: cortex that ramps up with the difficulty of almost any task, whatever the content. Its position beside the inferior frontal junction also suggests a role in switching between task rules. These roles are inferred from imaging co-activation and connectivity; there is no lesion or recording literature that isolates 8C from the surrounding cortex.",
+  "lesion": "No syndrome is specific to 8C. Lesions of the posterior middle frontal gyrus, usually from middle cerebral artery branch infarcts or tumours, produce slowed and error-prone performance on tasks requiring set switching and working memory, and when the frontal eye field is included, a transient gaze deviation toward the lesion and difficulty making voluntary saccades away from it.",
+  "connections": {
+   "inputs": [
+    "Area posterior 9-46v",
+    "Area 8Av",
+    "Area IntraParietal 1",
+    "Area IntraParietal 2",
+    "Area IFJp"
+   ],
+   "outputs": [
+    "Area 6 anterior",
+    "Frontal Eye Fields",
+    "Area IFJp",
+    "Caudate nucleus",
+    "Superior longitudinal fasciculus II"
+   ]
+  },
+  "facts": [
+   "The multiple-demand network to which 8C belongs is engaged by tasks as different as mental arithmetic, Stroop interference and holding letters in mind, with almost identical spatial extent.",
+   "Area 8C's task profile in the HCP data was one of the features that distinguished it from the adjacent, language-selective inferior frontal areas.",
+   "Brodmann's area 8 was originally defined as the 'intermediate frontal area' on the superior and middle frontal gyri; 8C is its most posterior lateral fragment."
+  ],
+  "related": [
+   "Area 8Av",
+   "Area posterior 9-46v",
+   "Area IFJp",
+   "Area IFSp",
+   "Frontal Eye Fields",
+   "Area 6 anterior",
+   "Inferior frontal sulcus",
+   "Middle frontal gyrus"
+  ],
+  "refs": [
+   {
+    "title": "A multi-modal parcellation of human cerebral cortex",
+    "authors": "Glasser MF et al.",
+    "year": 2016,
+    "pmid": "27437579"
+   },
+   {
+    "title": "Broad domain generality in focal regions of frontal and parietal cortex",
+    "authors": "Fedorenko E et al.",
+    "year": 2013,
+    "pmid": "24062451"
+   },
+   {
+    "title": "Comparison of human ventral frontal cortex areas for cognitive control and language with areas in monkey frontal cortex",
+    "authors": "Neubert FX et al.",
+    "year": 2014,
+    "pmid": "24485097"
+   },
+   {
+    "title": "Involvement of the inferior frontal junction in cognitive control: meta-analyses of switching and Stroop studies",
+    "authors": "Derrfuss J et al.",
+    "year": 2005,
+    "pmid": "15846824"
+   }
+  ]
+ },
+ "Area IFSp": {
+  "summary": "Area IFSp is the posterior part of the cortex lining the inferior frontal sulcus, the groove between the middle and inferior frontal gyri. It lies above and slightly in front of area 44, behind IFSa and below area 8C, and Glasser assigned it to the inferior frontal group with Broca's areas. Architecturally it straddles the border of Brodmann areas 44 and 46.",
+  "why": "The inferior frontal sulcus is where two famous systems touch: the language-selective cortex of Broca's region below and the domain-general control cortex of the dorsolateral prefrontal cortex above. IFSp is engaged by both language and working-memory tasks, which makes it a useful case study in how these systems are separated.",
+  "function": "In the HCP data IFSp is activated by working memory and, in the left hemisphere, by language tasks, and its connectivity fingerprint links it with area 44, area 8C and the intraparietal sulcus. Fedorenko's work shows that the inferior frontal sulcus houses regions that respond to difficulty in any task, interleaved with regions that respond only to language, and IFSp appears to contain more of the former. Neubert's comparative parcellation gives this territory a connectivity profile matching the macaque area 46v/44 border, consistent with a role in maintaining and selecting verbal and non-verbal information for a task. The functional account is inferential; IFSp has not been isolated by lesion studies.",
+  "lesion": "Damage confined to the inferior frontal sulcus is uncommon; it is usually part of a superior-division middle cerebral artery infarct that also involves Broca's area. Left-sided lesions of this territory are associated with reduced verbal fluency, difficulty with sentence-level working memory and non-fluent aphasia, and with poor performance on tasks that require switching rules. Right-sided damage produces subtler deficits in attention and inhibition.",
+  "connections": {
+   "inputs": [
+    "Area 44",
+    "Area IFSa",
+    "Area 8C",
+    "Area posterior 9-46v",
+    "Area IntraParietal 1"
+   ],
+   "outputs": [
+    "Area 44",
+    "Area 45",
+    "Area IFJa",
+    "Caudate nucleus",
+    "Superior longitudinal fasciculus III"
+   ]
+  },
+  "facts": [
+   "The inferior frontal sulcus is one of the deepest and most consistent sulci in the frontal lobe, yet Brodmann drew no border along it.",
+   "Language-selective and domain-general patches lie within millimetres of each other in this sulcus, which is why group-average maps blur them together.",
+   "Left IFSp shows a clear language asymmetry in the HCP data, while its right homologue is dominated by working-memory responses."
+  ],
+  "related": [
+   "Area 44",
+   "Area 45",
+   "Area IFSa",
+   "Area IFJa",
+   "Area IFJp",
+   "Area 8C",
+   "Inferior frontal sulcus",
+   "Inferior Frontal Cortex"
+  ],
+  "refs": [
+   {
+    "title": "A multi-modal parcellation of human cerebral cortex",
+    "authors": "Glasser MF et al.",
+    "year": 2016,
+    "pmid": "27437579"
+   },
+   {
+    "title": "Broca's Area Is Not a Natural Kind",
+    "authors": "Fedorenko E et al.",
+    "year": 2020,
+    "pmid": "32160565"
+   },
+   {
+    "title": "Comparison of human ventral frontal cortex areas for cognitive control and language with areas in monkey frontal cortex",
+    "authors": "Neubert FX et al.",
+    "year": 2014,
+    "pmid": "24485097"
+   },
+   {
+    "title": "The role of the inferior frontal junction area in cognitive control",
+    "authors": "Brass M et al.",
+    "year": 2005,
+    "pmid": "15927520"
+   }
+  ]
+ },
+ "Area a24": {
+  "summary": "Area a24 is the anterior part of Brodmann area 24 on the cingulate gyrus, curving around the front of the genu of the corpus callosum. It is the pregenual anterior cingulate cortex, lying above subgenual area 25, below and in front of area p24, and beneath the area 32 fields of the superior frontal gyrus. It is agranular limbic cortex.",
+  "why": "The pregenual cingulate is the emotional heart of the medial frontal lobe: it is where feelings are regulated, where placebo relief of pain is generated and where mood disorders leave some of their clearest imaging signatures. It links the visceromotor area 25 below to the cognitive cingulate above.",
+  "function": "Vogt's pregenual anterior cingulate is engaged by positive and negative emotion, by the assessment of one's own feelings and by the regulation of autonomic responses; it is dense in opioid receptors and lights up during placebo and opioid analgesia. Etkin and colleagues showed that this rostral cingulate resolves emotional conflict, damping amygdala responses to distracting emotional cues, and it is a hub of fear-extinction recall in humans. In the HCP data a24 is one of the default-mode areas, deactivating during demanding tasks, and its connectivity is with medial prefrontal areas 10r and 32, the amygdala and area 25. The boundary between a24 and p24 is drawn from MRI gradients and represents a gradual transition rather than a sharp change in function.",
+  "lesion": "Isolated lesions are unusual. Bilateral anterior cingulate damage from anterior cerebral artery infarction or from a butterfly glioma produces apathy, flattened emotion and, in severe cases, akinetic mutism; unilateral lesions leave milder blunting of motivation. The pregenual cingulate shows altered metabolism and grey-matter reduction in major depression and bipolar disorder and is a predictor of antidepressant response. Anterior cingulotomy for intractable pain or obsessive-compulsive disorder is placed more dorsally but affects the same circuitry, relieving the distress of pain more than its intensity.",
+  "connections": {
+   "inputs": [
+    "Area 25",
+    "Area 10r",
+    "Area p32",
+    "Amygdaloid body",
+    "Anterior nuclei of thalamus"
+   ],
+   "outputs": [
+    "Area posterior 24",
+    "Area dorsal 32",
+    "Nucleus accumbens",
+    "Lateral hypothalamus",
+    "Cingulate gyrus and sulcus (Middle anterior part)"
+   ]
+  },
+  "facts": [
+   "The pregenual cingulate has the highest density of mu-opioid receptors in the cortex, which is why it features in every imaging study of placebo analgesia.",
+   "Its metabolism before treatment predicts who will respond to antidepressant medication, one of the earliest imaging biomarkers in psychiatry.",
+   "Bush, Luu and Posner's 2000 review split the anterior cingulate into a ventral affective division, of which a24 is the core, and a dorsal cognitive division.",
+   "Layer V of this cortex, together with the anterior insula, contains von Economo neurons, large spindle-shaped cells found only in humans, great apes and a few other large-brained mammals."
+  ],
+  "related": [
+   "Area posterior 24",
+   "Area 25",
+   "Area p32",
+   "Area s32",
+   "Area 10r",
+   "Anterior 24 prime",
+   "Anterior cingulate gyrus and sulcus",
+   "Rostral anterior cingulate cortex"
+  ],
+  "refs": [
+   {
+    "title": "Pain and emotion interactions in subregions of the cingulate gyrus",
+    "authors": "Vogt BA",
+    "year": 2005,
+    "pmid": "15995724"
+   },
+   {
+    "title": "Emotional processing in anterior cingulate and medial prefrontal cortex",
+    "authors": "Etkin A et al.",
+    "year": 2011,
+    "pmid": "21167765"
+   },
+   {
+    "title": "Cognitive and emotional influences in anterior cingulate cortex",
+    "authors": "Bush G et al.",
+    "year": 2000,
+    "pmid": "10827444"
+   },
+   {
+    "title": "Placebo and opioid analgesia-- imaging a shared neuronal network",
+    "authors": "Petrovic P et al.",
+    "year": 2002,
+    "pmid": "11834781"
+   }
+  ]
+ },
+ "Area posterior 24": {
+  "summary": "Area posterior 24 is the caudal half of pregenual area 24 on the crown of the anterior cingulate gyrus, above the genu and body of the corpus callosum. It lies behind area a24, in front of the anterior midcingulate area 24 prime and beneath the dorsal area 32 fields in the cingulate sulcus. Like its neighbours it is agranular cingulate cortex.",
+  "why": "Posterior 24 is the transition from the emotional pregenual cingulate to the action-oriented midcingulate. It is where autonomic regulation, emotional appraisal and the first signs of response selection overlap, and it is a frequent site of activation in studies of pain, anxiety and heart-rate control.",
+  "function": "Critchley showed that this part of the anterior cingulate generates the changes in heart rate and blood pressure that accompany mental and physical effort, and that patients with cingulate lesions lose those autonomic adjustments. Vogt's pregenual cingulate, of which p24 is the caudal part, responds to the emotional quality of stimuli and to the anticipation of pain. In the HCP data p24 sits at the boundary between default-mode deactivation and salience-network activation, and its connectivity ties it to both a24 and the midcingulate. It is best thought of as the cingulate area that couples emotional state to bodily arousal and readiness to act; the fine border with a24 is an MRI-derived gradient.",
+  "lesion": "Bilateral anterior cingulate lesions, whether from anterior cerebral artery infarction, tumour or surgical cingulotomy, reduce spontaneous speech and movement, blunt emotional responses and abolish the normal rise in heart rate and skin conductance during effort. Patients after cingulotomy for pain report that the pain is still there but no longer bothers them. Anterior cingulate seizures produce fear, autonomic surges and complex motor automatisms and are easily mistaken for frontal or temporal lobe epilepsy.",
+  "connections": {
+   "inputs": [
+    "Area a24",
+    "Area dorsal 32",
+    "Amygdaloid body",
+    "Anterior nuclei of thalamus",
+    "Insular Granular Complex"
+   ],
+   "outputs": [
+    "Anterior 24 prime",
+    "Area p32 prime",
+    "Lateral hypothalamus",
+    "Putamen",
+    "Cingulate gyrus and sulcus (Middle anterior part)"
+   ]
+  },
+  "facts": [
+   "Critchley's 2003 study found that patients with anterior cingulate damage could perform effortful tasks but without the normal increase in heart rate and blood pressure.",
+   "Anterior cingulate cortex was the target of the first stereotactic psychosurgery for pain and psychiatric illness in the 1950s, which replaced the crude prefrontal leucotomy.",
+   "Area 24 is unusually thick for limbic cortex and its layer V pyramidal cells are among the largest outside the motor strip."
+  ],
+  "related": [
+   "Area a24",
+   "Anterior 24 prime",
+   "Area dorsal 32",
+   "Area p32 prime",
+   "Area 25",
+   "Anterior cingulate gyrus and sulcus",
+   "Caudal anterior cingulate cortex",
+   "Rostral anterior cingulate cortex"
+  ],
+  "refs": [
+   {
+    "title": "Human cingulate cortex and autonomic control: converging neuroimaging and clinical evidence",
+    "authors": "Critchley HD et al.",
+    "year": 2003,
+    "pmid": "12821513"
+   },
+   {
+    "title": "Contributions of anterior cingulate cortex to behaviour",
+    "authors": "Devinsky O et al.",
+    "year": 1995,
+    "pmid": "7895011"
+   },
+   {
+    "title": "Pain and emotion interactions in subregions of the cingulate gyrus",
+    "authors": "Vogt BA",
+    "year": 2005,
+    "pmid": "15995724"
+   },
+   {
+    "title": "Receptor architecture of human cingulate cortex: evaluation of the four-region neurobiological model",
+    "authors": "Palomero-Gallagher N et al.",
+    "year": 2009,
+    "pmid": "19034899"
+   }
+  ]
+ },
+ "Anterior 24 prime": {
+  "summary": "Anterior 24 prime is the front part of the midcingulate cortex on the cingulate gyrus above the body of the corpus callosum, behind pregenual area 24 and in front of posterior 24 prime. The 'prime' follows Vogt's convention for the midcingulate subdivisions of area 24, which differ from the pregenual cortex in having larger layer V neurons and a different receptor profile. Glasser placed it with the anterior cingulate and medial prefrontal group.",
+  "why": "The anterior midcingulate is the most frequently activated region in the whole functional imaging literature. It is the core of the salience network that responds to pain, error, conflict and uncertainty, and it is the site of anterior cingulotomy. Shackman's synthesis argues that it is where negative affect, pain and cognitive control are integrated into a single signal about what to do next.",
+  "function": "Neurons in the monkey anterior midcingulate respond to errors and to the value of actions, and lesions there stop the animal from using the history of rewards to guide choices. In humans the region activates when a task becomes hard, when a response must be overridden, when pain is felt or anticipated, and when others are seen to suffer. It sends output to the adjacent cingulate motor areas and to the brainstem, which fits a role in selecting and energising effortful action in the face of adversity rather than in emotion alone. The HCP data show a24 prime activated by cognitive and pain-relevant contrasts and its connectivity is with the anterior insula, the two together forming the salience network.",
+  "lesion": "Bilateral anterior cingulotomy, a small lesion in the cingulate gyrus and its underlying fibres, is still used for intractable pain, obsessive-compulsive disorder and depression; it leaves pain sensation intact but strips it of its unpleasantness, and produces subtle deficits in attention and self-initiated action. Bilateral anterior cerebral artery infarction that includes the midcingulate causes akinetic mutism, in which patients lie awake but do not speak or move spontaneously. Focal seizures here produce sudden fear and complex bilateral movements, and the region is affected early in frontotemporal dementia, where loss of von Economo neurons is a defining feature.",
+  "connections": {
+   "inputs": [
+    "Area posterior 24",
+    "Anterior Agranular Insula Complex",
+    "Area p32 prime",
+    "Amygdaloid body",
+    "Mediodorsal nucleus"
+   ],
+   "outputs": [
+    "Area Posterior 24 prime",
+    "Dorsal Area 24d",
+    "Supplementary and Cingulate Eye Field",
+    "Putamen",
+    "Cingulate gyrus and sulcus (Middle anterior part)"
+   ]
+  },
+  "facts": [
+   "Von Economo neurons, spindle-shaped cells found in layer V here and in the anterior insula, are selectively lost in behavioural-variant frontotemporal dementia.",
+   "The anterior midcingulate is the region that lights up when people watch a loved one receive a painful shock, the basis of the empathy-for-pain literature.",
+   "Kennerley and colleagues showed that monkeys with anterior cingulate sulcus lesions could still learn but could no longer integrate reward history over several trials.",
+   "Anterior cingulotomy was introduced in the late 1940s as a less destructive alternative to frontal lobotomy and remains in use at a handful of centres."
+  ],
+  "related": [
+   "Area Posterior 24 prime",
+   "Area posterior 24",
+   "Area p32 prime",
+   "Area anterior 32 prime",
+   "Anterior Agranular Insula Complex",
+   "Dorsal Area 24d",
+   "Middle-anterior cingulate gyrus and sulcus (anterior midcingulate)",
+   "Salience / ventral attention A"
+  ],
+  "refs": [
+   {
+    "title": "The integration of negative affect, pain and cognitive control in the cingulate cortex",
+    "authors": "Shackman AJ et al.",
+    "year": 2011,
+    "pmid": "21331082"
+   },
+   {
+    "title": "Midcingulate cortex: Structure, connections, homologies, functions and diseases",
+    "authors": "Vogt BA",
+    "year": 2016,
+    "pmid": "26993424"
+   },
+   {
+    "title": "Dissociable intrinsic connectivity networks for salience processing and executive control",
+    "authors": "Seeley WW et al.",
+    "year": 2007,
+    "pmid": "17329432"
+   },
+   {
+    "title": "Optimal decision making and the anterior cingulate cortex",
+    "authors": "Kennerley SW et al.",
+    "year": 2006,
+    "pmid": "16783368"
+   }
+  ]
+ },
+ "Area 6m anterior": {
+  "summary": "Area 6m anterior is the front part of medial area 6 on the superior frontal gyrus, spanning the top of the hemisphere and its medial surface in front of area 6mp and above the supplementary and cingulate eye field. It corresponds approximately to the pre-supplementary motor area, the rostral part of the classic supplementary motor region, although the border with 6mp does not follow the vertical line through the anterior commissure that is traditionally used to separate pre-SMA from SMA.",
+  "why": "The pre-SMA is the brain's action manager: it decides when to start, stop or change a movement plan, and it is the frontal source of the fast braking signal that runs through the subthalamic nucleus. Its resection produces one of the most striking and reversible syndromes in neurosurgery.",
+  "function": "Pre-SMA neurons in monkeys fire when a learned sequence must be switched to a new one and when an automatic response has to be replaced by a controlled one. In humans the area activates during response inhibition, task switching, timing of self-initiated actions and the learning of new movement sequences, and it is tightly connected to the inferior frontal gyrus and subthalamic nucleus, the three forming the stopping network described by Aron. Nachev and Husain showed that it is engaged specifically when competing action plans conflict. Electrical stimulation here produces an urge to move or a sense that a movement is about to happen. In the HCP data 6ma responds during motor and working-memory tasks and its connectivity links it with the cingulo-opercular control areas.",
+  "lesion": "Resection of the medial premotor cortex for tumour or epilepsy causes the supplementary motor area syndrome: for days to weeks the patient cannot initiate movement of the opposite limbs and, after left-sided surgery, does not speak, although strength and comprehension are preserved and recovery is nearly complete. Anterior cerebral artery infarction produces the same picture, sometimes with the alien hand sign in which the hand acts without the owner's intent. Bilateral lesions cause akinetic mutism. Degeneration of the pre-SMA is prominent in progressive supranuclear palsy and contributes to the motor freezing of Parkinson's disease.",
+  "connections": {
+   "inputs": [
+    "Area 8BM",
+    "Area dorsal 32",
+    "Area anterior 32 prime",
+    "Area 44",
+    "Ventral anterior nucleus"
+   ],
+   "outputs": [
+    "Area 6mp",
+    "Supplementary and Cingulate Eye Field",
+    "Subthalamic nucleus",
+    "Putamen",
+    "Frontal aslant tract"
+   ]
+  },
+  "facts": [
+   "Penfield named the supplementary motor area in the 1950s after stimulating the medial frontal cortex and evoking vocalisation and postural movements.",
+   "Fried and colleagues found in 1991 that stimulating this region in awake patients produced an 'urge' to move before any movement occurred.",
+   "The frontal aslant tract, a bundle discovered only in 2012, connects the pre-SMA to the inferior frontal gyrus and is now mapped before surgery to preserve speech initiation.",
+   "The readiness potential, the slow scalp negativity that precedes voluntary movement by up to a second, arises largely from this cortex."
+  ],
+  "related": [
+   "Area 6mp",
+   "Supplementary and Cingulate Eye Field",
+   "Area 8BM",
+   "Dorsal Area 24d",
+   "Frontal aslant tract",
+   "Subthalamic nucleus",
+   "Superior frontal gyrus",
+   "Paracentral Lobular and Mid Cingulate Cortex"
+  ],
+  "refs": [
+   {
+    "title": "Functional role of the supplementary and pre-supplementary motor areas",
+    "authors": "Nachev P et al.",
+    "year": 2008,
+    "pmid": "18843271"
+   },
+   {
+    "title": "Motor areas of the medial wall: a review of their location and functional activation",
+    "authors": "Picard N et al.",
+    "year": 1996,
+    "pmid": "8670662"
+   },
+   {
+    "title": "Triangulating a cognitive control network using diffusion-weighted magnetic resonance imaging (MRI) and functional MRI",
+    "authors": "Aron AR et al.",
+    "year": 2007,
+    "pmid": "17409238"
+   },
+   {
+    "title": "Clinical consequences of corticectomies involving the supplementary motor area in man",
+    "authors": "Laplane D et al.",
+    "year": 1977,
+    "pmid": "591992"
+   }
+  ]
+ },
+ "Area 8BM": {
+  "summary": "Area 8BM is the medial part of area 8B on the medial surface of the superior frontal gyrus, above the cingulate sulcus and in front of the pre-supplementary motor area. It is the dorsomedial prefrontal cortex in the strict sense, bordered by area 9m in front, area 6ma behind and the dorsal area 32 fields below. Brodmann's area 8 extends here from the lateral convexity.",
+  "why": "The dorsomedial prefrontal cortex is the place where thinking about oneself and thinking about other people converge, and it is also part of the medial control system that monitors performance. Which of these two descriptions applies depends on exactly where in the region one looks, and 8BM sits at the boundary.",
+  "function": "Amodio and Frith placed mentalising, the inference of other people's beliefs and intentions, in the anterior dorsomedial prefrontal cortex, with more posterior medial cortex engaged by monitoring one's own actions and outcomes. Bzdok's meta-analysis confirmed a split between a rostral social and a caudal cognitive zone. Area 8BM, being caudal, responds in the HCP data during working-memory and relational tasks and belongs to the cognitive control side, but its resting connectivity also reaches the default-mode areas in front of it. A reasonable summary is that 8BM coordinates strategic control over behaviour, including behaviour in social settings, and hands the plan to the pre-SMA behind it; this is inferred from imaging rather than lesion evidence.",
+  "lesion": "Damage to the dorsomedial frontal cortex, from anterior cerebral artery infarction, falx meningioma or resection, produces apathy, reduced self-initiated speech and action, and difficulty with tasks that require inferring others' mental states, while leaving memory and language intact. Bilateral lesions merge into the akinetic mute state seen with medial frontal damage generally. The region is also a site of reduced activity in schizophrenia and of altered self-referential processing in depression.",
+  "connections": {
+   "inputs": [
+    "Area 9 Middle",
+    "Area dorsal 32",
+    "Area 8B Lateral",
+    "Area 9 Posterior",
+    "Mediodorsal nucleus"
+   ],
+   "outputs": [
+    "Area 6m anterior",
+    "Area anterior 32 prime",
+    "Superior Frontal Language Area",
+    "Caudate nucleus",
+    "Cingulate gyrus and sulcus (Middle anterior part)"
+   ]
+  },
+  "facts": [
+   "The dorsomedial prefrontal cortex is engaged both when people judge their own traits and when they judge the traits of others, though the two peaks are a few millimetres apart.",
+   "Sallet and colleagues found in 2013 that the human medial area 8 has a connectivity fingerprint similar to the macaque medial area 8, whereas the lateral parts have diverged more.",
+   "Medial area 8 lies immediately in front of the supplementary eye field and shares with it a role in voluntary control of gaze."
+  ],
+  "related": [
+   "Area 8B Lateral",
+   "Area 9 Middle",
+   "Area dorsal 32",
+   "Area 6m anterior",
+   "Superior Frontal Language Area",
+   "Area anterior 32 prime",
+   "Superior frontal gyrus",
+   "Anterior Cingulate and Medial Prefrontal Cortex"
+  ],
+  "refs": [
+   {
+    "title": "Meeting of minds: the medial frontal cortex and social cognition",
+    "authors": "Amodio DM et al.",
+    "year": 2006,
+    "pmid": "16552413"
+   },
+   {
+    "title": "Segregation of the human medial prefrontal cortex in social cognition",
+    "authors": "Bzdok D et al.",
+    "year": 2013,
+    "pmid": "23755001"
+   },
+   {
+    "title": "The organization of dorsal frontal cortex in humans and macaques",
+    "authors": "Sallet J et al.",
+    "year": 2013,
+    "pmid": "23884933"
+   },
+   {
+    "title": "A multi-modal parcellation of human cerebral cortex",
+    "authors": "Glasser MF et al.",
+    "year": 2016,
+    "pmid": "27437579"
+   }
+  ]
+ },
+ "Area 9 Posterior": {
+  "summary": "Area 9 posterior is the caudal part of Brodmann area 9 on the dorsolateral surface of the superior frontal gyrus, in front of the transitional area s6-8 and lateral to area 8B. It is granular dorsolateral prefrontal cortex and lies above area 9-46d on the middle frontal gyrus. Glasser divided area 9 into anterior, middle and posterior parts on the basis of myelin and connectivity gradients.",
+  "why": "The dorsal part of the prefrontal cortex on the superior frontal gyrus is where information held in working memory is monitored and manipulated, and where high-level plans are kept while the middle frontal gyrus below deals with the details. Area 9p is the part closest to the premotor cortex and therefore closest to action.",
+  "function": "Petrides' work in monkeys and humans assigns the dorsal prefrontal cortex, areas 9 and 9/46d, a role in monitoring several pieces of information at once, for example tracking which of a set of stimuli have already been selected. The left superior frontal gyrus is engaged by working-memory tasks in proportion to their load. In the HCP data area 9p activates during working memory and relational reasoning and belongs to the frontoparietal control network, with connectivity to the intraparietal sulcus and posterior 9-46v. Its function is thus reasonably described as high-level working-memory control, but the split from areas 9m and 9a is an MRI-based subdivision without a known functional counterpart.",
+  "lesion": "A lesion study by du Boisgueheneuc and colleagues found that patients with left superior frontal gyrus damage were impaired on working-memory tasks, especially at high load and in the spatial domain, with the deficit scaling with lesion extent. More broadly, dorsolateral prefrontal damage produces the dysexecutive syndrome of poor planning, perseveration and apathy. Superior frontal tumours and anterior cerebral artery infarcts are the usual causes.",
+  "connections": {
+   "inputs": [
+    "Area 9 Middle",
+    "Area 9-46d",
+    "Area 8B Lateral",
+    "Area 8Ad",
+    "Mediodorsal nucleus"
+   ],
+   "outputs": [
+    "Superior 6-8 Transitional Area",
+    "Area 8BM",
+    "Area 46",
+    "Caudate nucleus",
+    "Superior longitudinal fasciculus I"
+   ]
+  },
+  "facts": [
+   "Brodmann's area 9 was one of the first regions to be called 'prefrontal' by the neurologists who noticed it was spared in the motor deficits of frontal lesions.",
+   "The superior frontal gyrus is larger on the left than the right in most people, and du Boisgueheneuc's lesion study linked the left gyrus specifically to working memory.",
+   "Dorsolateral prefrontal cortex is one of the last regions to myelinate, and area 9 shows some of the lowest myelin values on HCP maps outside the temporal pole."
+  ],
+  "related": [
+   "Area 9 Middle",
+   "Area 9 anterior",
+   "Area 9-46d",
+   "Area 8B Lateral",
+   "Area 8Ad",
+   "Superior 6-8 Transitional Area",
+   "Superior frontal gyrus",
+   "DorsoLateral Prefrontal Cortex"
+  ],
+  "refs": [
+   {
+    "title": "Lateral prefrontal cortex: architectonic and functional organization",
+    "authors": "Petrides M",
+    "year": 2005,
+    "pmid": "15937012"
+   },
+   {
+    "title": "Functions of the left superior frontal gyrus in humans: a lesion study",
+    "authors": "du Boisgueheneuc F et al.",
+    "year": 2006,
+    "pmid": "16984899"
+   },
+   {
+    "title": "Dorsolateral prefrontal cortex: comparative cytoarchitectonic analysis in the human and the macaque brain and corticocortical connection patterns",
+    "authors": "Petrides M et al.",
+    "year": 1999,
+    "pmid": "10103094"
+   },
+   {
+    "title": "A multi-modal parcellation of human cerebral cortex",
+    "authors": "Glasser MF et al.",
+    "year": 2016,
+    "pmid": "27437579"
+   }
+  ]
+ },
+ "Superior 6-8 Transitional Area": {
+  "summary": "The superior 6-8 transitional area is a strip on the superior frontal gyrus where the agranular premotor cortex of Brodmann area 6 gives way to the granular prefrontal cortex of area 8. It lies in front of area 6 anterior and dorsal area 6, behind areas 8Ad and 9 posterior, and lateral to the superior frontal language area on the medial margin. Glasser introduced the name because the cortex here is architecturally intermediate rather than clearly one or the other.",
+  "why": "This is where the frontal lobe's motor and cognitive halves are stitched together. Signals about what to do, from the dorsolateral prefrontal cortex, are turned into instructions for dorsal premotor cortex about how to do it, and the area is a node of the dorsal attention network alongside the frontal eye field.",
+  "function": "In the HCP tasks the area is activated by cued working memory and by movement preparation, and its resting connectivity links it to the frontal eye field, dorsal premotor cortex and the superior parietal lobule. That profile matches the caudal superior frontal gyrus region that lesion studies associate with spatial working memory and that comparative work by Sallet's group maps onto the premotor-prefrontal border of the macaque. A role in maintaining spatial and action-related information for upcoming movements is a reasonable inference, but the boundaries and the function of s6-8 as a distinct area rest on MRI features alone.",
+  "lesion": "Damage to the posterior superior frontal gyrus, most often from anterior cerebral artery infarction, a parasagittal meningioma or resection, impairs spatial working memory and slows the initiation of movements and saccades on the opposite side, with recovery over weeks. When the lesion extends medially it merges into the supplementary motor area syndrome.",
+  "connections": {
+   "inputs": [
+    "Area 8Ad",
+    "Area 9 Posterior",
+    "Frontal Eye Fields",
+    "Lateral Area 7A",
+    "Ventral anterior nucleus"
+   ],
+   "outputs": [
+    "Area 6 anterior",
+    "Dorsal area 6",
+    "Superior Frontal Language Area",
+    "Caudate nucleus",
+    "Superior longitudinal fasciculus I"
+   ]
+  },
+  "facts": [
+   "Brodmann himself drew the 6/8 border along the superior frontal gyrus and noted that it was gradual; Glasser's transitional area formalises that gradient.",
+   "The area overlaps the caudal superior frontal gyrus region whose lesion impaired spatial working memory in du Boisgueheneuc's patients.",
+   "It is a member of the dorsal attention network, which is why it activates when people shift attention across space even without moving."
+  ],
+  "related": [
+   "Area 6 anterior",
+   "Dorsal area 6",
+   "Area 8Ad",
+   "Area 9 Posterior",
+   "Superior Frontal Language Area",
+   "Frontal Eye Fields",
+   "Superior frontal gyrus",
+   "Inferior 6-8 Transitional Area"
+  ],
+  "refs": [
+   {
+    "title": "A multi-modal parcellation of human cerebral cortex",
+    "authors": "Glasser MF et al.",
+    "year": 2016,
+    "pmid": "27437579"
+   },
+   {
+    "title": "The organization of dorsal frontal cortex in humans and macaques",
+    "authors": "Sallet J et al.",
+    "year": 2013,
+    "pmid": "23884933"
+   },
+   {
+    "title": "Functions of the left superior frontal gyrus in humans: a lesion study",
+    "authors": "du Boisgueheneuc F et al.",
+    "year": 2006,
+    "pmid": "16984899"
+   },
+   {
+    "title": "Anatomical organization of the eye fields in the human and non-human primate frontal cortex",
+    "authors": "Amiez C et al.",
+    "year": 2009,
+    "pmid": "19665515"
+   }
+  ]
+ },
+ "Anterior Agranular Insula Complex": {
+  "summary": "The anterior agranular insula complex is the ventral front of the insula, where the short insular gyri meet the posterior orbitofrontal cortex under the frontal operculum. It is agranular cortex, lacking the granular layer IV of sensory cortex, and corresponds to the frontoinsular region of Brodmann area 13 and the agranular insula of Mesulam. Glasser called it a complex because it likely contains several architectonic subdivisions that cannot be resolved in MRI.",
+  "why": "The anterior insula is where signals from the body become feelings. Craig proposed that it is the site of interoceptive awareness, the sense of one's own heartbeat, breath, hunger and pain, and Seeley showed that it forms with the anterior midcingulate the salience network that decides what deserves attention. It is also one of the two places where von Economo neurons are found.",
+  "function": "Interoceptive signals travel from the lamina I spinothalamic pathway through the posterior insula and are re-represented in progressively more integrated form as they move forward, so that the anterior insula carries a subjective feeling state rather than a raw sensation. Its activity tracks the intensity of felt pain, disgust, craving and heartbeat awareness, and it is engaged whenever a stimulus is unexpected or emotionally important. Its outputs to the anterior cingulate, the orbitofrontal cortex and the amygdala let that feeling state guide action. In the HCP data the complex is activated by emotional face and gambling tasks and its connectivity ties it to the orbitofrontal and cingulate limbic areas rather than to the sensorimotor posterior insula.",
+  "lesion": "Insular strokes from middle cerebral artery branches produce cardiac arrhythmias and blood pressure instability, more so on the right, together with altered taste and reduced awareness of the body. Naqvi and colleagues found that smokers with insular lesions abruptly lost the urge to smoke. Patients with anterior insular damage recognise disgust poorly in others and feel it less themselves, and in Huntington's disease the same deficit accompanies insular degeneration. The frontoinsula is among the first regions to atrophy in behavioural-variant frontotemporal dementia, with selective loss of its von Economo neurons, and insular seizures produce a throat tightness, unpleasant bodily sensations and fear that are often misdiagnosed as temporal lobe epilepsy.",
+  "connections": {
+   "inputs": [
+    "Middle Insular Area",
+    "Posterior OFC Complex",
+    "Amygdaloid body",
+    "Area 47s",
+    "Mediodorsal nucleus"
+   ],
+   "outputs": [
+    "Anterior 24 prime",
+    "Area 47l (47 lateral)",
+    "Anterior Ventral Insular Area",
+    "Nucleus accumbens",
+    "Lateral hypothalamus"
+   ]
+  },
+  "facts": [
+   "Von Economo neurons, large spindle cells in layer V of the frontoinsula and anterior cingulate, are found in humans, great apes, elephants and cetaceans but not in monkeys.",
+   "The right anterior insula's activity predicts how accurately a person can count their own heartbeats.",
+   "The insula was named by Johann Christian Reil in 1809 and was the first cortical region shown to have a role in taste.",
+   "Seeley's 2007 paper identified the anterior insula and anterior cingulate as a network separate from the executive control network, now called the salience network."
+  ],
+  "related": [
+   "Anterior Ventral Insular Area",
+   "Middle Insular Area",
+   "Posterior OFC Complex",
+   "Area 47s",
+   "Anterior 24 prime",
+   "Frontal OPercular Area 4",
+   "Short insular gyri",
+   "Salience / ventral attention A"
+  ],
+  "refs": [
+   {
+    "title": "How do you feel--now? The anterior insula and human awareness",
+    "authors": "Craig AD",
+    "year": 2009,
+    "pmid": "19096369"
+   },
+   {
+    "title": "Dissociable intrinsic connectivity networks for salience processing and executive control",
+    "authors": "Seeley WW et al.",
+    "year": 2007,
+    "pmid": "17329432"
+   },
+   {
+    "title": "Damage to the insula disrupts addiction to cigarette smoking",
+    "authors": "Naqvi NH et al.",
+    "year": 2007,
+    "pmid": "17255515"
+   },
+   {
+    "title": "Early frontotemporal dementia targets neurons unique to apes and humans",
+    "authors": "Seeley WW et al.",
+    "year": 2006,
+    "pmid": "17187353"
+   },
+   {
+    "title": "The insular cortex: a review",
+    "authors": "Nieuwenhuys R",
+    "year": 2012,
+    "pmid": "22230626"
+   }
+  ]
+ },
+ "Frontal OPercular Area 4": {
+  "summary": "Frontal opercular area 4 lies on the underside of the inferior frontal gyrus inside the Sylvian fissure, directly beneath Broca's areas 44 and 45 and just in front of the anterior insula. It is the most posterior and dorsal of the anterior frontal opercular areas 2 to 5, sitting between FOP3 and FOP5 and above the anterior ventral insula. Architecturally it lies within the opercular subdivisions that Amunts identified below area 44.",
+  "why": "The frontal operculum is the hidden underside of Broca's region, and FOP4 is its part most tightly coupled to the anterior insula and the cingulo-opercular control network. It is engaged by speech production and by demanding cognitive tasks, making it an example of how the language and control systems interleave in the inferior frontal cortex.",
+  "function": "In the HCP tasks FOP4 responds during language production and during working-memory and relational tasks in both hemispheres, and its resting connectivity is with the anterior ventral insula and the anterior midcingulate, the core of the cingulo-opercular network that maintains task set and signals errors. Its position beneath area 44 and beside the anterior insula matches the region that imaging meta-analyses implicate in articulatory planning and verbal working-memory rehearsal. The most defensible description is a control-related opercular area that supports speech motor planning on the left, with the caveat that it has been defined by MRI and not isolated in lesion or recording studies.",
+  "lesion": "Infarcts of the superior division of the middle cerebral artery that include the frontal operculum and anterior insula produce apraxia of speech, effortful and inconsistent articulation with intact language comprehension, and Dronkers' lesion overlap study placed the critical site in the adjacent precentral gyrus of the insula. Broader lesions add non-fluent aphasia. Right-sided damage produces dysprosody and subtle deficits of attention rather than language.",
+  "connections": {
+   "inputs": [
+    "Area 44",
+    "Area 45",
+    "Anterior Ventral Insular Area",
+    "Frontal OPercular Area 3",
+    "Mediodorsal nucleus"
+   ],
+   "outputs": [
+    "Area Frontal Opercular 5",
+    "Anterior 24 prime",
+    "Ventral Area 6",
+    "Putamen",
+    "Frontal aslant tract"
+   ]
+  },
+  "facts": [
+   "Amunts and colleagues found in 2010 that the operculum beneath area 44 contains at least two distinct receptor-architectonic areas that Brodmann had folded into 44.",
+   "The cingulo-opercular network that FOP4 belongs to shows sustained activity across a whole task block, unlike the trial-by-trial activity of the frontoparietal network.",
+   "Because the area lies inside the Sylvian fissure, surface electrode mapping during awake surgery often misses it."
+  ],
+  "related": [
+   "Area 44",
+   "Area 45",
+   "Anterior Ventral Insular Area",
+   "Area Frontal Opercular 5",
+   "Frontal OPercular Area 3",
+   "Anterior Agranular Insula Complex",
+   "Circular sulcus of the insula, superior segment",
+   "Insular and Frontal Opercular Cortex"
+  ],
+  "refs": [
+   {
+    "title": "A multi-modal parcellation of human cerebral cortex",
+    "authors": "Glasser MF et al.",
+    "year": 2016,
+    "pmid": "27437579"
+   },
+   {
+    "title": "Broca's region: novel organizational principles and multiple receptor mapping",
+    "authors": "Amunts K et al.",
+    "year": 2010,
+    "pmid": "20877713"
+   },
+   {
+    "title": "A new brain region for coordinating speech articulation",
+    "authors": "Dronkers NF",
+    "year": 1996,
+    "pmid": "8906789"
+   },
+   {
+    "title": "Comparison of human ventral frontal cortex areas for cognitive control and language with areas in monkey frontal cortex",
+    "authors": "Neubert FX et al.",
+    "year": 2014,
+    "pmid": "24485097"
+   }
+  ]
+ },
+ "Middle Insular Area": {
+  "summary": "The middle insular area occupies the central part of the insula beneath the superior segment of the circular sulcus, between the agranular anterior insula and the granular posterior insula. It is dysgranular cortex, with an incomplete layer IV, and includes the dorsal mid-insula region that imaging identifies as primary gustatory cortex. It corresponds to part of Brodmann area 13.",
+  "why": "The insula is organised as a gradient from raw bodily sensation at the back to feeling and salience at the front, and the middle insula is the step in between. It is also the cortical home of taste: the first place where the tongue's signals reach the cortex and are combined with texture and temperature.",
+  "function": "Gustatory fibres relay through the ventral posteromedial thalamus to the dorsal middle insula and adjacent frontal operculum, where neurons respond to sweet, salt, sour and bitter and to the sensation of food in the mouth. Kurth's meta-analysis placed a sensorimotor and gustatory zone in the central insula, overlapping the region where somatosensory, vestibular and visceral inputs converge before being passed forward. In the HCP data the middle insular area is activated by tasks involving taste-relevant and somatosensory stimulation and its connectivity bridges the posterior insula and the anterior agranular complex. Its function is best summarised as integrating taste with other signals from the body and converting them into information the anterior insula can turn into feeling.",
+  "lesion": "Insular infarction, usually from middle cerebral artery branches, can cause loss or distortion of taste on the opposite or both sides, together with reduced pain and temperature sensation and disturbances of heart rhythm. Insular epilepsy arising here produces gustatory or viscerosensory auras, laryngeal constriction and a painful somatosensory aura, and the middle insula is the region most often responsible for the rare syndrome of painful seizures. Gustatory hallucinations and altered flavour perception after insular tumours are also described.",
+  "connections": {
+   "inputs": [
+    "Insular Granular Complex",
+    "Area Posterior Insular 1",
+    "Thalamus",
+    "Area OP4/PV",
+    "Frontal OPercular Area 1"
+   ],
+   "outputs": [
+    "Anterior Agranular Insula Complex",
+    "Posterior OFC Complex",
+    "Anterior Ventral Insular Area",
+    "Amygdaloid body",
+    "Lateral hypothalamus"
+   ]
+  },
+  "facts": [
+   "Penfield's stimulation of the insula in awake patients in the 1950s evoked tastes, nausea and abdominal sensations, the first evidence of insular gustatory cortex.",
+   "Taste is one of the few senses represented mainly on the same side of the brain as the tongue, so unilateral insular lesions can cause ipsilateral ageusia.",
+   "The mid-insula is where Wicker's disgust study found overlapping activity for smelling something foul and watching someone else smell it."
+  ],
+  "related": [
+   "Insular Granular Complex",
+   "Anterior Agranular Insula Complex",
+   "Anterior Ventral Insular Area",
+   "Area Posterior Insular 1",
+   "Frontal OPercular Area 1",
+   "Posterior OFC Complex",
+   "Long insular gyrus and central sulcus of the insula",
+   "Circular sulcus of the insula, superior segment"
+  ],
+  "refs": [
+   {
+    "title": "A link between the systems: functional differentiation and integration within the human insula revealed by meta-analysis",
+    "authors": "Kurth F et al.",
+    "year": 2010,
+    "pmid": "20512376"
+   },
+   {
+    "title": "Taste representation in the human insula",
+    "authors": "Small DM",
+    "year": 2010,
+    "pmid": "20512366"
+   },
+   {
+    "title": "The insular cortex: a review",
+    "authors": "Nieuwenhuys R",
+    "year": 2012,
+    "pmid": "22230626"
+   },
+   {
+    "title": "Both of us disgusted in My insula: the common neural basis of seeing and feeling disgust",
+    "authors": "Wicker B et al.",
+    "year": 2003,
+    "pmid": "14642287"
+   }
+  ]
+ },
+ "Hippocampus": {
+  "summary": "The hippocampus is a curled ridge of three-layered cortex in the medial temporal lobe, tucked inside the parahippocampal gyrus and bulging into the floor of the lateral ventricle's temporal horn. It is named for its resemblance to a seahorse in cross-section and consists of the dentate gyrus, the CA fields and the subiculum. In Glasser's parcellation only the part exposed on the medial surface is represented, because the parcellation is drawn on the cortical sheet; the rest lies hidden inside the temporal lobe.",
+  "why": "The hippocampus is the structure that turns experience into lasting memory and space into a map. Patient H.M., who lost both hippocampi to surgery in 1953, could no longer form new memories of events, and the discovery of place cells in the rat hippocampus in 1971 launched the modern science of navigation. No other structure has taught neuroscience as much.",
+  "function": "The hippocampus receives a condensed summary of what the neocortex is processing, funnelled through the entorhinal cortex, and binds the elements of an episode, its place, time, people and objects, into a single trace that can later be reactivated. Recent memories depend on it; over months to years, memories become progressively less dependent on the hippocampus as they are consolidated in the cortex, largely during sleep, when hippocampal sharp-wave ripples replay the day's sequences. In rodents and humans, hippocampal neurons fire when the animal is in a particular place, and human hippocampal cells have been recorded responding to specific locations in virtual towns and to specific people or concepts. Damage spares skills, habits, priming and short-term working memory, which depend on other systems. The left hippocampus is more important for verbal memory and the right for spatial and visual memory.",
+  "lesion": "Bilateral hippocampal damage produces amnesia: an inability to form new declarative memories (anterograde amnesia) with variable loss of memories from before the injury, while intelligence, language, attention and skill learning survive. H.M. is the classic case; hypoxia after cardiac arrest, herpes simplex encephalitis, limbic encephalitis and severe thiamine deficiency produce similar pictures. Alzheimer's disease begins in the entorhinal cortex and hippocampus, which is why forgetting recent events is its first symptom and why hippocampal atrophy on MRI is a diagnostic marker. Hippocampal sclerosis, loss of neurons in CA1 and the dentate hilus, is the commonest cause of drug-resistant temporal lobe epilepsy and is cured in most cases by anterior temporal lobectomy, at the price of a mild memory decline that is worse when the left side is removed. Transient global amnesia, a few hours of profound amnesia in a middle-aged person, is associated with tiny lesions in CA1. The CA1 field is also the most vulnerable part of the brain to global ischaemia.",
+  "connections": {
+   "inputs": [
+    "Entorhinal Cortex",
+    "PreSubiculum",
+    "Septal nuclei",
+    "Amygdaloid body",
+    "Anterior nuclei of thalamus"
+   ],
+   "outputs": [
+    "Fornix",
+    "Mamillary body",
+    "Entorhinal Cortex",
+    "RetroSplenial Complex",
+    "Nucleus accumbens"
+   ]
+  },
+  "facts": [
+   "H.M. (Henry Molaison) retained the ability to learn mirror-drawing over days without any memory of having practised, the finding that split memory into declarative and procedural systems.",
+   "London taxi drivers who have memorised the city's streets have larger posterior hippocampi, and the size scales with years on the job.",
+   "The hippocampus is one of the two regions of the adult human brain in which new neurons are thought to be generated throughout life, in the dentate gyrus, though the extent in adults is debated.",
+   "The 2014 Nobel Prize in Physiology or Medicine went to John O'Keefe for place cells and to May-Britt and Edvard Moser for grid cells in the neighbouring entorhinal cortex.",
+   "Every night, sequences of place-cell firing from the day are replayed at up to twenty times normal speed during hippocampal sharp-wave ripples."
+  ],
+  "related": [
+   "Entorhinal Cortex",
+   "PreSubiculum",
+   "Fornix",
+   "Mamillary body",
+   "Anterior nuclei of thalamus",
+   "Parahippocampal gyrus",
+   "RetroSplenial Complex",
+   "Amygdaloid body"
+  ],
+  "refs": [
+   {
+    "title": "Loss of recent memory after bilateral hippocampal lesions",
+    "authors": "Scoville WB et al.",
+    "year": 1957,
+    "pmid": "13406589"
+   },
+   {
+    "title": "The hippocampus as a spatial map. Preliminary evidence from unit activity in the freely-moving rat",
+    "authors": "O'Keefe J et al.",
+    "year": 1971,
+    "pmid": "5124915"
+   },
+   {
+    "title": "Memory and the hippocampus: a synthesis from findings with rats, monkeys, and humans",
+    "authors": "Squire LR",
+    "year": 1992,
+    "pmid": "1594723"
+   },
+   {
+    "title": "What's new with the amnesic patient H.M.?",
+    "authors": "Corkin S",
+    "year": 2002,
+    "pmid": "11836523"
+   },
+   {
+    "title": "Navigation-related structural change in the hippocampi of taxi drivers",
+    "authors": "Maguire EA et al.",
+    "year": 2000,
+    "pmid": "10716738"
+   }
+  ]
+ },
+ "PreSubiculum": {
+  "summary": "The presubiculum is a strip of transitional cortex on the medial surface of the parahippocampal gyrus, between the subiculum of the hippocampal formation and the entorhinal cortex. It corresponds to Brodmann area 27 and has an unusual layered structure with a dense superficial cell layer separated from the deep layers by a cell-sparse zone. Its dorsal, caudal part in rodents is called the postsubiculum.",
+  "why": "The presubiculum is where the brain's compass is read out. Head-direction cells, neurons that fire whenever the animal faces a particular direction regardless of where it is, were discovered here, and the area relays that signal to the entorhinal grid-cell system and the hippocampal map. It is the link between the anterior thalamus, the retrosplenial cortex and the hippocampus.",
+  "function": "Head-direction cells in the presubiculum act like a compass needle: each cell has a preferred direction, the population covers all directions, and the signal is built from vestibular input relayed through the anterior dorsal thalamus and anchored to visual landmarks. The presubiculum passes this directional signal to the medial entorhinal cortex, where grid cells need it to update position, and it contains grid cells and border cells of its own. Through its projections to entorhinal layer III and to the subiculum, it also returns retrosplenial and thalamic information to the hippocampal memory circuit. In humans its function is inferred from these animal recordings and from imaging of head-direction-like signals in the medial temporal lobe; there is no direct human recording literature specific to the presubiculum.",
+  "lesion": "No human syndrome is attributed to the presubiculum alone. It is involved early in Alzheimer's disease along with the entorhinal cortex, and medial temporal lobe resections for epilepsy remove it with the hippocampus. In rats, presubicular lesions disrupt the stability of place cells and the anchoring of the head-direction signal to landmarks, producing navigation errors when landmarks are moved.",
+  "connections": {
+   "inputs": [
+    "Anterior nuclei of thalamus",
+    "RetroSplenial Complex",
+    "Hippocampus",
+    "Area ventral 23 a+b",
+    "Lateral geniculate body"
+   ],
+   "outputs": [
+    "Entorhinal Cortex",
+    "Hippocampus",
+    "Anterior nuclei of thalamus",
+    "RetroSplenial Complex",
+    "Mamillary body"
+   ]
+  },
+  "facts": [
+   "Head-direction cells were first reported by James Ranck in 1984 and described in detail by Taube, Muller and Ranck in 1990 in the rat postsubiculum.",
+   "The head-direction signal keeps working in complete darkness, drifting slowly until a familiar landmark resets it.",
+   "Grid cells, once thought to be unique to the entorhinal cortex, were found in the presubiculum and parasubiculum by the Moser laboratory in 2010.",
+   "The presubiculum receives a direct projection from the lateral geniculate nucleus in primates, a rare visual input to the hippocampal region."
+  ],
+  "related": [
+   "Hippocampus",
+   "Entorhinal Cortex",
+   "RetroSplenial Complex",
+   "Anterior nuclei of thalamus",
+   "Mamillary body",
+   "Perirhinal Ectorhinal Cortex",
+   "Parahippocampal gyrus",
+   "Fornix"
+  ],
+  "refs": [
+   {
+    "title": "Head-direction cells recorded from the postsubiculum in freely moving rats. I. Description and quantitative analysis",
+    "authors": "Taube JS et al.",
+    "year": 1990,
+    "pmid": "2303851"
+   },
+   {
+    "title": "The head direction signal: origins and sensory-motor integration",
+    "authors": "Taube JS",
+    "year": 2007,
+    "pmid": "17341158"
+   },
+   {
+    "title": "Grid cells in pre- and parasubiculum",
+    "authors": "Boccara CN et al.",
+    "year": 2010,
+    "pmid": "20657591"
+   },
+   {
+    "title": "Comparative anatomy of the prosubiculum, subiculum, presubiculum, postsubiculum, and parasubiculum in human, monkey, and rodent",
+    "authors": "Ding SL",
+    "year": 2013,
+    "pmid": "23839777"
+   }
+  ]
+ },
+ "Ventral Area 24d": {
+  "summary": "Ventral area 24d is the lower of the two cingulate motor areas in the posterior midcingulate cortex, lying on the cingulate gyrus and the lower bank of the cingulate sulcus above the body of the corpus callosum. Dorsal area 24d occupies the upper bank and the adjoining paracentral cortex. Together they form the human counterpart of the monkey's caudal cingulate motor areas and correspond to Vogt's area 24d.",
+  "why": "The cingulate motor areas are a second motor system on the medial wall with their own direct projections to the spinal cord, and they are the route by which motivation and effort reach movement. They explain why medial frontal lesions produce loss of the will to move rather than paralysis.",
+  "function": "Dum and Strick showed that the cingulate motor areas of the monkey contain corticospinal neurons and complete body maps, and that they are active during self-initiated movement. Amiez and Petrides identified the human equivalents as separate zones in the cingulate sulcus, with the posterior zone, which includes 24d, responding to simple hand movements. Neurons here also encode the expected reward of an action and the effort it will require, so the area is thought to weigh whether a movement is worth making and then to energise it. In the HCP data 24dv is activated by movement in the motor task and by the more demanding cognitive tasks, and its connectivity links it to the supplementary motor area and the primary motor cortex.",
+  "lesion": "Unilateral damage to the cingulate motor region, usually from an anterior cerebral artery infarct or a falx meningioma, causes reduced spontaneous use of the opposite limbs without weakness, sometimes with an alien hand that grasps or acts on its own. Bilateral lesions produce akinetic mutism. Cingulate seizures involving this region produce complex bilateral movements such as pedalling and thrashing, and the cingulate motor areas are among the medial frontal regions affected in progressive supranuclear palsy.",
+  "connections": {
+   "inputs": [
+    "Dorsal Area 24d",
+    "Anterior 24 prime",
+    "Area 23c",
+    "Area 5m",
+    "Ventral laterodorsal nucleus"
+   ],
+   "outputs": [
+    "Primary Motor Cortex",
+    "Area 6mp",
+    "Putamen",
+    "Corticospinal tract",
+    "Supplementary and Cingulate Eye Field"
+   ]
+  },
+  "facts": [
+   "The cingulate motor areas together with the supplementary motor area contribute nearly as many corticospinal axons as the primary motor cortex in the monkey.",
+   "Stimulating the cingulate motor cortex in monkeys produces movements at higher thresholds than primary motor cortex, one reason the region was overlooked for decades.",
+   "Vogt's 24d is the cingulate area with the largest layer V pyramidal cells, the hallmark of a motor projection area."
+  ],
+  "related": [
+   "Dorsal Area 24d",
+   "Area 23c",
+   "Area 6mp",
+   "Anterior 24 prime",
+   "Area Posterior 24 prime",
+   "Supplementary and Cingulate Eye Field",
+   "Middle-posterior cingulate gyrus and sulcus (posterior midcingulate)",
+   "Corticospinal tract"
+  ],
+  "refs": [
+   {
+    "title": "The origin of corticospinal projections from the premotor areas in the frontal lobe",
+    "authors": "Dum RP et al.",
+    "year": 1991,
+    "pmid": "1705965"
+   },
+   {
+    "title": "Motor areas of the medial wall: a review of their location and functional activation",
+    "authors": "Picard N et al.",
+    "year": 1996,
+    "pmid": "8670662"
+   },
+   {
+    "title": "Neuroimaging evidence of the anatomo-functional organization of the human cingulate motor areas",
+    "authors": "Amiez C et al.",
+    "year": 2014,
+    "pmid": "23131805"
+   },
+   {
+    "title": "Midcingulate cortex: Structure, connections, homologies, functions and diseases",
+    "authors": "Vogt BA",
+    "year": 2016,
+    "pmid": "26993424"
+   }
+  ]
+ },
+ "RetroSplenial Complex": {
+  "summary": "The retrosplenial complex is the cortex wrapped around the back of the splenium of the corpus callosum, in the callosal sulcus and the isthmus of the cingulate gyrus, where the cingulate gyrus narrows to join the parahippocampal gyrus. It is Brodmann areas 29 and 30, which Glasser combined into one parcel because their border could not be seen in MRI data. It should not be confused with the 'retrosplenial cortex' of many imaging papers, a larger region that also includes the adjacent posterior cingulate and parieto-occipital sulcus.",
+  "why": "The retrosplenial cortex is where the brain converts between the viewpoint of the eyes and the map of the world: it links the hippocampal memory system to the parietal and visual cortex and to the head-direction circuit. Damage here produces the purest form of getting lost, and it is one of the first regions to lose metabolism in Alzheimer's disease.",
+  "function": "Retrosplenial neurons in rodents combine head direction, position and visual landmark information, and the area is required to keep the hippocampal map anchored to the environment. In humans it responds to scenes, to permanent landmarks and to the act of working out which way one is facing, and it is engaged whenever a route must be recalled or planned. Vann, Aggleton and Maguire proposed that its core role is translating between egocentric (body-centred) and allocentric (world-centred) representations, a job that also serves episodic memory, imagining the future and the default-mode processing of scenes. Its connections with the anterior thalamus, the presubiculum and the hippocampus place it inside the extended memory circuit of Papez.",
+  "lesion": "Right retrosplenial lesions, from posterior cerebral artery infarction or haemorrhage, cause heading disorientation: patients recognise landmarks and buildings but cannot tell which direction to go from them, so they get lost in familiar surroundings even at home. Bilateral or left-sided damage adds an amnesia for recent events that can be severe, the so-called retrosplenial amnesia, sometimes with confabulation. The posterior cingulate and retrosplenial region shows reduced glucose metabolism in the earliest stages of Alzheimer's disease, before the hippocampus shrinks noticeably, and remains a key region in imaging diagnosis.",
+  "connections": {
+   "inputs": [
+    "Hippocampus",
+    "PreSubiculum",
+    "Anterior nuclei of thalamus",
+    "Parieto-Occipital Sulcus Area 2",
+    "Area ventral 23 a+b"
+   ],
+   "outputs": [
+    "PreSubiculum",
+    "Entorhinal Cortex",
+    "ParaHippocampal Area 1",
+    "Anterior nuclei of thalamus",
+    "Area 31pd"
+   ]
+  },
+  "facts": [
+   "Takahashi's 1997 patients with right retrosplenial haemorrhage could describe the buildings around them perfectly yet could not say which way was home.",
+   "The area has one of the highest rates of resting glucose metabolism in the brain, which is why its early hypometabolism in Alzheimer's disease stands out on PET.",
+   "Retrosplenial cortex responds more to landmarks that are permanent, such as buildings, than to movable objects, a distinction people with poor navigation skills make less reliably.",
+   "In rodents the retrosplenial cortex is one of the largest cortical areas, whereas in humans it is a thin strip hidden in the callosal sulcus."
+  ],
+  "related": [
+   "Hippocampus",
+   "PreSubiculum",
+   "Area ventral 23 a+b",
+   "Parieto-Occipital Sulcus Area 2",
+   "ProStriate Area",
+   "Anterior nuclei of thalamus",
+   "Pericallosal sulcus (sulcus of the corpus callosum)",
+   "Posterior cingulate gyrus, ventral part (isthmus)"
+  ],
+  "refs": [
+   {
+    "title": "What does the retrosplenial cortex do?",
+    "authors": "Vann SD et al.",
+    "year": 2009,
+    "pmid": "19812579"
+   },
+   {
+    "title": "Parahippocampal and retrosplenial contributions to human spatial navigation",
+    "authors": "Epstein RA",
+    "year": 2008,
+    "pmid": "18760955"
+   },
+   {
+    "title": "The retrosplenial contribution to human navigation: a review of lesion and neuroimaging findings",
+    "authors": "Maguire EA",
+    "year": 2001,
+    "pmid": "11501737"
+   },
+   {
+    "title": "Pure topographic disorientation due to right retrosplenial lesion",
+    "authors": "Takahashi N et al.",
+    "year": 1997,
+    "pmid": "9270578"
+   }
+  ]
+ },
+ "Fourth Visual Area": {
+  "summary": "The fourth visual area, human V4 or hV4, lies on the ventral surface of the occipital lobe in front of the ventral half of V3, along the posterior fusiform and lingual gyri near the collateral sulcus. It contains a map of the opposite upper and lower visual field and is the last of the early retinotopic areas before the object-selective cortex of the ventral stream. Glasser's parcel corresponds to the hV4 of Wandell and colleagues and is placed in the early visual group.",
+  "why": "V4 is the area most associated with colour and with the intermediate stages of shape processing, and its damage is the classic cause of cerebral achromatopsia, the loss of colour vision from a brain lesion. It also gave neuroscience one of its longest-running debates, over whether the human area matches the macaque V4 that Zeki described in 1973.",
+  "function": "Neurons in V4 respond to colour, to the curvature and orientation of contours and to surface texture, and they are strongly modulated by attention: when a monkey attends to a stimulus in a V4 receptive field the response grows as if the stimulus had become brighter. The area is the main input to the inferior temporal cortex where objects and faces are recognised, and it feeds forward the colour and form signals that those areas combine. Human hV4 shows the same colour preference on imaging and lies beside the ventral occipital areas VO1 and VO2 that continue the colour-form pathway forward. Roe and colleagues argued that V4 is best seen not as a colour area but as an intermediate area that builds the mid-level features, coloured surfaces, curved contours and figure-ground boundaries, that object recognition depends on.",
+  "lesion": "Lesions of the ventral occipital cortex that include hV4 and the neighbouring lingual and fusiform gyri, usually from posterior cerebral artery infarction, produce cerebral achromatopsia: the world appears in shades of grey, or in dirty washed-out colours, while acuity and motion perception survive. A unilateral lesion produces the loss in the opposite half of the visual field (hemiachromatopsia), first described by Louis Verrey in 1888. Because the lesion also involves the upper-field part of V1 and V2 in the lingual gyrus, an upper quadrant field defect usually accompanies it, and prosopagnosia and pure alexia are common companions when the fusiform gyrus is damaged too. In monkeys, V4 lesions cause surprisingly mild colour deficits but lasting difficulty with shape discrimination and with selecting a target among distractors.",
+  "connections": {
+   "inputs": [
+    "Second Visual Area",
+    "Third Visual Area",
+    "Primary Visual Cortex",
+    "Pulvinar",
+    "Area V3A"
+   ],
+   "outputs": [
+    "Eighth Visual Area",
+    "VentroMedial Visual Area 1",
+    "Posterior InferoTemporal complex",
+    "Fusiform Face Complex",
+    "Area Lateral Occipital 1"
+   ]
+  },
+  "facts": [
+   "Semir Zeki identified V4 as a colour-selective area in the macaque in 1973 and later argued that human achromatopsia was its lesion syndrome.",
+   "The first case of hemiachromatopsia was reported by Verrey in 1888, but the syndrome was doubted for most of the twentieth century until Meadows re-examined the evidence in 1974.",
+   "Oliver Sacks' 'colorblind painter' lost all colour vision after a car accident and found that his once-vivid paintings had become unbearable to look at.",
+   "Human hV4 contains a full hemifield map on the ventral surface, unlike macaque V4 which is split into dorsal and ventral halves, a difference that fuelled decades of argument.",
+   "Attention can roughly double the response of a V4 neuron to an unchanged stimulus, one of the strongest attentional effects in the visual system."
+  ],
+  "related": [
+   "Third Visual Area",
+   "Second Visual Area",
+   "Eighth Visual Area",
+   "VentroMedial Visual Area 1",
+   "Fusiform Face Complex",
+   "Posterior InferoTemporal complex",
+   "Lingual gyrus (medial occipitotemporal gyrus, lingual part)",
+   "Inferior occipital gyrus and sulcus"
+  ],
+  "refs": [
+   {
+    "title": "A century of cerebral achromatopsia",
+    "authors": "Zeki S",
+    "year": 1990,
+    "pmid": "2276043"
+   },
+   {
+    "title": "Functional measurements of human ventral occipital cortex: retinotopy and colour",
+    "authors": "Wade AR et al.",
+    "year": 2002,
+    "pmid": "12217168"
+   },
+   {
+    "title": "Human V4 and ventral occipital retinotopic maps",
+    "authors": "Winawer J et al.",
+    "year": 2015,
+    "pmid": "26241699"
+   },
+   {
+    "title": "Toward a unified theory of visual area V4",
+    "authors": "Roe AW et al.",
+    "year": 2012,
+    "pmid": "22500626"
+   },
+   {
+    "title": "Disturbed perception of colours associated with localized cerebral lesions",
+    "authors": "Meadows JC",
+    "year": 1974,
+    "pmid": "4547992"
+   }
+  ]
+ },
+ "Area V3CD": {
+  "summary": "Area V3CD is a newly named visual area on the lateral occipital surface, between the dorsal part of V3 and V4 behind it, the V3A and V3B maps above it, and the lateral occipital area LO1 and the MT complex in front. Glasser grouped it with the MT+ neighbouring areas. It overlaps territory that earlier retinotopic maps assigned to V3A, V3B or the lateral occipital hOc4la of the Julich atlas, which is why it needed a new name.",
+  "why": "V3CD sits at the seam between the early retinotopic maps and the specialised motion and object areas, and it overlaps the occipital place area at the transverse occipital sulcus. It is a good example of how multimodal parcellation can produce boundaries that older retinotopic and cytoarchitectonic maps do not agree on.",
+  "function": "The area contains a retinotopic representation and responds to both visual motion and shape, in keeping with its position between the MT complex and the lateral occipital object areas. Its HCP task profile shows activation by tools, places and relational judgements, and its connectivity links it with both the dorsal-stream areas above and the object-selective lateral occipital cortex below. The occipital place area, a scene-selective region identified by fMRI at the transverse occipital sulcus, falls partly on V3CD, and transcranial magnetic stimulation of that region selectively impairs scene perception. Beyond these imaging findings its function is inferred from location; there is no recording or lesion literature specific to V3CD.",
+  "lesion": "No syndrome is specific to V3CD. Lateral occipital lesions from posterior or middle cerebral artery branch infarcts produce contralateral lower-quadrant field defects when the dorsal retinotopic maps are involved, together with difficulties in recognising objects from unusual viewpoints and in perceiving the layout of scenes. Bilateral lateral occipital damage contributes to apperceptive visual agnosia.",
+  "connections": {
+   "inputs": [
+    "Third Visual Area",
+    "Fourth Visual Area",
+    "Area V3A",
+    "Area V3B",
+    "Second Visual Area"
+   ],
+   "outputs": [
+    "Area Lateral Occipital 1",
+    "Area Lateral Occipital 2",
+    "Middle Temporal Area",
+    "Area IntraParietal 0",
+    "Area V4t"
+   ]
+  },
+  "facts": [
+   "V3CD is one of the 97 areas that Glasser and colleagues described as new in 2016; its borders were drawn from myelin, task and connectivity gradients rather than from a retinotopic map.",
+   "The transverse occipital sulcus region that V3CD occupies is where the occipital place area was first described, one of three scene-selective regions in the human brain.",
+   "Retinotopic atlases place parts of V3A, V3B and LO1 in the same territory, illustrating that lateral occipital maps differ more across people than early visual cortex does."
+  ],
+  "related": [
+   "Third Visual Area",
+   "Area V3A",
+   "Area V3B",
+   "Area Lateral Occipital 1",
+   "Area IntraParietal 0",
+   "Middle Temporal Area",
+   "Area V4t",
+   "Middle occipital gyrus (lateral occipital gyrus)"
+  ],
+  "refs": [
+   {
+    "title": "A multi-modal parcellation of human cerebral cortex",
+    "authors": "Glasser MF et al.",
+    "year": 2016,
+    "pmid": "27437579"
+   },
+   {
+    "title": "Correspondences between retinotopic areas and myelin maps in human visual cortex",
+    "authors": "Abdollahi RO et al.",
+    "year": 2014,
+    "pmid": "24971513"
+   },
+   {
+    "title": "Probabilistic Maps of Visual Topography in Human Cortex",
+    "authors": "Wang L et al.",
+    "year": 2015,
+    "pmid": "25452571"
+   },
+   {
+    "title": "The occipital place area is causally and selectively involved in scene perception",
+    "authors": "Dilks DD et al.",
+    "year": 2013,
+    "pmid": "23345209"
+   }
+  ]
+ }
+}

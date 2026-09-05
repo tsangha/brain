@@ -1,0 +1,1855 @@
+{
+ "Caudal middle frontal gyrus": {
+  "summary": "The caudal middle frontal gyrus is the back third of the middle frontal gyrus, the convolution that runs between the superior and inferior frontal sulci on the outer surface of the frontal lobe. It stops at the precentral sulcus, just in front of the motor strip, and is where the prefrontal cortex hands over to premotor cortex.",
+  "why": "This is the cortex that turns an intention into a plan for the eyes and hands. It houses the dorsal premotor cortex, the human frontal eye field at its posterior edge, and on the left a region long tied to handwriting, so it sits at the junction of executive control, attention and movement.",
+  "function": "Histologically it is mostly Brodmann area 6 (dorsal premotor cortex) with area 8 and the posterior fringes of areas 9 and 46. Dorsal premotor neurons choose movements from arbitrary rules: which arm to reach with, in which direction, after which cue. Lesion and imaging work shows it is central to conditional motor learning and to preparing reaches that are guided by vision, working closely with the superior parietal lobule through the superior longitudinal fasciculus.\n\nThe posterior end, where the superior frontal sulcus meets the precentral sulcus, contains the frontal eye field. It drives voluntary saccades to a remembered or chosen target, holds attention at peripheral locations, and is the frontal node of the dorsal attention network. On the left, cortex just in front of the hand area of the motor strip (Exner's area) is repeatedly implicated in the motor programmes for writing, and stimulating it during awake surgery produces a selective writing block.",
+  "lesion": "Acute destruction of the frontal eye field turns the eyes and head toward the side of the lesion, because the intact hemisphere now pushes gaze unopposed; a seizure in the same cortex does the opposite and drives the eyes away. The deviation resolves within days, leaving slowed or hypometric contralateral saccades and difficulty suppressing reflexive glances to distractors. Damage to the dorsal premotor part impairs the selection of movements by rule and produces a clumsy, poorly timed contralateral arm, without the frank weakness of a motor strip lesion. Left posterior middle frontal lesions can leave a pure agraphia, with intact reading and speech but illegible or misformed letters.\n\nThe region lies at the border between the anterior and middle cerebral artery territories, so it is a classic site for watershed infarction after cardiac arrest or carotid occlusion; bilateral border-zone infarcts here and in the neighbouring motor cortex produce the proximal arm weakness called man-in-a-barrel syndrome. It is also involved in frontal gliomas and in the atrophy of behavioural-variant frontotemporal dementia.",
+  "connections": {
+   "inputs": [
+    "Superior parietal lobule",
+    "Intraparietal sulcus",
+    "Rostral middle frontal gyrus",
+    "Superior frontal gyrus",
+    "Thalamus",
+    "Superior longitudinal fasciculus I",
+    "Superior longitudinal fasciculus II"
+   ],
+   "outputs": [
+    "Precentral gyrus",
+    "Superior colliculus",
+    "Caudate nucleus",
+    "Putamen",
+    "Pons",
+    "Corticospinal tract",
+    "Frontal aslant tract"
+   ]
+  },
+  "facts": [
+   "David Ferrier evoked eye movements by stimulating monkey frontal cortex in the 1870s, the first evidence of a frontal eye field; in humans the field lies further back than Brodmann's area 8, in the precentral sulcus at its junction with the superior frontal sulcus.",
+   "Sigmund Exner proposed a frontal writing centre in 1881 on the basis of a single patient; modern stimulation mapping has placed a writing-specific site almost exactly where he predicted, in the left posterior middle frontal gyrus.",
+   "Dorsal premotor cortex sends its own axons into the corticospinal tract, so it can influence spinal circuits without going through the primary motor cortex.",
+   "Frontal eye field stimulation below the threshold for an eye movement still sharpens visual responses in the corresponding part of visual cortex, one of the clearest demonstrations that attention is a motor-planning signal."
+  ],
+  "related": [
+   "Middle frontal gyrus",
+   "Precentral gyrus",
+   "Precentral sulcus (Superior part)",
+   "Superior frontal sulcus",
+   "Superior parietal lobule",
+   "Superior longitudinal fasciculus I",
+   "Frontal aslant tract"
+  ],
+  "refs": [
+   {
+    "title": "Frontal eye field, where art thou? Anatomy, function, and non-invasive manipulation of frontal regions involved in eye movements and associated cognitive operations",
+    "authors": "Vernet M et al.",
+    "year": 2014,
+    "pmid": "25202241"
+   },
+   {
+    "title": "Anatomical organization of the eye fields in the human and non-human primate frontal cortex",
+    "authors": "Amiez C et al.",
+    "year": 2009,
+    "pmid": "19665515"
+   },
+   {
+    "title": "The graphemic/motor frontal area Exner's area revisited",
+    "authors": "Roux FE et al.",
+    "year": 2009,
+    "pmid": "19847902"
+   },
+   {
+    "title": "Dorsolateral prefrontal cortex: comparative cytoarchitectonic analysis in the human and the macaque brain and corticocortical connection patterns",
+    "authors": "Petrides M et al.",
+    "year": 1999,
+    "pmid": "10103094"
+   }
+  ]
+ },
+ "Lateral orbitofrontal cortex": {
+  "summary": "The lateral orbitofrontal cortex is the outer part of the orbital surface of the frontal lobe, the cortex that rests on the roof of the eye socket. It lies lateral to the olfactory sulcus and includes the anterior, lateral and posterior orbital gyri that are carved out by the H-shaped orbital sulci.",
+  "why": "It is where taste, smell, touch and sight converge with information about reward and punishment, so it computes how much something is worth right now. Damage here produces the disinhibited, impulsive and socially blind behaviour that made Phineas Gage famous, and it is a core site of pathology in frontotemporal dementia and obsessive-compulsive disorder.",
+  "function": "The orbital surface contains Brodmann areas 11, 13 and 47 (area 12 in the monkey), with granular cortex at the front grading into agranular cortex near the insula. The posterior and lateral parts are the secondary taste and olfactory cortices: neurons here respond to the flavour of food and their responses fade as the animal eats that food to satiety, which is the cellular basis of sensory-specific satiety. Rolls and colleagues showed that the same neurons remain responsive to other foods, so the signal is about current value rather than sensation.\n\nMore broadly the region assigns value to expected outcomes and updates it quickly when the world changes. Lateral orbitofrontal neurons are especially engaged when an expected reward is withheld or when a previously rewarded choice must be abandoned, the situation tested by reversal learning. It works with the amygdala, ventral striatum and mediodorsal thalamus, and its outputs reach the hypothalamus and brainstem to shape autonomic responses to what we like and dislike.",
+  "lesion": "Bilateral orbitofrontal damage leaves intelligence, language and memory intact on standard tests but wrecks judgement. Patients make impulsive and risky choices, ignore social rules, are tactless or facetious, and fail to feel the anticipatory anxiety that normally steers us away from bad options; Bechara's gambling task captured this as a persistent preference for decks with big wins and bigger losses. Reversal learning is slow, so patients keep choosing what used to work. Gage's 1848 injury, reconstructed from his skull, passed through the left orbital and medial frontal cortex and produced exactly this profile.\n\nThe orbital surface is bruised against the rough orbital roof in head injury, compressed by olfactory groove meningiomas, damaged by ruptured anterior communicating artery aneurysms, and atrophies early in behavioural-variant frontotemporal dementia. Blood comes from orbitofrontal branches of both the anterior and middle cerebral arteries, so isolated infarcts are unusual. Hyperactivity of the orbitofrontal-striatal loop is a consistent imaging finding in obsessive-compulsive disorder, and the region is a target of capsulotomy and deep brain stimulation for that condition.",
+  "connections": {
+   "inputs": [
+    "Amygdaloid body",
+    "Mediodorsal nucleus",
+    "Insula",
+    "Inferior temporal gyrus",
+    "Temporal pole",
+    "Uncinate fasciculus",
+    "Inferior fronto-occipital fasciculus",
+    "Olfactory nerve (I)"
+   ],
+   "outputs": [
+    "Nucleus accumbens",
+    "Caudate nucleus",
+    "Hypothalamus",
+    "Amygdaloid body",
+    "Cingulate gyrus and sulcus (Middle anterior part)",
+    "Lateral hypothalamus"
+   ]
+  },
+  "facts": [
+   "The orbitofrontal cortex receives olfactory input directly from primary olfactory cortex, making smell the only sense that reaches prefrontal cortex without a thalamic relay.",
+   "Gage's tamping iron, over a metre long, entered under his left cheekbone and left through the top of his skull; he survived for eleven years but, in his physician's words, was no longer Gage.",
+   "The orbital gyri are separated by a sulcal pattern that resembles a letter H, K, X or Y, and the pattern is one of the most variable on the entire cortex.",
+   "In macaques the lateral orbital cortex is called area 12; Brodmann labelled the same region 47 in humans, so the composite name 47/12 is used in comparative work.",
+   "Sensory-specific satiety was first shown at the single-neuron level here: an orbitofrontal neuron that fired to the sight and taste of banana stopped after the monkey ate bananas, yet still fired to peanuts."
+  ],
+  "related": [
+   "Orbital gyri",
+   "Orbital sulci (H-shaped orbital sulci)",
+   "Orbital sulci (Lateral Orbital sulcus)",
+   "Straight gyrus (Gyrus rectus)",
+   "Orbital part of inferior frontal gyrus",
+   "Amygdaloid body",
+   "Uncinate fasciculus",
+   "Orbitofrontal branches of anterior cerebral artery"
+  ],
+  "refs": [
+   {
+    "title": "The human orbitofrontal cortex: linking reward to hedonic experience",
+    "authors": "Kringelbach ML",
+    "year": 2005,
+    "pmid": "16136173"
+   },
+   {
+    "title": "The functions of the orbitofrontal cortex",
+    "authors": "Rolls ET",
+    "year": 2004,
+    "pmid": "15134840"
+   },
+   {
+    "title": "Insensitivity to future consequences following damage to human prefrontal cortex",
+    "authors": "Bechara A et al.",
+    "year": 1994,
+    "pmid": "8039375"
+   },
+   {
+    "title": "The organization of networks within the orbital and medial prefrontal cortex of rats, monkeys and humans",
+    "authors": "Ongür D et al.",
+    "year": 2000,
+    "pmid": "10731217"
+   },
+   {
+    "title": "Orbitofrontal sulci of the human and macaque monkey brain",
+    "authors": "Chiavaras MM et al.",
+    "year": 2000,
+    "pmid": "10842217"
+   }
+  ]
+ },
+ "Circular sulcus of the insula, anterior segment": {
+  "summary": "The anterior segment of the circular (peri-insular) sulcus is the groove that marks the front boundary of the insula, separating its short gyri from the overhanging frontal operculum and posterior orbital cortex. It runs from the limen insulae, the threshold where the orbital surface meets the temporal lobe, upward to meet the superior segment at the anterior insular point.",
+  "why": "It is the front wall of the insular island and the surgical landmark that tells a neurosurgeon where the insula ends and the frontal lobe begins. The middle cerebral artery trunks enter the sylvian fissure at its lower end, so it is also the gateway of the brain's most stroke-prone artery.",
+  "function": "The sulcus itself is a fold, not a processing centre, but its two walls are important. The medial wall is the anterior insula, agranular cortex that with the adjoining frontal operculum forms the primary taste cortex and the anterior interoceptive cortex that registers hunger, disgust, heartbeat and pain. The lateral wall is the posterior orbital gyrus and the undersurface of the pars orbitalis, cortex concerned with flavour, reward and language. The depth of the sulcus is around one centimetre, and beneath it lie the extreme capsule, the claustrum and the external capsule in sequence.\n\nAt its lower end the sulcus meets the limen insulae, where the middle cerebral artery bifurcates into its M2 trunks; those trunks then climb over the insular surface. The uncinate fasciculus and the inferior fronto-occipital fasciculus pass beneath the limen in the temporal stem, connecting the temporal lobe to the frontal lobe.",
+  "lesion": "Isolated damage is rare because the sulcus is buried. It matters clinically in three ways. In transsylvian surgery for insular gliomas the anterior segment defines the anterior limit of the resection, and the lenticulostriate arteries that leave the M1 segment just medial to the limen are the structures most at risk. Infarcts of the anterior insula from M2 occlusion produce transient taste distortion, autonomic instability (arrhythmia and blood pressure surges, especially with right-sided lesions) and, on the left, apraxia of speech. Seizures spreading from this region cause a rising throat tightness, unpleasant paraesthesia and salivation that can be mistaken for temporal or frontal lobe epilepsy.",
+  "connections": {
+   "inputs": [
+    "Insula",
+    "Orbital part of inferior frontal gyrus",
+    "Lateral orbitofrontal cortex"
+   ],
+   "outputs": [
+    "Insula",
+    "Middle cerebral artery (M1-segment)",
+    "Uncinate fasciculus"
+   ]
+  },
+  "facts": [
+   "The insula is the first part of the cortex to fold in fetal life and is fully covered by the opercula only in early childhood; the circular sulcus is the seam along which the covering closes.",
+   "Johann Christian Reil described the insula in 1809, which is why the peri-insular sulcus is sometimes still called the sulcus of Reil.",
+   "Insular gliomas were long considered inoperable; Yasargil's transsylvian approach, which uses the circular sulcus as its boundary, changed that in the 1990s."
+  ],
+  "related": [
+   "Insula",
+   "Circular sulcus of insula",
+   "Insula (Subcentral gyrus and ant. and post. sulci)",
+   "Orbital part of inferior frontal gyrus",
+   "Middle cerebral artery (M1-segment)",
+   "Insular branches of middle cerebral artery (M2-segment)",
+   "Uncinate fasciculus"
+  ],
+  "refs": [
+   {
+    "title": "Topographic anatomy of the insular region",
+    "authors": "Türe U et al.",
+    "year": 1999,
+    "pmid": "10193618"
+   },
+   {
+    "title": "The insula: anatomic study and MR imaging display at 1.5 T",
+    "authors": "Naidich TP et al.",
+    "year": 2004,
+    "pmid": "14970021"
+   },
+   {
+    "title": "Microsurgical anatomy of the insula and the sylvian fissure",
+    "authors": "Tanriover N et al.",
+    "year": 2004,
+    "pmid": "15137609"
+   },
+   {
+    "title": "Automatic parcellation of human cortical gyri and sulci using standard anatomical nomenclature",
+    "authors": "Destrieux C et al.",
+    "year": 2010,
+    "pmid": "20547229"
+   }
+  ]
+ },
+ "Medial orbital sulcus (olfactory sulcus)": {
+  "summary": "The olfactory sulcus is a straight groove running from front to back along the orbital surface of the frontal lobe, close to the midline. It lodges the olfactory bulb and tract and separates the gyrus rectus on its medial side from the medial orbital gyrus on its lateral side.",
+  "why": "It is the most constant sulcus of the orbital surface and the only one with a nerve lying in it. Its depth is set by the olfactory bulb during development, so it has become a marker of whether a person was born with a working sense of smell.",
+  "function": "The sulcus is a landmark rather than a functional unit. Its floor rests on the cribriform plate at the front, where the olfactory bulb receives the fine olfactory nerve filaments, and the olfactory tract runs back along it to the olfactory trigone. Its banks are granular orbital cortex (Brodmann areas 11 and 14) belonging to the ventromedial prefrontal network that evaluates rewards and regulates autonomic tone. Typical depth on MRI is about 8 to 12 millimetres; a sulcus shallower than 8 millimetres in an adult who has never been able to smell is strong evidence of congenital anosmia, including Kallmann syndrome, because the bulb never formed to mould it. The orbitofrontal artery from the anterior cerebral artery runs along the gyrus rectus beside the sulcus.",
+  "lesion": "Olfactory groove meningiomas grow from the dura under the sulcus and slowly push the gyrus rectus and orbital cortex upward, causing anosmia, then personality change and, in the classic Foster Kennedy syndrome, optic atrophy on the tumour side with papilloedema on the other. Head injuries shear the olfactory filaments as they pass through the cribriform plate, or bruise the bulb and adjacent cortex, which is why loss of smell is common after a fall on the back of the head. Surgical approaches to anterior communicating artery aneurysms and to the anterior skull base pass along this sulcus, and the bulb and tract are at risk of retraction injury. Reduced sulcal depth has been reported in schizophrenia and in people with congenital anosmia; in acquired smell loss the sulcus is normal but the bulb shrinks.",
+  "connections": {
+   "inputs": [
+    "Olfactory nerve (I)"
+   ],
+   "outputs": [
+    "Straight gyrus (Gyrus rectus)",
+    "Orbital gyri",
+    "Lateral orbitofrontal cortex"
+   ]
+  },
+  "facts": [
+   "The olfactory bulb sits in the front of the sulcus and the olfactory tract in the back, so the entire first cranial nerve apparatus is visible when the frontal lobe is lifted away from the orbital roof.",
+   "An olfactory sulcus less than 8 millimetres deep in someone who has never smelled anything is now used as a diagnostic sign of congenital anosmia, since the sulcus is moulded by the bulb during development.",
+   "Unlike the H-shaped orbital sulci beside it, which vary in shape from brain to brain, the olfactory sulcus is present and straight in virtually every human brain."
+  ],
+  "related": [
+   "Olfactory sulcus",
+   "Straight gyrus (Gyrus rectus)",
+   "Orbital gyri",
+   "Orbital sulci (H-shaped orbital sulci)",
+   "Olfactory nerve (I)",
+   "Orbitofrontal branches of anterior cerebral artery"
+  ],
+  "refs": [
+   {
+    "title": "The depth of the olfactory sulcus is an indicator of congenital anosmia",
+    "authors": "Huart C et al.",
+    "year": 2011,
+    "pmid": "21868619"
+   },
+   {
+    "title": "Orbitofrontal sulci of the human and macaque monkey brain",
+    "authors": "Chiavaras MM et al.",
+    "year": 2000,
+    "pmid": "10842217"
+   },
+   {
+    "title": "Automatic parcellation of human cortical gyri and sulci using standard anatomical nomenclature",
+    "authors": "Destrieux C et al.",
+    "year": 2010,
+    "pmid": "20547229"
+   }
+  ]
+ },
+ "Gyrus rectus (straight gyrus)": {
+  "summary": "The gyrus rectus is the narrow, straight strip of cortex along the medial edge of the orbital surface of the frontal lobe, between the olfactory sulcus and the midline. It curves onto the medial surface of the hemisphere, where it becomes continuous with the ventromedial prefrontal cortex above the optic chiasm.",
+  "why": "It is the ventral face of the ventromedial prefrontal cortex, the region that attaches feeling to value and lets past emotional outcomes guide present choices. It is also the piece of frontal lobe that surgeons most often remove to reach an anterior communicating artery aneurysm, which has made it a natural experiment in how much of this cortex we can spare.",
+  "function": "Cytoarchitecturally the gyrus is Brodmann areas 11 and 14, granular orbital cortex that becomes thinner and less laminated toward its posterior end near the subcallosal area. It belongs to the medial prefrontal network described by Price, which is wired to the hypothalamus, periaqueductal grey, amygdala and ventral striatum rather than to sensory cortex. Its job is to represent the value of goals and to translate that value into autonomic and motivational output: heart rate, skin conductance, appetite and approach.\n\nIn imaging, activity here tracks the subjective value of whatever is on offer, whether food, money or social approval, on a common scale that allows unlike options to be compared. It is also part of the default network engaged in self-referential thought and in imagining future outcomes, and it contributes to fear extinction by damping amygdala output.",
+  "lesion": "Ventromedial prefrontal damage that includes the gyrus rectus bilaterally produces the profile studied by Damasio's group: preserved intellect and knowledge of social rules but poor real-life decisions, flattened emotional responses, absent anticipatory skin conductance before risky choices and a failure to learn from punishment. Phineas Gage's iron passed through this region on the left. Unilateral resection of one gyrus rectus during aneurysm surgery is usually well tolerated; studies of aneurysm patients find little or no lasting cognitive difference between those with and without resection, although subtle olfactory and executive changes have been reported.\n\nThe gyrus is compressed by olfactory groove and planum sphenoidale meningiomas, contused in frontal head injuries, and infarcted by orbitofrontal branches of the anterior cerebral artery, usually with the rest of the medial frontal lobe. Subarachnoid haemorrhage from an anterior communicating artery aneurysm damages it together with the basal forebrain, producing the amnesia and confabulation typical of that rupture.",
+  "connections": {
+   "inputs": [
+    "Amygdaloid body",
+    "Mediodorsal nucleus",
+    "Hippocampus",
+    "Temporal pole",
+    "Olfactory nerve (I)",
+    "Uncinate fasciculus"
+   ],
+   "outputs": [
+    "Hypothalamus",
+    "Nucleus accumbens",
+    "Amygdaloid body",
+    "Cingulate gyrus and sulcus (Middle anterior part)",
+    "Septal nuclei"
+   ]
+  },
+  "facts": [
+   "The name means straight gyrus; it is one of the few convolutions with a name that describes its shape rather than its position or an anatomist.",
+   "Skin conductance to emotionally charged pictures falls to almost nothing after ventromedial prefrontal damage even though patients describe the pictures accurately, the observation behind the somatic marker hypothesis.",
+   "Neurosurgeons deliberately remove the posterior gyrus rectus to expose anterior communicating artery aneurysms, a practice that has been studied as a test of whether the region is functionally silent; it is not, but the deficits are subtle."
+  ],
+  "related": [
+   "Straight gyrus (Gyrus rectus)",
+   "Olfactory sulcus",
+   "Orbital gyri",
+   "Lateral orbitofrontal cortex",
+   "Anterior communicating artery",
+   "Orbitofrontal branches of anterior cerebral artery",
+   "Uncinate fasciculus",
+   "Amygdaloid body"
+  ],
+  "refs": [
+   {
+    "title": "Architectonic subdivision of the human orbital and medial prefrontal cortex",
+    "authors": "Ongür D et al.",
+    "year": 2003,
+    "pmid": "12692859"
+   },
+   {
+    "title": "Relationship between Gyrus Rectus Resection and Cognitive Impairment after Surgery for Ruptured Anterior Communicating Artery Aneurysms",
+    "authors": "Joo MS et al.",
+    "year": 2016,
+    "pmid": "27847765"
+   },
+   {
+    "title": "Architecture and morphology of the human ventromedial prefrontal cortex",
+    "authors": "Mackey S et al.",
+    "year": 2014,
+    "pmid": "25123211"
+   },
+   {
+    "title": "Insensitivity to future consequences following damage to human prefrontal cortex",
+    "authors": "Bechara A et al.",
+    "year": 1994,
+    "pmid": "8039375"
+   }
+  ]
+ },
+ "Suborbital sulcus (supraorbital or rostral sulcus)": {
+  "summary": "The suborbital sulcus is a roughly horizontal groove on the medial surface of the frontal lobe, running forward from beneath the genu of the corpus callosum toward the frontal pole. It lies between the medial part of the superior frontal gyrus above and the gyrus rectus and subcallosal region below, and corresponds to the superior rostral sulcus of classical anatomy.",
+  "why": "It is the main fold of the ventromedial prefrontal cortex and a useful landmark for the cortex that tracks subjective value and mood. Because its shape varies from brain to brain, it explains part of why value-related activity lands in slightly different places in different people.",
+  "function": "The sulcus separates two parts of the ventromedial prefrontal cortex: the dorsal bank belongs to Brodmann areas 32 and 10 on the medial frontal gyrus, and the ventral bank to area 14 on the gyrus rectus. Mackey and Petrides mapped the region and showed that a second, inferior rostral sulcus is often present below it, and that the cortex between the two is the core of the medial prefrontal network. Functional imaging places the peak of value-related activity, the signal that scales with how much a person wants an option, within or just above this sulcus, and its exact location shifts with the individual sulcal pattern. The cortex lining it is also part of the default network and is engaged when people think about themselves or imagine the future. Blood supply is from the anterior cerebral artery through its orbitofrontal and frontopolar branches.",
+  "lesion": "The sulcus has no lesion syndrome of its own; damage to the cortex around it is the ventromedial prefrontal syndrome of poor decision-making, blunted emotion and social disinhibition. Bilateral medial frontal infarction from anterior cerebral artery occlusion, ruptured anterior communicating artery aneurysms, frontal contusions and behavioural-variant frontotemporal dementia all affect this region. It is also the site of the subgenual and pregenual cortex whose overactivity is a consistent finding in major depression and which is targeted by deep brain stimulation for treatment-resistant cases.",
+  "connections": {
+   "inputs": [
+    "Amygdaloid body",
+    "Mediodorsal nucleus",
+    "Hippocampus",
+    "Temporal pole"
+   ],
+   "outputs": [
+    "Hypothalamus",
+    "Nucleus accumbens",
+    "Cingulate gyrus and sulcus (Middle anterior part)"
+   ]
+  },
+  "facts": [
+   "The same groove has been called suborbital, supraorbital and superior rostral by different atlases; the confusion arises because it lies above the orbit but below the orbital margin of the medial surface.",
+   "Whether a person has one or two rostral sulci predicts where their value-related brain activity will appear, one of the clearest cases of sulcal anatomy explaining functional variability.",
+   "The cortex just behind the sulcus, beneath the genu of the corpus callosum, was the first target of deep brain stimulation for depression in 2005."
+  ],
+  "related": [
+   "Straight gyrus (Gyrus rectus)",
+   "Superior frontal gyrus",
+   "Cingulate gyrus and sulcus (Middle anterior part)",
+   "Transverse frontopolar gyrus and sulcus",
+   "Orbitofrontal branches of anterior cerebral artery",
+   "Anterior cerebral artery"
+  ],
+  "refs": [
+   {
+    "title": "Architecture and morphology of the human ventromedial prefrontal cortex",
+    "authors": "Mackey S et al.",
+    "year": 2014,
+    "pmid": "25123211"
+   },
+   {
+    "title": "The Human Ventromedial Prefrontal Cortex: Sulcal Morphology and Its Influence on Functional Organization",
+    "authors": "Lopez-Persem A et al.",
+    "year": 2019,
+    "pmid": "30833514"
+   },
+   {
+    "title": "Automatic parcellation of human cortical gyri and sulci using standard anatomical nomenclature",
+    "authors": "Destrieux C et al.",
+    "year": 2010,
+    "pmid": "20547229"
+   }
+  ]
+ },
+ "Paracentral lobule and sulcus": {
+  "summary": "The paracentral lobule is the patch of cortex on the medial surface of the hemisphere where the precentral and postcentral gyri wrap over the top edge of the brain and join around the end of the central sulcus. It is bounded in front by the paracentral sulcus, behind by the marginal branch of the cingulate sulcus, and below by the cingulate sulcus.",
+  "why": "This is the motor and sensory cortex for the leg, foot and pelvic floor. It is why a stroke in the anterior cerebral artery can weaken one leg while sparing the arm and face, and why a tumour pressing on both sides of the midline can mimic spinal cord disease.",
+  "function": "The anterior part of the lobule is the medial continuation of Brodmann area 4, with area 6 in front of it; the posterior part continues areas 3, 1 and 2 and, further back, area 5. In Penfield's homunculus the toes, foot and leg hang over this medial edge, with the genitalia and anal sphincter represented lowest of all. Motor neurons here command the contralateral hip, knee, ankle and toes and contribute to voluntary control of the external urethral and anal sphincters; imaging during voluntary pelvic floor contraction and during the decision to void shows activation here, together with the supplementary motor area just in front.\n\nThe sensory half receives touch and proprioception from the leg and perineum via the ventral posterolateral thalamus and is the cortical end of the pathway for bladder and rectal fullness. The supplementary motor area, which lies immediately anterior on the medial superior frontal gyrus, feeds it the plans for gait and posture.",
+  "lesion": "Infarction of the anterior cerebral artery, whose paracentral branch supplies the lobule, causes weakness and sensory loss of the contralateral leg with relative sparing of the arm and face, often with urinary urgency or incontinence and, when the supplementary motor area is involved, a grasp reflex or alien limb. When both anterior cerebral arteries arise from one trunk (an azygos artery) or an anterior communicating aneurysm ruptures, both lobules infarct and the patient develops paraparesis with incontinence that looks like a spinal cord lesion. Parasagittal meningiomas pressing on both lobules produce the same picture slowly, a classic examination trap.\n\nSeizures arising here begin with twitching or tingling in the foot and may march up the leg (a Jacksonian march), and a postictal Todd's paresis of the leg can follow. Cortical stimulation of the lobule during surgery produces leg movement and sensation, and its position between the falx and the midline makes it vulnerable to compression by subdural haematoma in the interhemispheric fissure.",
+  "connections": {
+   "inputs": [
+    "Thalamus",
+    "Superior frontal gyrus",
+    "Superior parietal lobule",
+    "Precuneus",
+    "Superior thalamic radiation"
+   ],
+   "outputs": [
+    "Corticospinal tract",
+    "Putamen",
+    "Pons",
+    "Red nucleus",
+    "Thalamus"
+   ]
+  },
+  "facts": [
+   "The leg and foot are represented upside down at the top of the motor strip and spill onto the medial surface, which is why medial lesions weaken the leg and lateral lesions weaken the face and arm.",
+   "The perineum and genitalia lie at the very bottom of the lobule near the cingulate sulcus; stimulation there during surgery has evoked genital sensations, and seizures from this region can present as sexual auras.",
+   "Bilateral leg weakness with incontinence is a textbook mimic of spinal cord compression; the paracentral lobule is the reason a brain scan is needed before blaming the spine.",
+   "Wilder Penfield's homunculus was drawn from stimulating roughly four hundred awake patients at the Montreal Neurological Institute; the leg area he mapped medially is the paracentral lobule."
+  ],
+  "related": [
+   "Paracentral gyrus and sulcus",
+   "Paracentral sulcus",
+   "Precentral gyrus",
+   "Postcentral gyrus",
+   "Central sulcus",
+   "Cingulate sulcus (Marginal part)",
+   "Anterior cerebral artery",
+   "Callosomarginal artery"
+  ],
+  "refs": [
+   {
+    "title": "Spectrum of anterior cerebral artery territory infarction: clinical and MRI findings",
+    "authors": "Kumral E et al.",
+    "year": 2002,
+    "pmid": "12453077"
+   },
+   {
+    "title": "Anterior cerebral artery infarction: stroke mechanism and clinical-imaging study in 100 patients",
+    "authors": "Kang SY et al.",
+    "year": 2008,
+    "pmid": "18541871"
+   },
+   {
+    "title": "The neural control of micturition",
+    "authors": "Fowler CJ et al.",
+    "year": 2008,
+    "pmid": "18490916"
+   },
+   {
+    "title": "An automated labeling system for subdividing the human cerebral cortex on MRI scans into gyral based regions of interest",
+    "authors": "Desikan RS et al.",
+    "year": 2006,
+    "pmid": "16530430"
+   }
+  ]
+ },
+ "Pars opercularis": {
+  "summary": "The pars opercularis is the rearmost of the three parts of the inferior frontal gyrus, a block of cortex between the anterior ascending ramus of the lateral fissure and the inferior precentral sulcus. On the left it is the posterior half of Broca's area and it forms the frontal lip, or operculum, that hides the front of the insula.",
+  "why": "It is the cortex that Paul Broca identified in 1861 as the seat of articulate speech, the first convincing localisation of a mental function to a piece of brain. It remains central to how we assemble sentences and sequence the movements of speech, and its right-sided counterpart is a key brake on impulsive action.",
+  "function": "Cytoarchitecturally it is Brodmann area 44, a dysgranular cortex with a thin, broken layer IV, distinct from the fully granular area 45 in front of it. Its ventral premotor character shows in what it does: it holds the phonological and syntactic plan for an utterance and coordinates the sequencing of speech sounds. On the left, functional imaging engages it whenever sentence structure must be built or unpacked, when nonwords are rehearsed and during the planning of complex articulation. Stimulating it in awake surgery causes speech arrest without loss of comprehension.\n\nThe region is also the human homologue of macaque area F5, where mirror neurons were discovered, and it responds to observing and imitating hand and mouth actions. The right pars opercularis is repeatedly activated by stopping an action already begun and by attending to unexpected events, and it is an important node in networks for musical syntax and rhythm.",
+  "lesion": "A lesion confined to the pars opercularis produces a surprisingly mild and transient deficit: hesitant, effortful speech with mispronunciations (apraxia of speech) that improves over weeks. The full Broca's aphasia of non-fluent, agrammatic, effortful output with relatively preserved comprehension and poor repetition requires a larger lesion in the superior division of the middle cerebral artery that also takes the pars triangularis, the anterior insula, the lower precentral gyrus and the underlying white matter. Dronkers' MRI of Broca's original patient Leborgne, known as Tan because that was almost all he could say, showed exactly such a deep lesion extending far beyond the cortex Broca described.\n\nRight-sided damage impairs response inhibition on stop-signal tasks and blunts emotional prosody. The region is a target of stimulation mapping in every dominant-hemisphere tumour operation, and its resection is one of the principal risks of surgery for frontal opercular gliomas. Bilateral opercular lesions produce the Foix-Chavany-Marie syndrome, in which voluntary movement of the face, tongue and pharynx is lost while emotional movements such as laughing survive.",
+  "connections": {
+   "inputs": [
+    "Superior temporal gyrus",
+    "Supramarginal gyrus",
+    "Arcuate fasciculus",
+    "Superior longitudinal fasciculus III",
+    "Frontal aslant tract",
+    "Superior frontal gyrus",
+    "Thalamus"
+   ],
+   "outputs": [
+    "Precentral gyrus",
+    "Insula",
+    "Caudate nucleus",
+    "Putamen",
+    "Triangular part of inferior frontal gyrus",
+    "Corticobulbar tract"
+   ]
+  },
+  "facts": [
+   "Leborgne's brain was never cut; Broca preserved it whole in the Musée Dupuytren, which allowed a high-resolution MRI in 2007 to show that the lesion ran deep into the insula and basal ganglia.",
+   "Area 44 is larger on the left in most people, but the size of the difference varies enormously and a minority show the reverse, so asymmetry alone cannot predict language dominance.",
+   "The macaque homologue, area F5, contains the mirror neurons discovered by Rizzolatti's group, which fire both when the monkey grasps and when it watches someone else grasp.",
+   "Stimulating the left pars opercularis during awake surgery produces speech arrest but not loss of understanding, which surgeons use to define the margin of safe resection.",
+   "The frontal aslant tract, a white-matter bundle linking the pars opercularis to the supplementary motor area, was only characterised in 2012 and its damage causes reduced speech initiation and stuttering."
+  ],
+  "related": [
+   "Opercular part of inferior frontal gyrus",
+   "Triangular part of inferior frontal gyrus",
+   "Lat Fis-ant-Vertical",
+   "Precentral sulcus (inferior part)",
+   "Arcuate fasciculus",
+   "Frontal aslant tract",
+   "Superior temporal gyrus",
+   "Insula"
+  ],
+  "refs": [
+   {
+    "title": "Broca's region revisited: cytoarchitecture and intersubject variability",
+    "authors": "Amunts K et al.",
+    "year": 1999,
+    "pmid": "10441759"
+   },
+   {
+    "title": "Paul Broca's historic cases: high resolution MR imaging of the brains of Leborgne and Lelong",
+    "authors": "Dronkers NF et al.",
+    "year": 2007,
+    "pmid": "17405763"
+   },
+   {
+    "title": "Broca's area: nomenclature, anatomy, typology and asymmetry",
+    "authors": "Keller SS et al.",
+    "year": 2009,
+    "pmid": "19155059"
+   },
+   {
+    "title": "The brain basis of language processing: from structure to function",
+    "authors": "Friederici AD",
+    "year": 2011,
+    "pmid": "22013214"
+   },
+   {
+    "title": "Anterior opercular cortex lesions cause dissociated lower cranial nerve palsies and anarthria but no aphasia: Foix-Chavany-Marie syndrome and automatic voluntary dissociation revisited",
+    "authors": "Weller M",
+    "year": 1993,
+    "pmid": "7684439"
+   }
+  ]
+ },
+ "Lateral fissure, anterior vertical ramus": {
+  "summary": "The anterior vertical (ascending) ramus is a short branch of the lateral fissure that climbs from the fissure's stem up into the inferior frontal gyrus. It divides the pars triangularis in front from the pars opercularis behind and is usually one to two centimetres long.",
+  "why": "It is the landmark that defines Broca's area on the surface of the brain: the cortex in front of it is area 45, behind it area 44. Anyone reading a language map or planning surgery on the dominant frontal lobe uses this ramus to orient.",
+  "function": "The ramus is a fold, and its importance is as a boundary. Its anterior wall is granular area 45 and its posterior wall dysgranular area 44, and the cytoarchitectonic border between them usually lies in its depth, although Amunts and colleagues showed that the border can sit a centimetre either side of the fold. Together with the anterior horizontal ramus it often springs from a common stem, giving a Y or V shape whose lower point marks the front of the frontal operculum. The cortex lining both walls takes part in speech planning and grammatical processing on the left, and cortical branches of the middle cerebral artery (the prefrontal and precentral arteries) emerge from the fissure close to it.",
+  "lesion": "The ramus has no lesion syndrome of its own. Its clinical relevance is as a signpost: stimulation sites that arrest speech cluster just behind it, and gliomas that reach it are approached with awake language mapping. It is also a source of error, because in perhaps a fifth of brains it is absent, doubled, or accompanied by a diagonal sulcus that can be mistaken for it, shifting the apparent position of the pars opercularis. Left-right differences in its position and depth contribute to the asymmetry of Broca's region but do not on their own predict which hemisphere is dominant for language.",
+  "connections": {
+   "inputs": [
+    "Triangular part of inferior frontal gyrus"
+   ],
+   "outputs": [
+    "Opercular part of inferior frontal gyrus"
+   ]
+  },
+  "facts": [
+   "The anterior vertical and horizontal rami are the two short branches at the front of the sylvian fissure; the fissure's long posterior ramus is what most people picture when they think of the sylvian fissure.",
+   "A diagonal sulcus, described by Eberstaller in 1890, sometimes cuts across the pars opercularis and is a frequent cause of confusion with the ascending ramus in MRI atlases.",
+   "Broca's own description of Leborgne's lesion placed it in the posterior third of the inferior frontal gyrus, which is the cortex just behind this ramus."
+  ],
+  "related": [
+   "Lat Fis-ant-Vertical",
+   "Lat Fis-ant-Horizont",
+   "Opercular part of inferior frontal gyrus",
+   "Triangular part of inferior frontal gyrus",
+   "Inferior frontal gyrus",
+   "Lat Fis-post"
+  ],
+  "refs": [
+   {
+    "title": "Broca's area: nomenclature, anatomy, typology and asymmetry",
+    "authors": "Keller SS et al.",
+    "year": 2009,
+    "pmid": "19155059"
+   },
+   {
+    "title": "Morphology, morphometry and probability mapping of the pars opercularis of the inferior frontal gyrus: an in vivo MRI analysis",
+    "authors": "Tomaiuolo F et al.",
+    "year": 1999,
+    "pmid": "10510168"
+   },
+   {
+    "title": "Broca's region revisited: cytoarchitecture and intersubject variability",
+    "authors": "Amunts K et al.",
+    "year": 1999,
+    "pmid": "10441759"
+   }
+  ]
+ },
+ "Inferior frontal gyrus, orbital part (pars orbitalis)": {
+  "summary": "The pars orbitalis is the front and lowest part of the inferior frontal gyrus, lying beneath the anterior horizontal ramus of the lateral fissure and curving around the outer edge of the frontal lobe onto its orbital surface. It is the part of the gyrus that bridges the lateral prefrontal and orbitofrontal cortex.",
+  "why": "On the left it is the front end of the language cortex, the part concerned with choosing and combining meanings rather than sounds. It also anchors the ventral pathways that connect the frontal lobe to the temporal lobe, so it is a hub for meaning, emotion regulation and social judgement.",
+  "function": "The pars orbitalis corresponds to Brodmann area 47, a granular prefrontal cortex with a clear layer IV, continuous below with orbital area 11 and behind with area 45. Functional work distinguishes a gradient along the inferior frontal gyrus: the back handles phonology and articulation, the middle syntax, and the pars orbitalis semantic selection and control. When a person must pick one meaning from several (choosing a verb to go with a noun, resolving an ambiguous word, retrieving a weakly associated concept), the left pars orbitalis is engaged, and Hagoort's unification model places it at the semantic end of a combinatorial system spanning the gyrus. It shows similar engagement for the structure of music, and on the right for the emotional and pragmatic content of speech.\n\nAnatomically it is the frontal terminus of the uncinate fasciculus from the temporal pole and of the ventral inferior fronto-occipital fasciculus from posterior temporal and occipital cortex, a pathway that carries word meaning independently of the arcuate fasciculus. It also connects with the amygdala and orbitofrontal cortex, and its ventrolateral prefrontal position gives it a role in deliberately reappraising emotional stimuli.",
+  "lesion": "Isolated infarction is unusual because the orbitofrontal branch of the middle cerebral artery is small and there is overlap with anterior cerebral supply; damage usually accompanies a larger superior-division stroke. Left-sided lesions add difficulty with word retrieval and with semantic decisions to the picture of Broca's aphasia and can produce a transcortical motor aphasia in which repetition is spared but spontaneous speech is sparse. The region atrophies in the nonfluent and semantic variants of primary progressive aphasia and in behavioural-variant frontotemporal dementia, and it is contused when the frontal lobe strikes the sphenoid ridge in head injury. Stimulation of the left pars orbitalis during surgery produces anomia rather than the outright speech arrest seen further back.",
+  "connections": {
+   "inputs": [
+    "Temporal pole",
+    "Middle temporal gyrus",
+    "Uncinate fasciculus",
+    "Inferior fronto-occipital fasciculus",
+    "Mediodorsal nucleus",
+    "Amygdaloid body"
+   ],
+   "outputs": [
+    "Triangular part of inferior frontal gyrus",
+    "Lateral orbitofrontal cortex",
+    "Caudate nucleus",
+    "Amygdaloid body"
+   ]
+  },
+  "facts": [
+   "Area 47 has a proper granular layer IV, unlike area 44 behind it, which is one of the reasons the inferior frontal gyrus is not one uniform Broca's area but a series of distinct cortices.",
+   "The pars orbitalis is where the lateral prefrontal cortex meets the orbital surface, so it belongs to both the language network and the reward network depending on which connections you follow.",
+   "Direct tractography from the pars orbitalis reaches the temporal pole through the uncinate fasciculus, a pathway whose surgical division causes surprisingly little language loss, illustrating that meaning has more than one route to the frontal lobe."
+  ],
+  "related": [
+   "Orbital part of inferior frontal gyrus",
+   "Triangular part of inferior frontal gyrus",
+   "Lat Fis-ant-Horizont",
+   "Orbital sulci (Lateral Orbital sulcus)",
+   "Uncinate fasciculus",
+   "Inferior fronto-occipital fasciculus",
+   "Temporal pole"
+  ],
+  "refs": [
+   {
+    "title": "On Broca, brain, and binding: a new framework",
+    "authors": "Hagoort P",
+    "year": 2005,
+    "pmid": "16054419"
+   },
+   {
+    "title": "Functional MRI of language: new approaches to understanding the cortical organization of semantic processing",
+    "authors": "Bookheimer S",
+    "year": 2002,
+    "pmid": "12052907"
+   },
+   {
+    "title": "Connectivity-Based Parcellation of Broca's Area",
+    "authors": "Anwander A et al.",
+    "year": 2007,
+    "pmid": "16707738"
+   },
+   {
+    "title": "Broca's area: nomenclature, anatomy, typology and asymmetry",
+    "authors": "Keller SS et al.",
+    "year": 2009,
+    "pmid": "19155059"
+   }
+  ]
+ },
+ "Inferior frontal gyrus, triangular part (pars triangularis)": {
+  "summary": "The pars triangularis is the middle part of the inferior frontal gyrus, a wedge of cortex whose apex points down into the lateral fissure between its anterior horizontal and anterior vertical rami. On the left it is the front half of Broca's area.",
+  "why": "It is the part of Broca's area concerned with meaning and grammar rather than the mechanics of articulation, and its size asymmetry is one of the few anatomical features shown to line up with which hemisphere controls language. It is one of the first regions to atrophy in the nonfluent form of primary progressive aphasia.",
+  "function": "The pars triangularis is Brodmann area 45, a granular cortex with a well-formed layer IV that distinguishes it from area 44 behind it. On the left it is engaged when a speaker must retrieve words under competition, judge whether a sentence is grammatical, or select among several meanings; Thompson-Schill's work showed that its activity scales with the amount of selection required rather than with the number of items retrieved. It contributes to verbal fluency, to verbal working memory rehearsal and to reading, and it forms part of the ventral language stream that reaches the temporal lobe through the extreme capsule and inferior fronto-occipital fasciculus.\n\nOn the right the same cortex helps process the melody and emotion of speech and participates in inhibitory control. Foundas and colleagues found that in patients tested with intracarotid amobarbital (the Wada test), the pars triangularis was larger in the hemisphere that turned out to be dominant for language, one of the few structural asymmetries with a direct functional correlate at the individual level.",
+  "lesion": "Damage rarely spares neighbouring cortex, and the syndrome is Broca's aphasia when the pars opercularis, anterior insula and underlying white matter are also involved: halting, telegraphic speech, impaired repetition, and comprehension that is good for single words but falters on grammatically complex sentences. A lesion limited to the pars triangularis and surrounding prefrontal cortex tends to produce transcortical motor aphasia, in which spontaneous speech is sparse and effortful yet the patient can repeat sentences fluently, because the arcuate pathway to the posterior speech areas is intact. Stimulation in awake surgery causes anomia and semantic paraphasias.\n\nThe region is supplied by the prefrontal branch of the superior division of the middle cerebral artery. It is an early site of atrophy in nonfluent-agrammatic primary progressive aphasia, a frontotemporal lobar degeneration, and shows altered activation and reduced asymmetry in developmental stuttering.",
+  "connections": {
+   "inputs": [
+    "Middle temporal gyrus",
+    "Superior temporal gyrus",
+    "Inferior fronto-occipital fasciculus",
+    "Arcuate fasciculus",
+    "Mediodorsal nucleus",
+    "Rostral middle frontal gyrus"
+   ],
+   "outputs": [
+    "Opercular part of inferior frontal gyrus",
+    "Orbital part of inferior frontal gyrus",
+    "Caudate nucleus",
+    "Precentral gyrus"
+   ]
+  },
+  "facts": [
+   "Wada-tested patients with a larger left pars triangularis were almost always left-dominant for language, and the rare person with a larger right one was right-dominant, in Foundas' 1996 series.",
+   "Areas 44 and 45 differ not only in cytoarchitecture but in receptor density; area 45 has more receptors of the kind associated with granular association cortex.",
+   "The triangle is bounded by two short branches of the sylvian fissure that often share a common stem, so the apex of the pars triangularis points at the front of the insula."
+  ],
+  "related": [
+   "Triangular part of inferior frontal gyrus",
+   "Opercular part of inferior frontal gyrus",
+   "Orbital part of inferior frontal gyrus",
+   "Lat Fis-ant-Vertical",
+   "Lat Fis-ant-Horizont",
+   "Inferior frontal sulcus",
+   "Arcuate fasciculus",
+   "Inferior fronto-occipital fasciculus"
+  ],
+  "refs": [
+   {
+    "title": "Broca's region revisited: cytoarchitecture and intersubject variability",
+    "authors": "Amunts K et al.",
+    "year": 1999,
+    "pmid": "10441759"
+   },
+   {
+    "title": "Pars triangularis asymmetry and language dominance",
+    "authors": "Foundas AL et al.",
+    "year": 1996,
+    "pmid": "8570622"
+   },
+   {
+    "title": "Role of left inferior prefrontal cortex in retrieval of semantic knowledge: a reevaluation",
+    "authors": "Thompson-Schill SL et al.",
+    "year": 1997,
+    "pmid": "9405692"
+   },
+   {
+    "title": "Broca's area: nomenclature, anatomy, typology and asymmetry",
+    "authors": "Keller SS et al.",
+    "year": 2009,
+    "pmid": "19155059"
+   }
+  ]
+ },
+ "Precentral gyrus": {
+  "summary": "The precentral gyrus is the ridge of cortex immediately in front of the central sulcus, running from the lateral fissure up over the top of the hemisphere onto its medial surface. It contains the primary motor cortex, the origin of the direct pathway from cortex to spinal cord.",
+  "why": "This is the strip that Fritsch and Hitzig, Ferrier and Penfield showed can be stimulated to move a specific part of the body, and it gives humans and other primates their dexterous, individually controlled fingers. A stroke here is the commonest cause of hemiparesis, and a seizure here produces the classic Jacksonian march.",
+  "function": "The anterior bank of the central sulcus and the posterior crown of the gyrus are Brodmann area 4, agranular cortex whose layer V holds the giant Betz cells, the largest neurons in the human cortex. In front of area 4 the gyrus carries area 6 (premotor and, laterally, ventral premotor cortex). Geyer's group split area 4 into a posterior 4p in the sulcus, with lower stimulation thresholds and stronger sensory feedback, and an anterior 4a on the crown. Around a million axons leave the cortex in the corticospinal tract; Betz cells contribute only a few percent of them, but their fast, direct connections to spinal motor neurons underpin fractionated finger movement.\n\nThe body is mapped upside down and distorted: leg and foot on the medial surface, trunk and shoulder at the top, the hand at a knob-shaped bulge that Yousry identified on MRI, and the face, tongue and larynx laterally near the sylvian fissure. The hand and mouth have huge territories because they need fine control. Recent high-resolution imaging shows that the effector regions are interleaved with narrower zones connected to planning and autonomic networks, so the strip is not a single continuous homunculus. Inputs arrive from the ventral lateral thalamus (relaying cerebellar and pallidal output), the somatosensory cortex, premotor and supplementary motor areas and the parietal lobe; outputs go to the spinal cord, brainstem motor nuclei, striatum, red nucleus, pontine nuclei and the reticular formation.",
+  "lesion": "Infarction of the middle cerebral artery's precentral and central branches weakens the contralateral face and arm, sparing the leg, which is supplied by the anterior cerebral artery via the paracentral lobule. Cortical lesions produce loss of fine, fractionated movement more than loss of power, an initially flaccid limb that later develops spasticity, brisk reflexes and an extensor plantar response, and often a lower-face weakness that spares the forehead. Small infarcts of the hand knob mimic a peripheral radial or ulnar nerve palsy and are a well-known diagnostic trap. Betz cells degenerate in amyotrophic lateral sclerosis, producing the upper motor neuron half of that disease, and in primary lateral sclerosis.\n\nSeizures arising here begin in one part of the body, most often the thumb or the corner of the mouth, and march along the homunculus as the discharge spreads, the sequence Hughlings Jackson described in the 1870s; epilepsia partialis continua is a relentless focal version. A postictal Todd's paresis lasts hours. The gyrus is mapped by direct stimulation during tumour surgery and by transcranial magnetic stimulation, and it is the cortical source used by brain-computer interfaces to restore movement in paralysed patients.",
+  "connections": {
+   "inputs": [
+    "Thalamus",
+    "Postcentral gyrus",
+    "Caudal middle frontal gyrus",
+    "Superior frontal gyrus",
+    "Superior parietal lobule",
+    "Superior thalamic radiation",
+    "Dentatorubrothalamic tract"
+   ],
+   "outputs": [
+    "Corticospinal tract",
+    "Corticobulbar tract",
+    "Pyramid of medulla oblongata",
+    "Putamen",
+    "Red nucleus",
+    "Pons",
+    "Corticopontine tract (frontal)",
+    "Thalamus"
+   ]
+  },
+  "facts": [
+   "Fritsch and Hitzig produced limb movements by electrically stimulating a dog's frontal cortex in 1870, on a dressing table in Hitzig's home, overturning the belief that cortex was inexcitable.",
+   "Vladimir Betz described the giant pyramidal cells in 1874; a human hemisphere has only around thirty to forty thousand of them, though each can be over 100 micrometres across.",
+   "The hand area forms an omega- or epsilon-shaped knob on the precentral gyrus that is visible on an axial MRI slice and is used daily by radiologists to find the motor cortex.",
+   "Penfield's 1937 homunculus came from stimulating awake patients at the Montreal Neurological Institute; the cartoon with enormous hands and lips has been reproduced in nearly every neuroscience textbook since.",
+   "Only about three percent of corticospinal axons come from Betz cells, but these are the fibres that make direct contact with motor neurons for the fingers, a connection found only in primates with dexterous hands."
+  ],
+  "related": [
+   "Central sulcus",
+   "Postcentral gyrus",
+   "Precentral sulcus (Superior part)",
+   "Precentral sulcus (inferior part)",
+   "Paracentral gyrus and sulcus",
+   "Corticospinal tract",
+   "Corticobulbar tract",
+   "Middle cerebral artery (M1-segment)"
+  ],
+  "refs": [
+   {
+    "title": "Localization of the motor hand area to a knob on the precentral gyrus. A new landmark",
+    "authors": "Yousry TA et al.",
+    "year": 1997,
+    "pmid": "9055804"
+   },
+   {
+    "title": "Two different areas within the primary motor cortex of man",
+    "authors": "Geyer S et al.",
+    "year": 1996,
+    "pmid": "8752272"
+   },
+   {
+    "title": "Descending pathways in motor control",
+    "authors": "Lemon RN",
+    "year": 2008,
+    "pmid": "18558853"
+   },
+   {
+    "title": "A somato-cognitive action network alternates with effector regions in motor cortex",
+    "authors": "Gordon EM et al.",
+    "year": 2023,
+    "pmid": "37076628"
+   }
+  ]
+ },
+ "Precentral sulcus, inferior part": {
+  "summary": "The inferior precentral sulcus is the lower segment of the sulcus that runs in front of the precentral gyrus, roughly parallel to the central sulcus. It separates the motor strip behind from the pars opercularis and the caudal middle frontal gyrus in front, and it is usually cut off from the superior segment by a bridge of cortex.",
+  "why": "Its posterior wall is ventral premotor cortex and its junction with the inferior frontal sulcus houses the inferior frontal junction, a region implicated in switching between tasks and in controlling speech. It is the boundary between Broca's area and the face-and-hand part of the motor cortex.",
+  "function": "The sulcus is the anterior boundary of Brodmann area 4 and 6 on the lateral convexity; area 6 in its posterior bank is the ventral premotor cortex, which plans grasping and mouth movements and contains the human counterpart of the macaque grasp-related area F5. At its upper end the sulcus meets the inferior frontal sulcus at the inferior frontal junction, a strip of cortex that functional imaging consistently activates when rules change, when attention must be redirected, or when a prepotent response is withheld. Germann and colleagues showed that the inferior precentral sulcus is a stable landmark whose lower end reaches the sylvian fissure in most brains, and the inferior frontal junction lies within the sulcal depth rather than on a gyral surface. Stimulation of the cortex around the sulcus during awake surgery produces speech arrest, face movement or anarthria depending on the exact site, so it is one of the most carefully mapped folds in tumour surgery. Branches of the middle cerebral artery (the precentral artery) run within it.",
+  "lesion": "Lesions here rarely respect the sulcus. Infarcts of the precentral branch of the middle cerebral artery damage both walls and cause contralateral face and hand weakness together with dysarthria and, on the left, apraxia of speech. Damage to the inferior frontal junction impairs task switching and the ability to suppress habitual responses without producing frank aphasia or paresis. Tumour resection that crosses the sulcus posteriorly risks the motor strip, which is why intraoperative mapping treats the sulcus as the boundary of the eloquent zone.",
+  "connections": {
+   "inputs": [
+    "Opercular part of inferior frontal gyrus",
+    "Supramarginal gyrus",
+    "Superior longitudinal fasciculus III",
+    "Thalamus"
+   ],
+   "outputs": [
+    "Precentral gyrus",
+    "Corticospinal tract",
+    "Putamen"
+   ]
+  },
+  "facts": [
+   "The precentral sulcus is nearly always in two pieces, superior and inferior, separated by a gyral bridge; a single continuous sulcus is the exception.",
+   "The inferior frontal junction, a cognitive control region identified from meta-analyses of imaging studies, sits in the depth of this sulcus where it meets the inferior frontal sulcus.",
+   "The lower end of the inferior precentral sulcus usually opens into the sylvian fissure, separating the frontal operculum in front of it from the subcentral gyrus behind."
+  ],
+  "related": [
+   "Precentral sulcus (inferior part)",
+   "Precentral sulcus (Superior part)",
+   "Precentral gyrus",
+   "Opercular part of inferior frontal gyrus",
+   "Inferior frontal sulcus",
+   "Caudal middle frontal gyrus",
+   "Central sulcus"
+  ],
+  "refs": [
+   {
+    "title": "Precentral sulcal complex of the human brain: morphology and statistical probability maps",
+    "authors": "Germann J et al.",
+    "year": 2005,
+    "pmid": "16261537"
+   },
+   {
+    "title": "Anatomical organization of the eye fields in the human and non-human primate frontal cortex",
+    "authors": "Amiez C et al.",
+    "year": 2009,
+    "pmid": "19665515"
+   },
+   {
+    "title": "Automatic parcellation of human cortical gyri and sulci using standard anatomical nomenclature",
+    "authors": "Destrieux C et al.",
+    "year": 2010,
+    "pmid": "20547229"
+   }
+  ]
+ },
+ "Rostral middle frontal gyrus": {
+  "summary": "The rostral middle frontal gyrus is the front two-thirds of the middle frontal gyrus, running from the caudal premotor part forward to the frontal pole between the superior and inferior frontal sulci. It is the main surface of the dorsolateral prefrontal cortex.",
+  "why": "This is the cortex that holds information in mind and uses it to guide behaviour: working memory, planning, rule-following and flexible switching. It is the classical seat of executive function, the region whose damage produces the disorganised, perseverative frontal patient, and the standard target of magnetic stimulation for depression.",
+  "function": "The gyrus contains Brodmann areas 9 and 46 and the transitional area 9/46 described by Petrides and Pandya, all granular association cortex with a prominent layer IV; area 46 has the densest granular layer and lies around the middle frontal sulcus in many brains. Goldman-Rakic's recordings in the equivalent macaque region around the principal sulcus found neurons that keep firing through a delay while a monkey remembers where a target was, the cellular signature of working memory. In humans the region is engaged whenever information must be maintained and manipulated, whenever a rule or goal must override habit, and during planning, reasoning and attention to novelty. Miller and Cohen's account casts it as the source of a bias signal that configures the rest of the brain for the current task.\n\nThe left side is more engaged by verbal material and the right by spatial material, and both cooperate with the parietal lobe through the second branch of the superior longitudinal fasciculus and with the caudate nucleus through a frontal-subcortical loop that returns via the mediodorsal thalamus. It is one of the last cortical regions to mature, with synaptic pruning and myelination continuing into the mid-twenties.",
+  "lesion": "Dorsolateral prefrontal damage produces the dysexecutive syndrome: patients perseverate on the Wisconsin Card Sorting Test, generate few words in fluency tasks, cannot organise multistep activities, lose track of what they were doing, and become apathetic and concrete in their thinking, all with intact basic perception, language and memory retrieval; Milner's studies of frontal lobectomy patients in the 1960s established the card-sorting deficit. Bilateral lesions are far more disabling than unilateral ones. The region is damaged by superior-division middle cerebral artery strokes, by watershed infarcts on its upper border with the anterior cerebral territory, by frontal gliomas and by head injury, and it atrophies in frontotemporal dementia and shows reduced activation in schizophrenia.\n\nBecause hypoactivity of the left dorsolateral prefrontal cortex is a consistent finding in depression, high-frequency repetitive transcranial magnetic stimulation over this gyrus, first tried by George in 1995, became an approved treatment for medication-resistant depression in 2008.",
+  "connections": {
+   "inputs": [
+    "Angular gyrus",
+    "Superior parietal lobule",
+    "Superior temporal gyrus",
+    "Mediodorsal nucleus",
+    "Cingulate gyrus and sulcus (Middle anterior part)",
+    "Superior longitudinal fasciculus II",
+    "Hippocampus"
+   ],
+   "outputs": [
+    "Caudal middle frontal gyrus",
+    "Caudate nucleus",
+    "Triangular part of inferior frontal gyrus",
+    "Superior frontal gyrus",
+    "Thalamus"
+   ]
+  },
+  "facts": [
+   "Delay-period neurons in the monkey prefrontal cortex, which fire for seconds while a remembered location is held in mind, were described by Fuster and by Goldman-Rakic and remain the best cellular model of working memory.",
+   "Areas 9 and 46 vary in position by more than a centimetre between individuals, so that the same stereotaxic coordinate may fall in different cytoarchitectonic areas in different people.",
+   "The Wisconsin Card Sorting Test, invented in 1948, became the classic frontal lobe test after Brenda Milner showed that patients with dorsolateral frontal excisions kept sorting by an old rule despite being told they were wrong.",
+   "Prefrontal grey matter continues to thin through adolescence as synapses are pruned, and this gyrus is among the last to reach adult structure.",
+   "In the standard clinical protocol the stimulation coil for depression is placed over this gyrus by measuring five or six centimetres forward from the motor hand area."
+  ],
+  "related": [
+   "Middle frontal gyrus",
+   "Caudal middle frontal gyrus",
+   "Superior frontal sulcus",
+   "Inferior frontal sulcus",
+   "Transverse frontopolar gyrus and sulcus",
+   "Superior longitudinal fasciculus II",
+   "Caudate nucleus",
+   "Mediodorsal nucleus"
+  ],
+  "refs": [
+   {
+    "title": "Dorsolateral prefrontal cortex: comparative cytoarchitectonic analysis in the human and the macaque brain and corticocortical connection patterns",
+    "authors": "Petrides M et al.",
+    "year": 1999,
+    "pmid": "10103094"
+   },
+   {
+    "title": "An integrative theory of prefrontal cortex function",
+    "authors": "Miller EK et al.",
+    "year": 2001,
+    "pmid": "11283309"
+   },
+   {
+    "title": "Cytoarchitectonic definition of prefrontal areas in the normal human cortex: II. Variability in locations of areas 9 and 46 and relationship to the Talairach Coordinate System",
+    "authors": "Rajkowska G et al.",
+    "year": 1995,
+    "pmid": "7580125"
+   },
+   {
+    "title": "Daily repetitive transcranial magnetic stimulation (rTMS) improves mood in depression",
+    "authors": "George MS et al.",
+    "year": 1995,
+    "pmid": "8547583"
+   }
+  ]
+ },
+ "Transverse frontopolar gyri and sulci": {
+  "summary": "The transverse frontopolar gyri are the small convolutions that run crosswise over the tip of the frontal lobe, where the superior, middle and inferior frontal gyri converge. Together with the short sulci between them they make up the frontal pole, Brodmann area 10.",
+  "why": "Area 10 is the most anterior cortex in the brain and, by proportion, one of the most expanded in humans. It is engaged when we juggle several goals at once, remember to do something later, or evaluate our own thoughts, capacities that are hard to test and easy to lose without anyone noticing.",
+  "function": "The frontopolar cortex is granular prefrontal cortex with the lowest neuronal density of any human cortical area and unusually wide spacing between cell bodies, which leaves room for extensive dendritic branching and long-range connections. Semendeferi's comparative study found that it is relatively larger and more sparsely packed in humans than in apes. It connects almost exclusively with other association cortices (other prefrontal areas, the temporal pole, cingulate and retrosplenial cortex) rather than with sensory or motor regions, and it sits at the top of the prefrontal hierarchy in models of cognitive control.\n\nFunctionally it is recruited when a main task must be held in abeyance while a subgoal is pursued (branching or multitasking), when an intention must be kept for later execution (prospective memory), when two abstract relations must be compared, and when people reflect on their own mental states. Burgess's gateway hypothesis proposes that the lateral pole biases attention toward the outside world and the medial pole toward internally generated thought. Blood comes from the frontopolar branch of the anterior cerebral artery medially and from orbitofrontal branches of the middle cerebral artery laterally.",
+  "lesion": "Damage to the frontal pole leaves conventional neuropsychological tests, and even many executive tests, intact, which is why the syndrome was long overlooked. What fails is real-world organisation: patients cannot keep several errands going at once, forget intentions they formed minutes earlier, and perform poorly on multitasking assessments such as the Six Elements Test even when each element alone is easy. Social judgement and the ability to take another person's perspective may also suffer.\n\nThe pole is the part of the brain most often bruised in head injury, because it strikes the inner surface of the frontal bone in deceleration, and it lies in a border zone between anterior and middle cerebral artery territories. It atrophies early in behavioural-variant frontotemporal dementia and is damaged by frontal meningiomas and by subfrontal surgical approaches.",
+  "connections": {
+   "inputs": [
+    "Rostral middle frontal gyrus",
+    "Superior frontal gyrus",
+    "Temporal pole",
+    "Cingulate gyrus and sulcus (Middle anterior part)",
+    "Mediodorsal nucleus",
+    "Uncinate fasciculus"
+   ],
+   "outputs": [
+    "Rostral middle frontal gyrus",
+    "Lateral orbitofrontal cortex",
+    "Cingulate gyrus and sulcus (Middle anterior part)",
+    "Caudate nucleus"
+   ]
+  },
+  "facts": [
+   "Area 10 has fewer neurons per unit volume than any other cortical area in the human brain, and the extra space is filled by dendrites and connections rather than by cell bodies.",
+   "The human frontal pole occupies about twice the proportion of the brain that it does in chimpanzees, one of the clearest regional expansions in primate evolution.",
+   "Frontal pole damage can be invisible on standard IQ and executive testing yet devastating at work, a discrepancy that led to purpose-built multitasking tests in the 1990s.",
+   "The gyri are called transverse because they run across the pole at right angles to the three longitudinal frontal gyri that feed into them."
+  ],
+  "related": [
+   "Transverse frontopolar gyrus and sulcus",
+   "Rostral middle frontal gyrus",
+   "Superior frontal gyrus",
+   "Orbital gyri (Frontomarginal gyrus and sulcus)",
+   "Suborbital sulcus (supraorbital or rostral sulcus)",
+   "Anterior cerebral artery"
+  ],
+  "refs": [
+   {
+    "title": "Prefrontal cortex in humans and apes: a comparative study of area 10",
+    "authors": "Semendeferi K et al.",
+    "year": 2001,
+    "pmid": "11241188"
+   },
+   {
+    "title": "Anterior prefrontal cortex: insights into function from anatomy and neuroimaging",
+    "authors": "Ramnani N et al.",
+    "year": 2004,
+    "pmid": "14976518"
+   },
+   {
+    "title": "The role of the anterior prefrontal cortex in human cognition",
+    "authors": "Koechlin E et al.",
+    "year": 1999,
+    "pmid": "10335843"
+   },
+   {
+    "title": "The gateway hypothesis of rostral prefrontal cortex (area 10) function",
+    "authors": "Burgess PW et al.",
+    "year": 2007,
+    "pmid": "17548231"
+   }
+  ]
+ },
+ "Inferior frontal sulcus": {
+  "summary": "The inferior frontal sulcus is the long groove on the lateral surface of the frontal lobe that separates the middle frontal gyrus above from the inferior frontal gyrus below. It runs forward from the precentral sulcus toward the frontal pole and is usually broken into two or three segments.",
+  "why": "It is the upper boundary of Broca's area and the fold along which the dorsolateral prefrontal cortex meets the ventrolateral prefrontal cortex. Its variability from person to person is one of the main reasons language activations scatter when brains are averaged.",
+  "function": "The sulcus separates two different kinds of cortex. Its upper bank belongs to the dorsolateral areas 9 and 46, concerned with working memory and rule use; its lower bank is the top of areas 44 and 45, concerned with language and semantic control. Its depth is one to two centimetres. Its posterior end usually joins the inferior precentral sulcus at the inferior frontal junction, a region engaged in task switching and in inhibiting responses. Functional imaging shows that the cortex in and around the posterior sulcus is active during verbal working memory and syntactic processing, and Juch and colleagues documented that the sulcus's course and segmentation differ enough between individuals to shift language activations by a centimetre or more. Prefrontal branches of the middle cerebral artery run along it.",
+  "lesion": "There is no distinct syndrome of the sulcus itself; lesions of the cortex around its posterior end produce combinations of dysexecutive deficits and mild language difficulty, and superior-division middle cerebral artery infarcts damage both banks. Its main clinical use is as a landmark: in tumour surgery it marks the upper limit of the classical language cortex on the left, and in stimulation mapping the sites that produce speech arrest lie below it while sites that disturb working memory lie above.",
+  "connections": {
+   "inputs": [
+    "Rostral middle frontal gyrus",
+    "Caudal middle frontal gyrus"
+   ],
+   "outputs": [
+    "Triangular part of inferior frontal gyrus",
+    "Opercular part of inferior frontal gyrus"
+   ]
+  },
+  "facts": [
+   "The sulcus is continuous in only a minority of brains; most people have it in two or three pieces separated by small gyral bridges.",
+   "The junction of the inferior frontal and precentral sulci is one of the most reliably activated sites in cognitive control experiments, yet it has no name in classical anatomy.",
+   "In macaques the corresponding boundary between dorsal and ventral prefrontal cortex is the principal sulcus, which lies much further forward relative to the arcuate sulcus."
+  ],
+  "related": [
+   "Inferior frontal sulcus",
+   "Middle frontal gyrus",
+   "Inferior frontal gyrus",
+   "Rostral middle frontal gyrus",
+   "Triangular part of inferior frontal gyrus",
+   "Precentral sulcus (inferior part)",
+   "Superior frontal sulcus"
+  ],
+  "refs": [
+   {
+    "title": "Anatomical variability of the lateral frontal lobe surface: implication for intersubject variability in language neuroimaging",
+    "authors": "Juch H et al.",
+    "year": 2005,
+    "pmid": "15627592"
+   },
+   {
+    "title": "Broca's region revisited: cytoarchitecture and intersubject variability",
+    "authors": "Amunts K et al.",
+    "year": 1999,
+    "pmid": "10441759"
+   },
+   {
+    "title": "Automatic parcellation of human cortical gyri and sulci using standard anatomical nomenclature",
+    "authors": "Destrieux C et al.",
+    "year": 2010,
+    "pmid": "20547229"
+   }
+  ]
+ },
+ "Lateral orbital sulcus": {
+  "summary": "The lateral orbital sulcus is the outermost groove of the orbital surface of the frontal lobe, running from front to back near the lateral edge where the orbital surface turns up into the inferior frontal gyrus. It separates the lateral orbital gyrus on its medial side from the pars orbitalis and the lower rim of the frontal convexity on its lateral side.",
+  "why": "It marks the transition from orbital reward-and-value cortex to the lateral prefrontal cortex of language and control, and it is one of the sulci that Brodmann used to mark the border of area 47.",
+  "function": "The sulcus is one of the four principal orbital sulci: the medial (olfactory) sulcus, the medial and lateral orbital sulci, and the transverse orbital sulcus that links the latter two into the H-shaped pattern. Chiavaras and Petrides found the lateral orbital sulcus to be one of the most consistent of these, present in almost every hemisphere, and in the macaque it marks the border between orbital area 13 and lateral area 12. In humans the cortex lining it belongs to area 47/12 on the lateral wall and area 11 on the medial wall. Functionally the lateral orbital region is engaged by punishment and by the need to change a response that no longer pays, whereas the medial orbital cortex tracks reward, so the sulcus roughly divides these two orbital functions. The lateral orbitofrontal artery, the first cortical branch of the middle cerebral artery, runs across the region.",
+  "lesion": "The sulcus has no lesion syndrome of its own. Damage to the lateral orbital cortex around it, as in lateral orbitofrontal contusions and in the frontal atrophy of behavioural-variant frontotemporal dementia, contributes to impulsivity, difficulty reversing learned choices and socially inappropriate behaviour, and hyperactivity of the lateral orbital cortex is a consistent finding in obsessive-compulsive disorder. Meningiomas of the sphenoid wing and lateral orbital roof compress this region from below.",
+  "connections": {
+   "inputs": [
+    "Lateral orbitofrontal cortex"
+   ],
+   "outputs": [
+    "Orbital part of inferior frontal gyrus"
+   ]
+  },
+  "facts": [
+   "The H-shaped orbital sulcal pattern is formed by the medial and lateral orbital sulci joined by the transverse orbital sulcus; the letter formed varies from H to K, X or Y between brains.",
+   "In macaques the same sulcus is the boundary that comparative anatomists use to align monkey area 12 with human area 47, hence the composite label 47/12.",
+   "The orbital surface is rarely visible in life; the sulcus lies directly on the roof of the orbit and the greater wing of the sphenoid."
+  ],
+  "related": [
+   "Orbital sulci (Lateral Orbital sulcus)",
+   "Orbital sulci (H-shaped orbital sulci)",
+   "Orbital gyri",
+   "Lateral orbitofrontal cortex",
+   "Orbital part of inferior frontal gyrus",
+   "Medial orbital sulcus (olfactory sulcus)"
+  ],
+  "refs": [
+   {
+    "title": "Orbitofrontal sulci of the human and macaque monkey brain",
+    "authors": "Chiavaras MM et al.",
+    "year": 2000,
+    "pmid": "10842217"
+   },
+   {
+    "title": "Architectonic subdivision of the human orbital and medial prefrontal cortex",
+    "authors": "Ongür D et al.",
+    "year": 2003,
+    "pmid": "12692859"
+   },
+   {
+    "title": "Automatic parcellation of human cortical gyri and sulci using standard anatomical nomenclature",
+    "authors": "Destrieux C et al.",
+    "year": 2010,
+    "pmid": "20547229"
+   }
+  ]
+ },
+ "Anterior cingulate gyrus and sulcus": {
+  "summary": "The anterior cingulate gyrus is the front part of the arched convolution that lies on the medial surface of the hemisphere just above the corpus callosum, wrapping around its genu and reaching down beneath it. The cingulate sulcus runs above it and separates it from the medial frontal gyrus.",
+  "why": "It is where emotion, motivation and action meet. It signals conflict and error, registers the unpleasantness of pain, drives the autonomic response to stress, and is the region whose damage or stimulation can switch off the will to speak and move. Its subgenual part is a hub of depression and a target of deep brain stimulation.",
+  "function": "Cytoarchitecturally the gyrus is Brodmann area 24 (agranular, with areas 24a, b and c from the callosal sulcus outward) surrounded by dysgranular area 32, with area 33 buried in the callosal sulcus and area 25 beneath the genu. Its layer V contains von Economo neurons, large spindle-shaped cells found only in humans, great apes and a few other large-brained mammals. Vogt divides it into a subgenual and pregenual anterior cingulate concerned with mood, autonomic control and the affective side of pain, and a midcingulate region further back that contains the cingulate motor areas and is engaged by cognitive demand.\n\nIn imaging the dorsal anterior cingulate lights up when a response conflicts with a habit (the Stroop task), when an error is made (the error-related negativity of scalp EEG arises here), when pain is felt as unpleasant, and when effort is required. The ventral parts respond to reward, sadness and social rejection and regulate heart rate and blood pressure through projections to the hypothalamus, periaqueductal grey and brainstem. The cingulate motor areas project directly to the spinal cord and contribute to vocalisation and to internally generated movement. The paracingulate sulcus, a second sulcus above the cingulate sulcus, is present more often on the left, and its presence changes the folding of area 32.",
+  "lesion": "Bilateral damage to the anterior cingulate and adjacent medial frontal cortex, typically from bilateral anterior cerebral artery infarction after anterior communicating artery aneurysm rupture, produces akinetic mutism: the patient is awake and follows with the eyes but does not speak or move spontaneously. Unilateral lesions cause apathy, reduced spontaneous speech, transient contralateral neglect and difficulty with tasks that require overriding a habit. Anterior cingulotomy, performed for intractable pain and obsessive-compulsive disorder since the 1960s, leaves pain sensation intact but strips it of its distressing quality and reduces obsessional drive, with mild reductions in spontaneity.\n\nSeizures arising here produce brief, dramatic hypermotor episodes with fear or laughter that are often misdiagnosed as psychogenic. The subgenual cingulate is overactive in major depression and normalises with successful treatment, the basis of Mayberg's deep brain stimulation trials. Reduced anterior cingulate volume and activity are reported in schizophrenia, and the region degenerates early in behavioural-variant frontotemporal dementia, where loss of von Economo neurons is prominent.",
+  "connections": {
+   "inputs": [
+    "Amygdaloid body",
+    "Anterior nuclei of thalamus",
+    "Mediodorsal nucleus",
+    "Lateral orbitofrontal cortex",
+    "Insula",
+    "Hippocampus",
+    "Rostral middle frontal gyrus"
+   ],
+   "outputs": [
+    "Nucleus accumbens",
+    "Caudate nucleus",
+    "Hypothalamus",
+    "Amygdaloid body",
+    "Superior frontal gyrus",
+    "Corticospinal tract",
+    "Pons"
+   ]
+  },
+  "facts": [
+   "Paul Broca coined the term limbic lobe in 1878 for the ring of cortex, including the cingulate gyrus, that borders the corpus callosum and brainstem.",
+   "Von Economo neurons, first described in the 1920s and rediscovered by Nimchinsky and Allman in 1999, are concentrated in anterior cingulate layer V and are lost early in frontotemporal dementia.",
+   "The paracingulate sulcus is present in about 70 percent of left hemispheres but only about half of right hemispheres, one of the largest sulcal asymmetries in the brain.",
+   "Patients after cingulotomy often say the pain is still there but no longer bothers them, a dissociation between sensation and suffering.",
+   "The error-related negativity, a scalp potential that appears about 100 milliseconds after a mistake even before the person notices it, is generated in the anterior cingulate."
+  ],
+  "related": [
+   "Cingulate gyrus and sulcus (Middle anterior part)",
+   "Cingulate gyrus and sulcus (Middle posterior part)",
+   "Superior frontal gyrus",
+   "Corpus callosum",
+   "Pericallosal sulcus (sulcus of the corpus callosum)",
+   "Anterior nuclei of thalamus",
+   "Anterior cerebral artery",
+   "Callosomarginal artery"
+  ],
+  "refs": [
+   {
+    "title": "Human cingulate cortex: surface features, flat maps, and cytoarchitecture",
+    "authors": "Vogt BA et al.",
+    "year": 1995,
+    "pmid": "7499543"
+   },
+   {
+    "title": "Cognitive and emotional influences in anterior cingulate cortex",
+    "authors": "Bush G et al.",
+    "year": 2000,
+    "pmid": "10827444"
+   },
+   {
+    "title": "Primate anterior cingulate cortex: where motor control, drive and cognition interface",
+    "authors": "Paus T",
+    "year": 2001,
+    "pmid": "11389475"
+   },
+   {
+    "title": "Human cingulate and paracingulate sulci: pattern, variability, asymmetry, and probabilistic map",
+    "authors": "Paus T et al.",
+    "year": 1996,
+    "pmid": "8670651"
+   },
+   {
+    "title": "A neuronal morphologic type unique to humans and great apes",
+    "authors": "Nimchinsky EA et al.",
+    "year": 1999,
+    "pmid": "10220455"
+   }
+  ]
+ },
+ "Superior frontal sulcus": {
+  "summary": "The superior frontal sulcus is the long groove on the upper lateral surface of the frontal lobe that separates the superior frontal gyrus from the middle frontal gyrus. It runs forward from the precentral sulcus, roughly parallel to the midline, and fades out before the frontal pole.",
+  "why": "Its posterior end is the single most useful landmark for finding the human frontal eye field, and the cortex in its banks is engaged by spatial working memory and attention. It also divides medial, motivational frontal cortex from lateral, executive frontal cortex.",
+  "function": "The sulcus is deep, often two centimetres or more, and more continuous than the inferior frontal sulcus, though it is frequently interrupted once or twice. Its banks are lined by Brodmann area 8 posteriorly and areas 9 and 10 further forward, with area 6 where it meets the precentral sulcus. That posterior junction is where the superior precentral sulcus houses the human frontal eye field, so the superior frontal sulcus is the guide surgeons and imagers use to locate it. Courtney and colleagues showed that cortex in the posterior superior frontal sulcus is selectively active while spatial locations are held in working memory, distinct from the more ventral cortex that holds object identity, and it forms part of the dorsal attention network with the intraparietal sulcus. Branches of the anterior cerebral artery cross the superior frontal gyrus to reach the sulcus from above, and middle cerebral prefrontal branches reach it from below, making it a watershed line.",
+  "lesion": "The sulcus itself produces no syndrome, but lesions of its posterior banks produce gaze deviation toward the lesion and impaired voluntary saccades from frontal eye field damage, and deficits of spatial working memory. Because it lies on the border between the anterior and middle cerebral artery territories, the cortex around it is infarcted in watershed strokes after hypotension or carotid occlusion, and bilateral border-zone infarcts here cause the proximal arm weakness of man-in-a-barrel syndrome. Tumours of the superior frontal gyrus that extend into the sulcus are mapped intraoperatively to protect the supplementary motor area medially and the eye field posteriorly.",
+  "connections": {
+   "inputs": [
+    "Superior frontal gyrus",
+    "Superior parietal lobule",
+    "Intraparietal sulcus"
+   ],
+   "outputs": [
+    "Middle frontal gyrus",
+    "Superior colliculus",
+    "Precentral gyrus"
+   ]
+  },
+  "facts": [
+   "The human frontal eye field lies at the junction of the superior frontal and precentral sulci, not on the surface of area 8 where Brodmann's map would suggest.",
+   "Spatial and object working memory separate along the frontal lobe: the posterior superior frontal sulcus holds where, while more ventral prefrontal cortex holds what.",
+   "The superior frontal sulcus lies close to the line where the anterior cerebral artery territory gives way to the middle cerebral artery territory, the anterior watershed."
+  ],
+  "related": [
+   "Superior frontal sulcus",
+   "Superior frontal gyrus",
+   "Middle frontal gyrus",
+   "Caudal middle frontal gyrus",
+   "Precentral sulcus (Superior part)",
+   "Rostral middle frontal gyrus",
+   "Intraparietal sulcus"
+  ],
+  "refs": [
+   {
+    "title": "An area specialized for spatial working memory in human frontal cortex",
+    "authors": "Courtney SM et al.",
+    "year": 1998,
+    "pmid": "9478894"
+   },
+   {
+    "title": "Anatomical organization of the eye fields in the human and non-human primate frontal cortex",
+    "authors": "Amiez C et al.",
+    "year": 2009,
+    "pmid": "19665515"
+   },
+   {
+    "title": "Automatic parcellation of human cortical gyri and sulci using standard anatomical nomenclature",
+    "authors": "Destrieux C et al.",
+    "year": 2010,
+    "pmid": "20547229"
+   }
+  ]
+ },
+ "Long insular gyrus and central sulcus of the insula": {
+  "summary": "The insula is a triangular island of cortex hidden at the bottom of the lateral fissure. Its central sulcus runs obliquely from the top of the island down toward its apex and divides it into an anterior part with three or more short gyri and a posterior part with two long gyri, the anterior and posterior long insular gyri.",
+  "why": "The posterior insula is the brain's primary cortex for the state of the body: temperature, pain, itch, visceral sensation, heartbeat and balance all arrive here first. It also helps set autonomic tone, which is why insular strokes can trigger cardiac arrhythmias, and it is the source of a distinctive and easily missed form of epilepsy.",
+  "function": "The long gyri are granular cortex, in contrast to the agranular anterior insula, and are the cortical target of the lamina I spinothalamic pathway relayed through the posterior part of the ventromedial thalamus. Craig proposed that this posterior insula holds a primary map of the physiological condition of the body (interoception), which is re-represented and progressively integrated with emotion and context as processing moves forward to the anterior insula. Cortex here responds to the intensity of painful heat, to cooling and warming of the skin, to gastric and bladder distension, and to taste, and the adjacent parieto-insular vestibular cortex at the posterior end responds to head rotation and is the core of the vestibular cortical network.\n\nStimulation studies in humans show that the right posterior insula raises sympathetic tone and the left favours parasympathetic tone, a lateralisation that matters after stroke. The posterior insula also contributes to somatosensory processing through its connections with the secondary somatosensory cortex in the parietal operculum, and to auditory processing through its neighbour Heschl's gyrus. It projects to the amygdala, cingulate, orbitofrontal cortex and hypothalamus and receives from all of them.",
+  "lesion": "Insular infarcts, usually as part of a middle cerebral artery stroke, produce contralateral loss of pain and temperature sensation with preserved touch, a sense of disequilibrium or a tilted world, and, with right-sided lesions, cardiac arrhythmias, blood pressure surges and raised troponin, which contribute to sudden death after stroke. Pain asymbolia, in which pain is felt but provokes no withdrawal or distress, follows damage to the posterior insula and parietal operculum. Left insular lesions are associated with apraxia of speech.\n\nInsular seizures, characterised by Isnard using depth electrodes, begin with a rising sensation of throat or chest constriction, unpleasant paraesthesia spreading over large body areas, salivation and sometimes dysarthria, all with preserved awareness at first; they are commonly misdiagnosed as temporal lobe or frontal lobe seizures. Gliomas favour the insula, and their removal through the sylvian fissure must spare the lenticulostriate arteries medial to the island and the corticospinal fibres above it.",
+  "connections": {
+   "inputs": [
+    "Thalamus",
+    "Postcentral gyrus",
+    "Supramarginal gyrus",
+    "Transverse temporal gyri",
+    "Amygdaloid body",
+    "Vestibular nuclei"
+   ],
+   "outputs": [
+    "Insula",
+    "Amygdaloid body",
+    "Cingulate gyrus and sulcus (Middle anterior part)",
+    "Lateral orbitofrontal cortex",
+    "Hypothalamus",
+    "Putamen"
+   ]
+  },
+  "facts": [
+   "The insula was the first cortical region to be named as a lobe by Johann Christian Reil in 1809, and it is the only lobe not visible from the outside of an intact brain.",
+   "Stimulating the left insula of awake patients slows the heart and lowers blood pressure, while stimulating the right does the opposite, in Oppenheimer's 1992 study.",
+   "Patients with pain asymbolia, after insular and opercular lesions, will let an examiner prick them repeatedly and may smile, though they report feeling the pain.",
+   "The central insular sulcus lies roughly in line with the central sulcus of the hemisphere above it, and the long gyri behind it are the sensory half of the island.",
+   "The insula is covered by the frontal, parietal and temporal opercula in a process of closure that begins in mid-gestation and is not complete until early childhood."
+  ],
+  "related": [
+   "Insula",
+   "Circular sulcus of insula",
+   "Circular sulcus of the insula, superior segment",
+   "Circular sulcus of the insula, inferior segment",
+   "Transverse temporal gyri",
+   "Insular branches of middle cerebral artery (M2-segment)",
+   "Amygdaloid body",
+   "Cingulate gyrus and sulcus (Middle anterior part)"
+  ],
+  "refs": [
+   {
+    "title": "Topographic anatomy of the insular region",
+    "authors": "Türe U et al.",
+    "year": 1999,
+    "pmid": "10193618"
+   },
+   {
+    "title": "How do you feel? Interoception: the sense of the physiological condition of the body",
+    "authors": "Craig AD",
+    "year": 2002,
+    "pmid": "12154366"
+   },
+   {
+    "title": "A link between the systems: functional differentiation and integration within the human insula revealed by meta-analysis",
+    "authors": "Kurth F et al.",
+    "year": 2010,
+    "pmid": "20512376"
+   },
+   {
+    "title": "Clinical manifestations of insular lobe seizures: a stereo-electroencephalographic study",
+    "authors": "Isnard J et al.",
+    "year": 2004,
+    "pmid": "15329073"
+   },
+   {
+    "title": "The insular cortex: a review",
+    "authors": "Nieuwenhuys R",
+    "year": 2012,
+    "pmid": "22230626"
+   }
+  ]
+ },
+ "Circular sulcus of the insula, superior segment": {
+  "summary": "The superior segment of the circular (peri-insular) sulcus is the groove along the upper edge of the insula where the island meets the undersurface of the frontal and parietal opercula. It runs backward from the anterior insular point to the posterior insular point, where it meets the inferior segment.",
+  "why": "It is the ceiling of the insula and the boundary a surgeon must not cross when removing an insular tumour, because the corticospinal fibres of the corona radiata lie just above and medial to it. The middle cerebral artery's trunks turn along it to reach the surface of the brain.",
+  "function": "The sulcus separates two kinds of cortex. Below is the insula: the short gyri anteriorly and the long gyri posteriorly. Above, forming the sulcus's outer wall, is the opercular cortex: the underside of the pars opercularis and subcentral gyrus in front, and the parietal operculum behind, which holds the secondary somatosensory cortex (the OP1 to OP4 areas mapped by Eickhoff) and, at its posterior end, the vestibular cortex. In depth the sulcus reaches the extreme capsule, with the claustrum, external capsule and putamen lying deeper still. The M2 trunks of the middle cerebral artery run over the insula, loop along the superior circular sulcus and turn sharply outward under the opercula as the M3 segments. The sulcus is a landmark for the superior boundary of the insula on coronal MRI and for the trajectory of depth electrodes in epilepsy surgery.",
+  "lesion": "Isolated lesions do not occur. The sulcus matters as a limit: insular gliomas often extend upward along it, and resection beyond it risks the internal capsule and corona radiata, with hemiparesis the result. Occlusion of the M2 trunks running in the sulcus infarcts the insula and the opercula together, giving the combination of face and arm weakness, cortical sensory loss and aphasia or neglect seen in middle cerebral artery stroke. Seizures spreading from the insula across this sulcus into the parietal operculum produce painful or thermal auras.",
+  "connections": {
+   "inputs": [
+    "Insula",
+    "Opercular part of inferior frontal gyrus",
+    "Supramarginal gyrus"
+   ],
+   "outputs": [
+    "Insula",
+    "Insular branches of middle cerebral artery (M2-segment)",
+    "Middle cerebral artery (M3-segment)"
+   ]
+  },
+  "facts": [
+   "The M2 to M3 transition of the middle cerebral artery happens along this sulcus, which is why its branches fold back on themselves in a hairpin on angiograms.",
+   "The secondary somatosensory cortex lies on the parietal operculum immediately above the sulcus, so the map of the body on the operculum faces the insula across the groove.",
+   "Coronal MRI shows the superior circular sulcus as the sharp upper corner of the insular triangle, a reliable landmark for planning insular surgery."
+  ],
+  "related": [
+   "Circular sulcus of insula",
+   "Insula",
+   "Long insular gyrus and central sulcus of the insula",
+   "Circular sulcus of the insula, anterior segment",
+   "Circular sulcus of the insula, inferior segment",
+   "Supramarginal gyrus",
+   "Insular branches of middle cerebral artery (M2-segment)"
+  ],
+  "refs": [
+   {
+    "title": "Topographic anatomy of the insular region",
+    "authors": "Türe U et al.",
+    "year": 1999,
+    "pmid": "10193618"
+   },
+   {
+    "title": "Microsurgical anatomy of the insula and the sylvian fissure",
+    "authors": "Tanriover N et al.",
+    "year": 2004,
+    "pmid": "15137609"
+   },
+   {
+    "title": "The human parietal operculum. I. Cytoarchitectonic mapping of subdivisions",
+    "authors": "Eickhoff SB et al.",
+    "year": 2006,
+    "pmid": "15888607"
+   },
+   {
+    "title": "The insula: anatomic study and MR imaging display at 1.5 T",
+    "authors": "Naidich TP et al.",
+    "year": 2004,
+    "pmid": "14970021"
+   }
+  ]
+ },
+ "Entorhinal cortex": {
+  "summary": "The entorhinal cortex is the front part of the parahippocampal gyrus on the medial surface of the temporal lobe, lying just below and lateral to the hippocampus and bounded on its outer side by the rhinal and collateral sulci. It is Brodmann area 28 and is the main gateway between the neocortex and the hippocampus.",
+  "why": "Almost everything the hippocampus learns arrives through the entorhinal cortex and most of what it sends back leaves through it. It is where grid cells were discovered, giving the brain a metric for space, and it is the first place neurofibrillary tangles appear in Alzheimer's disease, which is why memory fails first.",
+  "function": "The entorhinal cortex is a periallocortex with a layout unlike six-layered neocortex: layer II is made of clusters of large stellate and pyramidal cells that raise small bumps on the surface (the verrucae), layer III is broad, and a cell-poor lamina dissecans replaces layer IV. Insausti and colleagues mapped eight subfields in the human. Layer II neurons give rise to the perforant path to the dentate gyrus and CA3, layer III projects directly to CA1 and the subiculum, and the deep layers receive the hippocampal output and return it to the neocortex. Inputs converge from the perirhinal cortex (object information), the parahippocampal cortex (spatial and contextual information), the olfactory cortex, and the prefrontal, cingulate and insular cortices.\n\nThe Mosers' group found grid cells in the rat medial entorhinal cortex: neurons that fire whenever the animal is at any vertex of a hexagonal lattice tiled across the environment, alongside head-direction, border and speed cells. Jacobs and colleagues recorded grid-like activity in the entorhinal cortex of humans navigating a virtual town. The lateral entorhinal cortex instead codes objects and the passage of time. Together these give the hippocampus the raw material for episodic memory, a record of what happened where and when.",
+  "lesion": "In Alzheimer's disease, neurofibrillary tangles begin in the transentorhinal and entorhinal cortex (Braak stages I and II) before the hippocampus or neocortex is touched, and Gómez-Isla found that about a third of layer II neurons are already gone in the mildest clinical stage and about ninety percent in severe disease. Losing layer II cuts the perforant path and disconnects the hippocampus from its inputs, which explains why forgetting recent events is the earliest symptom. Entorhinal thickness on MRI is now one of the most sensitive structural predictors of progression from mild cognitive impairment to dementia.\n\nThe entorhinal cortex was removed on both sides in H.M.'s 1953 operation, together with the amygdala and the front of the hippocampus, and his profound anterograde amnesia reflects loss of this gateway as much as of the hippocampus itself. It is damaged with the hippocampus in temporal lobe epilepsy, herpes simplex encephalitis and hypoxia, and is routinely resected in anterior temporal lobectomy. The region is supplied by the anterior choroidal artery and the temporal branches of the posterior cerebral artery.",
+  "connections": {
+   "inputs": [
+    "Parahippocampal gyrus",
+    "Temporal pole",
+    "Lateral orbitofrontal cortex",
+    "Cingulate gyrus and sulcus (Middle anterior part)",
+    "Amygdaloid body",
+    "Olfactory nerve (I)",
+    "Hippocampus"
+   ],
+   "outputs": [
+    "Hippocampus",
+    "Parahippocampal gyrus",
+    "Temporal pole",
+    "Amygdaloid body",
+    "Nucleus accumbens"
+   ]
+  },
+  "facts": [
+   "Grid cells, discovered in the entorhinal cortex in 2005, earned May-Britt and Edvard Moser a share of the 2014 Nobel Prize; the hexagonal firing lattice is the closest thing the brain has to graph paper.",
+   "The clusters of layer II cells produce visible bumps on the surface of the entorhinal cortex, the verrucae gyri hippocampi, which Retzius drew in the 1890s and which become less prominent as the neurons die in Alzheimer's disease.",
+   "Braak's staging of Alzheimer pathology starts in the transentorhinal cortex; by the time a patient has dementia the tangles have spread through the entorhinal cortex to the hippocampus and beyond.",
+   "The entorhinal cortex receives direct olfactory input, and its Latin-derived name means simply inside the rhinal sulcus.",
+   "Because grid cells scale with environment size and are anchored by borders, entorhinal activity provides the path-integration signal that allows an animal to return home in the dark."
+  ],
+  "related": [
+   "Hippocampus",
+   "Parahippocampal gyrus",
+   "Medial occipitotemporal gyrus (Parahippocampal)",
+   "Collateral sulcus",
+   "Amygdaloid body",
+   "Temporal pole",
+   "Fornix",
+   "Mamillary body"
+  ],
+  "refs": [
+   {
+    "title": "Neuropathological stageing of Alzheimer-related changes",
+    "authors": "Braak H et al.",
+    "year": 1991,
+    "pmid": "1759558"
+   },
+   {
+    "title": "Profound loss of layer II entorhinal cortex neurons occurs in very mild Alzheimer's disease",
+    "authors": "Gómez-Isla T et al.",
+    "year": 1996,
+    "pmid": "8699259"
+   },
+   {
+    "title": "Microstructure of a spatial map in the entorhinal cortex",
+    "authors": "Hafting T et al.",
+    "year": 2005,
+    "pmid": "15965463"
+   },
+   {
+    "title": "The human entorhinal cortex: a cytoarchitectonic analysis",
+    "authors": "Insausti R et al.",
+    "year": 1995,
+    "pmid": "7541808"
+   },
+   {
+    "title": "Direct recordings of grid-like neuronal activity in human spatial navigation",
+    "authors": "Jacobs J et al.",
+    "year": 2013,
+    "pmid": "23912946"
+   }
+  ]
+ },
+ "Posterior cingulate gyrus, dorsal part": {
+  "summary": "The dorsal posterior cingulate gyrus is the upper portion of the back of the cingulate gyrus, lying above the splenium of the corpus callosum and below the precuneus on the medial surface of the hemisphere. It is dorsal Brodmann area 23 with part of area 31.",
+  "why": "It is the part of the posterior cingulate that faces outward toward action and attention rather than inward toward memory. Leech and Sharp argued that this dorsal subdivision is a switch between the brain's internally focused default mode and its externally focused attention networks, and its metabolism falls very early in Alzheimer's disease.",
+  "function": "Vogt's cytoarchitectonic work divides the posterior cingulate into a dorsal area 23 (d23), which has a more strongly laminated, neocortex-like structure, and a ventral area 23 (v23) closer to the callosal sulcus. Dorsal area 23 is connected with the dorsolateral prefrontal cortex, the superior parietal lobule and the frontal eye field, whereas ventral area 23 is tied to the hippocampus and medial prefrontal cortex. Consistent with this, the dorsal posterior cingulate shows activity that rises with arousal and with the breadth of attention, is coupled to the dorsal attention and frontoparietal control networks during demanding tasks, and shifts in step with the transitions between mind-wandering and focused work. It also contributes to visuospatial orientation and to monitoring the environment for change. The blood supply comes from the pericallosal artery, with contributions from splenial branches of the posterior cerebral artery, making the region a watershed between the two territories.",
+  "lesion": "Isolated lesions are uncommon. The posterior cingulate is one of the first regions to show reduced glucose metabolism on PET in Alzheimer's disease, detectable before atrophy, and it accumulates amyloid early. Damage to the posterior cingulate and retrosplenial region from tumours, haemorrhage or posterior cerebral artery infarction causes topographical disorientation, in which patients recognise landmarks but cannot use them to work out which way to go, together with anterograde amnesia. Reduced posterior cingulate activity and connectivity accompany impaired consciousness in anaesthesia, coma and the vegetative state, and traumatic axonal injury to the cingulum bundle beneath it disrupts attention after head injury.",
+  "connections": {
+   "inputs": [
+    "Precuneus",
+    "Superior parietal lobule",
+    "Rostral middle frontal gyrus",
+    "Anterior nuclei of thalamus",
+    "Pulvinar",
+    "Parahippocampal gyrus"
+   ],
+   "outputs": [
+    "Precuneus",
+    "Posterior cingulate cortex",
+    "Parahippocampal gyrus",
+    "Superior frontal gyrus",
+    "Caudate nucleus"
+   ]
+  },
+  "facts": [
+   "The posterior cingulate has one of the highest resting glucose metabolic rates of any cortical region, about 40 percent above the brain average.",
+   "Metabolic reduction here on PET can precede the clinical diagnosis of Alzheimer's disease by years, and it was the first such regional marker described, by Minoshima in 1997.",
+   "Dorsal and ventral posterior cingulate behave in opposite ways during demanding tasks, one coupling to attention networks and the other to memory networks, though they are only millimetres apart."
+  ],
+  "related": [
+   "Posterior cingulate cortex",
+   "Cingulate gyrus and sulcus (Posterior dorsal part)",
+   "Cingulate gyrus (Posteroventral part)",
+   "Precuneus",
+   "Corpus callosum",
+   "Pericallosal sulcus (sulcus of the corpus callosum)",
+   "Pericallosal artery"
+  ],
+  "refs": [
+   {
+    "title": "Cytology and functionally correlated circuits of human posterior cingulate areas",
+    "authors": "Vogt BA et al.",
+    "year": 2006,
+    "pmid": "16140550"
+   },
+   {
+    "title": "The role of the posterior cingulate cortex in cognition and disease",
+    "authors": "Leech R et al.",
+    "year": 2014,
+    "pmid": "23869106"
+   },
+   {
+    "title": "Metabolic reduction in the posterior cingulate cortex in very early Alzheimer's disease",
+    "authors": "Minoshima S et al.",
+    "year": 1997,
+    "pmid": "9225689"
+   },
+   {
+    "title": "Automatic parcellation of human cortical gyri and sulci using standard anatomical nomenclature",
+    "authors": "Destrieux C et al.",
+    "year": 2010,
+    "pmid": "20547229"
+   }
+  ]
+ },
+ "Parahippocampal gyrus": {
+  "summary": "The parahippocampal gyrus is the convolution on the undersurface of the medial temporal lobe that wraps around the hippocampus, bounded laterally by the collateral sulcus and medially by the hippocampal fissure. Its front end is the entorhinal cortex and its hooked anterior tip is the uncus; in the Desikan-Killiany scheme the label covers the posterior part, the parahippocampal cortex proper.",
+  "why": "It is the corridor through which sights, sounds and spatial layouts reach the hippocampus to become memories, and it contains the parahippocampal place area, the brain's specialist for recognising scenes and places. Its atrophy is part of the earliest signature of Alzheimer's disease, and its front end is what herniates against the brainstem when the brain swells.",
+  "function": "The posterior parahippocampal gyrus is Brodmann areas 36 and 35 laterally and the areas that Von Bonin and Bailey called TH and TF, transitional cortex between six-layered neocortex and the three-layered hippocampus. In the monkey, Suzuki and Amaral showed that this parahippocampal cortex receives input from posterior parietal, retrosplenial and dorsal visual areas (the spatial stream), whereas the perirhinal cortex beside it receives ventral visual input about objects; both funnel into the entorhinal cortex and thence to the hippocampus.\n\nEpstein and Kanwisher found a region in the posterior parahippocampal gyrus and adjacent collateral sulcus that responds far more to pictures of rooms, buildings and landscapes than to faces or objects, the parahippocampal place area. Aminoff and colleagues argue that it encodes spatial and non-spatial contextual associations more generally, providing the context in which an episode is later recalled. The gyrus is essential for topographical memory, for recognising landmarks and for the familiarity component of recognition memory.",
+  "lesion": "Lesions of the right parahippocampal gyrus, usually from posterior cerebral artery infarction, cause landmark agnosia: the patient can describe a route in words but does not recognise the buildings that mark it and becomes lost in familiar places. Bilateral damage adds severe memory impairment for spatial context. The gyrus is damaged with the hippocampus in temporal lobe epilepsy, herpes simplex encephalitis and in anterior temporal lobectomy, and its anterior end atrophies early in Alzheimer's disease, following the entorhinal cortex.\n\nThe uncus at its front is the part of the brain that is forced through the tentorial notch when a hemisphere swells. Uncal herniation compresses the oculomotor nerve, producing a dilated pupil on the side of the mass, and then the cerebral peduncle and posterior cerebral artery, producing hemiparesis and occipital infarction. Seizures beginning in the uncus produce the foul olfactory or gustatory auras that Hughlings Jackson called uncinate fits.",
+  "connections": {
+   "inputs": [
+    "Precuneus",
+    "Posterior cingulate cortex",
+    "Lateral occipitotemporal gyrus",
+    "Lingual gyrus",
+    "Pulvinar",
+    "Inferior longitudinal fasciculus",
+    "Hippocampus"
+   ],
+   "outputs": [
+    "Entorhinal cortex",
+    "Hippocampus",
+    "Posterior cingulate cortex",
+    "Precuneus",
+    "Amygdaloid body"
+   ]
+  },
+  "facts": [
+   "The parahippocampal place area responds to an empty room as strongly as to a furnished one, and hardly at all to the same furniture shown without the room, which is how Epstein and Kanwisher showed it codes layout rather than objects.",
+   "Older anatomists called this gyrus the gyrus hippocampi, and the term hippocampal gyrus persisted in clinical writing into the twentieth century.",
+   "Uncal herniation was described in detail by Adolf Meyer in 1920, and the dilated pupil it causes is still one of the most urgent signs in neurosurgery.",
+   "Hughlings Jackson's uncinate fits, with their smell of burning rubber or rotten eggs, were the first seizures localised to the medial temporal lobe, in 1899."
+  ],
+  "related": [
+   "Medial occipitotemporal gyrus (Parahippocampal)",
+   "Entorhinal cortex",
+   "Hippocampus",
+   "Collateral sulcus",
+   "Lingual gyrus",
+   "Lateral occipitotemporal gyrus",
+   "Posterior cerebral artery",
+   "Amygdaloid body"
+  ],
+  "refs": [
+   {
+    "title": "A cortical representation of the local visual environment",
+    "authors": "Epstein R et al.",
+    "year": 1998,
+    "pmid": "9560155"
+   },
+   {
+    "title": "The role of the parahippocampal cortex in cognition",
+    "authors": "Aminoff EM et al.",
+    "year": 2013,
+    "pmid": "23850264"
+   },
+   {
+    "title": "The medial temporal lobe memory system",
+    "authors": "Squire LR et al.",
+    "year": 1991,
+    "pmid": "1896849"
+   },
+   {
+    "title": "Perirhinal and parahippocampal cortices of the macaque monkey: cortical afferents",
+    "authors": "Suzuki WA et al.",
+    "year": 1994,
+    "pmid": "7890828"
+   }
+  ]
+ },
+ "Posterior cingulate cortex": {
+  "summary": "The posterior cingulate cortex is the back part of the cingulate gyrus, the arched convolution above the corpus callosum on the medial surface of the hemisphere. It lies behind the central sulcus level, in front of the splenium, beneath the precuneus, and corresponds to Brodmann areas 23 and 31.",
+  "why": "It is the most metabolically active region of the resting brain and the central hub of the default mode network, the set of areas that switch on when we remember, imagine and think about ourselves. It is also one of the first regions to accumulate amyloid and lose metabolism in Alzheimer's disease.",
+  "function": "Area 23 is granular cortex with a well-formed layer IV, unlike the agranular anterior cingulate, and area 31 above it grades into the precuneus. The region is densely interconnected with the medial prefrontal cortex, the angular gyrus, the hippocampus and parahippocampal cortex through the cingulum bundle, the anterior thalamic nuclei, and the precuneus. Raichle's 2001 analysis of resting PET data identified it as the region whose activity is highest at rest and consistently falls during attention-demanding tasks, defining the default mode.\n\nFunctionally it is engaged by retrieving autobiographical memories, imagining the future, thinking about other people's minds, judging what is relevant to oneself and navigating through space. Leech and Sharp propose that its ventral part supports internally directed thought while its dorsal part regulates the balance between internal and external attention and the breadth of focus. Its high baseline metabolism and its position as a connector between memory, executive and sensory systems make it a hub in graph-theoretical analyses of the connectome.",
+  "lesion": "Discrete strokes are rare because the region lies at the boundary of the anterior cerebral (pericallosal) and posterior cerebral (splenial) territories, but when they occur, or when tumours or haemorrhages damage the posterior cingulate and retrosplenial cortex, patients develop amnesia with disorientation in space, the retrosplenial amnesia syndrome. In Alzheimer's disease the posterior cingulate shows hypometabolism on FDG-PET and amyloid deposition earlier than most of the neocortex, and the correspondence between amyloid distribution and the default network is one of the observations that links the disease to the brain's resting activity. Posterior cingulate connectivity is reduced in traumatic brain injury, where damage to the cingulum bundle impairs sustained attention, and in disorders of consciousness, where the degree of preserved posterior cingulate activity tracks the level of awareness. Focal seizures arising here are rare but can produce automatisms and altered awareness that mimic temporal lobe epilepsy.",
+  "connections": {
+   "inputs": [
+    "Precuneus",
+    "Parahippocampal gyrus",
+    "Hippocampus",
+    "Anterior nuclei of thalamus",
+    "Angular gyrus",
+    "Superior frontal gyrus",
+    "Pulvinar"
+   ],
+   "outputs": [
+    "Parahippocampal gyrus",
+    "Entorhinal cortex",
+    "Precuneus",
+    "Superior frontal gyrus",
+    "Anterior nuclei of thalamus",
+    "Caudate nucleus"
+   ]
+  },
+  "facts": [
+   "The default mode network was noticed almost by accident, as the set of regions that consistently deactivated during PET tasks; Raichle turned that deactivation into a theory of the brain's baseline.",
+   "The posterior cingulate consumes more glucose per gram at rest than almost any other cortical area, and its metabolism drops in step with amyloid accumulation in Alzheimer's disease.",
+   "Papez's 1937 circuit for emotion ran from the hippocampus through the mammillary bodies and anterior thalamus to the cingulate gyrus and back, making the posterior cingulate a memory relay long before default mode imaging.",
+   "Posterior cingulate activity persists in the vegetative state at a reduced level and returns toward normal as patients recover awareness, one reason it is measured in prognostic studies."
+  ],
+  "related": [
+   "Cingulate gyrus and sulcus (Posterior dorsal part)",
+   "Cingulate gyrus (Posteroventral part)",
+   "Posterior cingulate gyrus, dorsal part",
+   "Precuneus",
+   "Corpus callosum",
+   "Anterior nuclei of thalamus",
+   "Hippocampus",
+   "Angular gyrus"
+  ],
+  "refs": [
+   {
+    "title": "The role of the posterior cingulate cortex in cognition and disease",
+    "authors": "Leech R et al.",
+    "year": 2014,
+    "pmid": "23869106"
+   },
+   {
+    "title": "A default mode of brain function",
+    "authors": "Raichle ME et al.",
+    "year": 2001,
+    "pmid": "11209064"
+   },
+   {
+    "title": "The brain's default network: anatomy, function, and relevance to disease",
+    "authors": "Buckner RL et al.",
+    "year": 2008,
+    "pmid": "18400922"
+   },
+   {
+    "title": "Molecular, structural, and functional characterization of Alzheimer's disease: evidence for a relationship between default activity, amyloid, and memory",
+    "authors": "Buckner RL et al.",
+    "year": 2005,
+    "pmid": "16120771"
+   },
+   {
+    "title": "Cytology and functionally correlated circuits of human posterior cingulate areas",
+    "authors": "Vogt BA et al.",
+    "year": 2006,
+    "pmid": "16140550"
+   }
+  ]
+ },
+ "Pericallosal sulcus (sulcus of the corpus callosum)": {
+  "summary": "The pericallosal or callosal sulcus is the groove that separates the cingulate gyrus above from the corpus callosum below, following the whole arc of the callosum from the rostrum around the genu to the splenium. Behind the splenium it turns down and continues as the hippocampal fissure.",
+  "why": "It is the boundary between the cortex of the cingulate gyrus and the white matter of the great commissure, and the corridor along which the pericallosal artery and the interhemispheric surgical approach travel. Its floor carries a thin remnant of primitive hippocampal cortex that most people never hear about.",
+  "function": "The sulcus is a landmark rather than a functional unit. Its upper wall is the lower edge of the cingulate cortex, areas 24 and 23, with the thin area 33 lying in its depth; its floor is the surface of the corpus callosum covered by the indusium griseum, a vestigial sheet of grey matter with the medial and lateral longitudinal striae running within it, the supracallosal continuation of the hippocampal formation. The cingulum bundle runs in the white matter of the cingulate gyrus immediately above the sulcus. The pericallosal artery, the continuation of the anterior cerebral artery, runs forward to back in the callosal cistern along the sulcus, giving off the callosomarginal artery and short callosal branches. Depth is about one centimetre and the sulcus is present in essentially every brain.",
+  "lesion": "There is no lesion syndrome of the sulcus. Its clinical importance is surgical: the interhemispheric transcallosal approach to the lateral ventricles and third ventricle follows this sulcus, and the pericallosal arteries lying in it must be preserved. Pericallosal artery aneurysms rupture into this cistern and into the corpus callosum. Damage to the cingulum bundle above the sulcus, as in traumatic axonal injury or cingulotomy, disrupts the connection between anterior cingulate and posterior cingulate and hippocampal regions.",
+  "connections": {
+   "inputs": [
+    "Anterior cerebral artery",
+    "Pericallosal artery"
+   ],
+   "outputs": [
+    "Corpus callosum",
+    "Cingulate gyrus and sulcus (Middle anterior part)",
+    "Hippocampus"
+   ]
+  },
+  "facts": [
+   "The indusium griseum on the floor of the sulcus is a strip of grey matter continuous with the hippocampus around the splenium, a leftover of the dorsal hippocampus that other mammals still use.",
+   "The pericallosal artery and its partner on the other side run in this sulcus side by side; their proximity is why a single aneurysm here can damage both medial frontal lobes.",
+   "The sulcus continues behind the splenium into the hippocampal fissure, tracing the C-shaped path that the developing hemisphere took around the thalamus."
+  ],
+  "related": [
+   "Corpus callosum",
+   "Cingulate gyrus and sulcus (Middle anterior part)",
+   "Cingulate gyrus (Posteroventral part)",
+   "Posterior cingulate cortex",
+   "Pericallosal artery",
+   "Callosomarginal artery",
+   "Hippocampus"
+  ],
+  "refs": [
+   {
+    "title": "Human cingulate cortex: surface features, flat maps, and cytoarchitecture",
+    "authors": "Vogt BA et al.",
+    "year": 1995,
+    "pmid": "7499543"
+   },
+   {
+    "title": "Microsurgical anatomy of the distal anterior cerebral artery",
+    "authors": "Perlmutter D et al.",
+    "year": 1978,
+    "pmid": "671075"
+   },
+   {
+    "title": "Automatic parcellation of human cortical gyri and sulci using standard anatomical nomenclature",
+    "authors": "Destrieux C et al.",
+    "year": 2010,
+    "pmid": "20547229"
+   }
+  ]
+ },
+ "Cuneus": {
+  "summary": "The cuneus is the wedge of cortex on the medial surface of the occipital lobe between the calcarine sulcus below and the parieto-occipital sulcus above and in front. Its lower part, in the upper bank of the calcarine sulcus, is primary visual cortex for the lower half of the opposite visual field.",
+  "why": "Together with the lingual gyrus it holds the map of the visual world at the highest resolution the brain has. Damage to it produces a precisely predictable blind quadrant, which made it the first cortical area whose functional map was worked out in humans, from the wounds of the First World War.",
+  "function": "The lower cuneus is Brodmann area 17, striate cortex, recognisable by the stria of Gennari, a band of myelinated fibres in layer IV that is visible to the naked eye. Above it lie areas 18 and 19, which contain the dorsal halves of V2 and V3 and the area V3A. The retina is mapped in an orderly way: the upper bank of the calcarine sulcus represents the contralateral lower visual field, the fovea lies at the occipital pole, and increasingly peripheral vision is found further forward, so that the far periphery reaches the front of the calcarine sulcus near the parieto-occipital junction. The map is magnified enormously at the centre; the central ten degrees of vision occupy more than half of V1.\n\nV1 neurons, the first to respond to edges and orientation, are organised into ocular dominance columns and orientation columns, and layer IV is elaborated into sublayers that receive separate magnocellular and parvocellular input from the lateral geniculate nucleus. V2 and V3 in the upper cuneus add processing of contour, texture and relative motion and feed the dorsal stream through V3A toward the parietal lobe. The calcarine and parieto-occipital branches of the posterior cerebral artery supply the cuneus; the pole receives a second supply from the middle cerebral artery.",
+  "lesion": "Damage confined to the cuneus, as from a small branch infarct of the posterior cerebral artery, causes a contralateral inferior quadrantanopia, sometimes called pie on the floor. A complete posterior cerebral artery infarct that takes the cuneus and lingual gyrus together causes a homonymous hemianopia, usually with macular sparing because the pole has a dual blood supply. Bilateral occipital infarction, typically from basilar artery embolism, causes cortical blindness, and some patients deny their blindness and confabulate what they see, Anton's syndrome.\n\nSeizures arising here produce elementary visual hallucinations of flashing lights and coloured shapes in the opposite field, and the spreading depression of migraine aura, which begins in V1, produces the drifting scintillating zigzag familiar to migraineurs. Posterior cortical atrophy, a visual variant of Alzheimer's disease, and posterior reversible encephalopathy syndrome both affect the cuneus, and it is compressed by tentorial and falcine meningiomas.",
+  "connections": {
+   "inputs": [
+    "Lateral geniculate body",
+    "Optic radiation",
+    "Pulvinar",
+    "Lingual gyrus"
+   ],
+   "outputs": [
+    "Superior parietal lobule",
+    "Precuneus",
+    "Lateral occipital gyrus (Middle occipital gyrus)",
+    "Lingual gyrus",
+    "Superior colliculus",
+    "Lateral geniculate body",
+    "Corpus callosum"
+   ]
+  },
+  "facts": [
+   "Francesco Gennari, a medical student in Parma, noticed the white stripe in the visual cortex in 1776, forty years before anyone knew the region had anything to do with sight.",
+   "Tatsuji Inouye mapped the human visual cortex from gunshot wounds in the Russo-Japanese war, and Gordon Holmes refined the map from First World War casualties; Horton and Hoyt revised it in 1991 to give even more space to central vision.",
+   "The surface area of V1 varies more than twofold between healthy people, from roughly 1,500 to 3,700 square millimetres, and its size predicts the strength of some visual illusions.",
+   "The word cuneus is Latin for wedge, and the wedge shape is created by the two sulci that meet in a point at the parieto-occipital junction.",
+   "Retinotopic mapping with functional MRI, first done by Sereno and colleagues in 1995, revealed the borders of V1, V2 and V3 in living people by tracking the reversal of the field map at each boundary."
+  ],
+  "related": [
+   "Cuneus",
+   "Calcarine sulcus",
+   "Lingual gyrus",
+   "Parieto-occipital sulcus",
+   "Occipital pole",
+   "Optic radiation",
+   "Lateral geniculate body",
+   "Posterior cerebral artery"
+  ],
+  "refs": [
+   {
+    "title": "Brodmann's areas 17 and 18 brought into stereotaxic space-where and how variable?",
+    "authors": "Amunts K et al.",
+    "year": 2000,
+    "pmid": "10686118"
+   },
+   {
+    "title": "The representation of the visual field in human striate cortex. A revision of the classic Holmes map",
+    "authors": "Horton JC et al.",
+    "year": 1991,
+    "pmid": "2043069"
+   },
+   {
+    "title": "Visual field maps in human cortex",
+    "authors": "Wandell BA et al.",
+    "year": 2007,
+    "pmid": "17964252"
+   },
+   {
+    "title": "Borders of multiple visual areas in humans revealed by functional magnetic resonance imaging",
+    "authors": "Sereno MI et al.",
+    "year": 1995,
+    "pmid": "7754376"
+   }
+  ]
+ },
+ "Inferior occipital gyrus and sulcus": {
+  "summary": "The inferior occipital gyrus is the lowest convolution on the outer surface of the occipital lobe, below the lateral (middle) occipital gyrus and separated from it by the inferior occipital sulcus. It wraps around the lower edge of the hemisphere onto the ventral surface and continues forward as the inferior temporal gyrus.",
+  "why": "It is the entry point of the ventral visual stream, where the raw retinal map becomes a representation of shapes, faces and objects. It contains the occipital face area, the first face-selective stage in the cortex, and lies within the region whose damage produces object agnosia.",
+  "function": "The gyrus is Brodmann areas 18 and 19 laterally and grades into area 37 in front. Functionally it holds the ventral parts of V2, V3 and V4 along with the posterior portion of the lateral occipital complex, the region Malach and colleagues identified in 1995 as responding to objects and shapes regardless of what defines them. On its ventrolateral surface lies the occipital face area, which responds to face parts and to the presence of a face and passes that information forward to the fusiform face area and the superior temporal sulcus; Pitcher's work with transcranial magnetic stimulation showed that disrupting it about 100 milliseconds after a face appears impairs discrimination of faces but not of objects.\n\nThe region also contributes to reading, since the left ventral occipital cortex extracts letter shapes on their way to the visual word form area, and to colour processing at the border with the lingual and fusiform gyri. It is supplied by the inferior temporo-occipital branches of the posterior cerebral artery with a variable contribution from the middle cerebral artery.",
+  "lesion": "Right-sided lesions of the inferior occipital gyrus, together with the fusiform gyrus, are the most common cause of acquired prosopagnosia, the inability to recognise familiar faces despite normal vision and intact recognition of people by voice. Bilateral lesions of the lateral occipital region cause apperceptive visual agnosia, in which patients cannot copy drawings or match shapes, as in the patient DF studied by Milner and Goodale after carbon monoxide poisoning, who could nonetheless post a card through a slot she could not describe. Left-sided lesions contribute to pure alexia. Because ventral occipital cortex represents the upper visual field, lesions here are often accompanied by a contralateral superior quadrantanopia. The gyrus is affected by posterior cerebral artery infarction, posterior cortical atrophy and occipital contusions.",
+  "connections": {
+   "inputs": [
+    "Cuneus",
+    "Lingual gyrus",
+    "Occipital pole",
+    "Pulvinar"
+   ],
+   "outputs": [
+    "Lateral occipitotemporal gyrus",
+    "Inferior temporal gyrus",
+    "Superior temporal sulcus",
+    "Inferior longitudinal fasciculus",
+    "Inferior fronto-occipital fasciculus"
+   ]
+  },
+  "facts": [
+   "The patient DF, who lost shape perception after lateral occipital damage but kept accurate visually guided grasping, is the human evidence for separate vision-for-perception and vision-for-action streams.",
+   "Transcranial magnetic stimulation over the occipital face area disrupts face discrimination in a window around 60 to 100 milliseconds after the face appears, one of the earliest face-specific signals in the cortex.",
+   "The lateral occipital complex responds equally to an object drawn in lines, defined by texture, or shown as a photograph, which is how it was recognised as a shape area rather than a low-level visual one."
+  ],
+  "related": [
+   "Inferior occipital gyrus and sulcus",
+   "Lateral occipital gyrus (Middle occipital gyrus)",
+   "Occipital pole",
+   "Lateral occipitotemporal gyrus",
+   "Inferior temporal gyrus",
+   "Inferior longitudinal fasciculus",
+   "Posterior cerebral artery"
+  ],
+  "refs": [
+   {
+    "title": "The role of the occipital face area in the cortical face perception network",
+    "authors": "Pitcher D et al.",
+    "year": 2011,
+    "pmid": "21318346"
+   },
+   {
+    "title": "Object-related activity revealed by functional magnetic resonance imaging in human occipital cortex",
+    "authors": "Malach R et al.",
+    "year": 1995,
+    "pmid": "7667258"
+   },
+   {
+    "title": "The occipital lobe convexity sulci and gyri",
+    "authors": "Alves RV et al.",
+    "year": 2012,
+    "pmid": "22339163"
+   },
+   {
+    "title": "Occipital sulci of the human brain: variability and probability maps",
+    "authors": "Iaria G et al.",
+    "year": 2007,
+    "pmid": "17226764"
+   }
+  ]
+ },
+ "Occipital pole": {
+  "summary": "The occipital pole is the rounded posterior tip of the hemisphere, where the medial, lateral and inferior surfaces of the occipital lobe meet. It is the cortex that represents the very centre of gaze.",
+  "why": "Everything we look at directly is analysed here. The central few degrees of vision, which are used for reading and recognising faces, take up a disproportionate share of the visual cortex, and the pole's unusual double blood supply explains why strokes that blind half the visual field so often spare the centre.",
+  "function": "The calcarine sulcus reaches the pole, sometimes notching it, and primary visual cortex spills out of the sulcus over the tip onto the lateral surface for a centimetre or so. The foveal representation of V1 sits at the pole, flanked by the foveal confluence of V2 and V3, where the maps of several visual areas meet at the centre of gaze. Cortical magnification is extreme: Horton and Hoyt's revision of the Holmes map assigns the central 10 degrees of the visual field to more than half of striate cortex, and the central 2.5 degrees alone to about a quarter. Neurons here have the smallest receptive fields in the visual system and support the finest acuity, colour discrimination and letter recognition.\n\nThe pole receives blood from the calcarine branch of the posterior cerebral artery and also from terminal branches of the middle cerebral artery that reach over the convexity, a dual supply that has no equivalent elsewhere in V1.",
+  "lesion": "A posterior cerebral artery infarction produces a homonymous hemianopia in which the central few degrees on the blind side often remain, the phenomenon of macular sparing; the usual explanation is that the middle cerebral artery keeps the pole alive, though Leff's review notes that bilateral representation of the fovea and the sheer size of the macular cortex also contribute. Conversely, lesions limited to the pole, from head injury, from hypotensive border-zone infarction between the two arterial territories, or from small emboli, produce a homonymous central scotoma that spares the periphery and can be missed by confrontation testing. Bilateral polar lesions leave the patient with only peripheral vision and unable to read. Occipital contusions arise here after falls onto the back of the head, and posterior cortical atrophy, the visual variant of Alzheimer's disease, causes progressive loss of central visual function with relatively preserved acuity on the chart.",
+  "connections": {
+   "inputs": [
+    "Lateral geniculate body",
+    "Optic radiation",
+    "Pulvinar"
+   ],
+   "outputs": [
+    "Cuneus",
+    "Lingual gyrus",
+    "Inferior occipital gyrus and sulcus",
+    "Lateral occipital gyrus (Middle occipital gyrus)",
+    "Corpus callosum"
+   ]
+  },
+  "facts": [
+   "About a quarter of primary visual cortex is devoted to the central two and a half degrees of vision, an area of the world roughly the size of a thumbnail at arm's length.",
+   "Macular sparing was already known to Gordon Holmes from First World War wounds; a century later its explanation, arterial overlap versus bilateral representation, is still debated.",
+   "In some brains the calcarine sulcus cuts across the pole itself, producing a small notch that marks the exact location of the fovea in the cortex.",
+   "A patient with bilateral occipital pole lesions can walk around obstacles yet be unable to read a headline, the mirror image of the tunnel vision produced by peripheral field loss."
+  ],
+  "related": [
+   "Occipital pole",
+   "Calcarine sulcus",
+   "Cuneus",
+   "Lingual gyrus",
+   "Inferior occipital gyrus and sulcus",
+   "Optic radiation",
+   "Posterior cerebral artery",
+   "Lateral geniculate body"
+  ],
+  "refs": [
+   {
+    "title": "The representation of the visual field in human striate cortex. A revision of the classic Holmes map",
+    "authors": "Horton JC et al.",
+    "year": 1991,
+    "pmid": "2043069"
+   },
+   {
+    "title": "Representation of the visual field in the occipital striate cortex",
+    "authors": "McFadzean R et al.",
+    "year": 1994,
+    "pmid": "8148333"
+   },
+   {
+    "title": "A historical review of the representation of the visual field in primary visual cortex with special reference to the neural mechanisms underlying macular sparing",
+    "authors": "Leff A",
+    "year": 2004,
+    "pmid": "14967211"
+   },
+   {
+    "title": "Brodmann's areas 17 and 18 brought into stereotaxic space-where and how variable?",
+    "authors": "Amunts K et al.",
+    "year": 2000,
+    "pmid": "10686118"
+   }
+  ]
+ },
+ "Anterior occipital sulcus and preoccipital notch": {
+  "summary": "The preoccipital notch is a small indentation on the lower lateral edge of the hemisphere about four centimetres in front of the occipital pole, and the anterior occipital sulcus is the short groove that rises from near it onto the lateral surface. Together they mark the arbitrary front boundary of the occipital lobe on the outer surface of the brain.",
+  "why": "The occipital lobe has no natural border on the lateral surface, so anatomists draw one from the parieto-occipital sulcus above to this notch below. The sulcus also sits close to the motion-processing area V5/MT, which makes it a useful signpost for one of the best-understood specialised visual areas.",
+  "function": "The notch is an impression made by the anterior edge of the tentorium and the petrous ridge on the underside of the hemisphere, and it is present in most but not all brains. The anterior occipital sulcus, sometimes called the sulcus of Wernicke, typically runs upward and slightly backward from the region of the notch and separates the posterior ends of the middle and inferior temporal gyri from the lateral occipital gyri. It often joins the posterior end of the inferior temporal sulcus. The cortex around the sulcus is Brodmann areas 19 and 37, and Dumoulin and colleagues showed that human V5/MT, the motion area, lies reliably at the junction of the ascending limb of the inferior temporal sulcus with the lateral occipital sulcus, a short distance above the anterior occipital sulcus. The region lies at the boundary between the middle and posterior cerebral artery territories.",
+  "lesion": "Neither structure has a syndrome of its own. Lesions of the cortex around the sulcus damage the lateral occipitotemporal junction and cause akinetopsia, the loss of motion perception; the patient LM, studied by Zihl after bilateral lesions here, saw moving traffic as a series of stills and poured tea until it overflowed because the rising liquid appeared frozen. Unilateral lesions produce subtler contralateral motion deficits. The region is a posterior watershed and infarcts after hypotension, and it is involved in posterior cortical atrophy.",
+  "connections": {
+   "inputs": [
+    "Inferior temporal sulcus",
+    "Lateral occipital gyrus (Middle occipital gyrus)"
+   ],
+   "outputs": [
+    "Middle temporal gyrus",
+    "Inferior temporal gyrus"
+   ]
+  },
+  "facts": [
+   "The line from the parieto-occipital sulcus to the preoccipital notch is a convention, not an anatomical boundary; functional areas such as V5/MT straddle it without regard.",
+   "The patient LM, who lost motion vision in 1978 after a venous thrombosis damaged this region on both sides, could not cross a road because approaching cars seemed to jump closer without moving.",
+   "The preoccipital notch is made by the edge of the tentorium and the petrous bone, and it is the one place where the occipital boundary is imprinted by the skull."
+  ],
+  "related": [
+   "Anterior occipital sulcus",
+   "Inferior temporal sulcus",
+   "Lateral occipital gyrus (Middle occipital gyrus)",
+   "Inferior occipital gyrus and sulcus",
+   "Middle temporal gyrus",
+   "Parieto-occipital sulcus",
+   "Tentorium cerebelli"
+  ],
+  "refs": [
+   {
+    "title": "The occipital lobe convexity sulci and gyri",
+    "authors": "Alves RV et al.",
+    "year": 2012,
+    "pmid": "22339163"
+   },
+   {
+    "title": "Occipital sulci of the human brain: variability and probability maps",
+    "authors": "Iaria G et al.",
+    "year": 2007,
+    "pmid": "17226764"
+   },
+   {
+    "title": "A new anatomical landmark for reliable identification of human area V5/MT: a quantitative analysis of sulcal patterning",
+    "authors": "Dumoulin SO et al.",
+    "year": 2000,
+    "pmid": "10847595"
+   },
+   {
+    "title": "Automatic parcellation of human cortical gyri and sulci using standard anatomical nomenclature",
+    "authors": "Destrieux C et al.",
+    "year": 2010,
+    "pmid": "20547229"
+   }
+  ]
+ }
+}
