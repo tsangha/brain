@@ -72,7 +72,7 @@ const meshes = [], byId = new Map();
 const ex = o => o.userData.bx_cat != null ? o.userData : (o.parent?.userData ?? {});
 
 /* ---------- data: tree, pathways, meshes ---------- */
-const [tree, pathways] = await Promise.all([fetch('./models/tree.json').then(r => r.json()), fetch('./models/pathways.json').then(r => r.json())]);
+const [tree, pathways, book] = await Promise.all([fetch('./models/tree.json').then(r => r.json()), fetch('./models/pathways.json').then(r => r.json()), fetch('./models/book.json').then(r => r.ok ? r.json() : {}).catch(() => ({}))]);
 const byName = new Map(), leafOfId = new Map();
 (function index(n, parent) {
   n.parent = parent;
@@ -183,7 +183,7 @@ function select(node, ids = node.ids, side) {
   info.innerHTML = `<p class="crumb">${crumb}</p><h1>${esc(node.name)}${sideTxt}</h1><p class="links dim" style="font-size:12px">${node.ids.length} structure${node.ids.length === 1 ? '' : 's'}${other}</p>`
     + (kids ? `<h2>Contains</h2><ul>${kids}</ul>` : '')
     + (paths ? `<h2>Pathways</h2><ul>${paths}</ul>` : '')
-    + `<h2>About</h2><div id="wiki" class="dim">…</div><h2>Research</h2><div id="research" class="dim">…</div>`;
+    + `<h2>About</h2><div id="wiki" class="dim">…</div>` + bookHtml(node.name) + `<h2>Research</h2><div id="research" class="dim">…</div>`;
   const q = node.name.replace(/\s*\(.*?\)\s*/g, ' ').trim();
   const mine = sel;
   wiki(q).then(w => { if (sel !== mine) return; document.getElementById('wiki').innerHTML = w ? `${w.thumbnail ? `<img src="${w.thumbnail.source}">` : ''}<p>${esc(w.extract)}</p><p class="links"><a href="${w.content_urls.desktop.page}" target="_blank">Wikipedia ↗</a></p>` : '<p class="dim">No article found.</p>'; });
@@ -236,6 +236,11 @@ addEventListener('keydown', e => {
 });
 
 /* ---------- knowledge ---------- */
+function bookHtml(name) {
+  const b = book[name]; if (!b) return '';
+  const ch = c => `<li class="paper">Ch. ${c.ch} · ${esc(c.title)}<div class="m links">${c.pages.map(([pdf, p]) => `<a href="book.pdf#page=${pdf}" target="_blank">p.${p}</a>`).join('')}</div></li>`;
+  return `<h2>Principles of Neural Science</h2><p class="dim" style="font-size:12px">${b.n} mentions · chapters ranked by relevance</p><ul>${b.chapters.map(ch).join('')}</ul>`;
+}
 const jget = u => fetch(u).then(r => r.ok ? r.json() : null).catch(() => null);
 async function wiki(q) {
   const s = await jget(`https://en.wikipedia.org/w/api.php?action=query&list=search&srlimit=1&format=json&origin=*&srsearch=${encodeURIComponent(q)}`);
