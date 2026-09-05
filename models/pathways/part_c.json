@@ -1,0 +1,519 @@
+[
+ {
+  "name": "Vestibulo-ocular reflex",
+  "system": "Vestibular",
+  "stations": [
+   "Vestibular nerve",
+   "Vestibular nuclei",
+   "Nucleus of abducens nerve",
+   "Abducens nerve (VI)"
+  ],
+  "cross": [
+   "Vestibular nuclei"
+  ],
+  "summary": "A three-neuron arc from the semicircular canals to the extraocular muscles that keeps the eyes locked on a target while the head moves. Canal afferents reach the vestibular nuclei, which drive the opposite abducens nucleus (lateral rectus) and, through the medial longitudinal fasciculus, the oculomotor nucleus (medial rectus) on the original side.",
+  "function": "Turning the head to the left excites the left horizontal canal; the left vestibular nuclei excite the right abducens nucleus, and abducens internuclear neurons cross back in the medial longitudinal fasciculus to the left oculomotor nucleus, so both eyes rotate right by the same angle the head rotated left. The reflex works in total darkness with a latency of roughly 7 to 15 ms, far faster than any visual tracking system. Its gain (eye velocity divided by head velocity) sits near 1 and is continuously recalibrated by the cerebellar flocculus, which receives retinal-slip error signals through climbing fibres. Primary afferents and the vestibular-nuclear projection are glutamatergic; the commissural and floccular inhibition are GABAergic and, for some second-order neurons, glycinergic. The same vestibular nuclei send descending vestibulospinal fibres that stabilise the neck and trunk.",
+  "lesion": "Sudden loss of one labyrinth or vestibular nerve (vestibular neuritis, labyrinthectomy, vestibular schwannoma) produces vertigo, vomiting and a spontaneous horizontal-torsional nystagmus with its fast phase beating away from the lesion; a brisk head turn toward the damaged side reveals a corrective catch-up saccade (positive head-impulse test). Bilateral loss, classically from aminoglycoside toxicity, causes oscillopsia: the visual world bounces with every step because the eyes are no longer stabilised, and reading while walking becomes impossible. Damage to the medial longitudinal fasciculus between the abducens and oculomotor nuclei gives internuclear ophthalmoplegia, with failure of adduction on the side of the lesion. In coma the oculocephalic (doll's eyes) manoeuvre and caloric irrigation test whether this pontine arc survives.",
+  "facts": [
+   "With a latency near 7 ms it is among the fastest reflexes in the body: the eyes begin compensating before the head movement is a hundredth of a second old.",
+   "Its gain is plastic: wearing reversing or magnifying spectacles for days retunes eye velocity, and this motor learning requires the cerebellar flocculus (Ito's flocculus hypothesis).",
+   "Halmagyi and Curthoys turned the reflex into a bedside test in 1988: a catch-up saccade after a rapid head impulse identifies a peripheral vestibular lesion within seconds.",
+   "Caloric testing works because warm or cold water in the ear canal sets up convection in the horizontal canal endolymph, mimicking a head turn and driving the reflex (COWS: cold opposite, warm same for the nystagmus fast phase)."
+  ],
+  "missing": "The semicircular canals, vestibular ganglion, medial longitudinal fasciculus and the extraocular muscles are not modelled; the oculomotor limb of the arc is represented in the atlas by Nucleus of oculomotor nerve and Oculomotor nerve (III).",
+  "refs": [
+   {
+    "title": "The vestibular system: multimodal integration and encoding of self-motion for motor control",
+    "authors": "Cullen KE",
+    "year": 2012,
+    "pmid": "22245372"
+   },
+   {
+    "title": "Cerebellar control of the vestibulo-ocular reflex--around the flocculus hypothesis",
+    "authors": "Ito M",
+    "year": 1982,
+    "pmid": "6803651"
+   }
+  ]
+ },
+ {
+  "name": "Medial longitudinal fasciculus (internuclear pathway)",
+  "system": "Motor",
+  "stations": [
+   "Nucleus of abducens nerve",
+   "Pons",
+   "Midbrain",
+   "Nucleus of oculomotor nerve",
+   "Oculomotor nerve (III)"
+  ],
+  "cross": [
+   "Nucleus of abducens nerve"
+  ],
+  "summary": "Internuclear neurons in the abducens nucleus send axons across the midline and up the medial longitudinal fasciculus to the medial-rectus subnucleus of the opposite oculomotor nucleus. This link yokes the two eyes so that horizontal gaze stays conjugate.",
+  "function": "Burst neurons of the paramedian pontine reticular formation, lying beside the abducens nucleus, issue the command for a horizontal saccade. The abducens nucleus contains two populations: motor neurons for the ipsilateral lateral rectus and internuclear neurons whose crossed MLF axons excite the contralateral medial rectus, so a single command moves both eyes in the same direction. The MLF also carries vestibular signals for the vestibulo-ocular reflex, gaze-holding signals from the nucleus prepositus hypoglossi, and descending medial vestibulospinal fibres that coordinate head and eye. The internuclear neurons are glutamatergic.",
+  "lesion": "A lesion of one MLF produces internuclear ophthalmoplegia (INO): when the patient looks away from the side of the lesion, the eye on the lesion side fails to adduct or adducts slowly, while the abducting eye shows nystagmus. Convergence is preserved because the medial rectus motor neurons themselves are intact, which distinguishes INO from a third-nerve palsy. Bilateral INO in a young adult is almost diagnostic of multiple sclerosis; unilateral INO in an older patient is usually a small paramedian pontine infarct. A lesion that also destroys the abducens nucleus or the adjacent gaze centre gives the one-and-a-half syndrome: the only surviving horizontal movement is abduction of the opposite eye.",
+  "facts": [
+   "In Keane's series of 410 INO patients, multiple sclerosis and stroke accounted for the great majority, and bilateral cases pointed strongly to demyelination.",
+   "The MLF is one of the first tracts in the human brain to myelinate, working well before birth to coordinate the eyes of the fetus.",
+   "Video-oculography can detect slowed adduction long before it is visible to an examiner, making subclinical INO a sensitive marker of brainstem demyelination.",
+   "Wall-eyed bilateral INO (WEBINO) adds exotropia in primary gaze when the lesion extends to the medial rectus subnuclei in the midbrain."
+  ],
+  "missing": "The medial longitudinal fasciculus itself, the paramedian pontine reticular formation and the extraocular muscles are not separate meshes; Pons and Midbrain stand in for the tract's course.",
+  "refs": [
+   {
+    "title": "Internuclear ophthalmoplegia: unusual causes in 114 of 410 patients",
+    "authors": "Keane JR",
+    "year": 2005,
+    "pmid": "15883257"
+   }
+  ]
+ },
+ {
+  "name": "Corneal (blink) reflex",
+  "system": "Reflex",
+  "stations": [
+   "Ophthalmic nerve",
+   "Trigeminal nerve (V)",
+   "Sensory root of trigeminal nerve",
+   "Pons",
+   "Medulla oblongata",
+   "Motor nucleus of facial nerve",
+   "Facial nerve (VII)"
+  ],
+  "cross": [],
+  "summary": "Touching the cornea closes both eyes: the afferent limb is the ophthalmic division of the trigeminal nerve, the efferent limb is the facial nerve to orbicularis oculi. Interneurons in the spinal trigeminal nucleus and the pontomedullary reticular formation connect the two on both sides, so the response is direct in the touched eye and consensual in the other.",
+  "function": "The reflex protects the eye from foreign bodies and drying. Electrically it has two components: an early ipsilateral R1 at about 10 ms, relayed oligosynaptically through the pons, and a later bilateral R2 at about 30 ms, relayed polysynaptically through the spinal trigeminal nucleus and lateral reticular formation of the medulla. Only R2 corresponds to the blink that is seen. Descending systems set its excitability: it fails to habituate in Parkinson's disease (Myerson's glabellar sign) and is suppressed in sedation and coma. The same afferent also drives reflex tearing through the superior salivatory nucleus.",
+  "lesion": "Damage to the afferent limb (trigeminal neuropathy, a vestibular schwannoma stretching the trigeminal root) abolishes both the direct and the consensual blink when that cornea is touched, yet touching the other cornea still closes both eyes. Damage to the efferent limb (Bell's palsy) abolishes the blink on the paralysed side whichever cornea is touched, while the healthy eye still blinks. Lateral medullary and pontine lesions delay or abolish specific R1 and R2 components, and the pattern localises the lesion within the brainstem. An absent corneal reflex is one of the mandatory brainstem findings in the clinical diagnosis of brain death.",
+  "facts": [
+   "Kugelberg recorded the two electrical components of the blink reflex in 1952, and the R1/R2 test remains a standard measure of trigeminal and facial nerve conduction.",
+   "A depressed corneal reflex is often the earliest sign of a vestibular schwannoma, appearing before the patient notices hearing loss, because the tumour stretches the trigeminal root at the cerebellopontine angle.",
+   "The cornea is one of the most densely innervated tissues in the body, which is why even a wisp of cotton evokes the reflex and why corneal abrasions are so painful.",
+   "Long-term contact-lens wear reduces corneal sensitivity and with it the reflex threshold, a change that partially reverses when lens use stops."
+  ],
+  "missing": "The spinal trigeminal nucleus, the reticular interneurons and orbicularis oculi are not modelled; Pons and Medulla oblongata mark the interneuron relay.",
+  "refs": [
+   {
+    "title": "The corneal reflex: electrophysiological and anatomical data in man",
+    "authors": "Ongerboer de Visser BW",
+    "year": 1980,
+    "pmid": "7422875"
+   },
+   {
+    "title": "Brainstem reflex circuits revisited",
+    "authors": "Cruccu G et al.",
+    "year": 2005,
+    "pmid": "15601661"
+   }
+  ]
+ },
+ {
+  "name": "Jaw-jerk (masseter stretch) reflex",
+  "system": "Reflex",
+  "stations": [
+   "Anterior division of mandibular nerve",
+   "Trigeminal nerve (V)",
+   "Midbrain",
+   "Pons",
+   "Motor root of trigeminal nerve"
+  ],
+  "cross": [],
+  "summary": "The one monosynaptic stretch reflex among the cranial nerves: a tap on the chin stretches masseter and temporalis, and their muscle-spindle afferents, whose cell bodies lie inside the brainstem in the mesencephalic nucleus of V, synapse directly on trigeminal motor neurons in the pons. Both limbs travel in the mandibular division; the proprioceptive fibres run with the motor root.",
+  "function": "It gives the jaw-closing muscles the same servo control that spinal stretch reflexes give the limbs, holding the mandible steady during chewing and speech and grading bite force against the resistance of food. The mesencephalic nucleus is unique: its neurons are primary sensory cells, like dorsal root ganglion neurons, that sit inside the CNS. The reflex is weak or absent in most healthy adults, so its clinical value lies in comparison with the limb reflexes; it becomes brisk when descending inhibition from the cortex is lost above the pons.",
+  "lesion": "A brisk jaw jerk together with brisk limb reflexes places the upper-motor-neuron lesion above the pons, as in pseudobulbar palsy, amyotrophic lateral sclerosis or multiple sclerosis; brisk limb reflexes with a normal jaw jerk point instead to a cervical cord lesion. An absent jaw jerk with weak masticatory muscles indicates a trigeminal motor or mandibular nerve lesion, and the jaw deviates toward the weak side on opening because the healthy lateral pterygoid pushes unopposed. Midbrain lesions involving the mesencephalic nucleus abolish the reflex on that side while masseter strength is preserved.",
+  "facts": [
+   "The mesencephalic trigeminal nucleus is the only place in the vertebrate CNS where primary sensory cell bodies lie inside the brain rather than in a peripheral ganglion.",
+   "The electrically recorded reflex has a latency of about 7 ms, consistent with a single synapse and short conduction distances.",
+   "Human molar bite force can exceed 700 newtons; spindle feedback through this arc helps the jaw unload instantly when hard food fractures, protecting the teeth.",
+   "In suspected motor neuron disease a brisk jaw jerk beside a wasted, fasciculating tongue demonstrates mixed upper and lower motor neuron signs in the bulbar region, a key diagnostic combination."
+  ],
+  "missing": "The mesencephalic and motor nuclei of the trigeminal nerve, the masseteric nerve and the masticatory muscles are not separate meshes; Midbrain and Pons stand in for the two nuclei.",
+  "refs": [
+   {
+    "title": "Jaw reflexes and masseter electromyograms in mesencephalic and pontine lesions: an electrodiagnostic study",
+    "authors": "Ongerboer de Visser BW et al.",
+    "year": 1976,
+    "pmid": "1255217"
+   },
+   {
+    "title": "Brainstem reflex circuits revisited",
+    "authors": "Cruccu G et al.",
+    "year": 2005,
+    "pmid": "15601661"
+   }
+  ]
+ },
+ {
+  "name": "Gag and vagal reflex arcs",
+  "system": "Reflex",
+  "stations": [
+   "Vagus nerve (X)|left",
+   "Medulla oblongata",
+   "Vagus nerve (X)|right"
+  ],
+  "cross": [],
+  "summary": "Touching the back of the throat makes the pharynx constrict and the palate rise on both sides: the afferent limb is mainly the glossopharyngeal nerve (with vagal fibres from the laryngopharynx), the centre is the nucleus of the solitary tract and nucleus ambiguus in the medulla, and the efferent limb is the vagus. The same vagus-medulla-vagus loop underlies the cough, swallow and baroreceptor reflexes, and the response is bilateral rather than crossed.",
+  "function": "The gag reflex expels anything that touches the oropharynx before it can be swallowed or inhaled. Visceral afferents end in the solitary nucleus, and interneurons excite the nucleus ambiguus on both sides so that the palate rises symmetrically. Related arcs share the loop: the cough reflex (laryngeal afferents in X, efferents to larynx and diaphragm), the baroreflex (carotid sinus afferents in IX and aortic afferents in X inhibit sympathetic outflow and excite vagal cardio-inhibitory neurons that slow the heart with acetylcholine), and swallowing, a sequence run by a medullary central pattern generator. Acetylcholine is the transmitter at every peripheral vagal synapse.",
+  "lesion": "A unilateral vagal lesion (jugular foramen tumour, skull-base fracture, lateral medullary infarct destroying the nucleus ambiguus) leaves the palate hanging on that side so the uvula swings toward the healthy side on saying 'ah'; the voice is hoarse from vocal cord paralysis and liquids may reflux into the nose. Bilateral loss, as in bulbar motor neuron disease or Guillain-Barre syndrome, removes airway protection and causes aspiration. An exaggerated gag with a spastic tongue and emotional lability belongs to pseudobulbar palsy from bilateral corticobulbar damage. Vasovagal syncope is the reflex overshooting: a surge of vagal tone slows the heart and drops blood pressure.",
+  "facts": [
+   "About a third of healthy adults have no gag reflex at all, and its absence does not predict unsafe swallowing (Davies et al., 1995), so it is a poor screen for aspiration risk.",
+   "Roughly four fifths of vagal fibres are afferent: the vagus is chiefly a sensory nerve reporting on the viscera, not a motor nerve.",
+   "Carotid sinus massage fires the baroreflex through the glossopharyngeal nerve and was used to stop supraventricular tachycardia long before any drug could.",
+   "Otto Loewi's 1921 experiment showed that a stimulated vagus released a substance ('Vagusstoff', later identified as acetylcholine) that slowed a second frog heart, the first proof of chemical neurotransmission."
+  ],
+  "missing": "The glossopharyngeal nerve, nucleus of the solitary tract, nucleus ambiguus and the pharyngeal muscles are absent from the model; the vagus stands in for both limbs and Medulla oblongata for the two nuclei.",
+  "refs": [
+   {
+    "title": "Pharyngeal sensation and gag reflex in healthy subjects",
+    "authors": "Davies AE et al.",
+    "year": 1995,
+    "pmid": "7861875"
+   },
+   {
+    "title": "Brainstem reflex circuits revisited",
+    "authors": "Cruccu G et al.",
+    "year": 2005,
+    "pmid": "15601661"
+   }
+  ]
+ },
+ {
+  "name": "Mesocortical dopamine pathway",
+  "system": "Reward",
+  "stations": [
+   "Substantia nigra",
+   "Lateral hypothalamus",
+   "Rostral anterior cingulate cortex",
+   "Rostral middle frontal gyrus"
+  ],
+  "cross": [],
+  "summary": "Dopamine neurons of the ventral tegmental area (medial to the substantia nigra, which stands in for it here) send axons forward in the medial forebrain bundle through the lateral hypothalamus to the anterior cingulate, orbitofrontal and dorsolateral prefrontal cortex. It is the cortical branch of the midbrain dopamine system, sister to the mesolimbic projection to the nucleus accumbens.",
+  "function": "Prefrontal dopamine tunes working memory, attention and cognitive control rather than reward per se. Acting mostly through D1 receptors on pyramidal cells and interneurons, it sharpens persistent activity that holds information on line: too little and representations decay, too much and they become rigid, giving the classic inverted-U dose-response seen in monkeys performing delayed-response tasks. The projection also carries teaching signals about prediction errors and effort, and modulates how the prefrontal cortex weighs costs against benefits. Dopamine is co-released with glutamate from some of these neurons, and the projection is comparatively sparse compared with the dense striatal innervation.",
+  "lesion": "The pathway is not usually cut by a single lesion; its disorders are neurochemical. Reduced prefrontal dopamine is one account of the negative and cognitive symptoms of schizophrenia (apathy, poor working memory), complementing mesolimbic overactivity for positive symptoms; antipsychotics that block D2 receptors do little for the cortical deficit. In Parkinson's disease the mesocortical neurons degenerate later and less than the nigrostriatal ones, contributing to executive dysfunction and to the dementia that can follow. Stimulants such as methylphenidate raise prefrontal dopamine and noradrenaline, which is thought to underlie their benefit in attention-deficit disorder. Ventromedial prefrontal damage from frontal lobe lesions removes the target rather than the pathway.",
+  "facts": [
+   "Goldman-Rakic showed in 1979 that depleting dopamine from the prefrontal cortex of monkeys impaired spatial working memory as severely as removing the cortex itself.",
+   "The COMT enzyme clears dopamine in prefrontal cortex, where dopamine transporters are sparse; a common COMT variant (Val158Met) shifts prefrontal dopamine tone and has been linked to differences in executive performance.",
+   "Human prefrontal dopamine innervation is far richer than in rodents, extending into all cortical layers, one reason why rodent models of prefrontal dopamine translate imperfectly.",
+   "Chronic stress reduces mesocortical dopamine release while increasing mesolimbic release, a dissociation studied as a mechanism for stress-related cognitive impairment."
+  ],
+  "missing": "The ventral tegmental area and the medial forebrain bundle are not modelled; Substantia nigra and Lateral hypothalamus stand in for them.",
+  "refs": [
+   {
+    "title": "Dopamine neuron systems in the brain: an update",
+    "authors": "Bjorklund A et al.",
+    "year": 2007,
+    "pmid": "17408759"
+   },
+   {
+    "title": "Dopamine and Cognitive Control in Prefrontal Cortex",
+    "authors": "Ott T et al.",
+    "year": 2019,
+    "pmid": "30711326"
+   }
+  ]
+ },
+ {
+  "name": "Tuberoinfundibular dopamine pathway",
+  "system": "Endocrine",
+  "stations": [
+   "Tuberal hypothalamus",
+   "Adenohypophysis"
+  ],
+  "cross": [],
+  "summary": "Short dopamine neurons in the arcuate nucleus of the tuberal hypothalamus release dopamine into the portal capillaries of the median eminence, from which it reaches the anterior pituitary. There it acts as prolactin-inhibiting hormone, holding lactotroph secretion in check.",
+  "function": "Unlike every other pituitary hormone, prolactin is under tonic inhibition rather than stimulation: cut the pituitary stalk and prolactin rises while the others fall. Dopamine binding D2 receptors on lactotrophs suppresses prolactin synthesis and release. Prolactin in turn feeds back to stimulate these neurons, closing a short loop. During suckling the afferent input from the nipple transiently silences the dopamine neurons, releasing prolactin for milk production; during pregnancy oestrogen and lactogens adapt the system to permit sustained high prolactin. The neurons also modulate the release of gonadotrophin-releasing hormone, which is why high prolactin suppresses ovulation and libido.",
+  "lesion": "Anything that reduces dopamine delivery raises prolactin: stalk compression by a large non-secreting pituitary adenoma or craniopharyngioma (the 'stalk effect'), and D2-blocking drugs such as most antipsychotics and metoclopramide. The result is galactorrhoea, amenorrhoea and infertility in women, and loss of libido and erectile dysfunction in men. Conversely prolactin-secreting adenomas (prolactinomas), the commonest pituitary tumours, are treated medically with the dopamine agonists cabergoline or bromocriptine, which shrink the tumour by acting on the same receptors, a rare example of a tumour cured with a neurotransmitter mimic.",
+  "facts": [
+   "Prolactin is the only anterior pituitary hormone whose main hypothalamic control is inhibitory, so pituitary stalk section raises rather than lowers it.",
+   "Cabergoline shrinks most prolactinomas enough that surgery is rarely needed, making dopamine agonists the first-line treatment for a brain tumour.",
+   "The tuberoinfundibular neurons are small and unpigmented, unlike the neuromelanin-laden nigral dopamine cells, and they are spared in Parkinson's disease.",
+   "Bromocriptine was used from the 1970s to suppress lactation after childbirth until cardiovascular concerns curtailed that use."
+  ],
+  "missing": "The arcuate nucleus, the median eminence and the hypophyseal portal veins are not separate meshes; the route is drawn from the tuberal hypothalamus straight to the anterior lobe.",
+  "refs": [
+   {
+    "title": "Dopamine as a prolactin (PRL) inhibitor",
+    "authors": "Ben-Jonathan N et al.",
+    "year": 2001,
+    "pmid": "11739329"
+   }
+  ]
+ },
+ {
+  "name": "Septo-hippocampal cholinergic pathway",
+  "system": "Memory",
+  "stations": [
+   "Septal nuclei",
+   "Fornix",
+   "Hippocampus"
+  ],
+  "cross": [],
+  "summary": "Cholinergic and GABAergic neurons of the medial septum and diagonal band project through the fornix and fimbria to every part of the hippocampal formation. It is the main external pacemaker of the hippocampal theta rhythm and its chief source of acetylcholine.",
+  "function": "Acetylcholine released from septal terminals sets the hippocampus into an encoding mode: it suppresses recurrent excitation in CA3, enhances synaptic plasticity at afferent inputs, and depolarises interneurons and pyramidal cells so that theta oscillations (4-10 Hz) organise the timing of spikes. Septal GABAergic neurons, which target hippocampal interneurons, provide the rhythmic drive itself. Theta accompanies exploration, running and REM sleep in rodents, and the phase of a spike relative to theta encodes position along a path (phase precession). Hippocampal outputs return through the fornix to the lateral septum, making the two structures a reciprocal loop.",
+  "lesion": "Cutting the fornix or lesioning the medial septum abolishes hippocampal theta and impairs spatial and episodic learning in animals. In humans the basal forebrain cholinergic neurons are among the first to be lost in Alzheimer's disease, and cholinesterase inhibitors (donepezil, rivastigmine, galantamine) act by prolonging the acetylcholine this pathway releases; the benefit is modest and symptomatic. Anticholinergic drugs, including many used for bladder and allergy symptoms, impair memory acutely and are associated with dementia risk in long-term use. Rupture of an anterior communicating artery aneurysm damages the septal region and fornix and produces a characteristic amnesia with confabulation.",
+  "facts": [
+   "Hippocampal theta was first recorded by Green and Arduini in 1954 and was later shown to depend on the medial septum: septal lesions flatten the rhythm completely.",
+   "The cholinergic hypothesis of Alzheimer's disease, proposed in the 1980s, grew from the finding that choline acetyltransferase activity in the hippocampus and cortex falls in step with cognitive decline.",
+   "Scopolamine, a muscarinic antagonist, produces a reversible amnesia in healthy volunteers that resembles early dementia, a standard model for testing cognitive drugs.",
+   "Fornix deep brain stimulation has been trialled in Alzheimer's disease on the premise of driving this pathway; results have been mixed and age-dependent."
+  ],
+  "missing": "The medial septum and diagonal band of Broca are not separated from Septal nuclei, and the fimbria is not distinct from the fornix.",
+  "refs": [
+   {
+    "title": "The septohippocampal pathway: structure and function of a central cholinergic system",
+    "authors": "Dutar P et al.",
+    "year": 1995,
+    "pmid": "7724668"
+   },
+   {
+    "title": "Anatomy and function of the fornix in the context of its potential as a therapeutic target",
+    "authors": "Senova S et al.",
+    "year": 2020,
+    "pmid": "32132227"
+   }
+  ]
+ },
+ {
+  "name": "Precommissural fornix (hippocampus to septum, accumbens and hypothalamus)",
+  "system": "Limbic",
+  "stations": [
+   "Hippocampus",
+   "Fornix",
+   "Septal nuclei",
+   "Nucleus accumbens",
+   "Lateral hypothalamus"
+  ],
+  "cross": [],
+  "summary": "Where the fornix reaches the anterior commissure it splits: the postcommissural bundle descends to the mammillary body (Papez circuit), while the precommissural bundle passes in front of the commissure to the lateral septum, nucleus accumbens and lateral and anterior hypothalamus. This branch carries hippocampal output about context and place into motivational and autonomic circuits.",
+  "function": "Through this route the ventral hippocampus and subiculum tell the accumbens which context is currently relevant, gating which reward-related actions are released, and inform the hypothalamus so that hormonal and autonomic state matches the situation. The projection is glutamatergic. It is the anatomical basis of the hippocampal brake on the stress axis: hippocampal activity, via the lateral septum and bed nucleus, restrains corticotrophin-releasing hormone neurons in the paraventricular nucleus, and loss of this restraint keeps cortisol high. In rodents, hippocampal input to the accumbens is required for context-dependent drug seeking and for the reinstatement of extinguished responses.",
+  "lesion": "Bilateral fornix section in humans, for example during removal of a third-ventricle colloid cyst, produces an anterograde amnesia milder than hippocampal damage but definite. Loss of the hippocampal restraint on the hypothalamic-pituitary-adrenal axis is proposed to explain the elevated cortisol and impaired feedback seen in depression and Cushing's syndrome, with hippocampal atrophy feeding a vicious cycle. Because the precommissural fibres pass close to the anterior communicating artery, aneurysm surgery and rupture at that site can damage them along with the septal nuclei.",
+  "facts": [
+   "The fornix contains about 1.2 million axons per side, comparable to the optic nerve, and is the largest single output of the hippocampus.",
+   "The postcommissural and precommissural divisions were distinguished in classical anatomy because the two bundles can be seen splitting around the anterior commissure with the naked eye.",
+   "Hippocampal glutamate input to the accumbens can switch accumbens neurons from a silent 'down' state to a firing 'up' state, a mechanism by which context permits reward-directed action.",
+   "The subiculum, not the hippocampus proper, provides most of the fibres in this bundle."
+  ],
+  "missing": "The subiculum, bed nucleus of the stria terminalis and the paraventricular hypothalamic nucleus are not separate meshes in the model.",
+  "refs": [
+   {
+    "title": "Anatomy and function of the fornix in the context of its potential as a therapeutic target",
+    "authors": "Senova S et al.",
+    "year": 2020,
+    "pmid": "32132227"
+   }
+  ]
+ },
+ {
+  "name": "Default mode network",
+  "system": "Association",
+  "stations": [
+   "Medial orbitofrontal cortex",
+   "Rostral anterior cingulate cortex",
+   "Posterior cingulate cortex",
+   "Precuneus",
+   "Inferior parietal lobule",
+   "Parahippocampal gyrus"
+  ],
+  "cross": [],
+  "summary": "A set of midline and lateral parietal regions, ventromedial prefrontal cortex, posterior cingulate and precuneus, angular gyrus and the medial temporal lobe, that are more active when a person is left to rest than during most externally directed tasks. The route drawn here links its hubs through the cingulum bundle and the medial temporal connections; it is a functional network rather than a single tract.",
+  "function": "When attention is not captured by the outside world the network supports internally generated thought: remembering the past, imagining the future, taking another person's perspective, moral reasoning and mind-wandering. The posterior cingulate and precuneus act as the central hub with the highest metabolic rate at rest; the medial prefrontal component weighs self-relevance and value; the medial temporal subsystem supplies episodic memory and scene construction. Activity in the network is anticorrelated with the dorsal attention network, and the ability to switch between them, coordinated by the salience network and anterior insula, predicts performance on demanding tasks.",
+  "lesion": "The network is not lesioned as a unit, but its dysfunction is a signature of disease. Amyloid plaques in Alzheimer's disease deposit preferentially in default-network hubs, and the connectivity between posterior cingulate and hippocampus fails early. Reduced deactivation during tasks is reported in attention-deficit disorder and schizophrenia; excessive coupling of the network with subgenual cingulate accompanies rumination in depression. Posterior cingulate or precuneus damage impairs spatial orientation and autobiographical recall, and combined medial prefrontal damage blunts self-referential thought. Anaesthesia, deep sleep and disorders of consciousness reduce the network's internal coherence, and the degree of loss tracks the level of consciousness.",
+  "facts": [
+   "Raichle's group coined the term in 2001 after noticing that the same medial regions consistently showed decreases in PET blood flow during almost any task, implying an organised baseline state.",
+   "The posterior cingulate and precuneus have among the highest resting glucose consumption of any cortical region, roughly 40% above the cortical mean.",
+   "Comparable resting networks exist in anaesthetised monkeys and rodents, so it is not a peculiarly human feature, though its prefrontal component is greatly enlarged in humans.",
+   "The regions that form the network overlap closely with those where amyloid accumulates first, a link thought to reflect a lifetime of high metabolic activity."
+  ],
+  "missing": "The cingulum bundle that physically links the medial hubs is not a separate mesh, and the hippocampal subsystem is represented only by Parahippocampal gyrus.",
+  "refs": [
+   {
+    "title": "A default mode of brain function",
+    "authors": "Raichle ME et al.",
+    "year": 2001,
+    "pmid": "11209064"
+   },
+   {
+    "title": "The brain's default network: anatomy, function, and relevance to disease",
+    "authors": "Buckner RL et al.",
+    "year": 2008,
+    "pmid": "18400922"
+   }
+  ]
+ },
+ {
+  "name": "Dorsal visual stream (vision for action)",
+  "system": "Visual",
+  "stations": [
+   "Pericalcarine cortex",
+   "Cuneus",
+   "Lateral occipital cortex",
+   "Superior parietal lobule"
+  ],
+  "cross": [],
+  "summary": "From primary visual cortex the dorsal stream runs through V2 and V3 in the cuneus to the motion area MT/V5 at the lateral occipito-temporal junction and on into the posterior parietal cortex. It carries the location and motion of objects relative to the body, the information needed to reach, grasp and move the eyes.",
+  "function": "Neurons along this stream code where things are and how they are moving, in coordinate frames anchored to the eye, head and hand rather than to the object itself. MT/V5 extracts direction and speed of motion; areas in the intraparietal sulcus convert retinal positions into targets for saccades (lateral intraparietal area) and for reaching and grasping (parietal reach region, anterior intraparietal area), with an especially fast, largely unconscious route that updates a movement in flight. Goodale and Milner framed the division as vision for action versus vision for perception: the dorsal stream guides the hand correctly to a slot whose orientation the patient cannot describe. Its parietal endpoints feed premotor cortex through the superior longitudinal fasciculus, and the right hemisphere's dorsal stream dominates for spatial attention.",
+  "lesion": "Bilateral parieto-occipital damage, classically from watershed infarction after hypotension, produces Balint's syndrome: optic ataxia (misreaching for objects under visual guidance), ocular apraxia (inability to direct gaze voluntarily) and simultanagnosia (seeing only one object at a time). Unilateral right-sided lesions cause left hemispatial neglect. Bilateral MT/V5 damage gave patient LM akinetopsia, in which moving objects appeared as a series of stills; pouring tea became hazardous because the rising level could not be seen. Posterior cortical atrophy, a visual variant of Alzheimer's disease, erodes this stream progressively, with patients unable to find their way or locate items in a cupboard while acuity is normal.",
+  "facts": [
+   "Ungerleider and Mishkin proposed the two-stream model in 1982 from monkey lesions: parietal ablations impaired landmark discrimination, temporal ablations impaired object discrimination.",
+   "Patient DF, who lost ventral stream function after carbon monoxide poisoning, could post a card accurately through a slot at any angle while being unable to say or show which way the slot was oriented.",
+   "MT/V5 neurons respond to motion within about 40 ms of stimulus onset, faster than many V1 neurons, thanks to direct input from the koniocellular and pulvinar pathways.",
+   "Zihl's patient LM, described in 1983, remains the clearest human case of selective motion blindness."
+  ],
+  "missing": "Extrastriate areas V2, V3, V3A and MT/V5 are not separate meshes at this level; Cuneus and Lateral occipital cortex stand in for them.",
+  "refs": [
+   {
+    "title": "Separate visual pathways for perception and action",
+    "authors": "Goodale MA et al.",
+    "year": 1992,
+    "pmid": "1374953"
+   },
+   {
+    "title": "A new neural framework for visuospatial processing",
+    "authors": "Kravitz DJ et al.",
+    "year": 2011,
+    "pmid": "21415848"
+   }
+  ]
+ },
+ {
+  "name": "Ventral visual stream (vision for recognition)",
+  "system": "Visual",
+  "stations": [
+   "Pericalcarine cortex",
+   "Lingual gyrus",
+   "Fusiform gyrus",
+   "Inferior temporal gyrus"
+  ],
+  "cross": [],
+  "summary": "From V1 the ventral stream passes through V2 and V4 on the lingual and fusiform gyri and forward along the inferior temporal cortex to the temporal pole and perirhinal cortex. It builds increasingly invariant representations of colour, shape, faces, words and objects, the basis of visual recognition.",
+  "function": "Receptive fields grow and preferences become more abstract at each step: V1 neurons respond to oriented edges in a small patch, V4 to colour and curvature, and inferior temporal neurons to whole objects regardless of size, position or lighting. Specialised patches emerge for faces (fusiform face area), written words (visual word form area on the left fusiform), bodies and places (parahippocampal place area). The stream is fed by the parvocellular and koniocellular channels of the lateral geniculate nucleus and delivers its output to the perirhinal and entorhinal cortex for memory, the amygdala for emotional evaluation and the prefrontal cortex for decisions. Recognition is fast: a face-selective response appears in the fusiform gyrus about 170 ms after the stimulus.",
+  "lesion": "Lesions of the lingual and fusiform gyri (V4) produce cerebral achromatopsia, the world seen in shades of grey, in the opposite visual field. Right or bilateral fusiform damage gives prosopagnosia: patients recognise a friend by voice or gait but not by face, and may not recognise their own reflection. Left fusiform and splenium lesions cause pure alexia, reading letter by letter with intact writing. More anterior bilateral inferior temporal damage produces associative visual agnosia, in which objects can be drawn but not named or used. Semantic dementia atrophies the anterior temporal end of the stream, dissolving knowledge of what objects are.",
+  "facts": [
+   "Kanwisher's 1997 fMRI report of a fusiform face area launched the study of category-selective cortex; a homologous face-patch system was later found in macaques.",
+   "Single medial temporal neurons in epilepsy patients respond to a specific person, such as an actress, across photographs, drawings and her written name, a step beyond purely visual representation.",
+   "Patient DF's ventral stream damage, described by Goodale and Milner, left her unable to recognise shapes yet able to act on them, the complementary dissociation to Balint's syndrome.",
+   "The stream works in about 100-150 ms: rapid serial presentation shows humans can detect an animal in a natural scene at rates of ten images per second."
+  ],
+  "missing": "V2, V4, the perirhinal cortex and the specific category-selective patches are not separate meshes; the model draws the stream at gyral level.",
+  "refs": [
+   {
+    "title": "The ventral visual pathway: an expanded neural framework for the processing of object quality",
+    "authors": "Kravitz DJ et al.",
+    "year": 2013,
+    "pmid": "23265839"
+   },
+   {
+    "title": "The fusiform face area: a module in human extrastriate cortex specialized for face perception",
+    "authors": "Kanwisher N et al.",
+    "year": 1997,
+    "pmid": "9151747"
+   }
+  ]
+ },
+ {
+  "name": "Auditory ventral ('what') stream",
+  "system": "Auditory",
+  "stations": [
+   "Transverse temporal gyrus",
+   "Superior temporal gyrus",
+   "Middle temporal gyrus",
+   "Temporal pole",
+   "Pars orbitalis"
+  ],
+  "cross": [],
+  "summary": "From primary auditory cortex on Heschl's gyrus the ventral stream runs forward along the superior and middle temporal gyri to the anterior temporal lobe and, through the uncinate and extreme capsule fibres, to ventrolateral prefrontal cortex. It identifies what a sound is: a voice, a word, a melody, an object.",
+  "function": "Neurons become selective for increasingly complex and invariant sound categories along the anterior temporal axis, mirroring the ventral visual stream. Belt and parabelt areas respond to band-passed noise and frequency sweeps, anterior superior temporal cortex contains voice-selective regions and phoneme-invariant representations, and the anterior temporal lobe binds sound identity with meaning. In the left hemisphere this is the pathway for mapping speech sounds to lexical and semantic representations; in the right it is dominant for voice identity and melody. Its prefrontal terminus in the inferior frontal gyrus (pars orbitalis and triangularis) supports semantic selection and working memory for sounds.",
+  "lesion": "Bilateral damage to the anterior superior temporal cortex produces pure word deafness: hearing is intact and reading and writing are normal, but speech sounds like an unknown language. Right anterior temporal lesions cause phonagnosia (inability to recognise familiar voices) and amusia; left-sided lesions of the anterior temporal and inferior frontal endpoints impair comprehension of single words. Semantic dementia, which destroys the anterior temporal lobes, removes the meaning of words and sounds while leaving fluent grammar and repetition. Because the pathway runs below the sylvian fissure it is often spared by middle cerebral artery infarcts that devastate the dorsal stream.",
+  "facts": [
+   "Romanski and colleagues showed in 1999 that anterior and posterior belt regions of macaque auditory cortex project to separate prefrontal targets, the anatomical basis for two auditory streams.",
+   "Voice-selective cortex along the anterior superior temporal sulcus was identified with fMRI in 2000, a hearing counterpart to the fusiform face area.",
+   "Monkeys with anterior temporal lesions lose the ability to identify species-specific calls while still localising them, the auditory analogue of Ungerleider and Mishkin's dissociation.",
+   "The stream is the shorter of the two: sound identity reaches the prefrontal cortex within about 100 ms of onset."
+  ],
+  "missing": "The belt and parabelt fields and the extreme capsule fibre system are not separate meshes; gyral labels stand in for them.",
+  "refs": [
+   {
+    "title": "Maps and streams in the auditory cortex: nonhuman primates illuminate human speech processing",
+    "authors": "Rauschecker JP et al.",
+    "year": 2009,
+    "pmid": "19471271"
+   },
+   {
+    "title": "Dual streams of auditory afferents target multiple domains in the primate prefrontal cortex",
+    "authors": "Romanski LM et al.",
+    "year": 1999,
+    "pmid": "10570492"
+   }
+  ]
+ },
+ {
+  "name": "Auditory dorsal ('where/how') stream",
+  "system": "Auditory",
+  "stations": [
+   "Transverse temporal gyrus",
+   "Superior temporal gyrus",
+   "Supramarginal gyrus",
+   "Pars opercularis",
+   "Precentral gyrus"
+  ],
+  "cross": [],
+  "summary": "The dorsal auditory stream leaves the posterior belt and planum temporale, passes over the sylvian fissure through the supramarginal gyrus and reaches inferior frontal and premotor cortex. It handles where a sound is and how to act on it, including the mapping of heard speech onto the articulatory movements that would reproduce it.",
+  "function": "Posterior auditory fields are tuned to interaural time and level differences and to the spectral cues added by the outer ear, giving a representation of sound location that parietal cortex combines with eye and head position. The same posterior route supports sensorimotor integration for speech: a region at the parieto-temporal boundary (area Spt) is active both while hearing and while silently rehearsing syllables, and the stream as a whole allows an infant to imitate speech and an adult to repeat a non-word. It is also the substrate of auditory working memory and of the ability to follow rhythm with movement. Anatomically its fibres travel in the arcuate and superior longitudinal fasciculus III.",
+  "lesion": "Lesions of the posterior temporal and parietal parts of the stream in the left hemisphere produce conduction aphasia: comprehension and spontaneous speech are fair, but repetition is poor and phonemic errors abound. Right posterior temporo-parietal damage impairs sound localisation in the opposite half of space and can contribute to neglect. Damage to the stream in either hemisphere degrades the ability to judge the direction of moving sounds, and bilateral lesions abolish it. Because the posterior temporal and supramarginal cortex lies in the middle cerebral artery territory, the dorsal stream is the auditory pathway most often damaged by stroke.",
+  "facts": [
+   "Posterior belt neurons in macaques are sharply tuned to sound azimuth and project to the frontal eye field, so a sound can steer the eyes.",
+   "Hickok and Poeppel's dual-stream model (2007) reframed the classical Wernicke-Broca arc as a dorsal sensorimotor stream running beside a ventral comprehension stream.",
+   "Watching lips move activates the dorsal stream, and the McGurk illusion, in which seen lip movements change the syllable heard, depends on it.",
+   "Sound localisation reaches its highest precision straight ahead, about one degree, using time differences of only tens of microseconds between the ears."
+  ],
+  "missing": "The planum temporale, area Spt and the posterior belt fields are not separate meshes; the model draws the stream at gyral level.",
+  "refs": [
+   {
+    "title": "The cortical organization of speech processing",
+    "authors": "Hickok G et al.",
+    "year": 2007,
+    "pmid": "17431404"
+   },
+   {
+    "title": "Maps and streams in the auditory cortex: nonhuman primates illuminate human speech processing",
+    "authors": "Rauschecker JP et al.",
+    "year": 2009,
+    "pmid": "19471271"
+   }
+  ]
+ },
+ {
+  "name": "Olfactory-amygdala-entorhinal route",
+  "system": "Olfactory",
+  "stations": [
+   "Olfactory nerve (I)",
+   "Medial orbitofrontal cortex",
+   "Corticomedial group",
+   "Entorhinal cortex"
+  ],
+  "cross": [],
+  "summary": "Olfactory bulb axons travel in the olfactory tract along the orbital surface and end directly, without a thalamic relay, in piriform cortex, the cortical (corticomedial) amygdala and the lateral entorhinal cortex. This is the route by which smell reaches emotion and memory circuits in a single synaptic step.",
+  "function": "Mitral and tufted cells carry odour information straight to the corticomedial amygdala, which links smells to emotional and social significance, and to the lateral entorhinal cortex, which feeds them into the hippocampus alongside other contextual details. Because odour reaches the limbic system before it reaches any thalamic or neocortical relay, smells evoke emotion and autobiographical memory unusually directly, the basis of the Proust phenomenon. The orbitofrontal cortex, receiving from piriform cortex both directly and via the mediodorsal thalamus, does the conscious work of identifying and valuing an odour and of combining it with taste into flavour. Glutamate is the transmitter of olfactory tract axons.",
+  "lesion": "Anosmia follows shearing of olfactory filaments at the cribriform plate in head injury, frontal lobe tumours such as olfactory groove meningioma, and, most commonly, viral infection. Loss of smell is among the earliest signs of Parkinson's disease and Alzheimer's disease because pathology begins in the olfactory bulb and entorhinal cortex years before motor or memory symptoms. Seizures arising in the medial temporal lobe often begin with an unpleasant smell (an uncinate fit, first described by Hughlings Jackson), reflecting discharge in the amygdala and piriform cortex. Kallmann syndrome combines anosmia with absent puberty because gonadotrophin-releasing hormone neurons migrate into the brain along the olfactory nerve during development.",
+  "facts": [
+   "Olfaction is the only sense that reaches the cerebral cortex without passing through the thalamus first.",
+   "Olfactory receptor neurons are replaced throughout life from basal stem cells, making the olfactory nerve the one cranial nerve that regenerates routinely.",
+   "Humans have about 400 functional odorant receptor genes, discovered by Buck and Axel in 1991 (Nobel Prize 2004), and can discriminate far more odours than once thought.",
+   "Braak's staging of Parkinson's disease places the earliest synuclein deposits in the olfactory bulb and dorsal motor nucleus of the vagus, supporting the idea that the disease may enter through the nose or gut."
+  ],
+  "missing": "The olfactory bulb, olfactory tract and piriform cortex are not separate meshes at this level; Medial orbitofrontal cortex stands in for the tract's course along the orbital surface.",
+  "refs": [
+   {
+    "title": "Central mechanisms of odour object perception",
+    "authors": "Gottfried JA",
+    "year": 2010,
+    "pmid": "20700142"
+   },
+   {
+    "title": "Cortical processing of odor objects",
+    "authors": "Wilson DA et al.",
+    "year": 2011,
+    "pmid": "22099455"
+   }
+  ]
+ }
+]
