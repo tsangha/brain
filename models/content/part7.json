@@ -3323,5 +3323,687 @@
     "pmid": "27437579"
    }
   ]
+ },
+ "Eighth Visual Area": {
+  "summary": "The eighth visual area (V8) is a retinotopic area on the underside of the occipital lobe, on the posterior fusiform gyrus and the adjacent collateral sulcus, just in front of ventral V4. Hadjikhani and colleagues named it in 1998 as a colour-sensitive map; in Wandell's nomenclature the same territory is ventral occipital area VO1, and the Glasser atlas uses the older name.",
+  "why": "V8 sits at the centre of a long debate about where colour is processed in the human brain, and it lies in the cortex whose damage causes cerebral achromatopsia, the loss of colour vision after stroke. Whether one calls it V8, VO1 or 'human V4', it is the ventral stream's first station beyond V4 and a place where the visual world begins to be organised by surface properties rather than by retinal position.",
+  "function": "Zeki's 1991 PET study showed that viewing coloured patterns activates a region of the ventral occipital lobe on the fusiform and lingual gyri, which he identified with macaque V4. Hadjikhani and colleagues then mapped the retinotopy of this region and found that the most colour-sensitive part was a separate map in front of ventral V4, which they named V8; Brewer and colleagues later described the same territory as two maps, VO1 and VO2, that together represent the full contralateral hemifield with a foveal emphasis. All agree that neurons here respond to colour and to surface properties such as texture and that the region is engaged when colour must be judged, remembered or imagined, not merely seen, though colour selectivity is not confined to it.\n\nIn the Human Connectome Project data, V8 was delineated by its retinotopic resting-state connectivity and belongs to the ventral-stream visual group with VVC and the fusiform face complex. It is activated by any visual stimulus with a bias toward the central field.",
+  "lesion": "Bouvier and Engel's meta-analysis of cerebral achromatopsia found that the lesions overlap on the ventral occipitotemporal cortex around the lingual and fusiform gyri, the territory of V8/VO1 and V4, usually from posterior cerebral artery infarction. Unilateral lesions cause hemiachromatopsia, in which the opposite half of the visual field is seen in shades of grey while the other half remains coloured; bilateral lesions abolish colour vision entirely, and patients describe the world as 'dirty' or 'like a black-and-white film'. The deficit is almost always accompanied by an upper-quadrant field defect because the lesion lies below the calcarine cortex, and often by prosopagnosia and topographic disorientation because the fusiform face and parahippocampal place areas are neighbours. Acuity and motion perception are preserved.",
+  "connections": {
+   "inputs": [
+    "Fourth Visual Area",
+    "Second Visual Area",
+    "Third Visual Area",
+    "Pulvinar"
+   ],
+   "outputs": [
+    "Ventral Visual Complex",
+    "Fusiform Face Complex",
+    "VentroMedial Visual Area 1",
+    "Posterior InferoTemporal complex",
+    "Area PH",
+    "Inferior longitudinal fasciculus"
+   ]
+  },
+  "facts": [
+   "Cerebral achromatopsia was described by Verrey in 1888 in a woman with a left occipital lesion who saw the right half of the world in grey.",
+   "The naming dispute over V8 versus VO1 versus human V4 turned on whether the colour-sensitive map lies inside or in front of the ventral V4 map; the maps have since been shown to be separate.",
+   "Colour-tuned regions in the ventral stream form a series of patches extending forward into the temporal lobe, each responding to hue in a slightly different way.",
+   "Colour vision in macaques and humans depends on this cortex even though colour-opponent signals are already present in the retina and V1."
+  ],
+  "related": [
+   "Fourth Visual Area",
+   "Ventral Visual Complex",
+   "Fusiform Face Complex",
+   "VentroMedial Visual Area 1",
+   "Posterior InferoTemporal complex",
+   "Area PH",
+   "Lateral occipitotemporal gyrus (fusiform gyrus)",
+   "Ventral Stream Visual Cortex"
+  ],
+  "refs": [
+   {
+    "title": "Retinotopy and color sensitivity in human visual cortical area V8",
+    "authors": "Hadjikhani N et al.",
+    "year": 1998,
+    "pmid": "10195149"
+   },
+   {
+    "title": "Visual field maps and stimulus selectivity in human ventral occipital cortex",
+    "authors": "Brewer AA et al.",
+    "year": 2005,
+    "pmid": "16025108"
+   },
+   {
+    "title": "A direct demonstration of functional specialization in human visual cortex",
+    "authors": "Zeki S et al.",
+    "year": 1991,
+    "pmid": "2002358"
+   },
+   {
+    "title": "Behavioral deficits and cortical damage loci in cerebral achromatopsia",
+    "authors": "Bouvier SE, Engel SA",
+    "year": 2006,
+    "pmid": "15858161"
+   },
+   {
+    "title": "A multi-modal parcellation of human cerebral cortex",
+    "authors": "Glasser MF et al.",
+    "year": 2016,
+    "pmid": "27437579"
+   }
+  ]
+ },
+ "Area PH": {
+  "summary": "Area PH is a visual association area at the junction of the occipital and temporal lobes, in the lateral occipitotemporal sulcus between the fusiform gyrus and the inferior temporal gyrus. It lies in front of the MT+ complex and the lateral occipital areas, behind TE2 posterior and PHT, and lateral to the fusiform face complex; the Glasser atlas groups it with the MT+ neighbours.",
+  "why": "The lateral occipitotemporal cortex is where the ventral stream recognises objects and, on the left, written words. Area PH overlaps the territory of the lateral occipital complex and the visual word form area, so it is part of the machinery that turns a pattern of edges into a recognised thing, and its left-sided damage is a classic cause of pure alexia.",
+  "function": "Grill-Spector and colleagues characterised the lateral occipital complex as the first ventral-stream region that responds to objects regardless of the cues (edges, texture, motion) that define them and that shows invariance to size and position, properties needed for recognition. Cohen and Dehaene identified a region on the left lateral fusiform and occipitotemporal sulcus, the visual word form area, that responds to written words and letter strings more than to other objects, is invariant to case and font, and develops with literacy; Dehaene and Cohen argue that it is cortex recycled from object recognition for the purpose of reading. Area PH lies in and around this territory.\n\nIn the Human Connectome Project data, PH is engaged by the object and faces-versus-shapes contrasts and by the language reading task, and its connectivity is with the ventral visual stream and the lateral temporal cortex. Its precise relationship to the lateral occipital complex and the word form area, both of which vary in position between individuals, is not resolved; its object- and word-related role is inferred from overlap with those regions.",
+  "lesion": "Déjerine described pure alexia (alexia without agraphia) in 1892 in a man who could write but could no longer read what he had written, after a left posterior cerebral artery infarct that destroyed the left occipitotemporal cortex and the splenium. Modern cases localise the critical lesion to the left lateral occipitotemporal sulcus and fusiform gyrus, the visual word form area territory: patients read letter by letter, slowly, and cannot recognise words at a glance, while spoken language and writing are normal. Bilateral or right-sided lesions in this region produce visual object agnosia, in which objects can be copied but not identified, and contribute to prosopagnosia. A right upper-quadrant field defect usually accompanies left-sided lesions.",
+  "connections": {
+   "inputs": [
+    "Fourth Visual Area",
+    "Eighth Visual Area",
+    "Area Lateral Occipital 2",
+    "Area V4t",
+    "Area FST",
+    "Posterior InferoTemporal complex",
+    "Pulvinar"
+   ],
+   "outputs": [
+    "Area TE2 posterior",
+    "Area PHT",
+    "Fusiform Face Complex",
+    "Area TE1 posterior",
+    "Area 44",
+    "Inferior longitudinal fasciculus"
+   ]
+  },
+  "facts": [
+   "The visual word form area lies within a few millimetres of the same spot in almost every literate person, regardless of the script they read, and it does not exist in illiterate adults.",
+   "Learning to read shifts the response of this cortex away from faces, which move to the right hemisphere, a competition Dehaene calls neuronal recycling.",
+   "Déjerine's 1892 patient could read individual letters if he traced them with his finger, using the motor system to bypass the visual deficit.",
+   "The lateral occipital complex responds to objects defined by luminance, texture or motion alike, showing that it encodes shape rather than the cue that reveals it."
+  ],
+  "related": [
+   "Area TE2 posterior",
+   "Area PHT",
+   "Fusiform Face Complex",
+   "Posterior InferoTemporal complex",
+   "Area FST",
+   "Area Lateral Occipital 2",
+   "Inferior longitudinal fasciculus",
+   "Lateral occipitotemporal sulcus"
+  ],
+  "refs": [
+   {
+    "title": "The visual word form area: spatial and temporal characterization of an initial stage of reading in normal subjects and posterior split-brain patients",
+    "authors": "Cohen L et al.",
+    "year": 2000,
+    "pmid": "10648437"
+   },
+   {
+    "title": "The unique role of the visual word form area in reading",
+    "authors": "Dehaene S, Cohen L",
+    "year": 2011,
+    "pmid": "21592844"
+   },
+   {
+    "title": "The lateral occipital complex and its role in object recognition",
+    "authors": "Grill-Spector K, Kourtzi Z, Kanwisher N",
+    "year": 2001,
+    "pmid": "11322983"
+   },
+   {
+    "title": "A multi-modal parcellation of human cerebral cortex",
+    "authors": "Glasser MF et al.",
+    "year": 2016,
+    "pmid": "27437579"
+   }
+  ]
+ },
+ "ParaHippocampal Area 3": {
+  "summary": "Parahippocampal area 3 (PHA3) is the most posterior and lateral of the three parahippocampal areas in the Glasser atlas, lying in the collateral sulcus and the medial fusiform gyrus behind the perirhinal cortex and beside the ventromedial visual areas. It lies within the territory of the parahippocampal place area, the scene-selective region of imaging studies.",
+  "why": "The parahippocampal cortex is the bridge between seeing a place and remembering it. Its posterior part responds to the layout of scenes, and PHA3, at the visual end of the parahippocampal series, is where scene perception hands over to the memory system. Damage here leaves people unable to recognise or learn places.",
+  "function": "Epstein and Kanwisher found in 1998 that a region of the posterior parahippocampal and medial fusiform cortex responds strongly to pictures of scenes, rooms and landscapes and weakly to faces and objects, and named it the parahippocampal place area. Aminoff, Kveraga and Bar broadened its role to contextual associations in general: it responds not only to scenes but to objects that are strongly tied to a particular context, suggesting it encodes the associations that place an item in space and time. Baldassano's connectivity analysis found a gradient within the place area, with the posterior part linked to visual cortex and the anterior part to the retrosplenial and hippocampal memory regions; PHA3 corresponds to the more posterior, visual end of this gradient, with PHA1 at the anterior, memory end.\n\nIn the Human Connectome Project data, PHA3 is activated by the place task and connected with the ventromedial visual areas and the retrosplenial complex. The subdivision of the place area into three parahippocampal areas rests on differences in myelin and connectivity, and their separate functions are inferred from the gradient described above.",
+  "lesion": "Lesions of the posterior parahippocampal and medial fusiform cortex, most often from right posterior cerebral artery infarction, cause landmark agnosia: patients cannot recognise familiar buildings or scenes and cannot learn new environments, though they can describe what they see and can navigate using verbal strategies such as street names. The deficit usually comes with an upper-quadrant field defect and sometimes with prosopagnosia and achromatopsia because the neighbouring fusiform regions share the arterial supply. Bilateral posterior parahippocampal damage, as in herpes encephalitis or hypoxia, adds a severe impairment of spatial memory. Verbal memory is preserved when the hippocampus proper is spared.",
+  "connections": {
+   "inputs": [
+    "VentroMedial Visual Area 1",
+    "VentroMedial Visual Area 2",
+    "VentroMedial Visual Area 3",
+    "Ventral Visual Complex",
+    "Area TF",
+    "Pulvinar"
+   ],
+   "outputs": [
+    "ParaHippocampal Area 2",
+    "ParaHippocampal Area 1",
+    "Entorhinal Cortex",
+    "RetroSplenial Complex",
+    "Parieto-Occipital Sulcus Area 1",
+    "Area PGp"
+   ]
+  },
+  "facts": [
+   "The parahippocampal place area responds more to an empty room than to the same room full of furniture, showing that layout, not content, drives it.",
+   "The place area responds to scenes even in people blind from birth when they explore rooms by touch, so it is not strictly visual.",
+   "Objects with strong contextual associations, such as a roulette wheel, activate the parahippocampal cortex even when shown alone.",
+   "In monkeys, the corresponding areas TF and TH send the largest cortical input to the entorhinal cortex after the perirhinal cortex."
+  ],
+  "related": [
+   "ParaHippocampal Area 1",
+   "ParaHippocampal Area 2",
+   "VentroMedial Visual Area 1",
+   "VentroMedial Visual Area 2",
+   "Entorhinal Cortex",
+   "RetroSplenial Complex",
+   "Area TF",
+   "Medial occipitotemporal sulcus (collateral sulcus) and lingual sulcus"
+  ],
+  "refs": [
+   {
+    "title": "A cortical representation of the local visual environment",
+    "authors": "Epstein R, Kanwisher N",
+    "year": 1998,
+    "pmid": "9560155"
+   },
+   {
+    "title": "The role of the parahippocampal cortex in cognition",
+    "authors": "Aminoff EM, Kveraga K, Bar M",
+    "year": 2013,
+    "pmid": "23850264"
+   },
+   {
+    "title": "Differential connectivity within the Parahippocampal Place Area",
+    "authors": "Baldassano C, Beck DM, Fei-Fei L",
+    "year": 2013,
+    "pmid": "23507385"
+   },
+   {
+    "title": "Parahippocampal and retrosplenial contributions to human spatial navigation",
+    "authors": "Epstein RA",
+    "year": 2008,
+    "pmid": "18760955"
+   },
+   {
+    "title": "A multi-modal parcellation of human cerebral cortex",
+    "authors": "Glasser MF et al.",
+    "year": 2016,
+    "pmid": "27437579"
+   }
+  ]
+ },
+ "Area TE2 anterior": {
+  "summary": "Area TE2 anterior (TE2a) occupies the anterior part of the inferior temporal gyrus and the adjacent lower bank of the inferior temporal sulcus, in front of TE2 posterior and behind the ventral temporal pole. It corresponds to the anterior portion of Brodmann area 20 and lies lateral to the perirhinal cortex on the underside of the temporal lobe.",
+  "why": "The anterior inferior temporal cortex is the 'hub' of semantic memory, the store of what things are, what they are called and what they are for. It is the region whose degeneration in semantic dementia strips away the meaning of words and objects while leaving everything else intact, and TE2a is one of the pieces of that hub.",
+  "function": "Visser, Jefferies and Lambon Ralph's meta-analysis showed that when imaging studies use methods that overcome the signal loss near the ear, the anterior temporal lobes, particularly the ventral and inferolateral surfaces, are reliably activated by semantic tasks on words, pictures and sounds alike. Lambon Ralph and colleagues' hub-and-spoke model holds that the ventral anterior temporal lobe binds the modality-specific 'spokes' (visual shape, sound, action, name) into a single conceptual representation, so that it responds to meaning whatever the input, and that its graded organisation places visual object knowledge closest to the fusiform gyrus and verbal knowledge closest to the superior temporal gyrus. TE2a lies in the middle of this gradient.\n\nIn the Human Connectome Project data, TE2a is activated by the language story task and by the faces and object contrasts and is connected with the perirhinal cortex, the temporal pole and the ventrolateral prefrontal cortex. In macaques, anterior TE neurons respond to complex objects and faces with invariance to size and position and are the final stage of the ventral visual stream; the human area's role in object identity and semantics is an extension of that, though its specific contribution relative to neighbouring areas is inferred.",
+  "lesion": "Semantic dementia, the semantic variant of primary progressive aphasia, produces asymmetric atrophy of the anterior temporal lobes that is most severe on the ventral and inferolateral surfaces; patients lose the meaning of words ('what is a zebra?'), fail to recognise objects and famous faces, and produce fluent, grammatical but empty speech, while episodic memory for recent events, perception and executive function remain comparatively preserved (Hodges and Patterson). Left-predominant atrophy produces word-finding and comprehension deficits first; right-predominant atrophy produces loss of person recognition and behavioural change. Anterior temporal lobectomy for epilepsy causes naming difficulties, especially for proper names, on the left, and herpes simplex encephalitis, which favours the anterior temporal lobes, can cause profound loss of semantic knowledge.",
+  "connections": {
+   "inputs": [
+    "Area TE2 posterior",
+    "Fusiform Face Complex",
+    "Area PH",
+    "Area TE1 anterior",
+    "Perirhinal Ectorhinal Cortex",
+    "Pulvinar"
+   ],
+   "outputs": [
+    "Area TG Ventral",
+    "Perirhinal Ectorhinal Cortex",
+    "Area 47m",
+    "Area posterior 47r",
+    "Amygdaloid body",
+    "Inferior longitudinal fasciculus",
+    "Uncinate fasciculus"
+   ]
+  },
+  "facts": [
+   "Semantic dementia was named by Snowden in 1989 and characterised by Hodges in 1992; it is the purest known disorder of conceptual knowledge.",
+   "The anterior temporal lobe is hard to image with standard fMRI because of signal loss near the air-filled sinuses, which is why its role in meaning was underestimated for a decade.",
+   "Patients with semantic dementia draw a duck with four legs: as concepts erode, they revert to the typical features of the category.",
+   "Macaque anterior TE neurons respond to specific complex shapes and can be tuned to learned associations between objects, a cellular basis for semantic memory."
+  ],
+  "related": [
+   "Area TE2 posterior",
+   "Area TG Ventral",
+   "Perirhinal Ectorhinal Cortex",
+   "Area TE1 anterior",
+   "Fusiform Face Complex",
+   "Inferior longitudinal fasciculus",
+   "Inferior temporal gyrus",
+   "Brodmann area 20"
+  ],
+  "refs": [
+   {
+    "title": "Semantic processing in the anterior temporal lobes: a meta-analysis of the functional neuroimaging literature",
+    "authors": "Visser M, Jefferies E, Lambon Ralph MA",
+    "year": 2010,
+    "pmid": "19583477"
+   },
+   {
+    "title": "The neural and computational bases of semantic cognition",
+    "authors": "Lambon Ralph MA et al.",
+    "year": 2017,
+    "pmid": "27881854"
+   },
+   {
+    "title": "Semantic dementia: a unique clinicopathological syndrome",
+    "authors": "Hodges JR, Patterson K",
+    "year": 2007,
+    "pmid": "17945154"
+   },
+   {
+    "title": "A multi-modal parcellation of human cerebral cortex",
+    "authors": "Glasser MF et al.",
+    "year": 2016,
+    "pmid": "27437579"
+   }
+  ]
+ },
+ "Area TE1 Middle": {
+  "summary": "Area TE1 middle (TE1m) occupies the central part of the middle temporal gyrus on the lateral surface of the temporal lobe, between TE1 anterior in front and TE1 posterior behind, and below the superior temporal sulcus areas. It is one of three Glasser subdivisions of the middle temporal gyrus, corresponding to the middle part of Brodmann area 21.",
+  "why": "The middle temporal gyrus is the part of the temporal lobe most consistently linked to the meaning of words and sentences. Lesion studies place it at the centre of the comprehension network, and imaging meta-analyses find it in almost every study of semantics. TE1m is its central segment.",
+  "function": "Binder's meta-analysis of 120 imaging studies found the left middle temporal gyrus, along with the angular gyrus, ventral temporal cortex and medial prefrontal cortex, to be the most consistent component of the semantic system, engaged by the meaning of words more than by their sound. Dronkers' lesion mapping of comprehension in stroke patients found that the middle temporal gyrus was the region whose damage most impaired understanding of words and sentences, and Turken and Dronkers' connectivity analysis showed that it is the hub of the comprehension network, connected with the inferior frontal gyrus, the angular gyrus and the anterior temporal lobe through the middle longitudinal, inferior fronto-occipital and uncinate fasciculi. Hickok and Poeppel place it in the ventral stream that maps sound onto meaning, in contrast to the dorsal stream through the parietal lobe that maps sound onto articulation.\n\nIn the Human Connectome Project data, TE1m is activated by the language story task and belongs to the lateral temporal group, with connectivity to areas 45 and 44 and to the anterior temporal cortex. Its distinction from TE1a and TE1p rests on gradients in myelin and connectivity along the gyrus; the three share a semantic role with an anterior emphasis on concepts and a posterior emphasis on visual and motion features of meaning.",
+  "lesion": "Left middle temporal gyrus damage, from inferior-division middle cerebral artery infarction, produces fluent aphasia with impaired comprehension of words and sentences; Dronkers found it to be the single region most predictive of comprehension deficits, more so than the classic Wernicke's area on the superior temporal gyrus. Isolated middle temporal lesions with spared superior temporal cortex can produce transcortical sensory aphasia, in which repetition is preserved but understanding is lost. The semantic variant of primary progressive aphasia spreads from the temporal pole backward along this gyrus, and the logopenic variant, typically Alzheimer pathology, affects its posterior end. Right-sided lesions have subtler effects on understanding metaphor, humour and narrative.",
+  "connections": {
+   "inputs": [
+    "Area TE1 posterior",
+    "Area STSv posterior",
+    "Area STSv anterior",
+    "Area TE2 posterior",
+    "Area PGi",
+    "Pulvinar"
+   ],
+   "outputs": [
+    "Area TE1 anterior",
+    "Area 45",
+    "Area IFSa",
+    "Area 44",
+    "Middle longitudinal fasciculus",
+    "Inferior fronto-occipital fasciculus"
+   ]
+  },
+  "facts": [
+   "The middle temporal gyrus is one of the regions most expanded in humans relative to chimpanzees, and it has no clear homologue in the macaque, whose temporal lobe is dominated by the superior temporal sulcus.",
+   "Words for actions and tools activate the posterior middle temporal gyrus near the motion area, one of the clearest links between the meaning of a word and the perceptual system it draws on.",
+   "Electrical stimulation of the middle temporal gyrus during awake surgery produces comprehension errors and anomia without arrest of speech.",
+   "The names TE1 and TE2 come from von Economo's temporal areas; the Glasser atlas subdivides each along the length of the gyrus."
+  ],
+  "related": [
+   "Area TE1 anterior",
+   "Area TE1 posterior",
+   "Area STSv posterior",
+   "Area TE2 anterior",
+   "Area 45",
+   "Middle longitudinal fasciculus",
+   "Middle temporal gyrus",
+   "Brodmann area 21"
+  ],
+  "refs": [
+   {
+    "title": "Where is the semantic system? A critical review and meta-analysis of 120 functional neuroimaging studies",
+    "authors": "Binder JR et al.",
+    "year": 2009,
+    "pmid": "19329570"
+   },
+   {
+    "title": "The cortical organization of speech processing",
+    "authors": "Hickok G, Poeppel D",
+    "year": 2007,
+    "pmid": "17431404"
+   },
+   {
+    "title": "Lesion analysis of the brain areas involved in language comprehension",
+    "authors": "Dronkers NF et al.",
+    "year": 2004,
+    "pmid": "15037129"
+   },
+   {
+    "title": "The neural architecture of the language comprehension network: converging evidence from lesion and connectivity analyses",
+    "authors": "Turken AU, Dronkers NF",
+    "year": 2011,
+    "pmid": "21347218"
+   }
+  ]
+ },
+ "Auditory 5 Complex": {
+  "summary": "The auditory 5 complex (A5) is an auditory association area on the posterior part of the lateral superior temporal gyrus, below and behind the auditory belt and parabelt and above the superior temporal sulcus. In the Glasser atlas it is the last of a series of areas (A1, belt, parabelt, A4, A5) that step outward from the primary auditory cortex, and it lies within the region classically called Wernicke's area.",
+  "why": "By the time sound reaches A5 it has been turned into speech. This is the region where the auditory system on the left becomes specialised for recognising the sounds of words and on both sides for voices and other complex sounds, and its damage on the left is the core of Wernicke's aphasia.",
+  "function": "Binder and colleagues showed in 2000 that the lateral superior temporal gyrus and sulcus respond more to speech than to tones or noise, with the response growing more speech-specific as one moves from the auditory core outward and forward. DeWitt and Rauschecker's meta-analysis places phoneme recognition in the mid superior temporal gyrus and word recognition further anterior along the ventral stream, and Hickok and Poeppel's model treats the posterior superior temporal gyrus as the start of both the ventral stream for meaning and the dorsal stream, through the Sylvian parietal-temporal area, that maps speech sounds onto articulation. Belin's voice-selective regions also lie along this gyrus and the sulcus below it.\n\nIn the Human Connectome Project data, A5 is activated by the language story task and connected with the language network (areas 44, 45, 55b, SFL, the STS areas) as well as with the auditory belt, which is why it is placed in the auditory association group; the 'complex' label reflects that it may contain several areas. Its specific contribution to phonological versus lexical processing is inferred from the imaging literature on the posterior superior temporal gyrus.",
+  "lesion": "Damage to the left posterior superior temporal gyrus and adjacent cortex, from inferior-division middle cerebral artery infarction, produces Wernicke's aphasia: fluent, well-articulated but often meaningless speech full of word substitutions and neologisms, poor comprehension, poor repetition, and little awareness of the deficit; Carl Wernicke described the syndrome in 1874. Bilateral lesions of the superior temporal gyri produce pure word deafness, in which hearing is intact and reading and writing normal but spoken words are heard as unintelligible noise. Right posterior superior temporal lesions impair the recognition of environmental sounds and of emotional tone in speech. The logopenic variant of primary progressive aphasia atrophies this region and impairs word retrieval and sentence repetition.",
+  "connections": {
+   "inputs": [
+    "ParaBelt Complex",
+    "Auditory 4 Complex",
+    "Lateral Belt Complex",
+    "Area STSd posterior",
+    "Medial geniculate body",
+    "Pulvinar"
+   ],
+   "outputs": [
+    "PeriSylvian Language Area",
+    "Superior Temporal Visual Area",
+    "Area STSd anterior",
+    "Area 44",
+    "Area 45",
+    "Arcuate fasciculus"
+   ]
+  },
+  "facts": [
+   "Carl Wernicke was 26 when he published the 1874 monograph describing sensory aphasia and predicting conduction aphasia from the anatomy of the arcuate fasciculus.",
+   "The posterior superior temporal gyrus is larger on the left in most people, an asymmetry visible in the planum temporale and present before birth.",
+   "Speech-selective responses in this region appear within about 100 milliseconds of a word being heard, according to intracranial recordings.",
+   "In pure word deafness, patients can still identify the speaker's gender and emotional tone even though they cannot understand the words."
+  ],
+  "related": [
+   "ParaBelt Complex",
+   "Auditory 4 Complex",
+   "PeriSylvian Language Area",
+   "Area STSd anterior",
+   "Superior Temporal Visual Area",
+   "Area 44",
+   "Superior temporal gyrus, lateral aspect",
+   "Brodmann area 22"
+  ],
+  "refs": [
+   {
+    "title": "Human temporal lobe activation by speech and nonspeech sounds",
+    "authors": "Binder JR et al.",
+    "year": 2000,
+    "pmid": "10847601"
+   },
+   {
+    "title": "The cortical organization of speech processing",
+    "authors": "Hickok G, Poeppel D",
+    "year": 2007,
+    "pmid": "17431404"
+   },
+   {
+    "title": "Phoneme and word recognition in the auditory ventral stream",
+    "authors": "DeWitt I, Rauschecker JP",
+    "year": 2012,
+    "pmid": "22308358"
+   },
+   {
+    "title": "Voice-selective areas in human auditory cortex",
+    "authors": "Belin P et al.",
+    "year": 2000,
+    "pmid": "10659849"
+   },
+   {
+    "title": "A multi-modal parcellation of human cerebral cortex",
+    "authors": "Glasser MF et al.",
+    "year": 2016,
+    "pmid": "27437579"
+   }
+  ]
+ },
+ "ParaBelt Complex": {
+  "summary": "The parabelt complex (PBelt) is the third stage of auditory cortex, lying on the lateral surface of the superior temporal gyrus and the planum temporale just outside the lateral belt, behind Heschl's gyrus. It is named after the parabelt of the macaque, described by Hackett, Stepniewska and Kaas, and it lies between the belt areas medially and the A4 and A5 association areas laterally.",
+  "why": "Auditory cortex is organised as concentric rings: a core that receives the thalamic input, a belt around it and a parabelt outside that. The parabelt is where sound stops being a spectrum and starts being an object or a word, and it is the point from which the auditory 'what' and 'where' streams leave for the temporal and parietal lobes.",
+  "function": "Hackett and colleagues showed in the macaque that the parabelt receives its input from the belt rather than from the core, and that unlike the core it gets its thalamic input from the dorsal and medial divisions of the medial geniculate body and the pulvinar rather than from the ventral division, which is what defines it as a third stage. Kaas and Hackett's synthesis proposed that the parabelt gives rise to two streams: a rostral one to the anterior temporal lobe and ventrolateral prefrontal cortex for identifying sounds, and a caudal one to the posterior parietal and dorsolateral prefrontal cortex for locating them. Sweet, Dorph-Petersen and Lewis identified core, lateral belt and parabelt in human post-mortem brains by their staining for parvalbumin and acetylcholinesterase, placing the parabelt on the lateral superior temporal gyrus, and Moerel's review relates this architecture to the tonotopic maps seen with high-field fMRI.\n\nIn the Human Connectome Project data, PBelt is heavily myelinated compared with the association cortex around it, is activated by sound in every task, and shows resting connectivity that distinguishes it from the belt and from A4 and A5. Its responses to complex sounds and speech are inferred from its position in the auditory hierarchy.",
+  "lesion": "Lesions confined to the parabelt are not described; damage to the superior temporal gyrus from middle cerebral artery infarction affects the belt, parabelt and association areas together. Unilateral lesions cause only subtle deficits in sound localisation and in the perception of complex sounds because each ear projects to both hemispheres. Bilateral lesions produce cortical deafness or, more often, auditory agnosia, in which pure tones are heard but speech, music or environmental sounds cannot be recognised; the left-dominant form is pure word deafness and the right-dominant form is amusia and environmental sound agnosia. Left-sided damage in this region contributes to Wernicke's aphasia.",
+  "connections": {
+   "inputs": [
+    "Lateral Belt Complex",
+    "Medial Belt Complex",
+    "Primary Auditory Cortex",
+    "Medial geniculate body",
+    "Pulvinar"
+   ],
+   "outputs": [
+    "Auditory 4 Complex",
+    "Auditory 5 Complex",
+    "Area STSd posterior",
+    "PeriSylvian Language Area",
+    "Area TA2",
+    "Area 8Av"
+   ]
+  },
+  "facts": [
+   "The core-belt-parabelt scheme was established in macaques in the 1990s with tracer injections and is now the standard framework for primate auditory cortex.",
+   "The parabelt receives no direct input from the auditory core; every signal it processes has already passed through the belt.",
+   "The planum temporale, on which much of the parabelt lies, is larger on the left in about two-thirds of people, an asymmetry Geschwind and Levitsky linked to language in 1968.",
+   "Rauschecker's recordings in the belt and parabelt showed that neurons there prefer species-specific calls and band-passed noise to pure tones, the beginning of selectivity for complex sounds."
+  ],
+  "related": [
+   "Lateral Belt Complex",
+   "Medial Belt Complex",
+   "Primary Auditory Cortex",
+   "Auditory 4 Complex",
+   "Auditory 5 Complex",
+   "Area TA2",
+   "Planum temporale (superior temporal gyrus)",
+   "Early Auditory Cortex"
+  ],
+  "refs": [
+   {
+    "title": "Subdivisions of auditory cortex and ipsilateral cortical connections of the parabelt auditory cortex in macaque monkeys",
+    "authors": "Hackett TA, Stepniewska I, Kaas JH",
+    "year": 1998,
+    "pmid": "9590556"
+   },
+   {
+    "title": "Subdivisions of auditory cortex and processing streams in primates",
+    "authors": "Kaas JH, Hackett TA",
+    "year": 2000,
+    "pmid": "11050211"
+   },
+   {
+    "title": "Mapping auditory core, lateral belt, and parabelt cortices in the human superior temporal gyrus",
+    "authors": "Sweet RA, Dorph-Petersen KA, Lewis DA",
+    "year": 2005,
+    "pmid": "16134138"
+   },
+   {
+    "title": "An anatomical and functional topography of human auditory cortical areas",
+    "authors": "Moerel M, De Martino F, Formisano E",
+    "year": 2014,
+    "pmid": "25120426"
+   }
+  ]
+ },
+ "Medial Belt Complex": {
+  "summary": "The medial belt complex (MBelt) is the strip of second-stage auditory cortex lying on the medial side of the primary auditory core, deep in the Sylvian fissure where Heschl's gyrus meets the circular sulcus of the insula. It is the medial counterpart of the lateral belt, which lies on the other side of the core; together they surround A1 as the belt ring of the core-belt-parabelt scheme.",
+  "why": "The belt is the first place where sound is analysed beyond frequency. Its neurons respond to the bandwidth, timing and combination of frequencies that distinguish one sound from another, and the medial belt, lying against the insula, is also where auditory, somatosensory and vestibular signals begin to mix.",
+  "function": "Kaas and Hackett's model, based on tracer studies in macaques, distinguishes the core, which receives direct input from the ventral medial geniculate nucleus and contains sharply tuned neurons, from the surrounding belt, which receives its main input from the core and from the dorsal and medial geniculate divisions and contains neurons that respond better to band-passed noise and complex sounds than to pure tones (Rauschecker, Tian and Hauser). The medial belt has been studied less than the lateral belt because of its inaccessibility; it contains several tonotopic fields and receives somatosensory and vestibular inputs from the adjacent insula and the posterior thalamus. Sweet and colleagues located the human belt by its lower density of parvalbumin-positive fibres compared with the core, and Moerel's review shows that human belt fields can be resolved by their tonotopy and myelin with high-field imaging.\n\nIn the Human Connectome Project data, MBelt is separated from A1 by lower myelin and from the insular areas by its auditory task response and connectivity. Its functions in complex-sound analysis are inferred from the macaque belt as a whole rather than from direct human evidence for the medial part.",
+  "lesion": "No syndrome is specific to the medial belt. Lesions of Heschl's gyrus and its surroundings, from middle cerebral artery branch infarcts or from tumours in the Sylvian fissure, cause impaired sound localisation and temporal resolution on the opposite side and, when bilateral, cortical deafness that usually evolves into auditory agnosia as some hearing returns. Because the medial belt lies against the insula, lesions here are often accompanied by insular symptoms. Unilateral damage leaves hearing thresholds essentially normal because the ascending pathways are bilateral.",
+  "connections": {
+   "inputs": [
+    "Primary Auditory Cortex",
+    "Medial geniculate body",
+    "RetroInsular Cortex",
+    "Area Posterior Insular 1",
+    "Area 52"
+   ],
+   "outputs": [
+    "ParaBelt Complex",
+    "Lateral Belt Complex",
+    "Area TA2",
+    "Para-Insular Area",
+    "Insular Granular Complex"
+   ]
+  },
+  "facts": [
+   "The belt was defined in 1995 when Rauschecker and colleagues found that neurons lateral to A1 preferred noise bands and monkey calls to pure tones.",
+   "In humans, Heschl's gyrus and the cortex around it show one of the sharpest myelin boundaries on the cortical surface, which the Glasser atlas used to separate core from belt.",
+   "The medial belt receives input from the vestibular and somatosensory systems, which may explain why loud sounds can produce vestibular sensations in some conditions.",
+   "Some people have two or even three Heschl's gyri, which shifts the position of the core and belt and is associated with musical and phonetic ability."
+  ],
+  "related": [
+   "Primary Auditory Cortex",
+   "Lateral Belt Complex",
+   "ParaBelt Complex",
+   "Area TA2",
+   "RetroInsular Cortex",
+   "Para-Insular Area",
+   "Transverse temporal gyri (Heschl)",
+   "Circular sulcus of the insula, inferior segment"
+  ],
+  "refs": [
+   {
+    "title": "Subdivisions of auditory cortex and processing streams in primates",
+    "authors": "Kaas JH, Hackett TA",
+    "year": 2000,
+    "pmid": "11050211"
+   },
+   {
+    "title": "Processing of complex sounds in the macaque nonprimary auditory cortex",
+    "authors": "Rauschecker JP, Tian B, Hauser M",
+    "year": 1995,
+    "pmid": "7701330"
+   },
+   {
+    "title": "Mapping auditory core, lateral belt, and parabelt cortices in the human superior temporal gyrus",
+    "authors": "Sweet RA, Dorph-Petersen KA, Lewis DA",
+    "year": 2005,
+    "pmid": "16134138"
+   },
+   {
+    "title": "An anatomical and functional topography of human auditory cortical areas",
+    "authors": "Moerel M, De Martino F, Formisano E",
+    "year": 2014,
+    "pmid": "25120426"
+   }
+  ]
+ },
+ "Area TA2": {
+  "summary": "Area TA2 is an auditory association area on the planum polare, the flat surface of the superior temporal gyrus in front of Heschl's gyrus, extending into the inferior circular sulcus of the insula. It is named after von Economo's area TA and corresponds approximately to the anterior superior temporal region that Morosan and colleagues mapped as part of their multimodal parcellation of the superior temporal gyrus.",
+  "why": "The cortex in front of the primary auditory area is where the auditory 'what' stream heads toward the temporal pole, and it is the part of the auditory system most responsive to music. Norman-Haignere and colleagues found a music-selective region here that is distinct from the speech-selective cortex further back, which makes TA2 a natural home for questions about why the brain treats music as special.",
+  "function": "Morosan's multimodal architectonic mapping of the superior temporal gyrus, using cell density, myelin and receptor distributions, delineated a series of areas in front of the auditory core on the planum polare that differ from the core and belt in their lower cell density and receptor profile. Norman-Haignere, Kanwisher and McDermott used a hypothesis-free decomposition of responses to natural sounds and found six components, one of which was selective for music and located on the anterior superior temporal gyrus and planum polare, in front of the speech-selective component on the posterior gyrus; it responded to instrumental music and singing regardless of familiarity. Zatorre, Belin and Penhune's review argues that the right auditory cortex is specialised for fine spectral (pitch) resolution and the left for fine temporal resolution, which fits the right-sided emphasis of melodic processing and the left-sided emphasis of speech.\n\nIn the Human Connectome Project data, TA2 is separated from the belt and parabelt by lower myelin and different connectivity and is engaged by the auditory components of the tasks. Its role in music and complex sounds is inferred from these imaging findings.",
+  "lesion": "Right anterior temporal lesions and right temporal lobectomy impair the perception of melody and pitch relations, a form of acquired amusia, while leaving speech comprehension intact; left-sided lesions affect rhythm more than pitch. Anterior superior temporal strokes in the territory of the middle cerebral artery's temporal branches can also cause auditory hallucinations and impaired recognition of environmental sounds. Seizures beginning here produce auditory auras of buzzing, voices or music. Because the planum polare lies away from the classic language zone, comprehension is usually preserved after unilateral damage.",
+  "connections": {
+   "inputs": [
+    "ParaBelt Complex",
+    "Medial Belt Complex",
+    "Lateral Belt Complex",
+    "Area 52",
+    "Medial geniculate body",
+    "Pulvinar"
+   ],
+   "outputs": [
+    "Area STGa",
+    "Area STSd anterior",
+    "Area TG dorsal",
+    "Piriform Cortex",
+    "Area 47l (47 lateral)",
+    "Uncinate fasciculus"
+   ]
+  },
+  "facts": [
+   "Music-selective cortex on the anterior superior temporal gyrus responds to drumming and singing but not to speech, and its response is present in people with no musical training.",
+   "Von Economo's area TA, on which the name is based, covered most of the superior temporal gyrus; the Glasser atlas keeps TA2 for the anterior portion.",
+   "Congenital amusia, or tone deafness, is associated with reduced connectivity between the right auditory cortex and the inferior frontal gyrus rather than with a lesion.",
+   "Stimulating the anterior superior temporal gyrus in Penfield's patients evoked vivid experiences of hearing music or voices, which he called experiential responses."
+  ],
+  "related": [
+   "ParaBelt Complex",
+   "Medial Belt Complex",
+   "Area STGa",
+   "Area STSd anterior",
+   "Area 52",
+   "Area TG dorsal",
+   "Planum polare (superior temporal gyrus)",
+   "Auditory Association Cortex"
+  ],
+  "refs": [
+   {
+    "title": "Multimodal architectonic mapping of human superior temporal gyrus",
+    "authors": "Morosan P et al.",
+    "year": 2005,
+    "pmid": "16170539"
+   },
+   {
+    "title": "Distinct Cortical Pathways for Music and Speech Revealed by Hypothesis-Free Voxel Decomposition",
+    "authors": "Norman-Haignere S, Kanwisher NG, McDermott JH",
+    "year": 2015,
+    "pmid": "26687225"
+   },
+   {
+    "title": "Structure and function of auditory cortex: music and speech",
+    "authors": "Zatorre RJ, Belin P, Penhune VB",
+    "year": 2002,
+    "pmid": "11849614"
+   },
+   {
+    "title": "A multi-modal parcellation of human cerebral cortex",
+    "authors": "Glasser MF et al.",
+    "year": 2016,
+    "pmid": "27437579"
+   }
+  ]
+ },
+ "Area TG Ventral": {
+  "summary": "Area TG ventral (TGv) is the lower part of the temporal pole, the rounded tip of the temporal lobe that lies against the sphenoid bone in front of the amygdala and hippocampus. It occupies the ventral and medial surface of the pole, beneath TG dorsal, in front of the perirhinal and anterior inferior temporal cortex, and it corresponds to the ventral part of Brodmann area 38.",
+  "why": "The temporal pole is the meeting point of the ventral visual stream, the auditory stream and the limbic system, and its ventral part is the anterior terminus of the semantic hub that stores what we know about objects and, above all, about people. It is the region most severely destroyed in semantic dementia and one of the earliest affected by Alzheimer's tau, and its damage produces some of the strangest syndromes in neurology.",
+  "function": "Olson, Plotzker and Ezzyat's review identifies two broad functions of the temporal pole: binding perceptual representations of objects and, especially, faces and voices to the semantic and emotional knowledge associated with them, and supporting social and emotional processing through its links with the amygdala and orbitofrontal cortex. The ventral pole is the anterior continuation of the fusiform and inferior temporal cortex and is engaged by naming famous people, by retrieving unique knowledge about individuals and by recognising familiar objects; Lambon Ralph and colleagues place it at the anterior tip of the graded ventral anterior temporal hub for concepts. Ding and colleagues' cytoarchitectonic parcellation of the human temporal pole found that it is not one area but a mosaic of medial, dorsal, lateral and ventral fields, with the ventral fields continuous with the perirhinal and inferotemporal cortex and among the first to receive Alzheimer tau pathology.\n\nIn the Human Connectome Project data, TGv is lightly myelinated and shows resting connectivity with the perirhinal cortex, the anterior fusiform and inferior temporal areas and the orbitofrontal cortex via the uncinate fasciculus; its task profile is limited by MRI signal loss in this region. Its separation from TGd rests on connectivity, and their functional differences are inferred.",
+  "lesion": "Semantic dementia atrophies the temporal poles, usually more on the left, and its earliest symptoms are loss of word meaning and of knowledge about objects; right-predominant atrophy leads with prosopagnosia and loss of knowledge about people and with changes in social behaviour. Damasio and colleagues found that lesions of the left temporal pole selectively impair retrieval of proper names for familiar people while sparing the names of animals and tools. Klüver and Bucy's bilateral anterior temporal lobectomies in monkeys, which removed the pole with the amygdala, produced 'psychic blindness', hyperorality, hypersexuality and placidity; a comparable syndrome occurs in humans after bilateral anterior temporal damage from herpes encephalitis or trauma. The temporal pole is removed in standard anterior temporal lobectomy for epilepsy, which on the left causes naming difficulties, and it is a site of contusion in head injury because it rests against the sphenoid ridge.",
+  "connections": {
+   "inputs": [
+    "Area TE2 anterior",
+    "Perirhinal Ectorhinal Cortex",
+    "Area TG dorsal",
+    "Fusiform Face Complex",
+    "Area STSd anterior",
+    "Amygdaloid body",
+    "Mediodorsal nucleus"
+   ],
+   "outputs": [
+    "Orbital Frontal Complex",
+    "Area 47m",
+    "Area 47s",
+    "Entorhinal Cortex",
+    "Amygdaloid body",
+    "Uncinate fasciculus"
+   ]
+  },
+  "facts": [
+   "The temporal pole is the only cortical region that connects directly with the amygdala, the orbitofrontal cortex and both the visual and auditory ventral streams.",
+   "Klüver and Bucy's 1939 description of the syndrome that bears their names came from bilateral temporal lobectomies performed in an attempt to locate the site of mescaline action.",
+   "Temporal pole neurons in macaques respond to the faces of specific familiar individuals, and human temporal pole lesions abolish the ability to name famous people while sparing recognition that they are familiar.",
+   "Because the temporal pole sits against the sphenoid bone, it is one of the commonest sites of contusion in closed head injury, along with the orbitofrontal cortex."
+  ],
+  "related": [
+   "Area TG dorsal",
+   "Area TE2 anterior",
+   "Perirhinal Ectorhinal Cortex",
+   "Entorhinal Cortex",
+   "Amygdaloid body",
+   "Uncinate fasciculus",
+   "Temporal pole",
+   "Brodmann area 38"
+  ],
+  "refs": [
+   {
+    "title": "The Enigmatic temporal pole: a review of findings on social and emotional processing",
+    "authors": "Olson IR, Plotzker A, Ezzyat Y",
+    "year": 2007,
+    "pmid": "17392317"
+   },
+   {
+    "title": "Parcellation of human temporal polar cortex: a combined analysis of multiple cytoarchitectonic, chemoarchitectonic, and pathological markers",
+    "authors": "Ding SL et al.",
+    "year": 2009,
+    "pmid": "19363802"
+   },
+   {
+    "title": "Semantic dementia: a unique clinicopathological syndrome",
+    "authors": "Hodges JR, Patterson K",
+    "year": 2007,
+    "pmid": "17945154"
+   },
+   {
+    "title": "The neural and computational bases of semantic cognition",
+    "authors": "Lambon Ralph MA et al.",
+    "year": 2017,
+    "pmid": "27881854"
+   },
+   {
+    "title": "A multi-modal parcellation of human cerebral cortex",
+    "authors": "Glasser MF et al.",
+    "year": 2016,
+    "pmid": "27437579"
+   }
+  ]
  }
 }

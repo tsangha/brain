@@ -305,7 +305,7 @@
   "facts": [
    "Brodmann called it the preparietal area; modern observer-independent mapping by Scheperjans and colleagues split it into a lateral part (5L) and medial parts (5M, 5Ci) that differ in cell density and connections.",
    "Some neurons in the monkey equivalent (area PE) fire during a reach regardless of which arm is used, suggesting an abstract representation of the goal rather than the muscles.",
-   "Area 5 is relatively larger in humans and great apes than in monkeys, in line with the increased demands of tool use and skilled manipulation.",
+   "Area 5 and the rest of the superior parietal lobule are proportionally enlarged in humans compared with monkeys, in line with the increased demands of tool use and skilled manipulation.",
    "The medial extension of area 5 onto the precuneus is one reason the anterior precuneus is treated as sensorimotor rather than a default-mode region in functional atlases."
   ],
   "related": [
@@ -760,7 +760,7 @@
    "Area 17 has the highest neuron density of any human cortical area, and its surface area varies more than twofold between healthy adults (Amunts, 2000).",
    "About one square millimetre of cortex at the fovea represents a patch of the visual world smaller than the width of a fingernail at arm's length, whereas the same cortical area in the periphery covers many degrees.",
    "In people blind from birth, area 17 is recruited for Braille reading and language, and transient disruption of it with magnetic stimulation causes Braille reading errors.",
-   "Human V1 receives roughly a million fibres from each geniculate but sends back many more, so feedback outnumbers the feedforward input."
+   "Human V1 receives roughly a million fibres from the lateral geniculate nucleus but sends back many more, so feedback outnumbers the feedforward input."
   ],
   "related": [
    "Brodmann area 18",
@@ -957,7 +957,7 @@
    "Single neurons in monkey inferotemporal cortex can respond selectively to hands or faces, findings by Gross in the 1970s that were initially met with disbelief.",
    "The inferior temporal gyrus has expanded markedly in humans and is one of the regions with the most protracted maturation, myelinating into early adulthood.",
    "Recording from neurons in the human medial temporal region that receive input from area 20 has revealed cells responding to a specific person, such as the famous Jennifer Aniston neuron.",
-   "Alzheimer pathology reaches the inferior temporal gyrus at Braak stage IV, so its thinning is a widely used imaging marker of early disease."
+   "Alzheimer tangle pathology spreads into the inferior temporal neocortex around Braak stages IV to V, so its thinning is a widely used imaging marker of early disease."
   ],
   "related": [
    "Brodmann area 21",
@@ -1018,8 +1018,8 @@
   },
   "facts": [
    "Brodmann named it the middle temporal area; the gyrus is one of the most variable in folding, with the superior temporal sulcus frequently interrupted or doubled.",
-   "The middle temporal gyrus is the region most enlarged in humans compared with chimpanzees when the whole temporal lobe is scaled, in keeping with its language role.",
-   "The superior temporal sulcus bordering area 21 is deeper and longer on the left in most people, one of the earliest structural asymmetries detectable in the fetal brain.",
+   "The lateral temporal cortex including the middle temporal gyrus has expanded disproportionately in humans relative to chimpanzees, in keeping with its language role.",
+   "The superior temporal sulcus bordering area 21 is deeper on the right in nearly everyone, an asymmetry already present in the fetal brain.",
    "In electrical stimulation studies during awake surgery, stimulation of the posterior middle temporal gyrus produces semantic errors (saying cat for dog) rather than the speech arrest seen with frontal stimulation.",
    "Language comprehension recovers better after damage confined to the superior temporal gyrus than after damage that also takes the middle temporal gyrus, a distinction that has revised the textbook Wernicke's area."
   ],
@@ -1351,7 +1351,7 @@
   },
   "facts": [
    "Brodmann's name ectosplenial simply means outside the splenium; areas 26, 29 and 30 are stacked in that order moving away from the corpus callosum.",
-   "Area 26 is a two-layered cortex with a very thin cellular ribbon, so that in many surface atlases, including the PALS-B12 projection used here, its position is more a convention than a measurement.",
+   "Area 26 is a thin, poorly laminated transitional cortex, so that in many surface atlases, including the PALS-B12 projection used here, its position is more a convention than a measurement.",
    "In the rat, whose retrosplenial cortex is proportionally huge, lesions of this region impair spatial memory almost as much as hippocampal lesions.",
    "Head-direction cells, which fire like a compass regardless of where the animal is, were found in the retrosplenial region soon after their discovery in the presubiculum."
   ],
@@ -1740,7 +1740,7 @@
   "facts": [
    "Brodmann called it the dorsal anterior cingulate area; modern cytoarchitectonic maps split it into several fields (rostral, pregenual, subgenual and dorsal 32) with distinct neurotransmitter receptor profiles.",
    "The paracingulate sulcus, which carries much of area 32, is present in about seven out of ten left hemispheres but only about half of right hemispheres, and its presence is associated with better performance on some executive tasks.",
-   "People with schizophrenia who lack a paracingulate sulcus on both sides are markedly more likely to experience hallucinations, one of the clearest links between a sulcal pattern and a symptom.",
+   "In schizophrenia a shorter paracingulate sulcus is associated with a markedly higher likelihood of hallucinations, one of the clearest links between a sulcal pattern and a symptom.",
    "Area 32 is one of the regions showing the largest reductions in activity during meditation and during placebo analgesia, when expectations reduce reported pain.",
    "In the rat the corresponding prelimbic cortex must be intact for the animal to learn that an action leads to a reward, whereas the neighbouring infralimbic cortex is needed for habits and fear extinction."
   ],
@@ -1932,7 +1932,7 @@
    "Jules Dejerine described alexia without agraphia in 1892 in a patient whose autopsy showed a left occipital infarct with damage to the splenium, the founding case of disconnection syndromes.",
    "The term prosopagnosia was coined by Joachim Bodamer in 1947; Kanwisher and colleagues named the fusiform face area in 1997 from functional MRI.",
    "The visual word form area develops in the same location in every literate person regardless of script, and it is absent or weak in illiterate adults, acquiring its selectivity through learning to read.",
-   "Stimulation of the right fusiform face region in an epilepsy patient made the surgeon's face appear to melt and change into someone else's, one of the most vivid demonstrations of a localised function.",
+   "Stimulation of the right fusiform face region in an epilepsy patient made the examiner's face appear to metamorphose into someone else's, one of the most vivid demonstrations of a localised function.",
    "Cytoarchitectonic mapping has split the human fusiform gyrus into four fields (FG1 to FG4) separated by the mid-fusiform sulcus, a landmark that predicts the position of the face-selective cortex."
   ],
   "related": [
@@ -2393,7 +2393,7 @@
    "Amunts and colleagues showed in 1999 that area 44 is larger on the left than the right in most brains, an asymmetry not visible from the folding, and that its borders do not coincide with the sulci that define the pars opercularis.",
    "Area 44 is dysgranular, with a thin layer IV, whereas area 45 in front of it is fully granular; this is the histological basis for Brodmann's division of Broca's region.",
    "Deaf native signers activate left area 44 when producing sign language, and it is engaged when musicians read a score, evidence that it handles structured sequences rather than sound.",
-   "Chimpanzees and macaques have a cytoarchitectonic equivalent of area 44 that is also larger on the left, suggesting the asymmetry predates language."
+   "Great apes have a cytoarchitectonic equivalent of area 44 that is also larger on the left, suggesting the asymmetry predates language."
   ],
   "related": [
    "Brodmann area 45",
@@ -2827,7 +2827,7 @@
    "The central and peripheral split in the Yeo 17-network solution was one of the results that led Buckner and Yeo to argue that visual cortex is organised into eccentricity-based clusters spanning multiple areas.",
    "About half of primary visual cortex is devoted to the central ten degrees of vision, which subtends less than one percent of the visual field.",
    "Foveal representations of V1, V2 and V3 meet at the occipital pole in a confluent region where the borders between the areas cannot be traced retinotopically.",
-   "The central visual cluster is the part of the visual cortex most active during dreaming, consistent with the detailed imagery reported on waking."
+   "Reading depends almost entirely on this cluster, because letters can be resolved only when they fall within the central few degrees of vision."
   ],
   "related": [
    "Visual",
@@ -3163,7 +3163,7 @@
   "summary": "The ventral attention network is one of the seven resting-state networks of Yeo and colleagues (2011). In their parcellation it combines the temporoparietal junction and supramarginal gyrus, the anterior insula and frontal operculum, and the dorsal anterior cingulate and supplementary motor region, a set that other authors call the salience or cingulo-opercular network.",
   "why": "This network detects what matters and sounds the alarm. It responds when something unexpected or important appears, switches the brain from its default mode to task engagement, and drives the bodily arousal that accompanies salient events. It is the network whose right-hemisphere damage produces neglect and whose degeneration defines behavioural-variant frontotemporal dementia.",
   "function": "Corbetta and Shulman's ventral attention system, centred on the right temporoparietal junction and ventral frontal cortex, acts as a circuit breaker: when a salient stimulus appears outside the current focus, it interrupts the dorsal attention network and redirects it. Seeley and colleagues described a partly overlapping salience network anchored in the anterior insula and dorsal anterior cingulate that responds to pain, emotional stimuli, errors and uncertainty and integrates them with interoceptive signals from the body. Menon and Uddin proposed that the anterior insula uses this signal to switch between the default network and the frontoparietal control network. Yeo's clustering merged these into one network at the 7-network level and separated them into two at the 17-network level. Together they support alerting, reorienting, the detection of errors, the feeling of effort and the autonomic responses that prepare the body for action.",
-  "lesion": "Strokes in the right temporoparietal junction and ventral frontal cortex produce hemispatial neglect, in which the patient ignores the left side of space and body, and lesion studies show that neglect correlates with disrupted coupling within the dorsal attention network even when its cortex is spared. Behavioural-variant frontotemporal dementia selectively destroys the anterior insula and anterior cingulate, including their von Economo neurons, and reduced salience network connectivity is its imaging signature, contrasting with increased salience connectivity in early Alzheimer's disease. Anxiety disorders show heightened salience network reactivity to threat, chronic pain shows altered insula-cingulate coupling, and Menon's triple-network model attributes the symptoms of schizophrenia and depression partly to a failure of the salience network to switch appropriately between default and control networks. Autism is associated with reduced salience network connectivity in childhood.",
+  "lesion": "Strokes in the right temporoparietal junction and ventral frontal cortex produce hemispatial neglect, in which the patient ignores the left side of space and body, and lesion studies show that neglect correlates with disrupted coupling within the dorsal attention network even when its cortex is spared. Behavioural-variant frontotemporal dementia selectively destroys the anterior insula and anterior cingulate, including their von Economo neurons, and reduced salience network connectivity is its imaging signature, contrasting with increased salience connectivity in early Alzheimer's disease. Anxiety disorders show heightened salience network reactivity to threat, chronic pain shows altered insula-cingulate coupling, and Menon's triple-network model attributes the symptoms of schizophrenia and depression partly to a failure of the salience network to switch appropriately between default and control networks. Autism is associated with altered, often increased, salience network connectivity in childhood.",
   "connections": {
    "inputs": [
     "Somatomotor",
@@ -3550,7 +3550,7 @@
   "summary": "Salience / ventral attention A is one of the two clusters into which the ventral attention network divides in the Yeo 17-network parcellation. It is anchored in the anterior insula and frontal operculum, the dorsal anterior cingulate and pre-supplementary motor area, and the parietal operculum, the set of regions usually called the salience or cingulo-opercular network.",
   "why": "This cluster is the brain's alarm and effort system. It responds to pain, errors, surprises and emotionally charged events, integrates them with the state of the body, and decides whether the situation warrants engaging the control networks or staying in default mode. It is the network destroyed by behavioural-variant frontotemporal dementia and one of the most consistently disturbed in psychiatric illness.",
   "function": "The anterior insula receives interoceptive signals about the heart, gut and skin and combines them with information about the outside world to produce a unified sense of how salient the current moment is; the dorsal anterior cingulate uses that signal to drive autonomic responses, to register conflict and error, and to decide how much effort to invest. Dosenbach and colleagues characterised this cingulo-opercular set as a system for sustained task maintenance that stays active throughout a task, in contrast to the trial-by-trial adjustments of the frontoparietal network. Menon and Uddin proposed that the right anterior insula initiates switching between the default mode and central executive networks. The cluster contains von Economo neurons in both its insular and cingulate nodes, and it couples with the amygdala, hypothalamus, periaqueductal grey and brainstem arousal systems.",
-  "lesion": "Behavioural-variant frontotemporal dementia begins with loss of von Economo neurons and atrophy in the anterior insula and anterior cingulate, and reduced connectivity of this cluster is its imaging signature; patients lose empathy, social awareness and the ability to feel the significance of events. Strokes of the insula, usually with the surrounding middle cerebral artery territory, produce autonomic instability, cardiac arrhythmias and, on the right, loss of awareness of deficit. Hyperactivity of the cluster characterises anxiety disorders and chronic pain, and altered insula-cingulate coupling is found in addiction, where the insula supports craving, and in schizophrenia, where Menon's model links a failure of salience mapping to delusions. Reduced salience connectivity is reported in children with autism, and cingulotomy, which lesions the cingulate node, relieves obsessive-compulsive symptoms and the suffering of chronic pain.",
+  "lesion": "Behavioural-variant frontotemporal dementia begins with loss of von Economo neurons and atrophy in the anterior insula and anterior cingulate, and reduced connectivity of this cluster is its imaging signature; patients lose empathy, social awareness and the ability to feel the significance of events. Strokes of the insula, usually with the surrounding middle cerebral artery territory, produce autonomic instability, cardiac arrhythmias and, on the right, loss of awareness of deficit. Hyperactivity of the cluster characterises anxiety disorders and chronic pain, and altered insula-cingulate coupling is found in addiction, where the insula supports craving, and in schizophrenia, where Menon's model links a failure of salience mapping to delusions. Altered, often increased, salience connectivity is reported in children with autism, and cingulotomy, which lesions the cingulate node, relieves obsessive-compulsive symptoms and the suffering of chronic pain.",
   "connections": {
    "inputs": [
     "Insula",
