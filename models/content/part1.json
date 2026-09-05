@@ -2726,5 +2726,664 @@
     "pmid": "18167806"
    }
   ]
+ },
+ "Superior longitudinal fasciculus II": {
+  "summary": "The second branch of the superior longitudinal fasciculus is a long association bundle that runs from the angular gyrus and the cortex around the intraparietal sulcus forward through the white matter of the middle frontal gyrus to the posterior part of the dorsolateral prefrontal cortex. It is the middle of three parallel branches that link the parietal and frontal lobes.",
+  "why": "It is the anatomical backbone of the dorsal attention network, connecting the parietal cortex that maps space with the frontal eye fields and prefrontal cortex that direct the eyes and attention. It is larger on the right, and its damage on that side is the strongest white-matter predictor of hemispatial neglect.",
+  "function": "Petrides and Pandya traced the parietofrontal connections in the monkey in 1984 and Makris and colleagues separated three branches in the living human brain with diffusion imaging in 2005. The first branch lies medially, linking the superior parietal lobule with the superior frontal gyrus for reaching and the guidance of limb movement; the third branch lies laterally, linking the supramarginal gyrus with the inferior frontal gyrus for articulation and gesture; the second branch, in between, links the angular gyrus and the caudal intraparietal region with the middle frontal gyrus and the frontal eye fields, and the arcuate fasciculus curves beneath it.\n\nThe second branch carries spatial and attentional information forward and control signals back. Its parietal end computes where things are and where the eyes and hand should go; its frontal end holds spatial working memory and decides what deserves attention. Thiebaut de Schotten and colleagues showed in 2011 that the tract is larger in the right hemisphere in most people and that the degree of asymmetry predicts the leftward bias of attention that healthy people show when bisecting a line.",
+  "lesion": "Hemispatial neglect, the failure to attend to the left side of space after a right hemisphere stroke, was long attributed to the parietal cortex, but disconnection of the second and third branches of the superior longitudinal fasciculus predicts the syndrome and its persistence better than cortical lesion site. Direct electrical stimulation of the tract during awake surgery for right-sided gliomas makes patients deviate rightward when bisecting a line, a transient neglect, and surgeons preserve it for that reason. Left-sided damage contributes to apraxia and to difficulty with spatial working memory.\n\nThe tract is involved in middle cerebral artery infarcts of the superior division, in gliomas of the frontal and parietal lobes, and in the diffuse white matter damage of traumatic brain injury and multiple sclerosis. Its integrity correlates with attention and working memory performance in ageing, and its asymmetry is reduced in some developmental disorders, though causal claims are still tentative.",
+  "connections": {
+   "inputs": [
+    "Angular gyrus",
+    "Intraparietal sulcus",
+    "Superior parietal lobule",
+    "Lateral occipital gyrus (Middle occipital gyrus)"
+   ],
+   "outputs": [
+    "Middle frontal gyrus",
+    "Precentral gyrus",
+    "Superior frontal gyrus"
+   ]
+  },
+  "facts": [
+   "Healthy right-handers bisect a horizontal line slightly to the left of centre, and the size of this bias tracks how much larger their right second branch is than their left.",
+   "Neglect after a right hemisphere stroke lasts longer when this tract is cut than when the parietal cortex alone is damaged, which shifted the syndrome from a cortical to a network explanation.",
+   "Stimulating the tract in an awake patient makes the line-bisection mark jump to the right for as long as the current is on.",
+   "Makris and colleagues named the three branches SLF I, II and III in 2005, taking the scheme from Petrides and Pandya's monkey tracing; some authors count the arcuate fasciculus as a fourth.",
+   "The right lateralisation of this tract is one of the few structural asymmetries of the human brain that favours the right side, the mirror image of the language tracts."
+  ],
+  "related": [
+   "Superior longitudinal fasciculus I",
+   "Superior longitudinal fasciculus III",
+   "Arcuate fasciculus",
+   "Angular gyrus",
+   "Intraparietal sulcus",
+   "Middle frontal gyrus",
+   "Supramarginal gyrus",
+   "Superior parietal lobule"
+  ],
+  "refs": [
+   {
+    "title": "Segmentation of subcomponents within the superior longitudinal fascicle in humans: a quantitative, in vivo, DT-MRI study",
+    "authors": "Makris N et al.",
+    "year": 2005,
+    "pmid": "15590909"
+   },
+   {
+    "title": "A lateralized brain network for visuospatial attention",
+    "authors": "Thiebaut de Schotten M et al.",
+    "year": 2011,
+    "pmid": "21926985"
+   },
+   {
+    "title": "Association fibre pathways of the brain: parallel observations from diffusion spectrum imaging and autoradiography",
+    "authors": "Schmahmann JD et al.",
+    "year": 2007,
+    "pmid": "17293361"
+   },
+   {
+    "title": "Projections to the frontal cortex from the posterior parietal region in the rhesus monkey",
+    "authors": "Petrides M et al.",
+    "year": 1984,
+    "pmid": "6480903"
+   }
+  ]
+ },
+ "Falx cerebri": {
+  "summary": "The falx cerebri is the sickle-shaped fold of dura mater that hangs down between the two cerebral hemispheres in the longitudinal fissure, attached to the skull along the midline from the crista galli at the front to the tentorium at the back. Its upper edge carries the superior sagittal sinus and its lower free edge the inferior sagittal sinus.",
+  "why": "It braces the hemispheres against sideways movement and houses the main venous outflow of the brain, and it is the wall against which an expanding hemisphere is pushed in subfalcine herniation. Meningiomas grow from it, and midline shift measured against it is the single most useful sign of a dangerous mass on a scan.",
+  "function": "The falx is a double layer of the meningeal dura, tough and largely inelastic. Anteriorly it is thin and sometimes fenestrated so that the cingulate gyri can touch; posteriorly it deepens and fuses with the upper surface of the tentorium cerebelli, where the inferior sagittal sinus joins the great vein of Galen to form the straight sinus. Along its attached margin the superior sagittal sinus receives the cortical veins and the arachnoid granulations through which cerebrospinal fluid returns to the blood. It is supplied by meningeal arteries, an anterior falcine branch of the ophthalmic artery among them, and innervated by the trigeminal nerve, so stretching or inflaming it hurts.\n\nMechanically the falx limits rotation and lateral displacement of the brain during acceleration of the head, distributing forces through the dura to the skull. It partitions the supratentorial space into two compartments, which slows the spread of pressure from one side to the other and is the reason a one-sided mass produces a lateral shift rather than a general rise in pressure at first.",
+  "lesion": "Subfalcine herniation is the commonest form of brain herniation: a mass or swelling in one hemisphere pushes the cingulate gyrus under the free edge of the falx. It compresses the ipsilateral lateral ventricle and dilates the other, and it can pinch the anterior cerebral artery against the falx, causing infarction of the medial frontal lobe with weakness of the opposite leg. Ropper showed in 1986 that the level of consciousness tracks the horizontal displacement of the pineal gland on CT, with more than 9 millimetres of shift associated with coma. Bridging veins that cross from the hemispheres to the sagittal sinus tear in head injury and in shaken infants, causing subdural haematoma along the falx.\n\nFalcine and parasagittal meningiomas arise from the falx and its sinus and can invade the superior sagittal sinus; when they press on the leg areas of both paracentral lobules they cause a spastic paraparesis that mimics a spinal cord lesion. Chung's series of 68 falx meningiomas illustrates the difficulty of removing them without injuring the sinus and the cortical veins. Thrombosis of the superior sagittal sinus in its attached edge causes headache, seizures and bilateral venous infarcts. Dural arteriovenous fistulas of the falx and calcification of the falx are other findings; the last is usually harmless.",
+  "connections": {
+   "inputs": [
+    "Ophthalmic artery",
+    "Ophthalmic nerve"
+   ],
+   "outputs": [
+    "Superior sagittal sinus",
+    "Inferior sagittal sinus",
+    "Straight sinus",
+    "Tentorium cerebelli"
+   ]
+  },
+  "facts": [
+   "Falx is Latin for sickle; the falx cerebri is the large sickle between the hemispheres and the falx cerebelli its small counterpart between the cerebellar hemispheres.",
+   "The dura of the falx is pain-sensitive, and experiments by Ray and Wolff in 1940 on awake patients showed that pulling on it produces headache felt in the forehead and behind the eyes.",
+   "A midline shift of more than about a centimetre on CT is one of the most reliable signs that a patient with a hemispheric mass is about to lose consciousness.",
+   "Parasagittal meningiomas can present as weakness of both legs, sending the patient to the spinal surgeon before anyone looks at the head.",
+   "Bony ossification or a large fenestration of the falx is a common incidental finding and rarely means anything."
+  ],
+  "related": [
+   "Superior sagittal sinus",
+   "Inferior sagittal sinus",
+   "Straight sinus",
+   "Tentorium cerebelli",
+   "Corpus callosum",
+   "Anterior cerebral artery",
+   "Cingulate gyrus and sulcus (Middle anterior part)"
+  ],
+  "refs": [
+   {
+    "title": "Types of Cerebral Herniation and Their Imaging Features",
+    "authors": "Riveros Gilardi B et al.",
+    "year": 2019,
+    "pmid": "31589570"
+   },
+   {
+    "title": "Lateral displacement of the brain and level of consciousness in patients with an acute hemispheral mass",
+    "authors": "Ropper AH",
+    "year": 1986,
+    "pmid": "3960059"
+   },
+   {
+    "title": "Falx meningiomas: surgical results and lessons learned from 68 cases",
+    "authors": "Chung SB et al.",
+    "year": 2007,
+    "pmid": "19096556"
+   },
+   {
+    "title": "Diagnosis and management of cerebral venous thrombosis: a statement for healthcare professionals from the American Heart Association/American Stroke Association",
+    "authors": "Saposnik G et al.",
+    "year": 2011,
+    "pmid": "21293023"
+   }
+  ]
+ },
+ "Ventricular system": {
+  "summary": "The ventricular system is the set of four fluid-filled cavities inside the brain: the two lateral ventricles in the cerebral hemispheres, the third ventricle between the two halves of the thalamus, and the fourth ventricle between the brainstem and the cerebellum. Cerebrospinal fluid is made here and flows through them into the space around the brain and spinal cord.",
+  "why": "The fluid floats the brain, cushions it, clears its waste and keeps its chemical environment stable. Anything that blocks its flow causes hydrocephalus, one of the commonest reasons for brain surgery, and sampling it by lumbar puncture is the standard way to diagnose infection and inflammation of the nervous system.",
+  "function": "The choroid plexus in each ventricle secretes about half a litre of cerebrospinal fluid a day, so that the roughly 150 millilitres present at any moment is replaced three or four times daily. Fluid passes from the lateral ventricles through the interventricular foramina of Monro into the third ventricle, through the aqueduct into the fourth, and out through the median foramen of Magendie and the lateral foramina of Luschka into the subarachnoid cisterns. It then circulates over the surface of the brain and cord and is absorbed into the venous sinuses through the arachnoid granulations, along cranial nerve sheaths into lymphatics, and, according to work by Iliff and Nedergaard, along the spaces around penetrating arteries into the brain tissue itself, a glymphatic pathway that flushes waste during sleep.\n\nThe fluid's buoyancy reduces the effective weight of the brain from about 1,400 grams to around 50, protecting it from its own mass and from sudden movements. Its composition, low in protein and cells and slightly lower in glucose than plasma, is maintained by the choroid plexus epithelium, and the ventricular walls are lined by ciliated ependyma. The cisterns, cerebrospinal fluid pulsations and the pressure of about 10 to 15 centimetres of water when lying down are all clinically measurable.",
+  "lesion": "Hydrocephalus is the enlargement of the ventricles from obstruction or impaired absorption. Obstructive hydrocephalus follows blockage at the foramina of Monro by a colloid cyst, at the aqueduct by stenosis or a tumour, or at the fourth ventricle outlets by a posterior fossa mass or Chiari malformation; communicating hydrocephalus follows subarachnoid haemorrhage, meningitis or intraventricular bleeding of prematurity. Infants present with an enlarging head, adults with headache, vomiting, papilloedema and gait disturbance. Hakim and Adams described normal pressure hydrocephalus in 1965: gait apraxia, dementia and urinary incontinence in older adults with large ventricles and normal opening pressure, which can improve with a shunt. Treatment is a ventriculoperitoneal shunt or, for obstructive forms, endoscopic third ventriculostomy.\n\nMeningitis is diagnosed by the cells, protein and organisms in the fluid; multiple sclerosis by oligoclonal bands; subarachnoid haemorrhage by blood and xanthochromia. Intraventricular haemorrhage and ependymomas arise within the system, and colloid cysts of the third ventricle can cause sudden death by blocking both foramina of Monro. Enlarged ventricles from tissue loss, hydrocephalus ex vacuo, accompany dementia and were the first brain abnormality found in schizophrenia by CT in 1976.",
+  "connections": {
+   "inputs": [
+    "Choroid plexus"
+   ],
+   "outputs": [
+    "Lateral ventricle",
+    "Third ventricle",
+    "Aqueduct of midbrain",
+    "Fourth ventricle",
+    "Superior sagittal sinus"
+   ]
+  },
+  "facts": [
+   "Medieval doctors placed the mental faculties in the ventricles themselves, with imagination in the front, reason in the middle and memory at the back, an idea that survived until Vesalius.",
+   "Walter Dandy's ventriculography of 1918, in which he injected air into the ventricles to outline them on X-ray, was the first way to image the living brain and won him lasting fame and lasting enmity.",
+   "The cerebrospinal fluid is completely replaced about four times a day, so a drug or a dye placed in it is gone within hours.",
+   "Heinrich Quincke performed the first lumbar puncture in 1891, originally to relieve pressure in a child with hydrocephalus rather than to sample the fluid.",
+   "During sleep the spaces around brain cells widen and cerebrospinal fluid flushes through them, one proposed reason we need to sleep at all."
+  ],
+  "related": [
+   "Lateral ventricle",
+   "Third ventricle",
+   "Aqueduct of midbrain",
+   "Fourth ventricle",
+   "Choroid plexus",
+   "Septum pellucidum",
+   "Superior sagittal sinus",
+   "Tonsil of cerebellum"
+  ],
+  "refs": [
+   {
+    "title": "Anatomy and physiology of cerebrospinal fluid",
+    "authors": "Sakka L et al.",
+    "year": 2011,
+    "pmid": "22100360"
+   },
+   {
+    "title": "A paravascular pathway facilitates CSF flow through the brain parenchyma and the clearance of interstitial solutes, including amyloid β",
+    "authors": "Iliff JJ et al.",
+    "year": 2012,
+    "pmid": "22896675"
+   },
+   {
+    "title": "The special clinical problem of symptomatic hydrocephalus with normal cerebrospinal fluid pressure. Observations on cerebrospinal fluid hydrodynamics",
+    "authors": "Hakim S et al.",
+    "year": 1965,
+    "pmid": "5889177"
+   },
+   {
+    "title": "Hydrocephalus in children",
+    "authors": "Kahle KT et al.",
+    "year": 2016,
+    "pmid": "26256071"
+   }
+  ]
+ },
+ "Lateral ventricle": {
+  "summary": "The lateral ventricles are the two largest fluid-filled cavities of the brain, one inside each cerebral hemisphere. Each is C-shaped, with a frontal horn reaching into the frontal lobe, a body under the corpus callosum, an atrium where the horns meet, an occipital horn pointing backward and a temporal horn curving down and forward into the temporal lobe.",
+  "why": "They are the first stop on the cerebrospinal fluid pathway and the reservoir that swells in hydrocephalus, the site of the bleeding that damages premature brains, and the cavity into which neurosurgeons place drains and endoscopes. Their walls also harbour the adult brain's neural stem cells.",
+  "function": "Each lateral ventricle is bounded by structures a learner should know. The frontal horn is roofed by the corpus callosum, walled medially by the septum pellucidum and laterally by the head of the caudate. The body has the thalamus and caudate on its floor and the fornix along its medial edge. The occipital horn is indented by the calcar avis, a ridge made by the calcarine sulcus, and the temporal horn has the hippocampus on its floor, the tail of the caudate and the stria terminalis in its roof and the amygdala at its tip. The choroid plexus runs from the interventricular foramen through the body and into the temporal horn, and is thickest at the atrium where it forms the glomus. Each ventricle drains through its foramen of Monro into the third ventricle.\n\nBeneath the ependyma of the lateral wall lies the subventricular zone, where Sanai and colleagues found a ribbon of astrocyte-like cells that behave as neural stem cells in adults, the remnant of the germinal zone that built the cortex. The ventricles are a little asymmetric in most people, the left usually larger.",
+  "lesion": "The lateral ventricles enlarge in every form of hydrocephalus, which is measured on scans with Evans' index, the ratio of frontal horn width to skull width, and in hydrocephalus ex vacuo from loss of brain tissue. In premature infants the fragile germinal matrix in the wall of the frontal horn bleeds into the ventricle; Papile's grades from I to IV, based on the extent of intraventricular and parenchymal haemorrhage, predict cerebral palsy and hydrocephalus. Periventricular leukomalacia, injury to the white matter beside the ventricles, is the main cause of spastic diplegia in survivors of prematurity because the leg fibres of the corticospinal tract pass there.\n\nTumours arise within the ventricle: choroid plexus papilloma, ependymoma, central neurocytoma at the septum, subependymal giant cell astrocytoma at the foramen of Monro in tuberous sclerosis, and meningioma in the atrium. Multiple sclerosis plaques cluster along the ventricular margins. Enlarged ventricles in schizophrenia, first shown by CT in 1976, and enlarging temporal horns tracking hippocampal atrophy in Alzheimer's disease are the imaging signatures of those diseases. External ventricular drains are placed into the frontal horn through Kocher's point in the skull to relieve pressure and monitor it.",
+  "connections": {
+   "inputs": [
+    "Choroid plexus"
+   ],
+   "outputs": [
+    "Third ventricle"
+   ]
+  },
+  "facts": [
+   "The atrial width of the lateral ventricle on prenatal ultrasound is the standard measure of fetal ventriculomegaly, with 10 millimetres as the upper limit of normal.",
+   "The 1976 CT study by Johnstone and colleagues showing larger ventricles in chronic schizophrenia was the first physical brain abnormality found in the disorder.",
+   "The glomus of the choroid plexus in the atrium calcifies with age and is a landmark radiologists use to judge midline shift.",
+   "The ridge on the medial wall of the occipital horn is called the calcar avis, the cock's spur, because of its shape.",
+   "Adult neural stem cells line the lateral wall of the ventricle, but unlike in rodents they do not migrate in chains to the olfactory bulb in humans."
+  ],
+  "related": [
+   "Third ventricle",
+   "Septum pellucidum",
+   "Choroid plexus",
+   "Caudate nucleus",
+   "Hippocampus",
+   "Corpus callosum",
+   "Fornix",
+   "Ventricular system"
+  ],
+  "refs": [
+   {
+    "title": "The lateral and third ventricles",
+    "authors": "Rhoton AL",
+    "year": 2002,
+    "pmid": "12234450"
+   },
+   {
+    "title": "Incidence and evolution of subependymal and intraventricular hemorrhage: a study of infants with birth weights less than 1,500 gm",
+    "authors": "Papile LA et al.",
+    "year": 1978,
+    "pmid": "305471"
+   },
+   {
+    "title": "Unique astrocyte ribbon in adult human brain contains neural stem cells but lacks chain migration",
+    "authors": "Sanai N et al.",
+    "year": 2004,
+    "pmid": "14973487"
+   },
+   {
+    "title": "Cerebral ventricular size and cognitive impairment in chronic schizophrenia",
+    "authors": "Johnstone EC et al.",
+    "year": 1976,
+    "pmid": "62160"
+   }
+  ]
+ },
+ "Spinal nerves": {
+  "summary": "Spinal nerves are the 31 pairs of mixed nerves that leave the spinal cord between the vertebrae and carry movement and sensation to and from the trunk and limbs. In this atlas the group holds the spinal root of the accessory nerve, which arises from the upper cervical cord, climbs into the skull and leaves again with the cranial nerves.",
+  "why": "They are the body's wiring between cord and periphery, and their segmental order is the basis of the dermatome maps and reflex tests by which clinicians locate disc prolapses, cord lesions and nerve injuries. The accessory nerve's spinal root, uniquely, is a spinal nerve that behaves as a cranial one.",
+  "function": "There are 8 cervical, 12 thoracic, 5 lumbar, 5 sacral and 1 coccygeal pair. Each forms from a dorsal root carrying sensory fibres whose cell bodies sit in the dorsal root ganglion, and a ventral root carrying motor axons from the anterior horn together with autonomic preganglionic fibres at thoracolumbar and sacral levels, the division proved by Bell and Magendie in the early nineteenth century. The mixed nerve exits the intervertebral foramen, gives rami communicantes to the sympathetic chain, and splits into a dorsal ramus for the muscles and skin of the back and a ventral ramus for the limbs and front of the trunk, the ventral rami interweaving in the cervical, brachial, lumbar and sacral plexuses. Because the cord ends at the first or second lumbar vertebra, the lower roots run down as the cauda equina to reach their exits. Each root supplies a strip of skin, its dermatome, and a group of muscles, its myotome, with considerable overlap.\n\nThe accessory nerve's spinal root arises from motor neurons in the upper five or six cervical segments, ascends through the foramen magnum, exits the skull through the jugular foramen and supplies the sternocleidomastoid and trapezius muscles. Lachman and colleagues showed that the cranial root described in textbooks is really part of the vagus.",
+  "lesion": "Radiculopathy from a herniated disc or spondylosis compresses a single root, most often C6, C7, L5 or S1, causing pain and sensory loss in its dermatome, weakness in its myotome and loss of its reflex, the biceps for C5 and C6, the triceps for C7, the knee for L4 and the ankle for S1. Herpes zoster reactivates in a dorsal root ganglion and produces a dermatomal rash. Guillain-Barré syndrome inflames roots and nerves diffusely and causes ascending paralysis. Compression of the cauda equina causes saddle anaesthesia, leg weakness and loss of bladder control and is a surgical emergency. Traction at birth or in motorcycle accidents tears the brachial plexus, giving Erb's palsy of the upper roots or Klumpke's palsy of the lower.\n\nInjury to the spinal accessory nerve, usually during lymph node biopsy in the posterior triangle of the neck or neck dissection, paralyses the trapezius so that the shoulder droops, the scapula wings when the arm is abducted and the arm cannot be raised above the shoulder, with chronic pain from the dragging weight of the limb.",
+  "connections": {
+   "inputs": [
+    "Medulla oblongata",
+    "Corticospinal tract"
+   ],
+   "outputs": [
+    "Accessory nerve (XI)",
+    "Medial lemniscus"
+   ]
+  },
+  "facts": [
+   "There are eight cervical nerves but only seven cervical vertebrae; the first exits above the atlas and the eighth below the seventh vertebra.",
+   "The dermatome map in most textbooks descends from Keegan and Garrett's 1948 drawings, which later evidence-based reviews found to be partly conjectural.",
+   "Because the cord stops growing before the spine does, the lumbar and sacral roots travel far down the canal, which is what makes lumbar puncture safe below the second lumbar vertebra.",
+   "Charles Bell and François Magendie quarrelled bitterly over who first showed that dorsal roots are sensory and ventral roots motor, one of the great priority disputes of physiology.",
+   "The spinal accessory nerve is the only nerve that enters the skull only to leave it again."
+  ],
+  "related": [
+   "Accessory nerve (XI)",
+   "Vagus nerve (X)",
+   "Corticospinal tract",
+   "Medulla oblongata",
+   "Anterior spinal artery",
+   "Medial lemniscus"
+  ],
+  "refs": [
+   {
+    "title": "An evidence-based approach to human dermatomes",
+    "authors": "Lee MW et al.",
+    "year": 2008,
+    "pmid": "18470936"
+   },
+   {
+    "title": "The segmental distribution of the cutaneous nerves in the limbs of man",
+    "authors": "Keegan JJ et al.",
+    "year": 1948,
+    "pmid": "18102849"
+   },
+   {
+    "title": "Anatomical evidence for the absence of a morphologically distinct cranial root of the accessory nerve in man",
+    "authors": "Lachman N et al.",
+    "year": 2002,
+    "pmid": "11835537"
+   }
+  ]
+ },
+ "Abducens nerve (VI)": {
+  "summary": "The abducens nerve is the sixth cranial nerve, a purely motor nerve that supplies one muscle, the lateral rectus, which turns the eye outward. It leaves the brainstem at the junction of pons and medulla and takes the longest and most exposed intracranial course of any cranial nerve on its way to the orbit.",
+  "why": "Because of that long course up the clivus, over the petrous apex and through the cavernous sinus, it is the cranial nerve most often paralysed by things that have nothing to do with it, from raised pressure to skull base infection. A sixth nerve palsy is the commonest cause of horizontal double vision and often the first sign of serious disease elsewhere in the head.",
+  "function": "The nerve arises from the abducens nucleus in the lower pons, its fascicles running forward through the tegmentum to emerge medial to the facial nerve at the pontomedullary junction. It ascends in the prepontine cistern, pierces the dura on the clivus, runs beneath the petroclinoid ligament through Dorello's canal at the petrous apex, and enters the cavernous sinus, where alone among the nerves it lies free in the blood beside the internal carotid artery rather than in the sinus wall and briefly carries sympathetic fibres to the eye. It then passes through the superior orbital fissure inside the tendinous ring to the lateral rectus.\n\nOn examination its action is abduction. A palsy produces an eye that cannot turn outward, an inward deviation at rest, and horizontal diplopia worse when looking towards the affected side and at distance; patients turn their head towards the weak side to avoid it. Because the nucleus also houses the internuclear neurons for the other eye, a nuclear lesion produces a gaze palsy of both eyes, whereas a nerve lesion affects only the one.",
+  "lesion": "Patel's population study found sixth nerve palsy in about 11 per 100,000 people a year, and Richards' series of 4,278 palsies confirmed it as the commonest ocular motor palsy. In adults the usual cause is microvascular ischaemia from diabetes or hypertension, which recovers within three months. Raised intracranial pressure from any cause stretches the nerve over the petrous ridge and produces a palsy, often bilateral, that gives no clue to the site of the lesion, the archetypal false localising sign; low pressure after lumbar puncture does the same. Gradenigo described the triad of sixth nerve palsy, facial pain and ear discharge from infection of the petrous apex. Other causes are cavernous sinus lesions, where the third, fourth and first trigeminal divisions are affected too, clival tumours such as chordoma and nasopharyngeal carcinoma, skull base fractures, Wernicke's encephalopathy and multiple sclerosis.\n\nIn children a palsy after a viral illness is usually benign, but a slowly progressive one raises the possibility of a pontine glioma. Congenital absence of the nerve produces Duane retraction syndrome. Myasthenia gravis can mimic any ocular palsy and must be considered when the pupil is normal and the weakness fluctuates.",
+  "connections": {
+   "inputs": [
+    "Nucleus of abducens nerve",
+    "Pons"
+   ],
+   "outputs": [
+    "Cavernous sinus"
+   ]
+  },
+  "facts": [
+   "The nerve travels about 25 millimetres from brainstem to cavernous sinus, the longest unprotected run of any cranial nerve, which is why it is so often damaged indirectly.",
+   "Dorello's canal, named after the Italian anatomist who described it in 1905, is the tight passage under the petroclinoid ligament where the nerve is compressed by raised pressure and by petrous apex infection.",
+   "It is the only cranial nerve that runs inside the cavernous sinus rather than in its wall, bathed in venous blood next to the carotid artery.",
+   "Sixth nerve palsy from raised intracranial pressure is the textbook example of a false localising sign, a term coined by James Collier in 1904.",
+   "Patients with a sixth nerve palsy often present with a head turn towards the weak side, which is how a good observer can spot it from across the room."
+  ],
+  "related": [
+   "Nucleus of abducens nerve",
+   "Oculomotor nerve (III)",
+   "Trochlear nerve (IV)",
+   "Cavernous sinus",
+   "Pons",
+   "Internal carotid artery",
+   "Facial nerve (VII)"
+  ],
+  "refs": [
+   {
+    "title": "Incidence, associations, and evaluation of sixth nerve palsy using a population-based method",
+    "authors": "Patel SV et al.",
+    "year": 2004,
+    "pmid": "15019392"
+   },
+   {
+    "title": "Causes and prognosis in 4,278 cases of paralysis of the oculomotor, trochlear, and abducens cranial nerves",
+    "authors": "Richards BW et al.",
+    "year": 1992,
+    "pmid": "1575221"
+   },
+   {
+    "title": "The abducens nerve: microanatomic and endoscopic study",
+    "authors": "Iaconetta G et al.",
+    "year": 2007,
+    "pmid": "17876228"
+   },
+   {
+    "title": "Microanatomical architecture of Dorello's canal and its clinical implications",
+    "authors": "Ozveren MF et al.",
+    "year": 2007,
+    "pmid": "17297359"
+   },
+   {
+    "title": "False localising signs",
+    "authors": "Larner AJ",
+    "year": 2003,
+    "pmid": "12640051"
+   }
+  ]
+ },
+ "Olfactory nerve (I)": {
+  "summary": "The olfactory nerve is the first cranial nerve and the shortest. It is not a single cable but about twenty bundles of fine unmyelinated axons that run from the smell receptors in the roof of the nose through the holes of the cribriform plate to the olfactory bulb lying on the floor of the frontal lobe.",
+  "why": "It is the only place where sensory neurons exposed to the outside world connect directly to the brain, it regenerates throughout life, and it is the sense whose loss most often goes unnoticed until it is tested. Because smell fails years before the tremor of Parkinson's disease and the memory loss of Alzheimer's, the nerve has become a window on early neurodegeneration.",
+  "function": "Some six to ten million bipolar receptor neurons sit in a patch of epithelium a few square centimetres in area high in each nasal cavity. Each expresses a single odorant receptor from a family of about 400 functional genes, the largest gene family in the genome, discovered by Buck and Axel in 1991. Their axons gather into the fila olfactoria, are wrapped by olfactory ensheathing cells, pass through the cribriform plate and end in the glomeruli of the olfactory bulb, where all neurons with the same receptor converge on the same one or two glomeruli. Mitral and tufted cells carry the signal along the olfactory tract to the piriform cortex, the amygdala and the entorhinal cortex without passing through the thalamus, and from there to the orbitofrontal cortex, where conscious perception of odour and its integration with taste into flavour occur.\n\nThe receptor neurons live only a month or two and are replaced continuously from basal stem cells, the only mammalian neurons known to do this at scale. Smell drives flavour, detects smoke, gas and spoiled food, triggers vivid memories through its limbic connections and influences social behaviour, though a working human pheromone system remains unproven.",
+  "lesion": "Anosmia follows shearing of the fila at the cribriform plate in head injury, especially from blows to the forehead or occiput; viral infection of the epithelium, of which COVID-19 was a dramatic example; chronic sinus disease and polyps that block the airflow; and ageing. Olfactory groove meningiomas and frontal lobe tumours compress the bulb and tract and, in the Foster Kennedy syndrome, add optic atrophy on the same side and papilloedema on the other. Kallmann syndrome combines congenital anosmia with hypogonadism because the neurons that make gonadotropin-releasing hormone migrate into the brain along the olfactory nerve during development and fail to arrive when the nerve is absent. Fractures of the cribriform plate leak cerebrospinal fluid into the nose.\n\nSmell loss precedes the motor signs of Parkinson's disease by years, and Braak's staging places the first synuclein pathology in the olfactory bulb and the dorsal motor nucleus of the vagus, which is why hyposmia is now used to identify people at risk. It is also an early feature of Alzheimer's disease. Doty's smell identification test quantifies it. Olfactory hallucinations, usually unpleasant, occur as auras of temporal lobe seizures.",
+  "connections": {
+   "inputs": [
+    "Olfactory sulcus"
+   ],
+   "outputs": [
+    "Amygdaloid body",
+    "Corticomedial group",
+    "Medial occipitotemporal gyrus (Parahippocampal)",
+    "Straight gyrus (Gyrus rectus)",
+    "Orbital gyri",
+    "Mediodorsal nucleus"
+   ]
+  },
+  "facts": [
+   "Humans have about 400 working odorant receptor genes and roughly 600 broken ones, the remains of a family that in dogs and rodents is over a thousand strong.",
+   "Buck and Axel won the 2004 Nobel Prize for discovering the odorant receptor family; each receptor neuron chooses one gene out of hundreds and silences the rest.",
+   "Olfactory receptor neurons are replaced every few weeks throughout life, and the ensheathing cells that guide their axons into the brain have been transplanted into injured spinal cords in an attempt to promote repair.",
+   "Smell is the only sense that reaches the cortex without a stop in the thalamus, which may explain why odours evoke memory and emotion so directly.",
+   "Loss of smell is one of the earliest signs of Parkinson's disease, appearing on average several years before tremor or stiffness."
+  ],
+  "related": [
+   "Olfactory sulcus",
+   "Straight gyrus (Gyrus rectus)",
+   "Orbital gyri",
+   "Amygdaloid body",
+   "Corticomedial group",
+   "Medial occipitotemporal gyrus (Parahippocampal)",
+   "Mediodorsal nucleus"
+  ],
+  "refs": [
+   {
+    "title": "A novel multigene family may encode odorant receptors: a molecular basis for odor recognition",
+    "authors": "Buck L et al.",
+    "year": 1991,
+    "pmid": "1840504"
+   },
+   {
+    "title": "The complete human olfactory subgenome",
+    "authors": "Glusman G et al.",
+    "year": 2001,
+    "pmid": "11337468"
+   },
+   {
+    "title": "Olfactory dysfunction in Parkinson disease",
+    "authors": "Doty RL",
+    "year": 2012,
+    "pmid": "22584158"
+   },
+   {
+    "title": "Staging of brain pathology related to sporadic Parkinson's disease",
+    "authors": "Braak H et al.",
+    "year": 2003,
+    "pmid": "12498954"
+   }
+  ]
+ },
+ "Vagus nerve (X)": {
+  "summary": "The vagus is the tenth cranial nerve and the longest, wandering from the medulla through the neck and chest into the abdomen. It carries the parasympathetic supply to the heart, lungs and gut, motor fibres to the throat and voice box, and, in the majority of its fibres, sensation from the internal organs back to the brain.",
+  "why": "It is the main line between brain and viscera in both directions: it slows the heart, drives digestion, lets us swallow and speak, reports on the state of the body, and restrains inflammation. Its stimulation is an approved treatment for epilepsy and depression, and its dysfunction underlies fainting, hoarseness and choking.",
+  "function": "The vagus has four components with four nuclei. The nucleus ambiguus sends branchial motor fibres to the muscles of the pharynx, soft palate, larynx and upper oesophagus and the parasympathetic fibres that slow the heart. The dorsal motor nucleus sends parasympathetic fibres to the bronchi, stomach, intestines as far as the splenic flexure, liver and pancreas. The nucleus of the solitary tract receives visceral sensation from the aortic baroreceptors and chemoreceptors, the lungs and the gut, and taste from the epiglottis, with cell bodies in the nodose ganglion. The spinal trigeminal nucleus receives somatic sensation from the ear canal and the posterior fossa dura through the jugular ganglion. Prechtl and Powley showed that about 80 percent of vagal fibres are afferent.\n\nThe nerve leaves the medulla behind the olive, exits through the jugular foramen and descends in the carotid sheath. It gives the pharyngeal branch, the superior laryngeal nerve for the cricothyroid muscle and sensation above the vocal cords, and the recurrent laryngeal nerve, which loops under the subclavian artery on the right and the aortic arch on the left to supply all the other laryngeal muscles. In the chest it forms the pulmonary and oesophageal plexuses and enters the abdomen as anterior and posterior trunks. Loewi's 1921 experiment on frog hearts showed that vagal stimulation releases a chemical, later identified as acetylcholine, the first neurotransmitter. Tracey's inflammatory reflex adds another role: vagal signalling to the spleen suppresses release of tumour necrosis factor by macrophages.",
+  "lesion": "A unilateral vagal lesion produces a hoarse breathy voice from paralysis of one vocal cord, nasal speech and regurgitation from palatal weakness, deviation of the uvula to the intact side, difficulty swallowing and a reduced gag reflex. Recurrent laryngeal nerve palsy alone follows thyroid surgery, lung cancer at the apex, aortic arch aneurysm and mediastinal disease, more often on the left because of its longer course. Bilateral vagal or recurrent laryngeal lesions close the airway and cause stridor and aspiration. Lesions of the nucleus ambiguus in the lateral medullary syndrome cause dysphagia and hoarseness; jugular foramen tumours produce the Vernet syndrome with the glossopharyngeal and accessory nerves. Diphtheria, Guillain-Barré syndrome and diabetic autonomic neuropathy impair vagal function, the last causing gastroparesis and a fixed heart rate.\n\nVagus nerve stimulation with a cuff on the left cervical vagus reduces seizures in drug-resistant epilepsy and is approved for treatment-resistant depression; trials in rheumatoid arthritis and heart failure exploit the inflammatory reflex and the cardiac fibres. Vasovagal syncope is excessive vagal slowing of the heart with vasodilation. Truncal vagotomy was once standard treatment for peptic ulcer.",
+  "connections": {
+   "inputs": [
+    "Medulla oblongata",
+    "Corticobulbar tract",
+    "Anterior hypothalamus",
+    "Amygdaloid body"
+   ],
+   "outputs": [
+    "Medulla oblongata",
+    "Anterior hypothalamus",
+    "Tuberal hypothalamus"
+   ]
+  },
+  "facts": [
+   "Vagus is Latin for wandering, and the nerve earns its name by travelling from the skull to the colon.",
+   "Four fifths of its fibres carry information from the organs to the brain rather than commands the other way.",
+   "Otto Loewi dreamt the design of his frog heart experiment in 1921, ran it that night, and showed that a chemical released by the vagus slows the heart; he shared the Nobel Prize for it in 1936.",
+   "The left recurrent laryngeal nerve loops under the aortic arch, a detour inherited from fish; in a giraffe the round trip is several metres.",
+   "Tickling the ear canal can make some people cough, because a branch of the vagus supplies the skin there."
+  ],
+  "related": [
+   "Medulla oblongata",
+   "Accessory nerve (XI)",
+   "Hypoglossal nerve (XII)",
+   "Facial nerve (VII)",
+   "Corticobulbar tract",
+   "Anterior hypothalamus",
+   "Amygdaloid body"
+  ],
+  "refs": [
+   {
+    "title": "Functional and chemical anatomy of the afferent vagal system",
+    "authors": "Berthoud HR et al.",
+    "year": 2000,
+    "pmid": "11189015"
+   },
+   {
+    "title": "The inflammatory reflex",
+    "authors": "Tracey KJ",
+    "year": 2002,
+    "pmid": "12490958"
+   },
+   {
+    "title": "Vagus-nerve stimulation for the treatment of epilepsy",
+    "authors": "Ben-Menachem E",
+    "year": 2002,
+    "pmid": "12849332"
+   },
+   {
+    "title": "The fiber composition of the abdominal vagus of the rat",
+    "authors": "Prechtl JC et al.",
+    "year": 1990,
+    "pmid": "2327594"
+   },
+   {
+    "title": "Effects of 12 months of vagus nerve stimulation in treatment-resistant depression: a naturalistic study",
+    "authors": "Rush AJ et al.",
+    "year": 2005,
+    "pmid": "16139581"
+   }
+  ]
+ },
+ "Inferior alveolar nerve": {
+  "summary": "The inferior alveolar nerve is the largest branch of the mandibular division of the trigeminal nerve. It enters the lower jaw through the mandibular foramen on the inner side of the ramus, runs forward inside the bone in the mandibular canal beneath the roots of the molars and premolars, and supplies the lower teeth before emerging at the chin as the mental nerve.",
+  "why": "It is the nerve every dentist numbs for work on the lower teeth and the nerve most often injured by wisdom tooth extraction, implants and jaw fractures, and the first nerve block in the history of anaesthesia was performed on it. Numbness in its territory without a dental cause can be the first sign of cancer.",
+  "function": "The nerve descends from the posterior division of the mandibular nerve between the sphenomandibular ligament and the ramus, gives off the mylohyoid nerve, its only motor branch, to the mylohyoid and the anterior belly of the digastric, and then enters the canal with the inferior alveolar artery and vein. Inside the bone it forms the inferior dental plexus, supplying the pulp and periodontal ligament of the molars and premolars and the adjacent gum. At the mental foramen, usually below the second premolar, it divides into the mental nerve to the skin of the chin and lower lip and the incisive branch, which continues in the bone to the canine and incisors.\n\nIts sensory function is what makes teeth hurt: pulpal pain from caries and periapical infection, the aching of a cracked molar, and the tingling as a block wears off. Juodzbalys and colleagues describe the variable position of the canal, which may run close to the roots of the third molar or low against the lower border, and the bifid canals and anterior loops that matter for surgical planning.",
+  "lesion": "Injury to the nerve causes numbness, tingling or painful dysaesthesia of the lower lip, chin, teeth and gum on that side, with no motor deficit except weakness of the mylohyoid. The commonest cause is removal of a lower third molar whose roots lie against the canal: Valmaseda-Castellón's prospective study of 1,117 extractions found injury in about one percent, most recovering within months, and radiographic signs such as darkening or deflection of the roots by the canal predict the risk. Dental implants drilled into the canal, endodontic filling material forced through the root apex, sagittal split osteotomy of the mandible and fractures of the angle or body of the jaw are other causes. Pogrel reported that even the inferior alveolar block itself can occasionally leave a persistent paraesthesia, more often of the lingual nerve.\n\nNumb chin syndrome, unexplained numbness in the distribution of the nerve, was described by Massey and colleagues as a presentation of systemic cancer: metastases to the mandible from breast, prostate and lung, lymphoma and myeloma infiltrate the canal or the nerve's root, and Laurencet's review found that it often heralds relapse and a poor prognosis. Osteomyelitis and osteonecrosis of the jaw after bisphosphonates also involve it.",
+  "connections": {
+   "inputs": [
+    "Posterior division of mandibular nerve"
+   ],
+   "outputs": [
+    "Mental nerve",
+    "Sensory root of trigeminal nerve"
+   ]
+  },
+  "facts": [
+   "William Halsted performed the first nerve block in 1884 by injecting cocaine around the inferior alveolar nerve, and became addicted to the drug in the process.",
+   "The block that dentists give for lower molars fails in a substantial minority of patients with irreversible pulpitis, because inflamed nerves resist local anaesthetic.",
+   "The canal can be seen on a panoramic radiograph as a pale tube, and its overlap with a wisdom tooth root is the standard warning sign of injury risk.",
+   "The nerve's motor branch to the mylohyoid means that a block for the lower molars occasionally weakens the floor of the mouth for a few hours.",
+   "Metastatic cancer can announce itself as a numb chin months before any other sign, so a persistent numb lower lip with healthy teeth deserves a full investigation."
+  ],
+  "related": [
+   "Mental nerve",
+   "Posterior division of mandibular nerve",
+   "Lingual nerve",
+   "Buccal nerve",
+   "Trigeminal nerve (V)",
+   "Sensory root of trigeminal nerve",
+   "Motor root of trigeminal nerve"
+  ],
+  "refs": [
+   {
+    "title": "Inferior alveolar nerve damage after lower third molar surgical extraction: a prospective study of 1117 surgical extractions",
+    "authors": "Valmaseda-Castellón E et al.",
+    "year": 2001,
+    "pmid": "11598570"
+   },
+   {
+    "title": "Anatomy of mandibular vital structures. Part I: mandibular canal and inferior alveolar neurovascular bundle in relation with dental implantology",
+    "authors": "Juodzbalys G et al.",
+    "year": 2010,
+    "pmid": "24421958"
+   },
+   {
+    "title": "Nerve damage associated with inferior alveolar nerve blocks",
+    "authors": "Pogrel MA et al.",
+    "year": 1995,
+    "pmid": "7560573"
+   },
+   {
+    "title": "Mental neuropathy: report of five cases and review of the literature",
+    "authors": "Laurencet FM et al.",
+    "year": 2000,
+    "pmid": "10781749"
+   }
+  ]
+ },
+ "Mental nerve": {
+  "summary": "The mental nerve is the terminal sensory branch of the inferior alveolar nerve. It leaves the mandible through the mental foramen below the premolar teeth and fans out in three or so branches to the skin and mucous membrane of the lower lip and chin and the gum in front of the foramen.",
+  "why": "It is the reason a dental block numbs the lip, the structure implant surgeons must avoid at the front of the jaw, and the nerve whose unexplained numbness, the numb chin syndrome, is a classic warning of malignancy.",
+  "function": "The nerve is purely sensory, carrying touch, pain and temperature from the chin, the lower lip on that side to the midline, and the labial gingiva of the incisors, canine and premolars. Its fibres run back through the inferior alveolar nerve and mandibular division to the trigeminal ganglion and the sensory root, and into the trigeminal nuclei of the brainstem. Before emerging, the inferior alveolar nerve often runs a few millimetres beyond the foramen and doubles back, the anterior loop, which Greenstein and Tarnow's review found in a large proportion of jaws and which extends the danger zone for surgery forward. The foramen faces upward and backward, usually below the second premolar or between the premolars, about halfway between the alveolar crest and the lower border of the mandible in a dentate adult.\n\nThe territory overlaps with the buccal nerve above, the cervical plexus below and the opposite mental nerve across the midline, so a complete lesion leaves a smaller area of total anaesthesia than the nerve's map suggests. The marginal mandibular branch of the facial nerve runs alongside and supplies the muscles of the same region.",
+  "lesion": "Injury produces numbness or burning of the lower lip and chin, with drooling and biting of the lip in the early weeks because the lip cannot be felt. Causes are implant placement or bone harvest near the foramen, genioplasty and other chin surgery, fractures of the parasymphysis, apical surgery on the premolars, and pressure from a lower denture in an elderly jaw in which alveolar bone loss has brought the foramen up to the crest. Most iatrogenic injuries recover partly, but pain that outlasts the numbness can be lasting.\n\nNumb chin syndrome, unilateral numbness of the chin and lip without a dental cause, was described by Massey and colleagues in 1981 as a manifestation of systemic cancer, most often breast cancer and lymphoma, and Laurencet's later review confirmed that it usually indicates metastasis to the mandible or the meninges and carries a poor prognosis. Diabetes, sarcoidosis, multiple sclerosis, sickle cell crises and amyloidosis are rarer causes. A mental nerve block at the foramen is used for suturing lip lacerations and for chin surgery.",
+  "connections": {
+   "inputs": [
+    "Inferior alveolar nerve"
+   ],
+   "outputs": [
+    "Sensory root of trigeminal nerve"
+   ]
+  },
+  "facts": [
+   "The nerve's name has nothing to do with the mind: mentum is Latin for chin.",
+   "The mental foramen migrates upward with age as the tooth-bearing bone is resorbed, so in an edentulous jaw the nerve can lie just under the gum and be crushed by a denture.",
+   "Surgeons leave a safety margin of at least two millimetres in front of the foramen because of the anterior loop, in which the nerve runs forward before turning back to exit.",
+   "A numb chin with healthy teeth was recognised as a sign of cancer in the nineteenth century, and the syndrome was formally described from five patients in 1981.",
+   "The lower lip is one of the most densely innervated areas of skin in the body, which is why even partial loss of the mental nerve is so noticeable."
+  ],
+  "related": [
+   "Inferior alveolar nerve",
+   "Buccal nerve",
+   "Posterior division of mandibular nerve",
+   "Trigeminal nerve (V)",
+   "Sensory root of trigeminal nerve",
+   "Facial nerve (VII)"
+  ],
+  "refs": [
+   {
+    "title": "The mental foramen and nerve: clinical and anatomical factors related to dental implant placement: a literature review",
+    "authors": "Greenstein G et al.",
+    "year": 2006,
+    "pmid": "17209776"
+   },
+   {
+    "title": "Mental neuropathy from systemic cancer",
+    "authors": "Massey EW et al.",
+    "year": 1981,
+    "pmid": "6287347"
+   },
+   {
+    "title": "Mental neuropathy: report of five cases and review of the literature",
+    "authors": "Laurencet FM et al.",
+    "year": 2000,
+    "pmid": "10781749"
+   }
+  ]
+ },
+ "Sensory root of trigeminal nerve": {
+  "summary": "The sensory root of the trigeminal nerve is the large bundle of fibres that carries sensation from the face, mouth, teeth, nose, eye and meninges from the trigeminal ganglion into the pons. It leaves the ganglion in Meckel's cave, passes backward over the petrous ridge beneath the superior petrosal sinus and enters the lateral pons beside the smaller motor root.",
+  "why": "It is the largest sensory root of any cranial nerve and the seat of trigeminal neuralgia, one of the most severe pains known to medicine. The discovery that a pulsating artery pressing on the root where it enters the pons causes the neuralgia, and that moving the artery cures it, is one of the great successes of neurosurgery.",
+  "function": "The root carries the central processes of the roughly 100,000 or more sensory neurons of the trigeminal ganglion, which receive the ophthalmic, maxillary and mandibular divisions. Fibres for discriminative touch end in the principal sensory nucleus in the pons; fibres for pain and temperature turn downward as the spinal trigeminal tract to the spinal nucleus, which extends into the upper cervical cord and is arranged so that the centre of the face maps to the top and the edges to the bottom; proprioceptive fibres from the jaw muscles belong to the mesencephalic nucleus, whose cell bodies lie uniquely inside the brainstem. Gudmundsson and Rhoton's dissections showed a rough somatotopic order in the root, with mandibular fibres lateral and ophthalmic fibres medial, which permits selective section for pain.\n\nThe root is the afferent limb of the corneal reflex, the jaw jerk, sneezing and lacrimation, and it carries the pain of dural stretch and vascular headache from the intracranial meninges. At the root entry zone, a few millimetres from the pons, the myelin changes from the oligodendrocyte type of the central nervous system to the Schwann cell type of the periphery, a transition zone mapped by Peker and colleagues, and it is here that the root is most vulnerable to compression and demyelination.",
+  "lesion": "Trigeminal neuralgia is brief, lightning-like, electric pain in one or more divisions, triggered by touching the face, chewing or a breeze, and its cause in most cases is compression of the root entry zone by a loop of the superior cerebellar artery, occasionally a vein, that demyelinates the fibres and lets them fire spontaneously. Dandy noticed the vessels in the 1930s and Jannetta established the theory and the operation of microvascular decompression in 1967; Barker's follow-up of 1,185 patients showed that about 70 percent were still pain-free after ten years. Alternatives are percutaneous lesions of the ganglion or root with glycerol, a balloon or radiofrequency heat, and gamma knife radiosurgery aimed at the root. Neuralgia in a young person or on both sides suggests multiple sclerosis, in which a plaque at the root entry zone produces the same symptoms in a few percent of patients.\n\nCompression of the root by an acoustic neuroma, petroclival meningioma or epidermoid cyst causes facial numbness and loss of the corneal reflex, often the earliest sign of a large cerebellopontine angle tumour. Complete section or destruction of the root causes anaesthesia of half the face and, if the cornea is included, a risk of neuroparalytic keratitis and a disagreeable numbness that can itself become painful, anaesthesia dolorosa. Herpes zoster of the ganglion produces the shingles of the forehead and eye.",
+  "connections": {
+   "inputs": [
+    "Ophthalmic nerve",
+    "Maxillary nerve",
+    "Inferior alveolar nerve",
+    "Mental nerve",
+    "Lingual nerve",
+    "Buccal nerve",
+    "Meningeal branch of maxillary nerve"
+   ],
+   "outputs": [
+    "Pons",
+    "Medulla oblongata",
+    "Medial lemniscus"
+   ]
+  },
+  "facts": [
+   "John Fothergill gave the first clear description of trigeminal neuralgia in 1773, and for two centuries it was called tic douloureux because of the wince that accompanies each stab.",
+   "Jannetta's microvascular decompression, in which a pad of Teflon is placed between the artery and the root, relieves the pain in most patients without cutting any nerve.",
+   "The trigeminal ganglion is called the Gasserian ganglion after Johann Gasser, a Viennese anatomist who never wrote about it; his student named it in his honour in 1765.",
+   "The root entry zone, where central myelin gives way to peripheral myelin a few millimetres from the pons, is the weak point where a pulsating artery can strip the insulation from the fibres.",
+   "The cell bodies of the proprioceptive fibres that run in this root sit inside the brainstem in the mesencephalic nucleus, the only primary sensory neurons in the body that live within the central nervous system."
+  ],
+  "related": [
+   "Trigeminal nerve (V)",
+   "Motor root of trigeminal nerve",
+   "Ophthalmic nerve",
+   "Maxillary nerve",
+   "Pons",
+   "Superior cerebellar artery",
+   "Superior petrosal sinus",
+   "Medial lemniscus"
+  ],
+  "refs": [
+   {
+    "title": "Arterial compression of the trigeminal nerve at the pons in patients with trigeminal neuralgia",
+    "authors": "Jannetta PJ",
+    "year": 1967,
+    "pmid": "6018932"
+   },
+   {
+    "title": "The long-term outcome of microvascular decompression for trigeminal neuralgia",
+    "authors": "Barker FG et al.",
+    "year": 1996,
+    "pmid": "8598865"
+   },
+   {
+    "title": "Detailed anatomy of the intracranial portion of the trigeminal nerve",
+    "authors": "Gudmundsson K et al.",
+    "year": 1971,
+    "pmid": "5120007"
+   },
+   {
+    "title": "Microanatomy of the central myelin-peripheral myelin transition zone of the trigeminal nerve",
+    "authors": "Peker S et al.",
+    "year": 2006,
+    "pmid": "16883175"
+   },
+   {
+    "title": "Trigeminal neuralgia",
+    "authors": "Ashina S et al.",
+    "year": 2024,
+    "pmid": "38816415"
+   }
+  ]
  }
 }

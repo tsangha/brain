@@ -2511,5 +2511,646 @@
     "pmid": "19934983"
    }
   ]
+ },
+ "Banks of superior temporal sulcus": {
+  "summary": "The banks of the superior temporal sulcus are the two walls of the long groove that separates the superior temporal gyrus from the middle temporal gyrus on the side of the temporal lobe. The Desikan-Killiany label covers the cortex hidden in the posterior part of the sulcus, where it approaches the angular gyrus.",
+  "why": "This buried cortex is the brain's specialist for other people: it responds to the movement of bodies, the direction of gaze, facial expressions and voices, and it combines what is seen with what is heard. Its posterior part on the left is also part of the cortex for understanding speech.",
+  "function": "The sulcus is one of the deepest and longest in the brain, running the full length of the temporal lobe, and the cortex on its two walls (mainly Brodmann areas 22 and 21, with 39 at its posterior end) is association cortex that receives from both the auditory belt above and the visual areas behind and below. Allison, Puce and McCarthy showed that the posterior sulcus responds to biological motion, to eye and mouth movements and to hand actions, and is thereby central to reading the intentions of others; Beauchamp found that a region in the posterior sulcus integrates the sound and sight of an object or a speaking face. Deen and colleagues mapped a sequence of overlapping but distinct regions along the sulcus for faces, voices, biological motion, language and theory of mind, with the right posterior sulcus most engaged when we reason about what someone else believes.\n\nOn the left, the middle and posterior sulcus is the phonological cortex of Hickok and Poeppel's model, where the sounds of speech are mapped onto word forms, and it is engaged bilaterally by intelligible speech. Leroy and colleagues found that the right superior temporal sulcus is deeper than the left in its posterior part, an asymmetry present in newborns and absent in chimpanzees, which makes it one of the few human-specific structural asymmetries. Temporal branches of the middle cerebral artery supply it.",
+  "lesion": "Left posterior lesions of the sulcus and adjoining superior temporal gyrus produce the comprehension deficits of Wernicke's aphasia and, when isolated, impaired recognition of spoken words with preserved hearing. Bilateral damage causes pure word deafness, in which the patient hears but speech sounds like a foreign language, and auditory agnosia. Right posterior lesions impair the recognition of gaze direction, facial expression and biological motion, and reasoning about others' beliefs, and contribute to hemispatial neglect and to the right temporoparietal syndrome of poor social perception. Reduced activation and altered structure of the superior temporal sulcus is one of the most consistent imaging findings in autism, and the region is damaged in inferior-division middle cerebral artery strokes, in temporal gliomas and in herpes encephalitis.",
+  "connections": {
+   "inputs": [
+    "Superior temporal gyrus",
+    "Middle temporal gyrus",
+    "Lateral occipitotemporal gyrus",
+    "Inferior occipital gyrus and sulcus",
+    "Transverse temporal gyri",
+    "Pulvinar",
+    "Amygdaloid body"
+   ],
+   "outputs": [
+    "Angular gyrus",
+    "Opercular part of inferior frontal gyrus",
+    "Triangular part of inferior frontal gyrus",
+    "Temporal pole",
+    "Amygdaloid body",
+    "Arcuate fasciculus",
+    "Middle longitudinal fasciculus"
+   ]
+  },
+  "facts": [
+   "The posterior superior temporal sulcus responds to point-light displays of a walking person, a dozen moving dots that observers instantly see as a body, but not to the same dots scrambled.",
+   "The right superior temporal sulcus is deeper than the left in nearly every human, including newborns, but not in chimpanzees, making it a candidate landmark for what changed in the human brain.",
+   "The McGurk effect, in which seeing lips say ga while hearing ba produces the percept da, depends on the audiovisual integration region in the posterior sulcus.",
+   "Monkey superior temporal polysensory cortex contains neurons selective for the direction of another animal's gaze, the origin of the idea that this region reads social signals."
+  ],
+  "related": [
+   "Superior temporal sulcus",
+   "Superior temporal gyrus",
+   "Middle temporal gyrus",
+   "Angular gyrus",
+   "Temporal plane",
+   "Arcuate fasciculus",
+   "Middle longitudinal fasciculus",
+   "Temporal branches of middle cerebral artery"
+  ],
+  "refs": [
+   {
+    "title": "Social perception from visual cues: role of the STS region",
+    "authors": "Allison T et al.",
+    "year": 2000,
+    "pmid": "10859571"
+   },
+   {
+    "title": "Superior temporal sulcus--It's my area: or is it?",
+    "authors": "Hein G et al.",
+    "year": 2008,
+    "pmid": "18457502"
+   },
+   {
+    "title": "Functional Organization of Social Perception and Cognition in the Superior Temporal Sulcus",
+    "authors": "Deen B et al.",
+    "year": 2015,
+    "pmid": "26048954"
+   },
+   {
+    "title": "Integration of auditory and visual information about objects in superior temporal sulcus",
+    "authors": "Beauchamp MS et al.",
+    "year": 2004,
+    "pmid": "15003179"
+   },
+   {
+    "title": "New human-specific brain landmark: the depth asymmetry of superior temporal sulcus",
+    "authors": "Leroy F et al.",
+    "year": 2015,
+    "pmid": "25583500"
+   }
+  ]
+ },
+ "Lateral occipitotemporal gyrus (fusiform gyrus)": {
+  "summary": "The fusiform gyrus is the spindle-shaped convolution on the underside of the temporal and occipital lobes, lying between the collateral sulcus on its inner side and the occipitotemporal sulcus on its outer side. It runs from the occipital pole forward toward the temporal pole and is mostly Brodmann area 37, with 20 and 36 in front.",
+  "why": "This is the cortex of visual recognition. It contains the fusiform face area, the visual word form area that lets us read, and the regions for colour, bodies and objects; its damage on the right produces prosopagnosia, and on the left, pure alexia.",
+  "function": "Weiner and Zilles identified a mid-fusiform sulcus that divides the gyrus lengthwise into lateral and medial halves and marks a border between cytoarchitectonic areas FG1 to FG4. The lateral fusiform, especially on the right, contains the face-selective patches that Kanwisher, McDermott and Chun named the fusiform face area in 1997, which respond to faces two to three times more strongly than to any other object and are tuned to identity, expression and gaze. Neighbouring lateral regions respond selectively to bodies (the fusiform body area) and to objects of expertise, while the medial fusiform and the adjacent collateral sulcus respond to scenes and to colour (human V4 and the ventral occipital colour regions lie at its posterior medial edge).\n\nOn the left, the posterior lateral fusiform and occipitotemporal sulcus contain the visual word form area, which Dehaene and Cohen showed responds to letter strings in any script the reader knows, in the same place in every literate brain, and which develops by recycling cortex that would otherwise process faces and objects; this is why the fusiform face area is more right-lateralised in readers. The gyrus receives input from V4 and the lateral occipital cortex through the inferior longitudinal fasciculus and the vertical occipital fasciculus, and it sends outputs to the anterior temporal lobe, amygdala, perirhinal cortex and, through the inferior fronto-occipital fasciculus, to the frontal lobe. Temporo-occipital branches of the posterior cerebral artery supply it.",
+  "lesion": "Right or bilateral lesions of the fusiform gyrus and the occipital face area cause acquired prosopagnosia: the patient sees a face clearly, can describe its features and recognises the person by voice or gait, but cannot tell who it is, sometimes failing to recognise a spouse or their own reflection. Barton's series of ten patients showed that right fusiform damage disrupts the perception of facial structure while more anterior temporal damage disrupts access to memory of faces. Prosopagnosia is often accompanied by achromatopsia and a superior quadrantanopia because of shared blood supply. Congenital prosopagnosia, without a lesion, affects around two percent of people.\n\nLeft posterior fusiform lesions produce pure alexia: reading is slow and letter-by-letter or lost altogether while writing, speech and object naming survive, and Dejerine's classical alexia without agraphia is now understood as a disconnection of this region from visual input. Bilateral fusiform lesions cause associative object agnosia. The gyrus is infarcted by posterior cerebral artery occlusion and by basilar tip emboli, atrophies in the semantic variant of primary progressive aphasia and in posterior cortical atrophy, and is a source of complex visual hallucinations of faces in Charles Bonnet syndrome and in occipitotemporal seizures.",
+  "connections": {
+   "inputs": [
+    "Lingual gyrus",
+    "Inferior occipital gyrus and sulcus",
+    "Lateral occipital gyrus (Middle occipital gyrus)",
+    "Pulvinar",
+    "Inferior longitudinal fasciculus"
+   ],
+   "outputs": [
+    "Temporal pole",
+    "Inferior temporal gyrus",
+    "Parahippocampal gyrus",
+    "Amygdaloid body",
+    "Superior temporal sulcus",
+    "Inferior fronto-occipital fasciculus",
+    "Orbital part of inferior frontal gyrus"
+   ]
+  },
+  "facts": [
+   "Joachim Bodamer coined the term prosopagnosia in 1947 for soldiers with head wounds who could no longer recognise faces, including one who did not know his own face in the mirror.",
+   "The visual word form area lies in the same spot in the left fusiform gyrus of readers of English, Hebrew, Chinese and Japanese, though writing is only a few thousand years old and cannot have been selected for by evolution.",
+   "Learning to read shrinks the response to faces in the left fusiform and pushes face processing to the right, a measurable cost of literacy.",
+   "Electrical stimulation of the right fusiform face area in an awake patient made the surgeon's face appear to melt and change into someone else, a direct demonstration of its causal role.",
+   "The fusiform gyrus does not exist as a distinct convolution in monkeys; it is a human-specific fold that anatomists have argued about since Ecker named it in 1869."
+  ],
+  "related": [
+   "Lateral occipitotemporal gyrus",
+   "Occipitotemporal gyri",
+   "Collateral sulcus",
+   "Occipitotemporal sulcus (Lateral part)",
+   "Inferior occipital gyrus and sulcus",
+   "Lingual gyrus",
+   "Inferior longitudinal fasciculus",
+   "Posterior cerebral artery"
+  ],
+  "refs": [
+   {
+    "title": "The fusiform face area: a module in human extrastriate cortex specialized for face perception",
+    "authors": "Kanwisher N et al.",
+    "year": 1997,
+    "pmid": "9151747"
+   },
+   {
+    "title": "The anatomical and functional specialization of the fusiform gyrus",
+    "authors": "Weiner KS et al.",
+    "year": 2016,
+    "pmid": "26119921"
+   },
+   {
+    "title": "The unique role of the visual word form area in reading",
+    "authors": "Dehaene S et al.",
+    "year": 2011,
+    "pmid": "21592844"
+   },
+   {
+    "title": "Structure and function in acquired prosopagnosia: lessons from a series of 10 patients with brain damage",
+    "authors": "Barton JJ",
+    "year": 2008,
+    "pmid": "19334311"
+   },
+   {
+    "title": "The mid-fusiform sulcus: a landmark identifying both cytoarchitectonic and functional divisions of human ventral temporal cortex",
+    "authors": "Weiner KS et al.",
+    "year": 2014,
+    "pmid": "24021838"
+   }
+  ]
+ },
+ "Posterior transverse collateral sulcus": {
+  "summary": "The posterior transverse collateral sulcus is a short groove that branches sideways from the back end of the collateral sulcus and cuts across the ventral surface of the occipitotemporal region. It lies at the posterior edge of the fusiform gyrus, where the temporal and occipital parts of the ventral surface meet.",
+  "why": "It is a minor but useful landmark that marks the back of the fusiform gyrus and the region where colour and scene processing areas sit on the ventral surface. Anatomists use it, with the rest of the collateral sulcus complex, to define the boundaries of the parahippocampal and fusiform cortices on MRI.",
+  "function": "Huntgeburth and Petrides described the collateral sulcus as a complex made up of a rhinal sulcus in front, the collateral sulcus proper, and anterior and posterior transverse branches, and found the posterior transverse branch in most hemispheres though its length and connection to the main sulcus vary. It is shallow, usually less than a centimetre deep, and runs roughly at right angles to the long axis of the collateral sulcus. The cortex on its banks is Brodmann area 19 grading into 37 and functionally contains the ventral occipital colour areas and the posterior end of the medial fusiform region that responds to scenes and to colour, close to the human V4. The temporo-occipital branch of the posterior cerebral artery runs across the region.",
+  "lesion": "The sulcus has no syndrome of its own. Lesions of the surrounding ventral occipitotemporal cortex from posterior cerebral artery infarction cause contralateral upper quadrant field loss, hemiachromatopsia and, on the right or bilaterally, prosopagnosia. Its main clinical role is as a landmark for volumetric studies of the medial temporal lobe and for planning resections that approach the ventral temporal lobe from below.",
+  "connections": {
+   "inputs": [
+    "Lingual gyrus"
+   ],
+   "outputs": [
+    "Lateral occipitotemporal gyrus"
+   ]
+  },
+  "facts": [
+   "The collateral sulcus complex has at least four named parts, and their varying connections produce the sulcal patterns that make the ventral temporal surface hard to read on MRI.",
+   "The posterior transverse collateral sulcus lies close to the human colour area V4, which is why the region is sometimes called the colour centre of the ventral surface.",
+   "Ventral occipitotemporal sulci like this one develop late in gestation and are among the last folds to appear on the fetal brain."
+  ],
+  "related": [
+   "Posterior transverse collateral sulcus",
+   "Collateral sulcus",
+   "Lateral occipitotemporal gyrus",
+   "Lingual gyrus",
+   "Occipitotemporal gyri",
+   "Medial occipitotemporal sulcus (collateral sulcus) and lingual sulcus"
+  ],
+  "refs": [
+   {
+    "title": "Morphological patterns of the collateral sulcus in the human brain",
+    "authors": "Huntgeburth SC et al.",
+    "year": 2012,
+    "pmid": "22512258"
+   },
+   {
+    "title": "Automatic parcellation of human cortical gyri and sulci using standard anatomical nomenclature",
+    "authors": "Destrieux C et al.",
+    "year": 2010,
+    "pmid": "20547229"
+   },
+   {
+    "title": "The mid-fusiform sulcus: a landmark identifying both cytoarchitectonic and functional divisions of human ventral temporal cortex",
+    "authors": "Weiner KS et al.",
+    "year": 2014,
+    "pmid": "24021838"
+   }
+  ]
+ },
+ "Medial occipitotemporal sulcus (collateral sulcus) and lingual sulcus": {
+  "summary": "The collateral sulcus is the long, deep groove on the underside of the temporal and occipital lobes that separates the parahippocampal and lingual gyri on its inner side from the fusiform gyrus on its outer side. The lingual sulcus is a small groove within the lingual gyrus, and the Destrieux label groups the two together.",
+  "why": "The collateral sulcus is the deepest fold on the ventral surface and the boundary of the medial temporal memory system; its walls hold the perirhinal cortex at the front and the parahippocampal place area at the back. Its variable shape is the main source of error in measuring the entorhinal and perirhinal cortices on MRI.",
+  "function": "The sulcus runs from near the occipital pole forward to the temporal pole, where it is continued or replaced by the rhinal sulcus, and it bulges into the floor of the temporal horn as the collateral eminence, which is how it got its name. It is one and a half to two centimetres deep along most of its length. Huntgeburth and Petrides classified its patterns by how it connects to the rhinal sulcus and to its transverse branches, and Pruessner and Insausti showed that the boundary of the perirhinal cortex (Brodmann areas 35 and 36) depends on the depth of the sulcus: the medial bank is perirhinal cortex anteriorly and parahippocampal cortex posteriorly, while the lateral bank belongs to the fusiform gyrus. Epstein and Kanwisher's parahippocampal place area lies in the posterior sulcus and its medial bank, responding to scenes and spatial layouts. The anterior sulcus is a convergence point for object information travelling from the fusiform gyrus into the perirhinal cortex and thence to the entorhinal cortex. Temporal branches of the posterior cerebral artery run across it.",
+  "lesion": "The sulcus itself has no syndrome, but the cortex around it is central to memory and recognition. Perirhinal damage in its anterior walls impairs recognition of objects and the sense of familiarity, and it is among the first regions to accumulate tau in Alzheimer's disease. Posterior damage, usually from posterior cerebral artery infarction, produces landmark agnosia and topographical disorientation. The medial bank is removed in anterior temporal lobectomy, and the sulcus is a landmark for the subtemporal approach to the medial temporal lobe. Its variability is why manual segmentation protocols for entorhinal and perirhinal volumetry, used to track early Alzheimer's disease, differ between laboratories.",
+  "connections": {
+   "inputs": [
+    "Lateral occipitotemporal gyrus",
+    "Lingual gyrus",
+    "Inferior longitudinal fasciculus"
+   ],
+   "outputs": [
+    "Parahippocampal gyrus",
+    "Entorhinal cortex",
+    "Hippocampus"
+   ]
+  },
+  "facts": [
+   "The name collateral refers to the collateral eminence, the bulge the sulcus makes in the floor of the temporal horn alongside the hippocampus.",
+   "Whether the perirhinal cortex is a narrow strip or a broad field depends on how deep the collateral sulcus is in that individual, so two normal brains can differ twofold in perirhinal volume.",
+   "The parahippocampal place area, first found in 1998, lies in the posterior collateral sulcus and responds even to scenes the person has never seen and to empty rooms.",
+   "The rhinal sulcus, which continues the collateral sulcus forward, is one of the few sulci present in every mammal, a marker of the ancient boundary between olfactory cortex and neocortex."
+  ],
+  "related": [
+   "Collateral sulcus",
+   "Parahippocampal gyrus",
+   "Medial occipitotemporal gyrus (Parahippocampal)",
+   "Lateral occipitotemporal gyrus",
+   "Lingual gyrus",
+   "Entorhinal cortex",
+   "Posterior transverse collateral sulcus",
+   "Hippocampus"
+  ],
+  "refs": [
+   {
+    "title": "Morphological patterns of the collateral sulcus in the human brain",
+    "authors": "Huntgeburth SC et al.",
+    "year": 2012,
+    "pmid": "22512258"
+   },
+   {
+    "title": "Volumetry of temporopolar, perirhinal, entorhinal and parahippocampal cortex from high-resolution MR images: considering the variability of the collateral sulcus",
+    "authors": "Pruessner JC et al.",
+    "year": 2002,
+    "pmid": "12427684"
+   },
+   {
+    "title": "MR volumetric analysis of the human entorhinal, perirhinal, and temporopolar cortices",
+    "authors": "Insausti R et al.",
+    "year": 1998,
+    "pmid": "9576651"
+   },
+   {
+    "title": "A cortical representation of the local visual environment",
+    "authors": "Epstein R et al.",
+    "year": 1998,
+    "pmid": "9560155"
+   }
+  ]
+ },
+ "Inferior temporal sulcus": {
+  "summary": "The inferior temporal sulcus is the groove on the side of the temporal lobe that separates the middle temporal gyrus above from the inferior temporal gyrus below. It runs from near the temporal pole back toward the occipital lobe, where its final ascending limb meets the lateral occipital sulcus.",
+  "why": "It is the most fragmented and variable of the temporal sulci, which makes it a poor landmark along most of its length, but its posterior end marks the location of V5/MT, the cortical area for seeing motion. It also divides the ventral visual stream from the auditory and language cortex above.",
+  "function": "Unlike the superior temporal sulcus, which is usually a single continuous furrow, the inferior temporal sulcus is typically broken into two to four segments separated by gyral bridges, and in some hemispheres it is hard to identify at all. It lies along the lateral edge of the temporal lobe, so that the inferior temporal gyrus below it curves onto the ventral surface. The cortex on its walls is Brodmann area 21 above and 20 below, with area 37 at its posterior end, all high-level visual and semantic association cortex that responds to objects, shapes and words. Dumoulin and colleagues showed that human V5/MT, which responds to visual motion, sits at the junction of the ascending limb of the inferior temporal sulcus with the lateral occipital sulcus in nearly every brain, and it can be found on structural MRI from this pattern. The sulcus lies at the border between the middle and posterior cerebral artery territories.",
+  "lesion": "Lesions of the sulcus's posterior end damage V5/MT and cause impaired perception of motion; bilateral damage, as in the patient LM, produces akinetopsia, in which moving objects appear as a sequence of frozen positions. Lesions of the cortex along the sulcus contribute to visual agnosia and, on the left, to anomia for pictures, and the region atrophies in the semantic variant of primary progressive aphasia. Middle temporal gliomas often straddle it.",
+  "connections": {
+   "inputs": [
+    "Middle temporal gyrus",
+    "Inferior temporal gyrus",
+    "Lateral occipital gyrus (Middle occipital gyrus)"
+   ],
+   "outputs": [
+    "Anterior occipital sulcus",
+    "Superior parietal lobule",
+    "Temporal pole"
+   ]
+  },
+  "facts": [
+   "Human V5/MT can be found without a functional scan by locating the point where the ascending limb of the inferior temporal sulcus meets the lateral occipital sulcus.",
+   "The sulcus is continuous in fewer than one in five hemispheres; most people have it in two to four separate pieces.",
+   "Motion area V5 was one of the first extrastriate visual areas identified in humans, by Zeki and colleagues in 1991, using PET to compare moving with stationary patterns."
+  ],
+  "related": [
+   "Inferior temporal sulcus",
+   "Middle temporal gyrus",
+   "Inferior temporal gyrus",
+   "Anterior occipital sulcus",
+   "Lateral occipital gyrus (Middle occipital gyrus)",
+   "Occipitotemporal sulcus (Lateral part)"
+  ],
+  "refs": [
+   {
+    "title": "A new anatomical landmark for reliable identification of human area V5/MT: a quantitative analysis of sulcal patterning",
+    "authors": "Dumoulin SO et al.",
+    "year": 2000,
+    "pmid": "10847595"
+   },
+   {
+    "title": "Sulcal pattern and morphology of the superior temporal sulcus",
+    "authors": "Ochiai T et al.",
+    "year": 2004,
+    "pmid": "15193599"
+   },
+   {
+    "title": "Automatic parcellation of human cortical gyri and sulci using standard anatomical nomenclature",
+    "authors": "Destrieux C et al.",
+    "year": 2010,
+    "pmid": "20547229"
+   }
+  ]
+ },
+ "Superior temporal gyrus": {
+  "summary": "The superior temporal gyrus is the uppermost convolution of the temporal lobe, running along the length of the lobe beneath the lateral fissure and above the superior temporal sulcus. Its hidden upper surface inside the fissure carries the primary auditory cortex on Heschl's gyrus and the planum temporale behind it.",
+  "why": "It is the cortex of hearing and of understanding speech. Its posterior part on the left is Wernicke's area, whose damage leaves a person fluent but unintelligible and unable to understand others, and its asymmetry between the hemispheres is the classic anatomical correlate of language lateralisation.",
+  "function": "The lateral surface of the gyrus is Brodmann area 22, auditory association cortex; the buried superior surface holds area 41 (primary auditory cortex on Heschl's gyrus), area 42 beside it and the planum temporale behind. Sound arrives from the medial geniculate body via the acoustic radiation, and processing proceeds from the tonotopic core on Heschl's gyrus through belt and parabelt areas on the surrounding gyrus. Rauschecker and Scott describe two streams leaving it: an anterior ventral stream along the gyrus toward the temporal pole and inferior frontal gyrus that identifies what a sound is, including words and voices, and a posterior dorsal stream through the planum temporale and supramarginal gyrus to the frontal lobe that maps sound onto articulation and location.\n\nHickok and Poeppel's model places early speech perception in the middle and posterior gyrus of both hemispheres, with the left posterior gyrus and the region at the parietal junction (the area Spt) providing the sensorimotor interface used in repetition and rehearsal. The right gyrus is more engaged by pitch, melody and the emotional tone of speech. Geschwind and Levitsky found the planum temporale larger on the left in 65 of 100 brains, an asymmetry visible in fetuses. Penfield's stimulation of the gyrus in awake patients evoked buzzing and ringing from the primary cortex and, from the lateral surface, vivid replays of past experiences. The anterior, middle and posterior temporal branches of the inferior division of the middle cerebral artery supply it.",
+  "lesion": "Infarction of the left posterior superior temporal gyrus and neighbouring cortex, usually from an inferior-division middle cerebral artery occlusion, causes Wernicke's aphasia: fluent speech at a normal rate but stripped of meaning, full of wrong words and invented words, with poor comprehension, poor repetition and, often, no awareness of the problem. Because there is no hemiparesis, patients are sometimes misdiagnosed as confused or psychotic. Binder's review notes that the exact boundaries of Wernicke's area have been disputed since 1874 and that the posterior gyrus is more critical for speech sound processing than for meaning, which depends on the middle temporal gyrus and beyond.\n\nBilateral lesions of the superior temporal gyrus cause cortical deafness, which usually evolves into auditory agnosia or pure word deafness, where speech cannot be understood but environmental sounds and reading are intact. Right lesions impair recognition of melodies and of emotional tone. The gyrus is the source of auditory hallucinations in temporal lobe seizures and in schizophrenia, in which its volume is reduced. Karnath's lesion studies implicate the right gyrus in spatial neglect. Landau-Kleffner syndrome in children is an epileptic disorder in which continuous discharges in this region destroy the ability to understand speech.",
+  "connections": {
+   "inputs": [
+    "Medial geniculate body",
+    "Acoustic radiation",
+    "Transverse temporal gyri",
+    "Superior temporal sulcus",
+    "Insula",
+    "Pulvinar",
+    "Corpus callosum"
+   ],
+   "outputs": [
+    "Opercular part of inferior frontal gyrus",
+    "Supramarginal gyrus",
+    "Angular gyrus",
+    "Temporal pole",
+    "Middle temporal gyrus",
+    "Arcuate fasciculus",
+    "Amygdaloid body",
+    "Medial geniculate body"
+   ]
+  },
+  "facts": [
+   "Carl Wernicke was 26 when he published his 1874 monograph proposing a sensory speech centre in the posterior superior temporal gyrus and predicting conduction aphasia from its disconnection.",
+   "Geschwind and Levitsky measured the planum temporale in 100 autopsy brains in 1968 and found it larger on the left in nearly two-thirds, the first widely accepted structural asymmetry of the human brain.",
+   "Stimulating the lateral superior temporal gyrus in Penfield's patients produced experiential responses, such as hearing an orchestra or a mother's voice, which he took as evidence of stored memories.",
+   "Wernicke's aphasics often speak fluently in jargon and are surprised when others do not understand them, because the same damaged cortex monitors their own speech.",
+   "The superior temporal gyrus is the region most consistently reduced in volume in schizophrenia, and its activity rises during auditory hallucinations."
+  ],
+  "related": [
+   "Superior temporal gyrus",
+   "Superior temporal gyrus (Lateral part)",
+   "Transverse temporal gyri",
+   "Temporal plane",
+   "Superior temporal sulcus",
+   "Arcuate fasciculus",
+   "Acoustic radiation",
+   "Medial geniculate body"
+  ],
+  "refs": [
+   {
+    "title": "The cortical organization of speech processing",
+    "authors": "Hickok G et al.",
+    "year": 2007,
+    "pmid": "17431404"
+   },
+   {
+    "title": "Human brain: left-right asymmetries in temporal speech region",
+    "authors": "Geschwind N et al.",
+    "year": 1968,
+    "pmid": "5657070"
+   },
+   {
+    "title": "Current Controversies on Wernicke's Area and its Role in Language",
+    "authors": "Binder JR",
+    "year": 2017,
+    "pmid": "28656532"
+   },
+   {
+    "title": "Maps and streams in the auditory cortex: nonhuman primates illuminate human speech processing",
+    "authors": "Rauschecker JP et al.",
+    "year": 2009,
+    "pmid": "19471271"
+   },
+   {
+    "title": "Human primary auditory cortex: cytoarchitectonic subdivisions and mapping into a spatial reference system",
+    "authors": "Morosan P et al.",
+    "year": 2001,
+    "pmid": "11305897"
+   }
+  ]
+ },
+ "Planum polare (superior temporal gyrus)": {
+  "summary": "The planum polare is the smooth anterior part of the upper surface of the superior temporal gyrus, hidden inside the lateral fissure in front of Heschl's gyrus. It slopes forward and downward toward the temporal pole and is bounded medially by the inferior circular sulcus of the insula.",
+  "why": "It is the front half of the buried auditory surface of the temporal lobe and part of the anterior auditory stream that identifies sounds, melodies and voices. It is also the floor of the sylvian fissure that a surgeon crosses to reach the insula and the medial temporal lobe.",
+  "function": "The planum polare is auditory association cortex, Brodmann area 22 at its posterior end grading into area 38 near the pole, corresponding to the anterior belt and parabelt areas of the monkey auditory cortex. It receives from the primary auditory cortex on Heschl's gyrus and from the medial geniculate body and projects forward along the ventral auditory stream to the temporal pole and the inferior frontal gyrus. Patterson and colleagues showed a hierarchy along this surface: activity for pitch appears at the lateral end of Heschl's gyrus, and as sounds become melodies the activity moves forward onto the planum polare, more strongly on the right. The region responds to the timbre and identity of voices and of musical instruments and to the emotional tone of speech. The anterior temporal artery from the middle cerebral artery crosses it, and the M2 trunks lie immediately medial to it in the fissure.",
+  "lesion": "Isolated lesions are rare. Damage to the anterior superior temporal surface, usually as part of anterior temporal lobectomy or a temporal branch infarct, produces subtle deficits in recognising melodies, voices and the emotional colouring of speech, more marked with right-sided damage. Auditory auras in temporal lobe epilepsy, from simple buzzing to hearing music, arise from the auditory surface including the planum polare. The region is compressed by sphenoid wing meningiomas and injured when the temporal lobe strikes the sphenoid ridge in head trauma.",
+  "connections": {
+   "inputs": [
+    "Transverse temporal gyri",
+    "Medial geniculate body",
+    "Superior temporal gyrus"
+   ],
+   "outputs": [
+    "Temporal pole",
+    "Orbital part of inferior frontal gyrus",
+    "Amygdaloid body",
+    "Insula"
+   ]
+  },
+  "facts": [
+   "Melody-related activity moves forward from Heschl's gyrus onto the planum polare as the stimulus becomes more musical, a demonstration of hierarchy within a few centimetres of cortex.",
+   "The planum polare and planum temporale are the two flat surfaces on either side of Heschl's gyrus; the posterior one is famously asymmetric, the anterior one much less so.",
+   "The planum polare forms the floor of the front of the sylvian fissure, so a surgeon splitting the fissure to reach an aneurysm looks directly down onto it."
+  ],
+  "related": [
+   "Superior temporal gyrus",
+   "Transverse temporal gyri",
+   "Temporal plane",
+   "Temporal pole",
+   "Circular sulcus of the insula, inferior segment",
+   "Lat Fis-post",
+   "Temporal branches of middle cerebral artery"
+  ],
+  "refs": [
+   {
+    "title": "The processing of temporal pitch and melody information in auditory cortex",
+    "authors": "Patterson RD et al.",
+    "year": 2002,
+    "pmid": "12441063"
+   },
+   {
+    "title": "Microsurgical anatomy of the temporal lobe: part 2--sylvian fissure region and its clinical application",
+    "authors": "Wen HT et al.",
+    "year": 2009,
+    "pmid": "19934983"
+   },
+   {
+    "title": "Maps and streams in the auditory cortex: nonhuman primates illuminate human speech processing",
+    "authors": "Rauschecker JP et al.",
+    "year": 2009,
+    "pmid": "19471271"
+   }
+  ]
+ },
+ "Circular sulcus of the insula, inferior segment": {
+  "summary": "The inferior segment of the circular (peri-insular) sulcus is the groove along the lower edge of the insula, where the island meets the upper surface of the temporal lobe. It runs backward from the limen insulae to the posterior insular point, where it joins the superior segment.",
+  "why": "It is the floor of the insular island and the boundary that separates the insula from the auditory surface of the temporal lobe. Beneath it lies the temporal stem, the narrow bridge of white matter that carries most of the temporal lobe's connections, and the lower trunk of the middle cerebral artery runs along it.",
+  "function": "The sulcus separates the insular cortex above from the temporal operculum below, whose upper surface carries the planum polare in front and Heschl's gyrus and the planum temporale behind. Its posterior part is where Heschl's gyrus abuts the posterior long gyrus of the insula. Immediately beneath the sulcus runs the temporal stem, which contains the uncinate fasciculus, the inferior fronto-occipital fasciculus, the anterior commissure fibres to the temporal lobe, the auditory radiation and the anterior loop of the optic radiation (Meyer's loop) as it passes over the temporal horn. The inferior M2 trunk of the middle cerebral artery courses along the sulcus and gives off the temporal branches. In insular surgery the inferior circular sulcus is the lower limit of resection, and the temporal stem beneath it is the structure whose injury causes visual field defects and language deficits.",
+  "lesion": "Isolated lesions do not occur. The sulcus is a surgical boundary: resection through it into the temporal stem cuts Meyer's loop, producing a contralateral superior quadrantanopia, and on the left damages the uncinate and inferior fronto-occipital fasciculi, causing naming and semantic deficits. Occlusion of the inferior M2 trunk running in the sulcus infarcts the temporal operculum and lateral temporal lobe, producing Wernicke's aphasia on the left and neglect on the right. Insular seizures spread across the sulcus into the auditory cortex, adding buzzing or humming to the insular aura.",
+  "connections": {
+   "inputs": [
+    "Insula",
+    "Transverse temporal gyri",
+    "Superior temporal gyrus"
+   ],
+   "outputs": [
+    "Insula",
+    "Uncinate fasciculus",
+    "Inferior fronto-occipital fasciculus",
+    "Optic radiation",
+    "Temporal branches of middle cerebral artery"
+   ]
+  },
+  "facts": [
+   "The temporal stem beneath the sulcus is only about a centimetre wide yet carries nearly every long connection between the temporal lobe and the rest of the brain.",
+   "Meyer's loop of the optic radiation swings forward under this sulcus before turning back, which is why temporal lobe surgery can cause an upper field defect on the opposite side.",
+   "The posterior insular point, where the inferior and superior circular sulci meet, lies at the back of Heschl's gyrus and is a reliable MRI landmark for the primary auditory cortex."
+  ],
+  "related": [
+   "Circular sulcus of insula",
+   "Insula",
+   "Long insular gyrus and central sulcus of the insula",
+   "Circular sulcus of the insula, superior segment",
+   "Transverse temporal gyri",
+   "Planum polare (superior temporal gyrus)",
+   "Uncinate fasciculus",
+   "Optic radiation"
+  ],
+  "refs": [
+   {
+    "title": "Topographic anatomy of the insular region",
+    "authors": "Türe U et al.",
+    "year": 1999,
+    "pmid": "10193618"
+   },
+   {
+    "title": "Microsurgical anatomy of the insula and the sylvian fissure",
+    "authors": "Tanriover N et al.",
+    "year": 2004,
+    "pmid": "15137609"
+   },
+   {
+    "title": "Microsurgical anatomy of the temporal lobe: part 2--sylvian fissure region and its clinical application",
+    "authors": "Wen HT et al.",
+    "year": 2009,
+    "pmid": "19934983"
+   },
+   {
+    "title": "The insula: anatomic study and MR imaging display at 1.5 T",
+    "authors": "Naidich TP et al.",
+    "year": 2004,
+    "pmid": "14970021"
+   }
+  ]
+ },
+ "Temporal pole": {
+  "summary": "The temporal pole is the rounded front tip of the temporal lobe, which sits in the middle cranial fossa against the sphenoid bone just in front of the insula and below the sylvian fissure. It is Brodmann area 38, where the superior, middle and inferior temporal gyri converge.",
+  "why": "It is the meeting point of everything the temporal lobe knows: sights, sounds, words and the emotional value attached to them. Its degeneration in semantic dementia dissolves the meaning of words and objects, and its bilateral removal produces the strange tameness and orality of Klüver-Bucy syndrome.",
+  "function": "The temporal pole is paralimbic cortex whose structure grades from agranular near the medial edge, continuous with the entorhinal and periamygdaloid cortex, to fully granular laterally. Ding and colleagues divided it into dorsal, ventral and medial subareas with different connections. It receives the end of the ventral visual stream through the inferior longitudinal fasciculus, the end of the anterior auditory stream along the superior temporal gyrus, and inputs from the amygdala, orbitofrontal cortex and insula; it projects to the orbitofrontal and inferior frontal cortex through the uncinate fasciculus and to the amygdala and hypothalamus.\n\nOlson's review casts it as a region that binds perceptual representations to emotional and social meaning. In the hub-and-spoke model of semantic memory, the anterior temporal lobe on both sides is the hub where modality-specific features are combined into concepts, so that a single region knows what a dog looks like, sounds like and is for. It is also engaged when recognising familiar people from their faces and voices and retrieving their names, especially on the right for faces and the left for names, and in recalling autobiographical episodes with their emotional content. It is a watershed between the middle cerebral artery's anterior temporal branch and the posterior cerebral artery, with a contribution from the anterior choroidal artery.",
+  "lesion": "Semantic dementia, the semantic variant of primary progressive aphasia described by Hodges and colleagues, begins with atrophy of the anterior temporal lobes, usually worse on the left. Patients speak fluently and grammatically but lose the meanings of words, asking what a giraffe is, and eventually fail to recognise objects by any sense; reading of irregular words becomes phonetic (surface dyslexia). Right-predominant atrophy instead produces loss of recognition of familiar people, emotional coldness and rigid behaviour. The pathology is usually TDP-43 frontotemporal lobar degeneration.\n\nKlüver and Bucy's 1939 monkeys with bilateral anterior temporal removal showed visual agnosia, a compulsion to examine everything by mouth, hypersexuality, loss of fear and placidity; the same syndrome occurs in humans after herpes simplex encephalitis, which attacks the temporal poles and medial temporal lobes, and after bilateral temporal surgery. Anterior temporal lobectomy for epilepsy removes the pole and, on the left, leaves mild difficulty naming people and objects. The pole is bruised against the sphenoid ridge in head injury, and temporal pole encephaloceles are an increasingly recognised cause of temporal lobe epilepsy.",
+  "connections": {
+   "inputs": [
+    "Lateral occipitotemporal gyrus",
+    "Inferior temporal gyrus",
+    "Superior temporal gyrus",
+    "Amygdaloid body",
+    "Lateral orbitofrontal cortex",
+    "Insula",
+    "Inferior longitudinal fasciculus",
+    "Middle longitudinal fasciculus"
+   ],
+   "outputs": [
+    "Lateral orbitofrontal cortex",
+    "Orbital part of inferior frontal gyrus",
+    "Amygdaloid body",
+    "Entorhinal cortex",
+    "Hypothalamus",
+    "Uncinate fasciculus"
+   ]
+  },
+  "facts": [
+   "Heinrich Klüver and Paul Bucy produced their syndrome in monkeys in 1937 while studying the effects of mescaline; they were looking for the site of hallucinations and found the site of fear instead.",
+   "Semantic dementia patients can copy a drawing of a camel accurately yet, after a ten-second delay, redraw it as a generic four-legged animal without a hump, because the concept has gone.",
+   "Herpes simplex virus enters the brain along the olfactory pathways and the trigeminal innervation of the dura and settles in the temporal poles, which is why the encephalitis produces amnesia and Klüver-Bucy features.",
+   "Famous-face naming is one of the most sensitive tests of left anterior temporal damage; patients know who the face is and what they do but cannot retrieve the name.",
+   "The temporal pole is the only part of the temporal lobe that lies in front of the insula, tucked under the sphenoid wing where it is easily bruised."
+  ],
+  "related": [
+   "Temporal pole",
+   "Superior temporal gyrus",
+   "Inferior temporal gyrus",
+   "Entorhinal cortex",
+   "Amygdaloid body",
+   "Uncinate fasciculus",
+   "Inferior longitudinal fasciculus",
+   "Lateral orbitofrontal cortex"
+  ],
+  "refs": [
+   {
+    "title": "The Enigmatic temporal pole: a review of findings on social and emotional processing",
+    "authors": "Olson IR et al.",
+    "year": 2007,
+    "pmid": "17392317"
+   },
+   {
+    "title": "Semantic dementia. Progressive fluent aphasia with temporal lobe atrophy",
+    "authors": "Hodges JR et al.",
+    "year": 1992,
+    "pmid": "1486461"
+   },
+   {
+    "title": "Parcellation of human temporal polar cortex: a combined analysis of multiple cytoarchitectonic, chemoarchitectonic, and pathological markers",
+    "authors": "Ding SL et al.",
+    "year": 2009,
+    "pmid": "19363802"
+   },
+   {
+    "title": "Classification of primary progressive aphasia and its variants",
+    "authors": "Gorno-Tempini ML et al.",
+    "year": 2011,
+    "pmid": "21325651"
+   },
+   {
+    "title": "The Klüver-Bucy Syndrome",
+    "authors": "Lanska DJ",
+    "year": 2018,
+    "pmid": "29145186"
+   }
+  ]
+ },
+ "Transverse temporal gyri (Heschl)": {
+  "summary": "Heschl's gyri are one or two short convolutions that run obliquely across the upper surface of the superior temporal gyrus, hidden inside the lateral fissure, from the insula outward and backward. They contain the primary auditory cortex, the first cortical stop for sound.",
+  "why": "This is where hearing begins in the cortex, laid out as a map of pitch from low to high. It is the reason a single stroke almost never causes deafness, since each ear reaches both sides, and its size and shape differ between the hemispheres and between musicians and non-musicians.",
+  "function": "Heschl's gyrus corresponds to Brodmann area 41, a granular koniocortex, with area 42 on its lateral edge; Morosan and colleagues divided it into subareas Te1.0, Te1.1 and Te1.2 from the centre outward. It receives the acoustic radiation from the ventral division of the medial geniculate body, with the contralateral ear represented more strongly but both ears reaching each side. Formisano's high-field imaging showed the tonotopic map: frequency is laid out along the gyrus, and the map is mirrored in a neighbouring area, with the shared low-frequency border lying along the crest of the gyrus and high frequencies at the medial and posterior edges. Neurons here code frequency, intensity, onset and the timing of sounds with millisecond precision, and the region is engaged bilaterally by any sound, including speech, though the extraction of speech content happens in the surrounding belt and the superior temporal gyrus.\n\nPenhune and colleagues found that the left gyrus has a larger volume of white matter than the right, and the gyrus is more often doubled on the right; Schneider's group showed that professional musicians have on average larger Heschl's gyri and stronger early auditory evoked responses. The region is supplied by temporal branches of the middle cerebral artery, sometimes with a dedicated branch entering from the fissure.",
+  "lesion": "A unilateral lesion of Heschl's gyrus causes little loss of hearing on the audiogram: thresholds in the contralateral ear rise slightly, sound localisation and the perception of rapid changes in sound worsen, and speech in noise becomes harder, but the patient is not deaf. Bilateral lesions, typically from two successive middle cerebral artery strokes, cause cortical deafness, in which patients do not respond to sound despite normal ears and intact brainstem responses; most recover some hearing and are left with auditory agnosia or pure word deafness. Seizures originating here produce elementary auditory hallucinations, a buzzing or ringing in the opposite ear, which Penfield also evoked by stimulation. Removal of the gyrus in tumour or epilepsy surgery is generally well tolerated on one side. The gyrus is smaller in some people with dyslexia and its asymmetry is reduced in schizophrenia, in which the region is implicated in auditory hallucinations.",
+  "connections": {
+   "inputs": [
+    "Medial geniculate body",
+    "Acoustic radiation",
+    "Inferior colliculus",
+    "Corpus callosum"
+   ],
+   "outputs": [
+    "Superior temporal gyrus",
+    "Temporal plane",
+    "Planum polare (superior temporal gyrus)",
+    "Insula",
+    "Medial geniculate body",
+    "Inferior colliculus"
+   ]
+  },
+  "facts": [
+   "Richard Heschl, a Viennese pathologist, described the transverse gyri in 1878; they are invisible unless the sylvian fissure is pulled open.",
+   "Both ears reach each Heschl's gyrus, so a person with one destroyed auditory cortex still hears; only a second stroke on the other side produces cortical deafness.",
+   "The tonotopic map on Heschl's gyrus mirrors itself, so a low-frequency ridge runs along the gyrus with high frequencies on either side, like a valley between two hills.",
+   "Professional musicians have on average larger Heschl's gyri and stronger early auditory responses; the difference correlates with musical aptitude and may reflect training, predisposition or both.",
+   "Auditory cortex myelinates and responds to sound before birth; evoked responses from Heschl's gyrus can be recorded in premature infants."
+  ],
+  "related": [
+   "Transverse temporal gyri",
+   "Superior temporal gyrus",
+   "Temporal plane",
+   "Planum polare (superior temporal gyrus)",
+   "Acoustic radiation",
+   "Medial geniculate body",
+   "Inferior colliculus",
+   "Circular sulcus of the insula, inferior segment"
+  ],
+  "refs": [
+   {
+    "title": "Human primary auditory cortex: cytoarchitectonic subdivisions and mapping into a spatial reference system",
+    "authors": "Morosan P et al.",
+    "year": 2001,
+    "pmid": "11305897"
+   },
+   {
+    "title": "Interhemispheric anatomical differences in human primary auditory cortex: probabilistic mapping and volume measurement from magnetic resonance scans",
+    "authors": "Penhune VB et al.",
+    "year": 1996,
+    "pmid": "8921202"
+   },
+   {
+    "title": "Mirror-symmetric tonotopic maps in human primary auditory cortex",
+    "authors": "Formisano E et al.",
+    "year": 2003,
+    "pmid": "14622588"
+   },
+   {
+    "title": "Morphology of Heschl's gyrus reflects enhanced activation in the auditory cortex of musicians",
+    "authors": "Schneider P et al.",
+    "year": 2002,
+    "pmid": "12068300"
+   },
+   {
+    "title": "Tonotopic mapping of human auditory cortex",
+    "authors": "Saenz M et al.",
+    "year": 2014,
+    "pmid": "23916753"
+   }
+  ]
  }
 }

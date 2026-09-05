@@ -2641,5 +2641,687 @@
     "pmid": "27437579"
    }
   ]
+ },
+ "PreCuneus Visual Area": {
+  "summary": "The precuneus visual area (PCV) lies in the middle of the precuneus on the medial surface of the parietal lobe, between area 7m behind it, medial 7A above, and the posterior cingulate areas 31a and 23c in front. Glasser and colleagues named it for its visual connectivity; in other schemes it is simply part of the precuneus ('PrCu').",
+  "why": "The precuneus is one of the most metabolically active regions of the resting brain and a hub of the default-mode network, yet it is not one thing: Margulies and colleagues showed it contains at least three zones with different connections. PCV sits in the central zone where visual and memory-related connectivity meet, which makes it relevant to how we picture places and scenes from memory.",
+  "function": "Margulies' connectivity mapping in humans and monkeys divided the precuneus into an anterior sensorimotor zone connected with the paracentral lobule, a central cognitive zone connected with the lateral prefrontal and inferior parietal cortex, and a posterior visual zone connected with the cuneus and occipital cortex. PCV falls at the border of the central and posterior zones. In the Human Connectome Project data it is engaged by the place, emotion, face and story tasks, an unusual profile that mixes visual-scene and default-mode responses, and its resting connectivity links it to visual cortex and to the posterior cingulate. Cavanna and Trimble's review associates the precuneus with visuospatial imagery, episodic memory retrieval and self-related processing.\n\nA reasonable inference is that PCV contributes to constructing visual and spatial imagery from memory, the mental scene we build when recalling a place or imagining a route, but this is inferred from its connectivity rather than established by direct evidence.",
+  "lesion": "No syndrome is specific to PCV. Precuneus damage from posterior cerebral or anterior cerebral artery infarction, tumours or parietal haemorrhage causes difficulty with mental imagery and spatial memory and, on the right, contributes to neglect. Hypometabolism of the precuneus and posterior cingulate is one of the earliest and most reliable PET signs of Alzheimer's disease, appearing before frank atrophy, and posterior cortical atrophy targets this region and the parieto-occipital cortex, causing progressive visuospatial disorientation. Consciousness-related studies find the precuneus among the first regions to lose activity in anaesthesia and vegetative states.",
+  "connections": {
+   "inputs": [
+    "Area 7m",
+    "Medial Area 7A",
+    "Area 31a",
+    "Area 23c",
+    "Dorsal Transitional Visual Area",
+    "Parieto-Occipital Sulcus Area 2",
+    "Pulvinar"
+   ],
+   "outputs": [
+    "Area 31pd",
+    "RetroSplenial Complex",
+    "Area PGs",
+    "Area 8Ad",
+    "Area 9 Middle"
+   ]
+  },
+  "facts": [
+   "The precuneus has one of the highest resting metabolic rates of any cortical region, about a third above the brain average.",
+   "Its name means 'in front of the wedge', referring to its position ahead of the cuneus on the medial occipital lobe.",
+   "The precuneus is among the last regions to develop in evolutionary terms and shows particular expansion in humans relative to chimpanzees.",
+   "Precuneus activity falls sharply during hypnosis, deep sleep and anaesthesia, consistent with a role in conscious self-representation."
+  ],
+  "related": [
+   "Area 7m",
+   "Medial Area 7A",
+   "Area 31a",
+   "Area 31pd",
+   "Area 23c",
+   "RetroSplenial Complex",
+   "Precuneus",
+   "Posterior Cingulate Cortex"
+  ],
+  "refs": [
+   {
+    "title": "Precuneus shares intrinsic functional architecture in humans and monkeys",
+    "authors": "Margulies DS et al.",
+    "year": 2009,
+    "pmid": "19903877"
+   },
+   {
+    "title": "The precuneus: a review of its functional anatomy and behavioural correlates",
+    "authors": "Cavanna AE, Trimble MR",
+    "year": 2006,
+    "pmid": "16399806"
+   },
+   {
+    "title": "A multi-modal parcellation of human cerebral cortex",
+    "authors": "Glasser MF et al.",
+    "year": 2016,
+    "pmid": "27437579"
+   }
+  ]
+ },
+ "Parieto-Occipital Sulcus Area 1": {
+  "summary": "Parieto-occipital sulcus area 1 (POS1) lies in the anterior bank of the parieto-occipital sulcus on the medial surface of the hemisphere, where the precuneus meets the cuneus above the calcarine cortex. It is one of four Glasser areas that fill this sulcus as a transition between early visual cortex and the posterior cingulate, and it corresponds to the scene-selective 'retrosplenial complex' or medial place area of imaging studies.",
+  "why": "Imaging studies of navigation found a scene-responsive region on the medial parietal surface and called it the retrosplenial complex, but it lies well behind the true retrosplenial cortex (areas 29 and 30) around the splenium. POS1 is that region given a proper name and boundaries. It is the cortex that links what a scene looks like to where it is on the map, and its damage leaves people lost in familiar places.",
+  "function": "Epstein's review contrasts the parahippocampal place area, which represents the visual layout of the current scene, with the retrosplenial complex, which relates the scene to the wider environment: it responds more when a scene is familiar, when its location must be retrieved, and when heading or direction has to be worked out. Silson, Steel and Baker showed that this medial parietal scene region contains a retinotopic map with a peripheral and, unusually, a lower-field emphasis, and that it lies in the parieto-occipital sulcus rather than in the retrosplenial cortex. Vann, Aggleton and Maguire's review of true retrosplenial cortex proposes that it translates between the egocentric (viewpoint-based) representations of the parietal lobe and the allocentric (map-like) representations of the hippocampal formation, a function that POS1, with its connections to both, plausibly shares.\n\nIn the Human Connectome Project data, POS1 is activated by the place task and deactivated by most others, and it is functionally connected with the retrosplenial complex, the parahippocampal areas and early visual cortex. The Glasser atlas describes it as transitional: architecturally like the posterior cingulate, functionally like visual cortex.",
+  "lesion": "Takahashi and colleagues described pure topographic disorientation after a right medial parieto-occipital lesion involving the retrosplenial region: the patient could recognise buildings and landmarks but could not derive direction from them and became lost even in his own neighbourhood. This 'heading disorientation' is the characteristic deficit of lesions in this region, most often from posterior cerebral artery infarction or haemorrhage, and it is usually accompanied by a lower-quadrant or hemianopic field defect because of the adjacent calcarine cortex. Early Alzheimer's disease reduces metabolism in the retrosplenial and posterior cingulate region, which may underlie the getting-lost that is a common early symptom. Object and face recognition and verbal memory are preserved with focal lesions.",
+  "connections": {
+   "inputs": [
+    "Dorsal Transitional Visual Area",
+    "ProStriate Area",
+    "Second Visual Area",
+    "Parieto-Occipital Sulcus Area 2",
+    "Area ventral 23 a+b",
+    "VentroMedial Visual Area 1"
+   ],
+   "outputs": [
+    "RetroSplenial Complex",
+    "Area 7m",
+    "ParaHippocampal Area 1",
+    "ParaHippocampal Area 3",
+    "Hippocampus",
+    "Area 31p ventral"
+   ]
+  },
+  "facts": [
+   "The imaging 'retrosplenial complex' was so named in the early 2000s because it lies near the splenium, but the Glasser atlas shows it is separated from cytoarchitectonic retrosplenial cortex by a clear border.",
+   "The medial place area responds to the lower visual field, which is where the ground and near landmarks fall when we walk.",
+   "Retrosplenial and medial parietal cortex are among the first regions to show hypometabolism in Alzheimer's disease, years before diagnosis.",
+   "Head-direction cells, which fire when the head points a particular way, were first found in the rat retrosplenial region's neighbour, the postsubiculum, and are abundant in retrosplenial cortex itself."
+  ],
+  "related": [
+   "RetroSplenial Complex",
+   "Parieto-Occipital Sulcus Area 2",
+   "Dorsal Transitional Visual Area",
+   "ProStriate Area",
+   "ParaHippocampal Area 1",
+   "Area 7m",
+   "Parieto-occipital sulcus",
+   "Area ventral 23 a+b"
+  ],
+  "refs": [
+   {
+    "title": "Parahippocampal and retrosplenial contributions to human spatial navigation",
+    "authors": "Epstein RA",
+    "year": 2008,
+    "pmid": "18760955"
+   },
+   {
+    "title": "What does the retrosplenial cortex do?",
+    "authors": "Vann SD, Aggleton JP, Maguire EA",
+    "year": 2009,
+    "pmid": "19812579"
+   },
+   {
+    "title": "Scene-Selectivity and Retinotopy in Medial Parietal Cortex",
+    "authors": "Silson EH, Steel AD, Baker CI",
+    "year": 2016,
+    "pmid": "27588001"
+   },
+   {
+    "title": "Pure topographic disorientation due to right retrosplenial lesion",
+    "authors": "Takahashi N et al.",
+    "year": 1997,
+    "pmid": "9270578"
+   },
+   {
+    "title": "A multi-modal parcellation of human cerebral cortex",
+    "authors": "Glasser MF et al.",
+    "year": 2016,
+    "pmid": "27437579"
+   }
+  ]
+ },
+ "Area 31a": {
+  "summary": "Area 31a is the anterior part of Brodmann area 31, lying in the subparietal sulcus on the medial surface where the posterior cingulate gyrus rises into the precuneus. It is bounded by area 23d in front, 23c above, the precuneus visual area and 31pd behind, and 31pv below, and it belongs to the posterior cingulate group of the Glasser atlas.",
+  "why": "The posterior cingulate cortex and adjacent precuneus form the most connected hub of the default-mode network and the region whose metabolism falls first in Alzheimer's disease. Area 31 is the dorsal, precuneal part of that hub, and 31a is its anterior division, engaged by memory, self-reflection and social thinking.",
+  "function": "Vogt, Vogt and Laureys distinguished the ventral posterior cingulate (areas 23 and 31 near the callosum), which is tied to the medial temporal lobe and to self-referential and memory functions, from the dorsal part that is more connected with the parietal attention areas. In the Human Connectome Project data, 31a is activated by the theory-of-mind, place, body and faces tasks and deactivated by the language task, and its resting connectivity is with the default-mode network. Leech and Sharp's review describes the posterior cingulate as a region that tunes the breadth of attention, becoming more active during internally directed thought and memory retrieval and less active during focused external tasks, with its dorsal part interacting with the frontoparietal control network to regulate that balance.\n\nCavanna and Trimble's precuneus review adds roles in episodic memory retrieval, particularly of autobiographical events, and in visuospatial imagery and self-perspective taking. The specific contribution of 31a relative to the neighbouring 23d, 31pd and 31pv is inferred from these regional findings.",
+  "lesion": "Focal lesions of area 31 are uncommon; posterior cingulate and precuneus damage from posterior cerebral artery infarction, splenial tumours or haemorrhage causes retrograde and anterograde memory impairment, topographic disorientation and, on the right, neglect. Posterior cingulate hypometabolism on FDG-PET is the earliest and most sensitive metabolic sign of Alzheimer's disease, and amyloid accumulates here first; the decline of default-mode connectivity through this hub tracks disease progression. Reduced posterior cingulate activity is also a marker of impaired consciousness in traumatic brain injury and anaesthesia.",
+  "connections": {
+   "inputs": [
+    "Area 23d",
+    "Area 31pd",
+    "Area 31p ventral",
+    "Area 23c",
+    "RetroSplenial Complex",
+    "Hippocampus",
+    "Anterior nuclei of thalamus"
+   ],
+   "outputs": [
+    "PreCuneus Visual Area",
+    "Area PGi",
+    "Area 9 Middle",
+    "Area 10d",
+    "Area dorsal 23 a+b",
+    "ParaHippocampal Area 1"
+   ]
+  },
+  "facts": [
+   "Brodmann's area 31 was his 'dorsal posterior cingulate area'; the Glasser atlas divides it into 31a, 31pd and 31pv on the basis of differences in myelin and connectivity.",
+   "The posterior cingulate consumes about 40 percent more glucose than the cortical average at rest and shows the largest deactivation when a task begins.",
+   "In Alzheimer's disease the posterior cingulate loses metabolism even though it accumulates relatively few tangles, probably because its inputs from the medial temporal lobe are cut off.",
+   "The posterior cingulate is among the first regions to show reduced activity as people fall asleep and among the last to recover from anaesthesia."
+  ],
+  "related": [
+   "Area 31pd",
+   "Area 31p ventral",
+   "Area 23d",
+   "Area 23c",
+   "PreCuneus Visual Area",
+   "Area dorsal 23 a+b",
+   "Subparietal sulcus",
+   "Default mode"
+  ],
+  "refs": [
+   {
+    "title": "Cytology and functionally correlated circuits of human posterior cingulate areas",
+    "authors": "Vogt BA, Vogt L, Laureys S",
+    "year": 2006,
+    "pmid": "16140550"
+   },
+   {
+    "title": "The role of the posterior cingulate cortex in cognition and disease",
+    "authors": "Leech R, Sharp DJ",
+    "year": 2014,
+    "pmid": "23869106"
+   },
+   {
+    "title": "The precuneus: a review of its functional anatomy and behavioural correlates",
+    "authors": "Cavanna AE, Trimble MR",
+    "year": 2006,
+    "pmid": "16399806"
+   },
+   {
+    "title": "A multi-modal parcellation of human cerebral cortex",
+    "authors": "Glasser MF et al.",
+    "year": 2016,
+    "pmid": "27437579"
+   }
+  ]
+ },
+ "Area V3A": {
+  "summary": "Area V3A is a retinotopic visual area on the dorsal occipital lobe, in and around the transverse occipital sulcus above dorsal V3 and behind the intraparietal sulcus. Unlike V3, it contains a complete map of the opposite hemifield, upper and lower quadrants together, and it is the first station of the dorsal stream that lies outside the early visual belt.",
+  "why": "V3A is where the dorsal 'where' stream begins in earnest. It is strongly tuned to motion and to binocular depth, and it hands these signals to the parietal areas that guide the eyes and hands. Its motion sensitivity is so strong that it was once taken for the human MT.",
+  "function": "Tootell and colleagues characterised human V3A in 1997 as a full hemifield map that, unlike its macaque namesake, is strongly motion-selective, responding almost as much as MT to moving compared with stationary patterns. It also responds to motion in the world rather than on the retina, discounting the motion produced by the eye's own movements. Tsao and colleagues found that V3A and the neighbouring caudal intraparietal region are the cortical areas most strongly activated by stereoscopic depth from random-dot stereograms in both humans and macaques, and Backus and colleagues showed that V3A activity tracks the perceived depth of a surface. Its neurons receive input from V2 and V3 and it projects onward to V6, V7 (IPS0) and the intraparietal areas.\n\nIn the Human Connectome Project data, V3A is moderately myelinated, retinotopically organised in its resting connectivity, and belongs to the dorsal-stream visual group with V3B, V6 and V7. Its role in perceiving three-dimensional structure from motion and disparity is well supported; its contribution to eye-movement control is inferred from its parietal connections.",
+  "lesion": "Damage to the dorsal occipital cortex, from posterior cerebral artery branch infarcts, occipital haemorrhage or tumours, produces a contralateral lower-quadrant visual field defect and, in the spared field, impaired perception of motion and depth; isolated V3A lesions are not described. Bilateral dorsal occipito-parietal lesions contribute to the simultanagnosia and optic ataxia of Bálint's syndrome and to the visuospatial failure of posterior cortical atrophy. Colour and object recognition, which depend on the ventral stream, are preserved.",
+  "connections": {
+   "inputs": [
+    "Third Visual Area",
+    "Second Visual Area",
+    "Area V3B",
+    "Pulvinar"
+   ],
+   "outputs": [
+    "Seventh Visual Area",
+    "Sixth Visual Area",
+    "IntraParietal Sulcus Area 1",
+    "Middle Temporal Area",
+    "Medial Superior Temporal Area",
+    "Area V3CD",
+    "Area Lateral IntraParietal ventral"
+   ]
+  },
+  "facts": [
+   "Human V3A is much more motion-selective than macaque V3A, one of the clearest species differences among the early visual areas.",
+   "V3A distinguishes motion in the world from motion caused by the eye's own movements, a property first shown with imaging in 1998.",
+   "V3A and V3B were separated only in 2005; V3B contains the 'kinetic occipital' region that responds to motion-defined boundaries.",
+   "The transverse occipital sulcus that houses V3A is a reliable landmark for finding the area in individual brains."
+  ],
+  "related": [
+   "Third Visual Area",
+   "Area V3B",
+   "Seventh Visual Area",
+   "Sixth Visual Area",
+   "IntraParietal Sulcus Area 1",
+   "Middle Temporal Area",
+   "Superior occipital sulcus and transverse occipital sulcus",
+   "Dorsal Stream Visual Cortex"
+  ],
+  "refs": [
+   {
+    "title": "Functional analysis of V3A and related areas in human visual cortex",
+    "authors": "Tootell RB et al.",
+    "year": 1997,
+    "pmid": "9278542"
+   },
+   {
+    "title": "Stereopsis activates V3A and caudal intraparietal areas in macaques and humans",
+    "authors": "Tsao DY et al.",
+    "year": 2003,
+    "pmid": "12895427"
+   },
+   {
+    "title": "Human cortical activity correlates with stereoscopic depth perception",
+    "authors": "Backus BT et al.",
+    "year": 2001,
+    "pmid": "11600661"
+   },
+   {
+    "title": "Visual field maps in human cortex",
+    "authors": "Wandell BA, Dumoulin SO, Brewer AA",
+    "year": 2007,
+    "pmid": "17964252"
+   }
+  ]
+ },
+ "Lateral Area 7A": {
+  "summary": "Lateral area 7A (7AL) lies on the anterior part of the superior parietal lobule on the outer surface of the hemisphere, behind the postcentral sulcus and above the intraparietal sulcus. It is the lateral part of Scheperjans' cytoarchitectonic area 7A, with area 5L in front, 7PC below and lateral 7P behind it.",
+  "why": "The anterior superior parietal lobule is the workshop of eye-hand coordination. It combines the position of the arm, the direction of gaze and the location of a target into the commands that let us reach for a cup without looking at our hand, and its damage produces optic ataxia, the reaching disorder that first revealed the parietal lobe's role in action.",
+  "function": "Culham and Valyear describe a set of human parietal regions for action: the anterior intraparietal area for grasping, the medial intraparietal and superior parietal cortex for reaching, and the lateral intraparietal region for saccades. Lateral 7A sits in the superior parietal reaching territory and is engaged when a reach must be updated by vision or proprioception, when the two hands are coordinated, and when attention is shifted between locations. In the Human Connectome Project data, 7AL is task-positive, activated by the motor-cue and working-memory tasks and connected with the dorsal attention network and the somatomotor areas for the hand. Macaque area 7a (PG) and the adjacent area 5 contain neurons that combine eye position with retinal target position to represent locations in head- or body-centred coordinates, the 'gain fields' that make coordinate transformation possible.\n\nThe specific role of human 7AL in reaching versus attention is inferred from its position and connectivity, as it was defined by MRI.",
+  "lesion": "Karnath and Perenin's lesion analysis of optic ataxia found the critical lesions at the superior parietal lobule and the parieto-occipital junction: patients misreach for objects in the visual field opposite the lesion, especially in peripheral vision, while their vision, strength and pointing to their own body remain normal. Bilateral lesions produce the full Bálint's syndrome with simultanagnosia and ocular apraxia. Superior parietal strokes, which lie in the watershed between the middle and posterior cerebral arteries, also impair the ability to keep track of the arm's position and can cause a mild contralateral inattention; posterior cortical atrophy targets this region and produces progressive optic ataxia and dressing difficulty.",
+  "connections": {
+   "inputs": [
+    "Area 5L",
+    "Area 2",
+    "Area 7PC",
+    "Lateral Area 7P",
+    "Medial Area 7A",
+    "Area V6A",
+    "Pulvinar"
+   ],
+   "outputs": [
+    "Medial IntraParietal Area",
+    "Area Lateral IntraParietal dorsal",
+    "Dorsal area 6",
+    "Frontal Eye Fields",
+    "Area 6 anterior",
+    "Superior longitudinal fasciculus I"
+   ]
+  },
+  "facts": [
+   "Optic ataxia was described by Rudolf Bálint in 1909 and named by him 'optische Ataxie'; patients reach as if the target were somewhere else.",
+   "Monkey area 7a neurons multiply retinal position by eye position, the 'gain field' mechanism discovered by Andersen and Mountcastle in the 1980s.",
+   "Scheperjans' cytoarchitectonic area 7A is defined by its broad layer III and its position in front of 7P, and it spans the lateral surface and the midline.",
+   "The superior parietal lobule is much smaller in the macaque, where most of the equivalent cortex lies in the banks of the intraparietal sulcus."
+  ],
+  "related": [
+   "Medial Area 7A",
+   "Area 5L",
+   "Area 7PC",
+   "Lateral Area 7P",
+   "Medial IntraParietal Area",
+   "Area Lateral IntraParietal dorsal",
+   "Superior parietal lobule",
+   "Brodmann area 7"
+  ],
+  "refs": [
+   {
+    "title": "Observer-independent cytoarchitectonic mapping of the human superior parietal cortex",
+    "authors": "Scheperjans F et al.",
+    "year": 2008,
+    "pmid": "17644831"
+   },
+   {
+    "title": "Human parietal cortex in action",
+    "authors": "Culham JC, Valyear KF",
+    "year": 2006,
+    "pmid": "16563735"
+   },
+   {
+    "title": "Cortical control of visually guided reaching: evidence from patients with optic ataxia",
+    "authors": "Karnath HO, Perenin MT",
+    "year": 2005,
+    "pmid": "15716470"
+   },
+   {
+    "title": "A multi-modal parcellation of human cerebral cortex",
+    "authors": "Glasser MF et al.",
+    "year": 2016,
+    "pmid": "27437579"
+   }
+  ]
+ },
+ "Ventral IntraParietal Complex": {
+  "summary": "The ventral intraparietal complex (VIP) lies in the fundus and medial wall of the intraparietal sulcus, the deep groove that separates the superior and inferior parietal lobules, roughly midway along its length. It is named after macaque area VIP, and 'complex' signals that the human parcel may contain more than one area; it is bounded by MIP, 7PC and the lateral intraparietal areas.",
+  "why": "VIP is where the brain represents the space immediately around the body, the zone within which things can touch us. Its neurons respond to a looming object, to a touch on the face and to the flow of the visual scene during self-motion, all in the same body-centred coordinates, and it forms a circuit with premotor cortex that triggers defensive movements. It is one of the clearest examples of a multisensory area with a behavioural purpose.",
+  "function": "Duhamel, Colby and Goldberg showed that macaque VIP neurons have visual receptive fields near the face and matching tactile fields on the face or head, and that both are tuned to the same direction of motion, so a hand approaching the cheek and a touch on the cheek drive the same cell. VIP also receives vestibular and auditory input and contains neurons that encode heading from optic flow together with vestibular signals. Graziano and Cooke found that stimulating VIP or its premotor partner evokes coordinated defensive movements (squinting, flinching, raising the arm) and that inactivating it dulls the defensive response, so VIP is part of a system that guards the space around the head. Bremmer and colleagues found a human homologue in the intraparietal sulcus that responds to visual, tactile and auditory motion stimuli at the same location.\n\nIn the Human Connectome Project data, the VIP complex is task-positive, responds to visual motion and belongs to the dorsal attention and somatomotor groupings; its precise boundaries relative to MIP and LIP were set by connectivity and myelin. Its human functions beyond multisensory motion are inferred from the monkey work.",
+  "lesion": "No human syndrome is attributed to VIP alone. Lesions of the intraparietal sulcus and superior parietal lobule, from middle cerebral artery watershed infarcts or tumours, cause optic ataxia and contralateral inattention, and right-sided lesions produce neglect that can be selective for near (peripersonal) space, sparing far space, which is consistent with damage to the body-centred representation. Bilateral lesions contribute to Bálint's syndrome. Elementary vision, touch and strength are preserved.",
+  "connections": {
+   "inputs": [
+    "Middle Temporal Area",
+    "Medial Superior Temporal Area",
+    "Area FST",
+    "Area 7PC",
+    "Area 2",
+    "Vestibular nuclei",
+    "Pulvinar"
+   ],
+   "outputs": [
+    "Ventral Area 6",
+    "Rostral Area 6",
+    "Medial IntraParietal Area",
+    "Area Lateral IntraParietal ventral",
+    "Area 7PC",
+    "Frontal Eye Fields"
+   ]
+  },
+  "facts": [
+   "VIP neurons keep their visual receptive field fixed to the face even when the eyes move, one of the first demonstrations of a head-centred visual map.",
+   "Stimulating VIP for half a second makes a monkey flinch and shield its face as if something were about to hit it.",
+   "Peripersonal space measured in VIP-like regions expands when a person holds a tool, so that the tip of the tool is treated as part of the body.",
+   "The name VIP, 'ventral intraparietal', refers to its position in the fundus of the sulcus, ventral to LIP and MIP on the sulcal walls."
+  ],
+  "related": [
+   "Medial IntraParietal Area",
+   "Area Lateral IntraParietal ventral",
+   "Area 7PC",
+   "Middle Temporal Area",
+   "Medial Superior Temporal Area",
+   "Ventral Area 6",
+   "Intraparietal sulcus and transverse parietal sulci",
+   "Superior Parietal Cortex"
+  ],
+  "refs": [
+   {
+    "title": "Ventral intraparietal area of the macaque: congruent visual and somatic response properties",
+    "authors": "Duhamel JR, Colby CL, Goldberg ME",
+    "year": 1998,
+    "pmid": "9425183"
+   },
+   {
+    "title": "Polymodal motion processing in posterior parietal and premotor cortex: a human fMRI study strongly implies equivalencies between humans and monkeys",
+    "authors": "Bremmer F et al.",
+    "year": 2001,
+    "pmid": "11182099"
+   },
+   {
+    "title": "Parieto-frontal interactions, personal space, and defensive behavior",
+    "authors": "Graziano MS, Cooke DF",
+    "year": 2006,
+    "pmid": "17128446"
+   },
+   {
+    "title": "A multi-modal parcellation of human cerebral cortex",
+    "authors": "Glasser MF et al.",
+    "year": 2016,
+    "pmid": "27437579"
+   }
+  ]
+ },
+ "IntraParietal Sulcus Area 1": {
+  "summary": "Intraparietal sulcus area 1 (IPS1) is a retinotopic map in the posterior intraparietal sulcus, just in front of area V7 (IPS0) and behind the lateral intraparietal areas, at the point where the dorsal visual stream turns into parietal attention cortex. It is the first of a chain of topographic maps (IPS1 to IPS5) mapped by Swisher and by Silver and Kastner along the sulcus.",
+  "why": "IPS1 is part of the parietal 'priority map', the representation of which locations in the visual field currently matter. It links the retinotopic maps of the occipital lobe to the saccade and attention systems of the frontal lobe, and it is the clearest example in the human brain of a map that is organised by visual space but used for action.",
+  "function": "Sereno and colleagues found in 2001 that a region in the posterior intraparietal sulcus contains a map of the contralateral visual field defined by remembered saccade targets rather than by visual stimulation, and Swisher and Silver later resolved a series of such maps, of which IPS1 is the most posterior after V7. Konen and Kastner showed that these maps respond both to visual motion and to saccadic eye movements, and that attention to a location increases their activity even without a stimulus. The maps are thought to encode a priority signal, the product of the salience of a stimulus and its relevance to the current goal, that guides covert attention and eye movements; they are the human counterpart of macaque LIP, whose neurons accumulate evidence for a saccade decision.\n\nIn the Human Connectome Project data, IPS1 was delineated by its retinotopic resting-state connectivity and belongs to the dorsal-stream visual group, task-positive across attention-demanding tasks. Its role in visual working memory for locations, suggested by imaging, is consistent with this profile.",
+  "lesion": "Damage to the posterior intraparietal sulcus, usually within a larger parietal infarct in the middle cerebral artery watershed, impairs the ability to shift attention to the contralateral field, causing extinction (failure to notice a contralateral stimulus when an ipsilateral one is present) and contributing to neglect, and it impairs saccades to contralateral targets and visual search. Bilateral lesions produce the ocular apraxia and simultanagnosia of Bálint's syndrome. Because IPS1 lies far back in the sulcus, a lower-quadrant visual field defect may accompany the lesion. Elementary vision in the affected field is otherwise intact.",
+  "connections": {
+   "inputs": [
+    "Seventh Visual Area",
+    "Area V3A",
+    "Area V3B",
+    "Area IntraParietal 0",
+    "Middle Temporal Area",
+    "Pulvinar"
+   ],
+   "outputs": [
+    "Area Lateral IntraParietal ventral",
+    "Area Lateral IntraParietal dorsal",
+    "Area IntraParietal 1",
+    "Frontal Eye Fields",
+    "Superior colliculus",
+    "Medial IntraParietal Area"
+   ]
+  },
+  "facts": [
+   "The parietal topographic maps were first revealed in 2001 by asking people to remember the location of a target while their eyes were fixed, the map appearing in the memory period rather than during stimulation.",
+   "Up to six maps (IPS0 to IPS5) have been described along the intraparietal sulcus, each containing a representation of the contralateral hemifield.",
+   "In macaque LIP, the human IPS maps' likely counterpart, neurons ramp up their firing as evidence accumulates for a decision, a classic result in the neuroscience of decision making.",
+   "The intraparietal sulcus is longer and deeper in humans than in macaques, and the number of maps within it appears to have increased."
+  ],
+  "related": [
+   "Seventh Visual Area",
+   "Area V3A",
+   "Area V3B",
+   "Area Lateral IntraParietal ventral",
+   "Area IntraParietal 0",
+   "Area IntraParietal 1",
+   "Frontal Eye Fields",
+   "Intraparietal sulcus and transverse parietal sulci"
+  ],
+  "refs": [
+   {
+    "title": "Topographic maps in human frontal and parietal cortex",
+    "authors": "Silver MA, Kastner S",
+    "year": 2009,
+    "pmid": "19758835"
+   },
+   {
+    "title": "Visual topography of human intraparietal sulcus",
+    "authors": "Swisher JD et al.",
+    "year": 2007,
+    "pmid": "17507555"
+   },
+   {
+    "title": "Mapping of contralateral space in retinotopic coordinates by a parietal cortical area in humans",
+    "authors": "Sereno MI, Pitzalis S, Martinez A",
+    "year": 2001,
+    "pmid": "11701930"
+   },
+   {
+    "title": "Representation of eye movements and stimulus motion in topographically organized areas of human posterior parietal cortex",
+    "authors": "Konen CS, Kastner S",
+    "year": 2008,
+    "pmid": "18701699"
+   }
+  ]
+ },
+ "Medial IntraParietal Area": {
+  "summary": "The medial intraparietal area (MIP) lies in the medial (superior) wall of the intraparietal sulcus, beneath the superior parietal lobule, between the VIP complex in the sulcal floor and the 7A and 7P areas on the surface. It is named after macaque MIP, the core of the 'parietal reach region'.",
+  "why": "MIP is the part of the parietal lobe that plans a reach. It converts the location of a target from eye-centred coordinates into a plan for the arm, holds that plan during a delay, and passes it to the dorsal premotor cortex. Its discovery by Andersen and colleagues showed that parietal cortex encodes intentions and not just sensory space, and it has since become a target for brain-computer interfaces in paralysed people.",
+  "function": "Snyder, Batista and Andersen showed in 1997 that neurons in the parietal reach region fire during a delay when a monkey plans to reach to a remembered target but not when it plans a saccade to the same target, while neighbouring LIP neurons do the reverse: the parietal lobe holds separate plans for the eye and the hand. Andersen and Buneo's 'intentional maps' framework describes these regions as encoding goals in eye-centred coordinates and transforming them with eye- and hand-position gain fields into the coordinates needed for action. Connolly, Andersen and Goodale found the human counterpart in the medial intraparietal sulcus, more active when planning a reach than a saccade, and Aflalo and colleagues in 2015 implanted electrode arrays in the posterior parietal cortex of a tetraplegic man and decoded his intended reaching movements from the activity, with single neurons encoding goals and trajectories.\n\nIn the Human Connectome Project data, MIP is task-positive, activated by the motor-cue task and connected with the dorsal attention network and the arm region of premotor cortex. Its role in reaching is well supported by the homology; its exact borders with VIP and 7PC were set by connectivity and myelin.",
+  "lesion": "Lesions of the intraparietal sulcus and superior parietal lobule cause optic ataxia, the inability to reach accurately to visual targets despite normal vision and strength, worst for targets in the peripheral visual field opposite the lesion and for the contralateral hand; Karnath and Perenin's mapping places the critical damage at the superior parietal lobule and parieto-occipital junction, which include MIP. Patients also fail to correct a reach when the target jumps, showing that the parietal lobe updates reaches on the fly. Bilateral lesions give Bálint's syndrome. Such lesions arise from watershed infarcts, tumours and posterior cortical atrophy.",
+  "connections": {
+   "inputs": [
+    "Area V6A",
+    "Seventh Visual Area",
+    "IntraParietal Sulcus Area 1",
+    "Area 5L",
+    "Area 7PC",
+    "Lateral Area 7A",
+    "Pulvinar"
+   ],
+   "outputs": [
+    "Dorsal area 6",
+    "Area 6 anterior",
+    "Ventral IntraParietal Complex",
+    "Area Lateral IntraParietal dorsal",
+    "Superior longitudinal fasciculus I"
+   ]
+  },
+  "facts": [
+   "The parietal reach region was named in 1997; its neurons encode the goal of a reach even when the arm has not yet moved, and their activity can be used to predict where the animal will reach.",
+   "Reach plans in the parietal cortex are stored in eye-centred coordinates and updated every time the eyes move, so a single reach is replanned across saccades.",
+   "In 2015 a man paralysed from the neck down controlled a robotic arm from electrodes in his posterior parietal cortex, with some neurons encoding the goal and others the imagined movement.",
+   "In monkeys, the reach and saccade regions lie side by side in the intraparietal sulcus, MIP on the medial wall and LIP on the lateral wall."
+  ],
+  "related": [
+   "Ventral IntraParietal Complex",
+   "Area Lateral IntraParietal dorsal",
+   "Area V6A",
+   "Lateral Area 7A",
+   "Area 7PC",
+   "Dorsal area 6",
+   "Intraparietal sulcus and transverse parietal sulci",
+   "Superior Parietal Cortex"
+  ],
+  "refs": [
+   {
+    "title": "Intentional maps in posterior parietal cortex",
+    "authors": "Andersen RA, Buneo CA",
+    "year": 2002,
+    "pmid": "12052908"
+   },
+   {
+    "title": "Coding of intention in the posterior parietal cortex",
+    "authors": "Snyder LH, Batista AP, Andersen RA",
+    "year": 1997,
+    "pmid": "9062187"
+   },
+   {
+    "title": "FMRI evidence for a 'parietal reach region' in the human brain",
+    "authors": "Connolly JD, Andersen RA, Goodale MA",
+    "year": 2003,
+    "pmid": "12955383"
+   },
+   {
+    "title": "Decoding motor imagery from the posterior parietal cortex of a tetraplegic human",
+    "authors": "Aflalo T et al.",
+    "year": 2015,
+    "pmid": "25999506"
+   },
+   {
+    "title": "Cortical control of visually guided reaching: evidence from patients with optic ataxia",
+    "authors": "Karnath HO, Perenin MT",
+    "year": 2005,
+    "pmid": "15716470"
+   }
+  ]
+ },
+ "Area PF Complex": {
+  "summary": "The PF complex occupies the anterior half of the inferior parietal lobule, on the supramarginal gyrus, behind the postcentral gyrus and above the posterior end of the Sylvian fissure. It corresponds to Caspers' cytoarchitectonic area PF, with PFt above and in front, PFop and PFcm below toward the operculum, and PFm behind.",
+  "why": "The left supramarginal gyrus is where the brain stores its knowledge of how to use tools and perform skilled gestures, and its damage produces apraxia, the loss of skilled action despite intact strength and comprehension. Area PF is the core of that territory and the parietal node of the human mirror system for understanding others' actions.",
+  "function": "Caspers' parcellation identifies PF as the largest of the supramarginal areas, with a distinctive broad layer III of medium-sized pyramidal cells. In the Human Connectome Project data, PF is a major node of the task-positive network, activated by the motor-cue and social tasks and deactivated during the story task, with resting connectivity to the ventral premotor cortex and the inferior frontal gyrus, the frontal partners of the parietal-frontal mirror circuit described by Rizzolatti. The macaque homologue, area PF/PFG on the convexity of the inferior parietal lobule, contains mirror neurons that respond to the sight of grasping and encode the goal of the action (grasp to eat versus grasp to place).\n\nPeeters and colleagues found that a region of the left anterior supramarginal gyrus is activated by observing tool use in humans but has no counterpart in monkeys, even in monkeys trained to use tools, suggesting a uniquely human specialisation. Goldenberg's review assigns to the left inferior parietal lobe the knowledge of how to manipulate objects and how to imitate meaningless gestures, in contrast to the frontal lobe's role in executing them. PF also receives somatosensory input from area 2 and SII and contributes to tactile object recognition and to the body schema.",
+  "lesion": "Liepmann's classic work showed that left inferior parietal lesions cause bilateral ideomotor apraxia: the patient cannot pantomime using a hammer or copy a gesture, substituting a body part for the tool or producing clumsy spatial errors, while spontaneous use of real objects is better preserved. The deficit affects both hands and often coexists with aphasia because the lesion, usually an inferior-division middle cerebral artery infarct, involves the arcuate fasciculus beneath the supramarginal gyrus, causing conduction aphasia with impaired repetition. Right supramarginal lesions produce spatial neglect, tactile extinction and problems with the body schema. Corticobasal degeneration and Alzheimer's disease both produce progressive apraxia through parietal degeneration. Elementary sensation and strength are spared.",
+  "connections": {
+   "inputs": [
+    "Area 2",
+    "Area OP1/SII",
+    "Area PFt",
+    "Area PFm Complex",
+    "Area PF opercular",
+    "Superior Temporal Visual Area",
+    "Pulvinar"
+   ],
+   "outputs": [
+    "Ventral Area 6",
+    "Area 44",
+    "Area IFJp",
+    "Anterior IntraParietal Area",
+    "Area PFcm",
+    "Superior longitudinal fasciculus III"
+   ]
+  },
+  "facts": [
+   "Hugo Liepmann localised apraxia to the left parietal lobe in 1908 from a series of patients, establishing that the left hemisphere is dominant for skilled action as well as for language.",
+   "Apraxic patients often use a finger as a toothbrush when asked to pantomime brushing their teeth, the 'body part as object' error.",
+   "The left anterior supramarginal gyrus responds to watching someone use a tool but not to watching a hand grasp, and the response is absent in tool-trained monkeys.",
+   "Area PF in the macaque contains mirror neurons that distinguish grasping to eat from grasping to place before the action is complete, showing that they encode intention."
+  ],
+  "related": [
+   "Area PFt",
+   "Area PFm Complex",
+   "Area PF opercular",
+   "Area PFcm",
+   "Anterior IntraParietal Area",
+   "Ventral Area 6",
+   "Supramarginal gyrus (inferior parietal lobule)",
+   "Brodmann area 40"
+  ],
+  "refs": [
+   {
+    "title": "The human inferior parietal cortex: cytoarchitectonic parcellation and interindividual variability",
+    "authors": "Caspers S et al.",
+    "year": 2006,
+    "pmid": "16949304"
+   },
+   {
+    "title": "Apraxia and the parietal lobes",
+    "authors": "Goldenberg G",
+    "year": 2009,
+    "pmid": "18692079"
+   },
+   {
+    "title": "The representation of tool use in humans and monkeys: common and uniquely human features",
+    "authors": "Peeters R et al.",
+    "year": 2009,
+    "pmid": "19759300"
+   },
+   {
+    "title": "The mirror-neuron system",
+    "authors": "Rizzolatti G, Craighero L",
+    "year": 2004,
+    "pmid": "15217330"
+   },
+   {
+    "title": "A multi-modal parcellation of human cerebral cortex",
+    "authors": "Glasser MF et al.",
+    "year": 2016,
+    "pmid": "27437579"
+   }
+  ]
+ },
+ "Area OP2-3/VS": {
+  "summary": "Area OP2-3/VS lies deep in the parietal operculum at the back of the Sylvian fissure, where the operculum folds down to meet the posterior insula. It combines two of Eickhoff's opercular areas: OP2, which is the human parieto-insular vestibular cortex, and OP3, which corresponds to the ventral somatosensory area (VS) of monkeys, lying medial to SII (OP1).",
+  "why": "This is the core of the vestibular cortex, the region that receives the inner ear's signals about head rotation, tilt and acceleration and combines them with vision and touch to give us a sense of which way is up and whether we are moving. Nearly every other sense has a primary cortex that is easy to point to; the vestibular sense has this small hidden patch.",
+  "function": "Guldin and Grüsser identified the parieto-insular vestibular cortex (PIVC) in monkeys as the region receiving the densest vestibular input from the thalamus and containing neurons that respond to head rotation, to optokinetic stimulation and to neck proprioception. In humans, zu Eulenburg's meta-analysis of vestibular stimulation studies (caloric irrigation, galvanic stimulation, sound-evoked vestibular responses) found the most consistent activation in area OP2 of the parietal operculum, and connectivity places it with the insula, the retroinsular cortex and the somatosensory areas. Lopez and Blanke's review describes a distributed vestibular network with this region at its centre, contributing to perception of verticality, self-motion and the location of the self in the body. OP3, the ventral somatosensory area, has a body map and is connected with SII and the insula.\n\nIn the Human Connectome Project data, OP2-3 is somatomotor in its connectivity and relatively heavily myelinated, and it was separated from OP1 and OP4 by these properties; its vestibular function is inferred from the imaging meta-analyses and the monkey homology rather than from the HCP tasks, which did not stimulate the vestibular system.",
+  "lesion": "Lesions of the posterior insula and parietal operculum, usually within middle cerebral artery infarcts, cause a tilt of the subjective visual vertical toward the lesion, transient vertigo, lateropulsion and, occasionally, the room-tilt illusion in which the world appears rotated by 90 or 180 degrees; these deficits are larger after right-hemisphere lesions, in keeping with the right-hemisphere dominance of the vestibular network in right-handers. Damage to the vestibular cortex and its thalamic input contributes to the 'pusher' behaviour of some stroke patients, who push toward their paralysed side because they perceive their body as tilted. Epileptic discharges here produce vestibular auras of spinning or floating. Hearing and touch are usually spared, though OP3 damage may add a mild contralateral somatosensory deficit.",
+  "connections": {
+   "inputs": [
+    "Thalamus",
+    "Vestibular nuclei",
+    "Area OP1/SII",
+    "Area OP4/PV",
+    "RetroInsular Cortex",
+    "Primary Sensory Cortex",
+    "Area 3a"
+   ],
+   "outputs": [
+    "Insular Granular Complex",
+    "Posterior Insular Area 2",
+    "Area PFcm",
+    "Area 52",
+    "Ventral IntraParietal Complex",
+    "Area 7PC"
+   ]
+  },
+  "facts": [
+   "The parieto-insular vestibular cortex was named by Grüsser and colleagues in 1990 from recordings in macaques; it receives inputs from both labyrinths and from the neck and eyes.",
+   "Pouring cold water into one ear (caloric stimulation) produces a reliable activation of the contralateral OP2, which is how the human vestibular cortex was first imaged.",
+   "The vestibular cortex is right-dominant in right-handers and left-dominant in left-handers, an unusual sensory lateralisation that follows handedness.",
+   "No pure vestibular cortex exists in the sense of an area that receives only vestibular input; every vestibular area is multisensory, which is why Guldin and Grüsser titled their review 'Is there a vestibular cortex?'."
+  ],
+  "related": [
+   "Area OP1/SII",
+   "Area OP4/PV",
+   "RetroInsular Cortex",
+   "Insular Granular Complex",
+   "Area PFcm",
+   "Area 52",
+   "Vestibular nuclei",
+   "Lateral fissure, posterior ramus"
+  ],
+  "refs": [
+   {
+    "title": "The human parietal operculum. I. Cytoarchitectonic mapping of subdivisions",
+    "authors": "Eickhoff SB et al.",
+    "year": 2006,
+    "pmid": "15888607"
+   },
+   {
+    "title": "Meta-analytical definition and functional connectivity of the human vestibular cortex",
+    "authors": "zu Eulenburg P et al.",
+    "year": 2012,
+    "pmid": "22209784"
+   },
+   {
+    "title": "The thalamocortical vestibular system in animals and humans",
+    "authors": "Lopez C, Blanke O",
+    "year": 2011,
+    "pmid": "21223979"
+   },
+   {
+    "title": "Is there a vestibular cortex?",
+    "authors": "Guldin WO, Grüsser OJ",
+    "year": 1998,
+    "pmid": "9641538"
+   },
+   {
+    "title": "A multi-modal parcellation of human cerebral cortex",
+    "authors": "Glasser MF et al.",
+    "year": 2016,
+    "pmid": "27437579"
+   }
+  ]
  }
 }
