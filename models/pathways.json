@@ -216,6 +216,821 @@
 ]
 },
 {
+"name": "Pupillary light reflex",
+"system": "Reflex",
+"stations": [
+"Optic nerve (II)",
+"Optic chiasm",
+"Optic tract",
+"Superior colliculus",
+"Accessory nucleus of oculomotor nerve",
+"Oculomotor nerve (III)"
+],
+"cross": [],
+"summary": "A four-neuron autonomic reflex that shrinks both pupils when light falls on either retina. Retinal ganglion cells, including the melanopsin-containing intrinsically photosensitive cells, send axons along the optic nerve and tract that bypass the lateral geniculate nucleus to reach the pretectal olivary nucleus; each pretectal nucleus projects to the Edinger-Westphal nuclei on both sides, whose preganglionic parasympathetic axons run in the oculomotor nerve to the ciliary ganglion and on to the sphincter pupillae.",
+"function": "The reflex protects the retina from glare, improves depth of field in bright light and keeps the two pupils matched. Because each pretectal nucleus feeds both Edinger-Westphal nuclei through the posterior commissure, shining a light into one eye constricts that pupil (direct response) and the other pupil equally (consensual response). This symmetry is the basis of the swinging-flashlight test: if one optic nerve carries less signal, both pupils dilate when the light moves to that eye. Glutamate carries the retinal signal; acetylcholine acts at the ciliary ganglion and, through muscarinic receptors, on the sphincter muscle. Melanopsin cells add a slow, sustained component of constriction that persists after the light goes off. The opposing dilator is sympathetic, driven from the hypothalamus through the cervical sympathetic chain.",
+"lesion": "An optic nerve lesion produces a relative afferent pupillary defect (Marcus Gunn pupil) without anisocoria, because the efferent limb is shared. Damage to the oculomotor nerve dilates and fixes the pupil on that side: the pupillomotor fibres run on the surface of the nerve, so compression by a posterior communicating artery aneurysm or by the herniating uncus (Hutchinson's pupil) hits them early, whereas the ischaemic third-nerve palsy of diabetes usually spares the pupil. A lesion of the ciliary ganglion produces the large, slowly reacting tonic pupil of Adie syndrome. Dorsal midbrain lesions from pineal tumours (Parinaud syndrome) and the Argyll Robertson pupils of neurosyphilis interrupt the pretectal input so the pupils no longer react to light yet still constrict for near vision (light-near dissociation). Lesions behind the geniculate, in the optic radiation or occipital cortex, leave the reflex intact, which separates cortical blindness from anterior visual pathway disease. Bilateral loss of the reflex is one of the brainstem criteria for death.",
+"facts": [
+"Melanopsin-expressing retinal ganglion cells, identified in 2002, explain why some people blind from rod and cone degeneration still show pupillary constriction to bright blue light.",
+"Douglas Argyll Robertson described the small, irregular, light-fixed pupils of neurosyphilis in 1869, decades before the cause was known.",
+"The reflex has a latency of roughly 200 to 250 milliseconds and constriction is slower than dilation, which is why a brief flash produces a long-lasting pupil change.",
+"The pupil-constricting fibres occupy the outer, dorsomedial part of the oculomotor nerve, the anatomical basis of the rule that a 'pupil-involving' third-nerve palsy is a surgical emergency."
+],
+"missing": "The pretectal olivary nucleus, the crossing through the posterior commissure and the ciliary ganglion are not modelled; the superior colliculus stands in for the neighbouring pretectum, and the consensual (crossed) half of the reflex is described in the text rather than drawn.",
+"refs": [
+{
+"title": "Human and macaque pupil responses driven by melanopsin-containing retinal ganglion cells",
+"authors": "Gamlin PD et al.",
+"year": 2007,
+"pmid": "17240419"
+},
+{
+"title": "The pretectum: connections and oculomotor-related roles",
+"authors": "Gamlin PD",
+"year": 2006,
+"pmid": "16221594"
+}
+]
+},
+{
+"name": "Auditory pathway",
+"system": "Auditory",
+"stations": [
+"Vestibulocochlear nerve (VIII)",
+"Pons",
+"Inferior colliculus",
+"Medial geniculate body",
+"Acoustic radiation",
+"Transverse temporal gyrus",
+"Superior temporal gyrus"
+],
+"cross": [
+"Pons"
+],
+"summary": "Sound reaches the cortex through a chain of brainstem relays: cochlear nerve fibres end in the cochlear nuclei at the pontomedullary junction, most second-order axons cross in the trapezoid body to the opposite superior olivary complex and lateral lemniscus, nearly all fibres synapse in the inferior colliculus, and the medial geniculate body sends the acoustic radiation through the sublenticular internal capsule to Heschl's gyrus. Because the crossing is only partial, each ear is represented in both hemispheres.",
+"function": "Frequency is mapped systematically, a tonotopic order set up in the cochlea and kept at every relay to the cortex. The superior olivary complex compares the two ears with sub-millisecond precision, using interaural time differences (medial superior olive) and level differences (lateral superior olive) to locate sounds. The inferior colliculus integrates these streams and links hearing to orienting movements; the medial geniculate adds attention and multisensory context; primary cortex on Heschl's gyrus extracts pitch, timing and spectral shape, with surrounding belt areas on the superior temporal gyrus specialising in voices, speech sounds (left) and melody (right). Excitatory transmission is glutamatergic, but the brainstem relies heavily on fast glycinergic and GABAergic inhibition, notably at the calyx of Held synapse in the trapezoid body. Efferent olivocochlear fibres run back to the cochlea to protect it and sharpen hearing in noise.",
+"lesion": "Deafness in one ear points to the cochlea, the cochlear nerve or the cochlear nuclei: examples are presbycusis, noise damage, Meniere disease and a vestibular schwannoma in the cerebellopontine angle. Above the cochlear nuclei the bilateral representation means a one-sided lesion of the lateral lemniscus, inferior colliculus, geniculate or cortex does not cause deafness; it degrades sound localisation and produces a subtle disadvantage for the opposite ear in dichotic listening, detectable with brainstem auditory evoked potentials. Bilateral lesions of the inferior colliculi or of both temporal lobes cause central deafness. Damage to the left posterior superior temporal region, or to both, can spare hearing but abolish the understanding of speech (pure word deafness); right-sided lesions can abolish the recognition of melody (amusia). Temporal-lobe seizures and cortical stimulation produce auditory hallucinations, as Penfield showed in the operating theatre.",
+"facts": [
+"The cochlear nerve carries only about 30,000 fibres, some forty times fewer than the optic nerve, yet the brainstem resolves timing differences between the ears of about 10 microseconds.",
+"Unlike the superior colliculus in vision, the inferior colliculus is an obligatory relay: almost every ascending auditory fibre synapses there.",
+"Waves I to V of the brainstem auditory evoked response arise successively from the cochlear nerve, cochlear nuclei, superior olive, lateral lemniscus and inferior colliculus, and the test is used for newborn hearing screening and monitoring during posterior fossa surgery.",
+"The calyx of Held, a terminal in the medial nucleus of the trapezoid body, is one of the largest synapses in the mammalian brain.",
+"Heschl's gyrus is frequently doubled, and its grey-matter volume is larger in professional musicians."
+],
+"missing": "The cochlea, cochlear nuclei, superior olivary complex, trapezoid body and lateral lemniscus are not modelled; the pons stands for the crossing brainstem relays.",
+"refs": [
+{
+"title": "Auditory pathways: anatomy and physiology",
+"authors": "Pickles JO",
+"year": 2015,
+"pmid": "25726260"
+},
+{
+"title": "Human primary auditory cortex follows the shape of Heschl's gyrus",
+"authors": "Da Costa S et al.",
+"year": 2011,
+"pmid": "21976500"
+},
+{
+"title": "Mechanisms of sound localization in mammals",
+"authors": "Grothe B et al.",
+"year": 2010,
+"pmid": "20664077"
+}
+]
+},
+{
+"name": "Vestibulo-cerebellar pathway",
+"system": "Vestibular",
+"stations": [
+"Vestibular nerve",
+"Vestibular nuclei",
+"Inferior cerebellar peduncle",
+"Flocculus",
+"Nodule of vermis"
+],
+"cross": [],
+"summary": "Head-motion and gravity signals from the semicircular canals and otolith organs travel in the vestibular nerve to the vestibular nuclei in the lateral medulla and pons, and from there through the medial part of the inferior cerebellar peduncle into the flocculonodular lobe, the oldest part of the cerebellum. Some primary vestibular axons take the same route into the cerebellum without a synapse, the only sensory afferents to do so.",
+"function": "The flocculus and paraflocculus calibrate the vestibulo-ocular reflex and support smooth pursuit and steady gaze holding; the nodulus and uvula handle low-frequency tilt, distinguish head tilt from linear translation and set the time constant of the velocity-storage mechanism. Purkinje cells return GABAergic inhibition directly to the vestibular nuclei, adjusting the gain of eye and postural reflexes on a moment-to-moment basis and, over days, learning new gains when vision and head motion disagree. The vestibular nuclei themselves distribute the corrected signal to the eye-movement nuclei through the medial longitudinal fasciculus, to the spinal cord through the vestibulospinal tracts and to the thalamus and parieto-insular cortex for the perception of self-motion. Primary afferents are glutamatergic and fire continuously at rest, so each side signals by increasing or decreasing its rate in push-pull fashion.",
+"lesion": "Acute loss of one labyrinth or vestibular nerve (vestibular neuritis) gives severe vertigo, nausea, a horizontal-torsional nystagmus beating away from the damaged side, a positive head-impulse test and a tendency to fall toward the lesion; the brain compensates over weeks, partly through the cerebellum. In a lateral medullary infarct (Wallenberg syndrome) the vestibular nuclei are involved and lateropulsion, vertigo and nystagmus accompany the other signs. Lesions of the flocculonodular lobe, classically a medulloblastoma growing from the roof of the fourth ventricle in a child, produce truncal ataxia and a wide, unsteady gait with surprisingly normal limb coordination when the patient is examined lying down. Floccular damage, as in Chiari malformation or cerebellar degeneration, produces downbeat nystagmus, impaired smooth pursuit and an inability to suppress the vestibulo-ocular reflex during head movement. Central positional nystagmus points to the nodulus.",
+"facts": [
+"The flocculonodular lobe is the archicerebellum, present with the vestibular labyrinth in the earliest jawed fishes, and is the only cerebellar region to receive primary sensory afferents directly.",
+"Wearing reversing prisms for days reverses the direction of the vestibulo-ocular reflex, and the adaptation is abolished by floccular lesions, a foundation of Marr-Albus-Ito theories of cerebellar learning.",
+"Vestibular afferents fire at around 90 spikes per second at rest, one of the highest resting rates in the nervous system, so a head turn is coded as a rise on one side and a fall on the other.",
+"Motion sickness is thought to arise when the nodulus and uvula receive vestibular signals that conflict with what vision predicts."
+],
+"missing": "The semicircular canals, otolith organs, vestibular (Scarpa's) ganglion, medial longitudinal fasciculus and vestibulospinal tracts are not modelled.",
+"refs": [
+{
+"title": "Central vestibular system: vestibular nuclei and posterior cerebellum",
+"authors": "Barmack NH",
+"year": 2003,
+"pmid": "12787867"
+},
+{
+"title": "Vestibular system: the many facets of a multimodal sense",
+"authors": "Angelaki DE et al.",
+"year": 2008,
+"pmid": "18338968"
+},
+{
+"title": "Effects of ablation of flocculus and paraflocculus of eye movements in primate",
+"authors": "Zee DS et al.",
+"year": 1981,
+"pmid": "7299432"
+}
+]
+},
+{
+"name": "Olfactory pathway",
+"system": "Olfactory",
+"stations": [
+"Olfactory nerve (I)",
+"Medial orbitofrontal cortex",
+"Corticomedial group",
+"Entorhinal cortex",
+"Lateral orbitofrontal cortex"
+],
+"cross": [],
+"summary": "Smell begins with receptor neurons in the nasal roof whose thin axons pass through the cribriform plate to the olfactory bulb; bulb output neurons run back in the olfactory tract along the olfactory sulcus of the frontal lobe and end, through the lateral olfactory stria, in piriform cortex, the cortical nuclei of the amygdala and the anterior entorhinal cortex. It is the only sense that reaches cortex without a thalamic relay, and its signal stays on the same side; orbitofrontal cortex receives the next step directly and via the mediodorsal thalamus.",
+"function": "Humans express roughly 400 working odorant receptor genes, one per receptor neuron, and all neurons sharing a receptor converge onto a few glomeruli in the bulb, so each odour is coded as a spatial pattern. Piriform cortex assembles these patterns into odour objects, the amygdala attaches emotional and social significance, the entorhinal-hippocampal link gives odours their power to evoke memories, and orbitofrontal cortex judges pleasantness and merges smell with taste and texture into flavour, most of which is smell arriving through the back of the mouth. Glutamate is the transmitter at each step, with heavy GABAergic and dopaminergic modulation in the bulb. The receptor sheet renews itself from basal stem cells every month or two, a rare example of ongoing neuronal replacement.",
+"lesion": "Loss of smell (anosmia) is commonly caused by head injury shearing the olfactory filaments at the cribriform plate, by viral damage to the epithelium (COVID-19 infects its supporting cells), by nasal obstruction and by ageing. A meningioma of the olfactory groove can silently abolish smell on one side and, when large, produce Foster Kennedy syndrome with optic atrophy on the same side and papilloedema on the other. Congenital absence of the bulbs with hypogonadotropic hypogonadism is Kallmann syndrome. Smell loss is among the earliest features of Parkinson disease, where Lewy pathology appears in the olfactory bulb before the substantia nigra, and of Alzheimer disease, whose tangles begin in entorhinal cortex. Seizures in the medial temporal lobe produce brief foul olfactory hallucinations, the 'uncinate fits' of Hughlings Jackson. Because the pathway stays on one side, a unilateral lesion produces unilateral anosmia, which patients seldom notice.",
+"facts": [
+"Linda Buck and Richard Axel identified the odorant receptor gene family in 1991 and received the Nobel Prize for it in 2004; the family is the largest in the mammalian genome.",
+"Olfaction is the only sensory system whose first cortical station lies outside the thalamocortical system; cortex receives smell before the thalamus does.",
+"The receptor neurons are true neurons exposed to the outside world, and they are replaced throughout life from a stem-cell layer.",
+"Anosmia in older adults predicts five-year mortality more strongly than heart failure or cancer in large cohort studies, presumably as a marker of general neural health.",
+"A single receptor neuron expresses one of the roughly 400 receptor genes and silences the rest, a choice the cell makes at random and then keeps for life."
+],
+"missing": "The olfactory epithelium, olfactory bulb, olfactory tract and striae and piriform cortex are not modelled; the medial orbitofrontal cortex stands for the tract's course along the olfactory sulcus and the corticomedial amygdala for primary olfactory cortex.",
+"refs": [
+{
+"title": "Central mechanisms of odour object perception",
+"authors": "Gottfried JA",
+"year": 2010,
+"pmid": "20700142"
+},
+{
+"title": "A novel multigene family may encode odorant receptors: a molecular basis for odor recognition",
+"authors": "Buck L et al.",
+"year": 1991,
+"pmid": "1840504"
+},
+{
+"title": "Olfactory dysfunction in Parkinson disease",
+"authors": "Doty RL",
+"year": 2012,
+"pmid": "22588259"
+}
+]
+},
+{
+"name": "Papez circuit",
+"system": "Memory",
+"stations": [
+"Hippocampus",
+"Fornix",
+"Mamillary body",
+"Anterior nuclei of thalamus",
+"Caudal anterior cingulate cortex",
+"Posterior cingulate cortex",
+"Isthmus of cingulate gyrus",
+"Parahippocampal gyrus",
+"Entorhinal cortex",
+"Hippocampus"
+],
+"cross": [],
+"summary": "A closed loop through the medial temporal lobe and diencephalon: hippocampal output leaves in the fornix to the mammillary body, the mammillothalamic tract carries it to the anterior thalamic nuclei, which project to the cingulate gyrus, and the cingulum bundle returns the signal through parahippocampal and entorhinal cortex to the hippocampus. James Papez proposed it in 1937 as the anatomy of emotion; it is now understood as the core of the extended hippocampal system for episodic memory.",
+"function": "Every station is needed to lay down new memories of events and to recollect them with their context. The hippocampus binds what, where and when; the mammillary bodies and anterior thalamus carry head-direction and theta-rhythm signals that support spatial orientation and the timing of hippocampal activity; the anterior thalamus and retrosplenial-posterior cingulate cortex support recollection as opposed to mere familiarity, which depends more on perirhinal cortex outside the loop. Transmission is glutamatergic, with cholinergic input arriving from the septal nuclei through the fornix. Consolidation moves the dependence of a memory away from this loop toward neocortex over months to years, though the details of that shift are still argued.",
+"lesion": "Damage at any point produces anterograde amnesia, the inability to form new declarative memories, with variable loss of recent past memories and preservation of intelligence, language, working memory and skill learning. Bilateral hippocampal loss is the classic cause, from surgery (patient H.M.), anoxia, herpes simplex encephalitis or Alzheimer disease; fornix damage from colloid-cyst or third-ventricle surgery gives a similar but usually milder picture. Thiamine deficiency in alcoholism damages the mammillary bodies and anterior-medial thalamus, producing Korsakoff syndrome with dense amnesia and confabulation; small infarcts in the anterior thalamus or the mammillothalamic tract (polar or paramedian artery territory) cause amnesia on their own. Left-sided damage impairs verbal memory more, right-sided damage spatial and visual memory. Retrosplenial and posterior cingulate lesions leave patients unable to find their way in familiar surroundings. Transient global amnesia, a benign hours-long amnesia of older adults, shows tiny lesions in hippocampal CA1 on diffusion imaging.",
+"facts": [
+"Papez built the circuit in 1937 to explain emotion; the emotional role turned out to belong largely to the amygdala, while his loop became the anatomy of memory.",
+"Henry Molaison (H.M.) lost the ability to form new memories after bilateral medial temporal removal in 1953 and was studied for 55 years, defining the field of memory neuroscience.",
+"Shrunken mammillary bodies on MRI are a near-diagnostic marker of Korsakoff syndrome.",
+"Head-direction cells, neurons that fire whenever the animal faces a particular compass bearing, were discovered in the anterior thalamus and mammillary system, and lesions there disorient rats as badly as hippocampal lesions do.",
+"Paul MacLean folded Papez's circuit into his broader 'limbic system' in 1952, a term still in use although its boundaries have never been agreed."
+],
+"missing": "The mammillothalamic tract, the cingulum bundle, the subiculum and retrosplenial cortex are not modelled as separate stations.",
+"refs": [
+{
+"title": "Episodic memory, amnesia, and the hippocampal-anterior thalamic axis",
+"authors": "Aggleton JP et al.",
+"year": 1999,
+"pmid": "11301518"
+},
+{
+"title": "The mammillary bodies: two memory systems in one?",
+"authors": "Vann SD et al.",
+"year": 2004,
+"pmid": "14701008"
+},
+{
+"title": "Loss of recent memory after bilateral hippocampal lesions",
+"authors": "Scoville WB et al.",
+"year": 1957,
+"pmid": "13406589"
+}
+]
+},
+{
+"name": "Amygdala – stria terminalis",
+"system": "Limbic",
+"stations": [
+"Amygdaloid body",
+"Stria terminalis",
+"Septal nuclei",
+"Preoptic hypothalamus",
+"Anterior hypothalamus"
+],
+"cross": [],
+"summary": "The stria terminalis is the amygdala's long, C-shaped fibre bundle. Arising mainly from the corticomedial and central nuclei, it follows the tail and body of the caudate nucleus in the groove between caudate and thalamus, then dives near the anterior commissure to end in the bed nucleus of the stria terminalis, the septal region, the nucleus accumbens and the preoptic, anterior and ventromedial hypothalamus, carrying fibres in both directions.",
+"function": "Through this route the amygdala tells the hypothalamus what matters emotionally and socially, and the hypothalamus answers with hormones and autonomic change. Threat signals reach the corticotropin-releasing neurons of the paraventricular nucleus and drive the stress axis; medial amygdala fibres to the medial preoptic and ventromedial hypothalamus regulate sexual, maternal and aggressive behaviour, a sexually dimorphic circuit rich in sex-steroid receptors; olfactory and pheromonal information from the cortical amygdala travels the same way. The bed nucleus at the end of the bundle, part of the 'extended amygdala', appears to generate sustained anxiety in response to diffuse or unpredictable threat, in contrast to the brief fear responses of the central amygdala itself. The projection neurons are largely GABAergic, with corticotropin-releasing factor, neuropeptide Y, enkephalin and vasopressin as co-transmitters.",
+"lesion": "The bundle is rarely damaged on its own, so most knowledge comes from lesions of its origin and from animal work. Bilateral amygdala destruction, as in Urbach-Wiethe disease (patient S.M.), abolishes fear conditioning and the recognition of fearful faces while leaving declarative memory intact; bilateral temporal lobectomy in monkeys produces the Kluver-Bucy syndrome of placidity, hyperorality and hypersexuality. Cutting the stria terminalis in rats blunts the hormonal stress response to fearful cues, and lesions of the bed nucleus reduce long-lasting anxiety while leaving cued fear intact. In humans the bed nucleus is implicated by imaging in anxiety disorders, post-traumatic stress disorder and stress-induced relapse in addiction, and it has been a target of deep brain stimulation for obsessive-compulsive disorder. Ventricular tumours and surgery in the caudothalamic groove can injure the bundle along with the thalamostriate vein that runs beside it.",
+"facts": [
+"The stria lies in the groove between the caudate nucleus and thalamus alongside the thalamostriate vein, and both follow the whole C-shaped curve of the caudate.",
+"The bed nucleus of the stria terminalis is one of the most sexually dimorphic structures in the human brain, larger in men, and it develops its adult size only after puberty.",
+"Michael Davis's work in rats separated 'fear' (phasic, amygdala) from 'anxiety' (sustained, bed nucleus), a distinction now used to design anxiolytic drugs.",
+"The amygdala has a second, more direct output, the ventral amygdalofugal pathway, which runs beneath the lentiform nucleus and carries most basolateral output to the hypothalamus, thalamus and forebrain."
+],
+"missing": "The bed nucleus of the stria terminalis, the ventromedial and paraventricular hypothalamic nuclei and the ventral amygdalofugal pathway are not modelled.",
+"refs": [
+{
+"title": "Overshadowed by the amygdala: the bed nucleus of the stria terminalis emerges as key to psychiatric disorders",
+"authors": "Lebow MA et al.",
+"year": 2016,
+"pmid": "26878891"
+},
+{
+"title": "The Human BNST: Functional Role in Anxiety and Addiction",
+"authors": "Avery SN et al.",
+"year": 2016,
+"pmid": "26105138"
+},
+{
+"title": "Role of the bed nucleus of the stria terminalis versus the amygdala in fear, stress, and anxiety",
+"authors": "Walker DL et al.",
+"year": 2003,
+"pmid": "12600711"
+}
+]
+},
+{
+"name": "Habenular pathway",
+"system": "Limbic",
+"stations": [
+"Septal nuclei",
+"Stria medullaris thalami",
+"Habenula",
+"Interpeduncular fossa"
+],
+"cross": [],
+"summary": "The habenula, a pair of small nuclei beside the pineal stalk, links the limbic forebrain to the midbrain. Septal nuclei, basal forebrain, lateral hypothalamus and the internal pallidum send fibres along the stria medullaris, the white ridge on the upper surface of the thalamus, to the habenula; from there the fasciculus retroflexus carries medial habenula output to the interpeduncular nucleus and lateral habenula output to the midbrain dopamine and serotonin systems.",
+"function": "The lateral habenula is the brain's disappointment detector. Its glutamatergic neurons fire when an expected reward fails to arrive or when punishment is predicted, and through the GABAergic rostromedial tegmental nucleus they silence dopamine neurons in the ventral tegmental area and substantia nigra; the two signals are mirror images, so the habenula helps the dopamine system learn from bad outcomes and steer behaviour away from them. The medial habenula, using acetylcholine and substance P, projects to the interpeduncular nucleus and regulates nicotine aversion, anxiety and the response to stress. Both divisions also influence the raphe serotonin neurons and the sleep-wake cycle.",
+"lesion": "Habenular disease is seldom recognised in human neurology, but the circuit is a focus of psychiatry. In animal models of depression the lateral habenula is hyperactive and its bursting is dampened by ketamine, which parallels the drug's rapid antidepressant action; deep brain stimulation of the lateral habenula produced remission in a patient with intractable depression in 2010 and is under trial. Experimental habenular lesions impair learning from negative feedback and make animals impulsive and less flexible when rules change. A common variant of the alpha-5 nicotinic receptor, expressed in the medial habenula-interpeduncular circuit, raises the risk of heavy smoking by weakening the aversive response to high nicotine doses. Binges of amphetamine or cocaine in rats degenerate the fasciculus retroflexus, offering a possible substrate for post-stimulant anhedonia. Habenular calcification is a frequent and harmless finding on skull imaging.",
+"facts": [
+"Habenula is Latin for 'little rein', the bundle looking like a strap leading to the pineal gland.",
+"Matsumoto and Hikosaka showed in 2007 that lateral habenula neurons fire to reward omission a few milliseconds before dopamine neurons pause, the first direct evidence for a source of negative reward signals.",
+"The habenula is one of the most conserved structures in vertebrate brains and in fish it is strikingly asymmetric between left and right.",
+"The two habenulae are joined across the midline by the habenular commissure, which runs in the stalk of the pineal gland.",
+"The stria medullaris also carries fibres from the anterior thalamus and hypothalamus to the pineal region, part of the route by which light-dark information governs melatonin."
+],
+"missing": "The fasciculus retroflexus, interpeduncular nucleus, rostromedial tegmental nucleus, ventral tegmental area and raphe nuclei are not modelled; the interpeduncular fossa stands for the interpeduncular nucleus.",
+"refs": [
+{
+"title": "The habenula: from stress evasion to value-based decision-making",
+"authors": "Hikosaka O",
+"year": 2010,
+"pmid": "20559337"
+},
+{
+"title": "Lateral habenula as a source of negative reward signals in dopamine neurons",
+"authors": "Matsumoto M et al.",
+"year": 2007,
+"pmid": "17522629"
+},
+{
+"title": "Remission of major depression under deep brain stimulation of the lateral habenula in a therapy-refractory patient",
+"authors": "Sartorius A et al.",
+"year": 2010,
+"pmid": "19846068"
+}
+]
+},
+{
+"name": "Basal ganglia – direct pathway",
+"system": "Basal ganglia",
+"stations": [
+"Precentral gyrus",
+"Corticostriatal tract (superior)",
+"Putamen",
+"Globus pallidus internal",
+"Ventral anterior nucleus",
+"Superior frontal gyrus"
+],
+"cross": [],
+"summary": "The movement-releasing loop of the basal ganglia. Glutamatergic cortical axons excite striatal projection neurons carrying D1 dopamine receptors; these GABAergic cells inhibit the internal segment of the globus pallidus (and the substantia nigra pars reticulata), whose own tonic GABAergic output normally clamps the motor thalamus, so striatal activity releases the ventral anterior and ventral lateral thalamus and boosts its drive to the supplementary motor, premotor and motor cortex.",
+"function": "Two inhibitory steps in series produce disinhibition, the signature computation of the basal ganglia: the striatum lifts the pallidal brake from the specific thalamocortical channel that corresponds to a chosen action, letting that action go while the rest stay suppressed. Dopamine from the substantia nigra pars compacta excites D1 neurons and strengthens their cortical synapses when an outcome is better than expected, so actions that paid off become easier to release next time. The same architecture is repeated in parallel loops through oculomotor, prefrontal and limbic territories, so the pathway also releases eye movements, thoughts and motivated behaviour, not only limb movements. Optogenetic activation of D1 striatal neurons in mice increases movement and relieves parkinsonian slowness.",
+"lesion": "Underactivity of this loop is the core of parkinsonism: loss of dopamine leaves D1 neurons weakly driven, pallidal output rises, the thalamus is over-inhibited and movement becomes slow, small and hard to start (bradykinesia, hypomimia, micrographia). Symptoms appear on the side opposite the more depleted striatum. Lesioning or stimulating the internal pallidum (pallidotomy, pallidal deep brain stimulation) relieves parkinsonism and dystonia, and the observation that pallidotomy does not itself cause dyskinesia showed that the timing and pattern of pallidal firing matter as much as its rate. Structural striatal damage, from lenticulostriate infarcts, carbon monoxide poisoning or Wilson disease, produces contralateral dystonia, chorea or parkinsonism depending on the balance of cell loss between the two pathways. In late Huntington disease loss of direct-pathway neurons converts early chorea into rigidity and akinesia.",
+"facts": [
+"The rate model of Albin, Young and Penney (1989) and DeLong (1990) explained hypo- and hyperkinetic disorders with this loop and its indirect partner, and still guides surgical targeting.",
+"Striatal projection neurons make up about 95 per cent of striatal cells, are all GABAergic and are split nearly evenly between the direct and indirect pathways.",
+"Lars Leksell performed pallidotomies for Parkinson disease in the 1950s; the operation was abandoned after L-DOPA and revived in the 1990s when Laitinen showed it abolished drug-induced dyskinesias.",
+"The striatum receives input from almost the entire cerebral cortex, and the basal ganglia in turn talk to the cerebellum, so the two great subcortical systems are not as separate as textbooks once drew them."
+],
+"missing": "The substantia nigra pars reticulata, the ventral lateral thalamic nucleus and the internal capsule course of the pallidothalamic fibres are not modelled as stations.",
+"refs": [
+{
+"title": "The functional anatomy of basal ganglia disorders",
+"authors": "Albin RL et al.",
+"year": 1989,
+"pmid": "2479133"
+},
+{
+"title": "Primate models of movement disorders of basal ganglia origin",
+"authors": "DeLong MR",
+"year": 1990,
+"pmid": "1695404"
+},
+{
+"title": "Regulation of parkinsonian motor behaviours by optogenetic control of basal ganglia circuitry",
+"authors": "Kravitz AV et al.",
+"year": 2010,
+"pmid": "20613723"
+}
+]
+},
+{
+"name": "Basal ganglia – indirect pathway",
+"system": "Basal ganglia",
+"stations": [
+"Precentral gyrus",
+"Corticostriatal tract (superior)",
+"Putamen",
+"Globus pallidus external",
+"Subthalamic nucleus",
+"Globus pallidus internal",
+"Ventral anterior nucleus",
+"Superior frontal gyrus"
+],
+"cross": [],
+"summary": "The movement-suppressing loop of the basal ganglia. Striatal projection neurons carrying D2 dopamine receptors inhibit the external segment of the globus pallidus; that releases the subthalamic nucleus, whose glutamatergic neurons excite the internal pallidum and so tighten its inhibitory grip on the motor thalamus. A faster 'hyperdirect' branch runs straight from cortex to the subthalamic nucleus.",
+"function": "Where the direct pathway says go, this loop says stop or not that one. It suppresses competing motor programmes so a selected action stands out, halts a movement already under way when a stop signal arrives (the right inferior frontal cortex reaches the subthalamic nucleus through the hyperdirect route for exactly this purpose) and holds impulses in check. Dopamine acting at D2 receptors inhibits these striatal neurons, so a rewarding outcome weakens the brake at the same time as it strengthens the accelerator. The external pallidum and subthalamic nucleus form a tightly coupled pair that can oscillate; exaggerated beta-band oscillation in this pair is the electrophysiological hallmark of parkinsonism. Optogenetic activation of D2 striatal neurons freezes mice.",
+"lesion": "Loss of the brake produces excess movement. In Huntington disease the D2-bearing striatal neurons die first, chorea follows, and the caudate wastes until the frontal horns of the ventricles take a square 'boxcar' shape. A lesion of the subthalamic nucleus, usually a small infarct or haemorrhage, produces hemiballismus, violent flinging movements of the opposite arm and leg that usually settle over weeks. Overactivity of the loop, as in dopamine loss or dopamine-blocking drugs, produces parkinsonism; chronic D2 blockade eventually produces the opposite problem, tardive dyskinesia. The subthalamic nucleus is the commonest target for deep brain stimulation in Parkinson disease, following the 1990 demonstration that lesioning it reverses parkinsonism in MPTP-treated monkeys; stimulation that spreads to the nucleus's limbic part can cause impulsivity or hypomania, a clinical echo of its role in restraint.",
+"facts": [
+"The subthalamic nucleus is the only glutamatergic node of the basal ganglia proper; every other intrinsic projection is GABAergic.",
+"Hemiballismus was tied to the subthalamic nucleus, then called the corpus Luysii after Jules Bernard Luys, in the early twentieth century, and remains one of the most precise lesion-symptom pairs in neurology.",
+"Bergman, Wichmann and DeLong showed in 1990 that a subthalamic lesion reverses experimental parkinsonism, the finding that led directly to subthalamic stimulation in patients.",
+"The stop-signal task, in which a go response must be aborted, activates the right inferior frontal gyrus and subthalamic nucleus together, and stopping is slowed when either is damaged."
+],
+"missing": "The substantia nigra pars reticulata, the hyperdirect cortico-subthalamic projection and the pedunculopontine nucleus are not modelled.",
+"refs": [
+{
+"title": "Functional architecture of basal ganglia circuits: neural substrates of parallel processing",
+"authors": "Alexander GE et al.",
+"year": 1990,
+"pmid": "1695401"
+},
+{
+"title": "Functional significance of the cortico-subthalamo-pallidal 'hyperdirect' pathway",
+"authors": "Nambu A et al.",
+"year": 2002,
+"pmid": "12067746"
+},
+{
+"title": "Reversal of experimental parkinsonism by lesions of the subthalamic nucleus",
+"authors": "Bergman H et al.",
+"year": 1990,
+"pmid": "2402638"
+}
+]
+},
+{
+"name": "Nigrostriatal pathway",
+"system": "Basal ganglia",
+"stations": [
+"Substantia nigra",
+"Putamen",
+"Caudate nucleus"
+],
+"cross": [],
+"summary": "Dopamine neurons of the substantia nigra pars compacta (cell group A9) send their axons forward through the ventral midbrain and the medial forebrain bundle to blanket the dorsal striatum, the putamen and caudate nucleus, with dopamine terminals. Each neuron innervates a huge striatal territory, and a few hundred thousand cells per side are enough to supply the whole striatum.",
+"function": "Dopamine sets the gain of the striatum. Through D1 receptors it enhances the direct, movement-releasing pathway; through D2 receptors it suppresses the indirect, movement-braking pathway; and its phasic bursts and pauses report whether an outcome was better or worse than predicted, teaching the corticostriatal synapses that were active moments earlier. The result is movement that is vigorous and easy to initiate, and habits that form from reinforced actions. A tonic background level of dopamine is also needed for normal speed and amplitude of movement. The neurons fire slowly and continuously and release dopamine from an enormous axonal tree, which makes them metabolically stressed and, together with their pigment and iron load, unusually vulnerable.",
+"lesion": "Parkinson disease is the disease of this pathway. By the time rest tremor, rigidity and bradykinesia appear, roughly half the pigmented nigral neurons and some 70 to 80 per cent of striatal dopamine, most of it in the posterior putamen, are gone; symptoms begin asymmetrically on the side opposite the more depleted nigra, and Lewy bodies of alpha-synuclein mark the surviving cells. MPTP, a contaminant of a synthetic opioid, destroyed these neurons selectively in young drug users in 1982 and gave the field its best animal model. Dopamine-blocking antipsychotics and dopamine-depleting drugs reproduce the syndrome pharmacologically. Treatment restores dopamine (L-DOPA, dopamine agonists, MAO-B inhibitors), bypasses the loss by stimulating the subthalamic nucleus or internal pallidum, or, experimentally, replaces the cells with fetal or stem-cell-derived dopamine neurons. Vascular parkinsonism, progressive supranuclear palsy and multiple system atrophy damage the pathway or its targets in other ways and respond poorly to L-DOPA.",
+"facts": [
+"Arvid Carlsson showed in 1957 that reserpine-treated, immobile rabbits sprang back to life after L-DOPA, work recognised with the Nobel Prize in 2000.",
+"Oleh Hornykiewicz measured striatal dopamine in post-mortem Parkinson brains in 1960 and found it nearly absent, the first neurotransmitter deficiency identified in any brain disease.",
+"The pathway has a large safety margin: motor symptoms emerge only after the majority of striatal dopamine has already been lost.",
+"A single nigral dopamine axon in the rat can carry up to several hundred thousand release sites along a combined length approaching half a metre.",
+"The nucleus owes its name to neuromelanin, a dark pigment that accumulates with age; loss of the pigmented 'swallow-tail' band in the nigra is visible on high-field MRI in Parkinson disease."
+],
+"missing": "The substantia nigra is not split into pars compacta and pars reticulata, and the medial forebrain bundle and internal capsule course of the axons is not modelled.",
+"refs": [
+{
+"title": "Ageing and Parkinson's disease: substantia nigra regional selectivity",
+"authors": "Fearnley JM et al.",
+"year": 1991,
+"pmid": "2043945"
+},
+{
+"title": "Uneven pattern of dopamine loss in the striatum of patients with idiopathic Parkinson's disease. Pathophysiologic and clinical implications",
+"authors": "Kish SJ et al.",
+"year": 1988,
+"pmid": "3352672"
+},
+{
+"title": "Chronic Parkinsonism in humans due to a product of meperidine-analog synthesis",
+"authors": "Langston JW et al.",
+"year": 1983,
+"pmid": "6823561"
+}
+]
+},
+{
+"name": "Mesolimbic pathway",
+"system": "Reward",
+"stations": [
+"Substantia nigra",
+"Lateral hypothalamus",
+"Nucleus accumbens"
+],
+"cross": [],
+"summary": "Dopamine neurons of the ventral tegmental area (cell group A10, medial to the substantia nigra, which stands in for it here) send axons through the medial forebrain bundle in the lateral hypothalamus to the nucleus accumbens in the ventral striatum, with branches to the amygdala, hippocampus, septum and, as the mesocortical branch, prefrontal cortex. It is the pathway that assigns value to things and drives the effort to obtain them.",
+"function": "Dopamine released in the accumbens signals reward prediction error, the difference between what was expected and what actually happened, and thereby teaches the ventral striatum which cues and actions predict good outcomes. Its behavioural expression is incentive salience or 'wanting': animals with intact dopamine work hard for rewards, animals without it still enjoy rewards placed in the mouth but will not lift a paw for them. Food, water, sex, social contact, music and money all activate the pathway, and every major drug of abuse, from cocaine and amphetamine to opioids, alcohol and nicotine, raises accumbens dopamine directly or by disinhibiting the tegmental neurons. Inputs from the lateral habenula, laterodorsal tegmentum, lateral hypothalamus (orexin) and prefrontal cortex set the firing, and some tegmental neurons co-release glutamate or GABA. The accumbens in turn reaches the ventral pallidum and motor circuits, making it the interface between limbic evaluation and action.",
+"lesion": "Isolated human lesions are rare, but the pathway's failures are everywhere in psychiatry. Blocking dopamine receptors with antipsychotics flattens motivation and pleasure-seeking; excessive dopamine signalling in the striatum is the leading account of psychotic symptoms, although the imaging evidence points more to the associative than the ventral striatum. Addiction is understood as the hijacking of this learning system by drugs that produce dopamine surges no natural reward can match. Parkinson patients given dopamine agonists may develop pathological gambling or hypersexuality, apparently because the relatively spared ventral striatum is overdosed while the dorsal striatum is being treated. Blunted accumbens responses to reward accompany anhedonia in depression. Deep brain stimulation of the accumbens has been tried for obsessive-compulsive disorder, depression and addiction. Midbrain strokes or tumours involving the tegmentum can produce profound apathy or akinetic mutism.",
+"facts": [
+"In 1954 Olds and Milner found rats would press a lever thousands of times an hour to stimulate the medial forebrain bundle, ignoring food and sleep: the discovery of brain reward.",
+"Wolfram Schultz's recordings in monkeys (1997) showed dopamine neurons fire to unexpected rewards, stop responding once a reward is predicted and pause when a predicted reward is withheld, a signal matching the temporal-difference learning rule.",
+"Di Chiara and Imperato showed in 1988 that drugs humans abuse share one feature: they all raise dopamine in the nucleus accumbens.",
+"Kent Berridge's work separated 'wanting', which is dopaminergic, from 'liking', which depends on small opioid hotspots in the accumbens shell and ventral pallidum."
+],
+"missing": "The ventral tegmental area, medial forebrain bundle and ventral pallidum are not modelled; the substantia nigra stands in for the ventral tegmental area.",
+"refs": [
+{
+"title": "A neural substrate of prediction and reward",
+"authors": "Schultz W et al.",
+"year": 1997,
+"pmid": "9054347"
+},
+{
+"title": "Dopamine, learning and motivation",
+"authors": "Wise RA",
+"year": 2004,
+"pmid": "15152198"
+},
+{
+"title": "Positive reinforcement produced by electrical stimulation of septal area and other regions of rat brain",
+"authors": "Olds J et al.",
+"year": 1954,
+"pmid": "13233369"
+}
+]
+},
+{
+"name": "Cortico-ponto-cerebello-thalamo-cortical loop",
+"system": "Cerebellar",
+"stations": [
+"Precentral gyrus",
+"Corticopontine tract (frontal)",
+"Cerebral peduncle",
+"Pons",
+"Middle cerebellar peduncle",
+"Superior semilunar lobule",
+"Superior cerebellar peduncle",
+"Dentatorubrothalamic tract",
+"Red nucleus",
+"Ventral laterodorsal nucleus",
+"Precentral gyrus"
+],
+"cross": [
+"Pons",
+"Superior cerebellar peduncle"
+],
+"summary": "The largest loop in the brain by fibre count: motor, premotor, parietal and prefrontal cortex send corticopontine axons through the cerebral peduncle to the pontine nuclei, whose axons cross the midline in the pons and enter the opposite cerebellar hemisphere through the middle cerebellar peduncle; after processing in the cerebellar cortex, the dentate nucleus sends its output through the superior cerebellar peduncle, which crosses back in the caudal midbrain, skirts or synapses in the red nucleus and ends in the ventral lateral thalamus, which returns the signal to cortex. Two crossings mean each cerebellar hemisphere works with the opposite cerebral hemisphere and hence the same side of the body.",
+"function": "The cerebellum receives a copy of what cortex intends and reports on what the body is doing, and from the mismatch it learns forward models that predict the sensory consequences of a command. That lets movements be corrected before feedback arrives, keeps them smoothly timed and scaled, and adapts them when the world changes, as when a prism shifts vision or a load changes on the arm. Mossy fibres from the pontine nuclei excite granule cells, whose parallel fibres drive GABAergic Purkinje cells; climbing fibres from the inferior olive supply the error signal that changes their synapses. The dentate nucleus output is glutamatergic. Because the loop includes prefrontal and posterior parietal cortex and the enlarged ventral dentate, the same machinery serves timing and prediction in language, working memory, spatial thought and emotional regulation, not only in movement.",
+"lesion": "A lesion in the cerebellar hemisphere, dentate nucleus or superior cerebellar peduncle produces ataxia of the limbs on the same side: dysmetria, intention tremor, dysdiadochokinesia, hypotonia and scanning dysarthria, with strength and sensation intact. Once the fibres have crossed in the midbrain the deficit flips: a midbrain lesion near the red nucleus gives a third-nerve palsy with contralateral ataxia (Claude syndrome) or with contralateral tremor and involuntary movement (Benedikt syndrome), and a lesion of the corticopontine fibres in the pontine base or of the ventral lateral thalamus produces ataxic hemiparesis on the opposite side. Slow, coarse tremor at rest, on posture and on movement (Holmes tremor) follows midbrain damage to this pathway. Damage to the posterior lobe or vermis, especially in children after posterior fossa tumour surgery, causes the cerebellar cognitive affective syndrome of executive, visuospatial and language impairment with flattened or disinhibited affect, and transient cerebellar mutism. A large cerebral infarct silences the opposite cerebellar hemisphere metabolically, the crossed cerebellar diaschisis seen on PET.",
+"facts": [
+"The middle cerebellar peduncle contains about 20 million axons per side, some twenty times more than the corticospinal tract, making this the most heavily wired long pathway in the human brain.",
+"The cerebellum holds roughly four-fifths of all the neurons in the brain, almost all of them granule cells, inside about a tenth of its volume.",
+"The ventral, non-motor part of the dentate nucleus has expanded in humans in step with prefrontal cortex, and virus tracing in monkeys shows closed loops between cerebellum and prefrontal cortex.",
+"Purkinje cells are the only output of the cerebellar cortex and they are inhibitory, so the cerebellum acts by sculpting the tonic activity of its deep nuclei.",
+"The dentatorubrothalamic tract is the target of thalamic (VIM) deep brain stimulation and focused ultrasound for essential tremor, and tractography of this bundle now guides the electrode."
+],
+"missing": "The pontine nuclei, dentate nucleus, inferior olive and the decussation of the superior cerebellar peduncle are not separate stations; the superior semilunar lobule stands for the lateral cerebellar hemisphere.",
+"refs": [
+{
+"title": "Cerebellum and nonmotor function",
+"authors": "Strick PL et al.",
+"year": 2009,
+"pmid": "19555291"
+},
+{
+"title": "The cerebellar cognitive affective syndrome",
+"authors": "Schmahmann JD et al.",
+"year": 1998,
+"pmid": "9577385"
+},
+{
+"title": "Control of mental activities by internal models in the cerebellum",
+"authors": "Ito M",
+"year": 2008,
+"pmid": "18319727"
+}
+]
+},
+{
+"name": "Reticulospinal tract",
+"system": "Motor",
+"stations": [
+"Pons",
+"Medulla oblongata",
+"Reticulospinal tract"
+],
+"cross": [],
+"summary": "A descending motor system from the reticular formation of the pons and medulla to the spinal cord. The pontine (medial) reticulospinal tract descends uncrossed in the anterior funiculus and facilitates extensor, anti-gravity muscles; the medullary (lateral) tract descends on both sides in the lateral funiculus and inhibits extensors and modulates flexors. Together with the vestibulospinal tracts it forms the medial motor system for posture, locomotion and the proximal limbs, and it receives its cortical instructions from premotor, supplementary motor and motor cortex.",
+"function": "The tract sets the body's postural background before and during voluntary movement: it stiffens the trunk and legs in anticipation of lifting an arm, keeps the head and body upright, and carries the rhythmic drive for walking from the mesencephalic locomotor region to the spinal pattern generators. It controls muscle groups on both sides at once, suits axial and proximal muscles, and mediates the startle reflex through giant neurons of the caudal pontine reticular nucleus. Related medullary neurons switch off muscle tone in REM sleep. Work in monkeys and humans shows it also contributes to hand and grip strength, and after corticospinal damage it is the main route through which strength returns. Transmission is glutamatergic, with serotonergic and noradrenergic fibres from the raphe and locus coeruleus descending alongside to modulate spinal excitability.",
+"lesion": "The tract is rarely damaged alone; its importance shows in what happens when the corticospinal system fails around it. Loss of cortical drive to the medullary inhibitory area with preserved pontine facilitation is one basis for spasticity after stroke and spinal injury, and the recovery of gross strength while fine finger control stays poor reflects reticulospinal rather than corticospinal repair; in monkeys with corticospinal lesions, reticulospinal connections to flexor motoneurons strengthen, which may explain the flexed-arm synergy of hemiplegia. Brainstem transection between the red nucleus and vestibular nuclei produces decerebrate rigidity, extension of all four limbs, whereas damage above the red nucleus produces decorticate posturing with flexed arms. Damage to the pontine and medullary circuits that produce REM atonia releases dream-enacting behaviour (REM sleep behaviour disorder), an early sign of synuclein disease. Bilateral interruption abolishes postural control and gait.",
+"facts": [
+"The reticulospinal system is the principal descending motor pathway in lampreys, fish and amphibians; the corticospinal tract is a late evolutionary addition layered on top of it.",
+"Charles Sherrington described decerebrate rigidity in 1898, and Magoun and Rhines in 1946 located the medullary inhibitory area that normally restrains it.",
+"Shik and colleagues showed in 1966 that stimulating the mesencephalic locomotor region makes a decerebrate cat walk on a treadmill, and the drive reaches the cord through this tract.",
+"The human startle response, a bilateral flexor jerk at around 50 to 100 milliseconds, is one of the few reticulospinal reflexes that can be measured at the bedside, and its exaggeration defines hyperekplexia."
+],
+"missing": "The pontine and medullary reticular nuclei, the corticoreticular input, the vestibulospinal tracts and the spinal cord are not modelled.",
+"refs": [
+{
+"title": "The primate reticulospinal tract, hand function and functional recovery",
+"authors": "Baker SN",
+"year": 2011,
+"pmid": "21878519"
+},
+{
+"title": "Reticulospinal Systems for Tuning Motor Commands",
+"authors": "Brownstone RM et al.",
+"year": 2018,
+"pmid": "29720934"
+},
+{
+"title": "Changes in descending motor pathway connectivity after corticospinal tract lesion in macaque monkey",
+"authors": "Zaaimi B et al.",
+"year": 2012,
+"pmid": "22734127"
+}
+]
+},
+{
+"name": "Arcuate fasciculus (dorsal language stream)",
+"system": "Language",
+"stations": [
+"Superior temporal gyrus",
+"Supramarginal gyrus",
+"Arcuate fasciculus",
+"Pars opercularis",
+"Pars triangularis"
+],
+"cross": [],
+"summary": "The arcuate fasciculus is the arching bundle that curves around the back of the Sylvian fissure to connect posterior superior and middle temporal cortex (Wernicke's territory) with the inferior frontal gyrus and ventral premotor cortex (Broca's territory), with an indirect two-step route through the inferior parietal lobule. It is the backbone of the dorsal language stream, which maps the sounds of words onto the movements that produce them.",
+"function": "The dorsal stream translates heard speech into articulation: repeating a word or nonsense syllable, holding a phone number in mind, learning the sound of a new word and sounding out written letters all depend on it. Its direct temporofrontal segment supports fast phonological transfer; the indirect segments through the supramarginal and angular gyri add the parietal areas that link sound with meaning and with motor plans. In most right-handers the bundle is much larger on the left, one of the strongest asymmetries in the brain, and its maturation through childhood and adolescence tracks vocabulary growth and reading skill. It is also engaged by music and by syntax, and the right-sided bundle contributes to prosody. Like other association tracts it is glutamatergic and bidirectional.",
+"lesion": "Damage to the left arcuate fasciculus or the cortex it serves produces conduction aphasia, predicted by Wernicke in 1874 and named by Lichtheim: speech is fluent but littered with sound errors, repetition is disproportionately poor, comprehension is preserved and patients approach the target word by successive corrections (conduite d'approche). The lesion usually comes from a stroke in the posterior middle cerebral artery territory involving the supramarginal gyrus, posterior superior temporal gyrus or insula, and pure white-matter cases are rare, so how much of the syndrome is 'disconnection' is still debated. Stimulating the bundle during awake surgery makes patients produce phonemic paraphasias, and the degree of arcuate damage after stroke predicts how well naming recovers. Reduced integrity of the bundle is found in developmental dyslexia and in some people who cannot learn to sing in tune. Transcortical aphasias, in which repetition is spared, are the mirror image and imply an intact arcuate fasciculus. Right-sided damage impairs the melody of speech rather than its content.",
+"facts": [
+"Johann Christian Reil first described the bundle around 1809 and Karl Burdach named it in 1822; Norman Geschwind made it the centrepiece of his 1965 disconnection theory of aphasia.",
+"In diffusion imaging about 60 per cent of right-handers show an extreme left asymmetry of the direct segment, and in many people no direct right-sided segment can be reconstructed at all.",
+"The temporal projections of the arcuate fasciculus are far larger in humans than in chimpanzees or macaques, one of the clearest anatomical correlates of language.",
+"Left-lateralisation of the bundle is associated with better verbal memory, whereas the rare people with symmetrical bundles do better on some memory tasks, so asymmetry is not simply 'better'."
+],
+"missing": "The direct, anterior indirect and posterior indirect segments and the ventral premotor termination are not separately modelled; the bundle is drawn as one arc.",
+"refs": [
+{
+"title": "Perisylvian language networks of the human brain",
+"authors": "Catani M et al.",
+"year": 2005,
+"pmid": "15597383"
+},
+{
+"title": "The role of the arcuate fasciculus in conduction aphasia",
+"authors": "Bernal B et al.",
+"year": 2009,
+"pmid": "19531531"
+},
+{
+"title": "The evolution of the arcuate fasciculus revealed with comparative DTI",
+"authors": "Rilling JK et al.",
+"year": 2008,
+"pmid": "18344993"
+}
+]
+},
+{
+"name": "Inferior fronto-occipital fasciculus (ventral language stream)",
+"system": "Language",
+"stations": [
+"Lateral occipital cortex",
+"Middle temporal gyrus",
+"Inferior fronto-occipital fasciculus",
+"Pars triangularis",
+"Pars orbitalis",
+"Lateral orbitofrontal cortex"
+],
+"cross": [],
+"summary": "The longest association bundle in the brain, running from occipital, posterior temporal and parietal cortex forward through the temporal stem and the ventral part of the external and extreme capsules beneath the insula, then fanning into the inferior frontal gyrus, dorsolateral prefrontal cortex, orbitofrontal cortex and frontal pole. It is the direct component of the ventral stream that links what we see and hear to what it means.",
+"function": "The bundle carries visual and auditory information about objects and words to the frontal areas that retrieve and control meaning. Electrical stimulation of it during awake surgery produces semantic paraphasias, saying 'cat' for 'dog', without disturbing articulation, which established it as the direct route of the ventral semantic stream, with the inferior longitudinal and uncinate fasciculi forming a slower two-step alternative. It contributes to reading through connections from the visual word form area in the fusiform region, to non-verbal semantic judgement, and, in the right hemisphere, to visuospatial attention and face and emotion processing. Its deep layer to prefrontal and orbitofrontal cortex probably serves the top-down control of visual attention and the evaluation of visual scenes. Transmission is glutamatergic.",
+"lesion": "Interrupting the left bundle degrades access to meaning: patients name pictures with related but wrong words, misunderstand words they can repeat, and fail on picture-to-word matching, a picture resembling transcortical sensory aphasia. Because these deficits do not recover as well as cortical ones, glioma surgeons treat the bundle as a boundary and stop resection where stimulation provokes semantic errors. Strokes of the lenticulostriate and insular branches of the middle cerebral artery, temporal stem damage in herpes encephalitis and infiltrating insular gliomas are the usual causes. Right-sided damage contributes to visuospatial neglect and impaired recognition of facial emotion, although the evidence is mixed. Degeneration of the ventral stream in semantic dementia reflects anterior temporal atrophy more than damage to the bundle itself.",
+"facts": [
+"Constantin von Monakow and Edward Curran described it in the early twentieth century, yet whether monkeys have an equivalent tract was disputed for a century; recent tracer studies suggest a homologue exists.",
+"Stimulation mapping by Hugues Duffau's group in 2005 showed that a single tract could be selectively responsible for semantic errors, reviving interest in a bundle many anatomists had doubted.",
+"It shares the narrow temporal stem, a passage only a centimetre or two wide beneath the insula, with the uncinate fasciculus, the anterior commissure and the optic radiation, so a small lesion there can disconnect several systems at once.",
+"Post-mortem dissections show at least two layers: a superficial one ending in the inferior frontal gyrus and a deep one reaching the dorsolateral prefrontal cortex, orbitofrontal cortex and frontal pole."
+],
+"missing": "The external and extreme capsules, temporal stem, fusiform visual word form region and the parietal terminations are not separate stations.",
+"refs": [
+{
+"title": "New insights into the anatomo-functional connectivity of the semantic system: a study using cortico-subcortical electrostimulations",
+"authors": "Duffau H et al.",
+"year": 2005,
+"pmid": "15689365"
+},
+{
+"title": "Anatomic dissection of the inferior fronto-occipital fasciculus revisited in the lights of brain stimulation data",
+"authors": "Martino J et al.",
+"year": 2010,
+"pmid": "19775684"
+},
+{
+"title": "Frontal terminations for the inferior fronto-occipital fascicle: anatomical dissection, DTI study and functional considerations on a multi-component bundle",
+"authors": "Sarubbo S et al.",
+"year": 2013,
+"pmid": "22200882"
+}
+]
+},
+{
+"name": "Uncinate fasciculus",
+"system": "Limbic",
+"stations": [
+"Temporal pole",
+"Amygdaloid body",
+"Uncinate fasciculus",
+"Lateral orbitofrontal cortex"
+],
+"cross": [],
+"summary": "A short, hook-shaped bundle that curls around the stem of the lateral fissure to join the anterior temporal lobe (temporal pole, amygdala and the entorhinal and perirhinal region) with the orbitofrontal cortex and frontal pole. Fibres run in both directions, so it is the main direct channel between temporal-lobe memory and emotion circuits and the frontal areas that assign value and choose actions.",
+"function": "The tract lets frontal decision circuits consult what the anterior temporal lobe knows: who a person is, what an object has meant in the past, and how a situation felt. Its temporal end contributes person-specific and socio-emotional knowledge and amygdalar signals, while its orbitofrontal end weighs reward and punishment. Integrity of the bundle predicts performance on tasks that pair a name with a face, on reversal learning (changing a choice when the payoff changes) and on tests of social conduct, and its slow maturation, still rising in diffusion measures into the third decade, parallels the late development of judgement and impulse control. Like other cortical association bundles it is glutamatergic and carries no single classical neuromodulator.",
+"lesion": "It is rarely destroyed alone, so its role is inferred from surgery, epilepsy and degeneration. Left anterior temporal lobectomy for epilepsy, which cuts the temporal end, characteristically worsens recall of proper names and name-face associations while leaving general language intact. In semantic dementia the bundle degenerates on both sides, worse on the left, alongside the loss of word and object meaning; in the behavioural variant of frontotemporal dementia its loss accompanies disinhibition and socially inappropriate conduct. Reduced microstructural integrity has been reported in antisocial and psychopathic groups, but these are group-level correlations rather than a defined syndrome. Electrical stimulation of the left tract during awake surgery seldom disturbs language, and it can be resected with few lasting deficits, which is usually attributed to a parallel route through the inferior fronto-occipital fasciculus.",
+"facts": [
+"It was one of the first association bundles ever described, by Johann Christian Reil in the early nineteenth century; its name means hooked.",
+"Post-mortem fibre counts found roughly a quarter more axons in the right uncinate than the left, whereas imaging studies of asymmetry disagree with one another.",
+"It is among the last white-matter tracts to mature: diffusion measures continue to change past the age of 30, later than almost any other bundle.",
+"It runs through the temporal stem, the narrow isthmus of white matter that also carries the inferior fronto-occipital fasciculus and the anterior commissure, so a single small lesion there disconnects several systems at once.",
+"In monkeys, removing the anterior temporal lobe (the Kluver-Bucy preparation) removes the temporal end of this bundle, and the animals lose the ability to attach emotional significance to what they see."
+],
+"missing": "",
+"refs": [
+{
+"title": "Dissecting the uncinate fasciculus: disorders, controversies and a hypothesis",
+"authors": "Von Der Heide RJ et al.",
+"year": 2013,
+"pmid": "23649697"
+}
+]
+},
+{
+"name": "Inferior longitudinal fasciculus",
+"system": "Visual",
+"stations": [
+"Lateral occipital cortex",
+"Inferior longitudinal fasciculus",
+"Temporal pole"
+],
+"cross": [],
+"summary": "A long bundle running the length of the ventral temporal lobe, from the occipital visual cortices (lateral occipital, lingual and fusiform regions) forward to the temporal pole, amygdala and hippocampal region. It is the direct occipito-temporal highway of the ventral visual stream, carrying processed shape, face and word-form information to the areas that attach identity, meaning and emotional weight.",
+"function": "Vision arrives at the occipital pole as edges and colours; by the time it reaches the anterior temporal lobe it has become a recognised object, a familiar face or a word. This tract carries that transformation forward, lying just lateral to the optic radiation and passing under the fusiform gyrus, where face-selective and word-selective cortex sits. The left bundle serves reading and picture naming (linking the visual word-form area to lexical and semantic regions), the right bundle serves face recognition, and both feed visual information to the amygdala and hippocampus so that a seen scene can be remembered and can move us. Fibres are glutamatergic association axons; some run the whole length while others hop between neighbouring gyri as shorter U-fibres.",
+"lesion": "Disconnection of the occipital lobe from the anterior temporal lobe produces the classic visual recognition syndromes. Associative visual agnosia (seeing but not recognising objects) and prosopagnosia (failure to recognise faces) follow ventral occipito-temporal damage, usually right-sided or bilateral posterior cerebral artery infarcts that also involve the fusiform gyrus. Pure alexia, described by Dejerine in 1892, follows left occipito-temporal damage that isolates the word-form area, and visual hypoemotionality, in which pictures no longer evoke feeling, has been traced to bilateral damage to this bundle. Stimulation or resection of the left tract during awake surgery can produce transient anomia and reading difficulty, and its degeneration accompanies the semantic variant of primary progressive aphasia. Congenital prosopagnosia is associated with reduced microstructure of the right bundle even without any lesion.",
+"facts": [
+"For twenty years its very existence was doubted: monkey tracing studies in the 1980s suggested the occipito-temporal connection was only a chain of short U-fibres, until human tractography in 2003 showed a long direct bundle running alongside them.",
+"Dejerine's 1892 case of alexia without agraphia, a man who could write but no longer read what he had written, remains the founding example of a disconnection syndrome in this territory.",
+"Charcot-Wilbrand syndrome, the loss of the ability to revisualise images and of visual dreaming, follows damage to the same ventral occipito-temporal white matter.",
+"The bundle lies lateral to the optic radiation in the sagittal stratum, so temporal-lobe surgery that spares vision can still disconnect recognition, and vice versa.",
+"Individual differences in the right bundle's microstructure predict face-recognition ability in people with no brain injury at all."
+],
+"missing": "",
+"refs": [
+{
+"title": "Occipito-temporal connections in the human brain",
+"authors": "Catani M et al.",
+"year": 2003,
+"pmid": "12821517"
+},
+{
+"title": "The inferior longitudinal fasciculus: anatomy, function and surgical considerations",
+"authors": "Zemmoura I et al.",
+"year": 2021,
+"pmid": "33940783"
+}
+]
+},
+{
+"name": "Superior longitudinal fasciculus I",
+"system": "Association",
+"stations": [
+"Superior parietal lobule",
+"Superior longitudinal fasciculus I",
+"Superior frontal gyrus"
+],
+"cross": [],
+"summary": "The dorsal branch of the superior longitudinal fasciculus, running in the white matter of the superior parietal and superior frontal gyri, medial to the corona radiata and above the cingulum. It joins the superior parietal lobule and precuneus (body-centred space and limb position) with the superior frontal gyrus (supplementary and dorsal premotor areas and the frontal eye field) in both directions.",
+"function": "This is the link between the parietal map of where the limbs and targets are and the frontal areas that plan reaching, grasping and eye movements. It belongs to the dorsal attention network, which directs attention voluntarily to a location, and it carries the proprioceptive and spatial updates that keep an ongoing movement on target. In monkeys the same branch joins area PE and the medial parietal cortex with areas 6, 8 and 9. Unlike the second and third branches, it is roughly symmetrical between the hemispheres, consistent with a role in bilateral limb control rather than lateralised attention. Its fibres are glutamatergic cortical association axons.",
+"lesion": "Isolated damage is rare because the bundle lies deep beneath the paracentral and superior parietal cortex, but it is cut in parasagittal and interhemispheric surgical approaches and in strokes of the anterior and posterior cerebral artery watershed. Parieto-frontal disconnection on the left contributes to ideomotor apraxia, the inability to pantomime or copy skilled gestures despite intact strength, and bilateral dorsal parietal damage produces the optic ataxia of Balint's syndrome, in which the hand misreaches for what the eyes see. Damage in the right hemisphere adds to spatial neglect when the second branch is also involved, and the transient mutism and akinesia of the supplementary motor area syndrome after medial frontal resection partly reflects interruption of fibres arriving through this route.",
+"facts": [
+"The three-branch scheme of the superior longitudinal fasciculus came from tracer injections in monkeys and was only confirmed in living humans by diffusion imaging in 2005.",
+"It is the one branch that shows no consistent left-right asymmetry, whereas the second and third branches are larger on the right in most people.",
+"Some anatomists regard the first branch as partly overlapping the dorsal cingulum, and whether the two can be cleanly separated is still debated.",
+"The superior longitudinal fasciculus was long equated with the arcuate fasciculus; the modern view treats the arcuate as a separate temporal-projecting bundle running underneath it."
+],
+"missing": "",
+"refs": [
+{
+"title": "Segmentation of subcomponents within the superior longitudinal fascicle in humans: a quantitative, in vivo, DT-MRI study",
+"authors": "Makris N et al.",
+"year": 2005,
+"pmid": "15590909"
+},
+{
+"title": "A lateralized brain network for visuospatial attention",
+"authors": "Thiebaut de Schotten M et al.",
+"year": 2011,
+"pmid": "21926985"
+}
+]
+},
+{
+"name": "Superior longitudinal fasciculus II",
+"system": "Association",
+"stations": [
+"Inferior parietal lobule",
+"Superior longitudinal fasciculus II",
+"Caudal middle frontal gyrus",
+"Rostral middle frontal gyrus"
+],
+"cross": [],
+"summary": "The middle branch of the superior longitudinal fasciculus, lying in the white matter of the inferior parietal lobule and middle frontal gyrus, lateral to the corona radiata. It joins the angular gyrus and intraparietal region with the posterior and mid dorsolateral prefrontal cortex (areas 6, 8, 9 and 46), and carries spatial attention and working-memory signals in both directions.",
+"function": "This bundle is the backbone of the attention system in the right hemisphere: it links the parietal areas that hold a map of salient locations with the frontal areas that hold goals and control eye movements, and it bridges the dorsal (voluntary) and ventral (stimulus-driven) attention networks. It is larger on the right in most people, and the degree of that asymmetry predicts a person's slight leftward bias when bisecting a line and how quickly they notice targets on the left. On the left it supports spatial working memory and the manipulation of information held in mind. As a cortical association bundle its axons are glutamatergic.",
+"lesion": "Damage to the right bundle is one of the strongest predictors of persistent left hemispatial neglect, in which a patient fails to notice, eat from or dress the left side of the world despite seeing it. During awake surgery, stimulating the white matter beneath the right supramarginal and angular gyri, where this branch runs, makes patients momentarily bisect lines far to the right, and in stroke the extent of damage to this fronto-parietal white matter predicts whether neglect will still be present months later, better than the cortical lesion does. Left-sided damage produces subtler deficits in spatial working memory and contributes to limb apraxia.",
+"facts": [
+"The finding that a brief current applied to this white matter shifts a patient's line bisection was published in 2005 and gave direct evidence that spatial awareness depends on a parieto-frontal tract, not just on cortex.",
+"The rightward asymmetry of this branch is the best-supported anatomical explanation for the right hemisphere's dominance in spatial attention.",
+"Neglect after stroke is now understood as a disconnection syndrome as much as a cortical one: patients whose fronto-parietal white matter is spared recover far better.",
+"In the monkey the corresponding branch links the caudal inferior parietal lobule with areas 6, 8 and 46, the same regions the human tract reaches."
+],
+"missing": "",
+"refs": [
+{
+"title": "A lateralized brain network for visuospatial attention",
+"authors": "Thiebaut de Schotten M et al.",
+"year": 2011,
+"pmid": "21926985"
+},
+{
+"title": "Segmentation of subcomponents within the superior longitudinal fascicle in humans: a quantitative, in vivo, DT-MRI study",
+"authors": "Makris N et al.",
+"year": 2005,
+"pmid": "15590909"
+}
+]
+},
+{
+"name": "Superior longitudinal fasciculus III",
+"system": "Association",
+"stations": [
+"Supramarginal gyrus",
+"Superior longitudinal fasciculus III",
+"Pars opercularis"
+],
+"cross": [],
+"summary": "The ventral branch of the superior longitudinal fasciculus, running through the white matter of the frontoparietal operculum just above the insula. It joins the supramarginal gyrus and the parietal operculum with the ventral premotor cortex and the pars opercularis of the inferior frontal gyrus, and corresponds to the anterior indirect segment of the arcuate in the three-segment model of the language network.",
+"function": "This is the tract of the mouth and the hand. On the left it closes the phonological loop: the supramarginal gyrus holds a string of speech sounds while the inferior frontal and premotor cortex rehearse and articulate them, which is how we repeat an unfamiliar word or keep a phone number in mind. It also carries somatosensory feedback from the face and hand to the motor areas that shape articulation and grasp, and links parietal representations of tools and gestures with frontal action plans, the human counterpart of the monkey's parieto-premotor mirror circuit. On the right it forms part of the ventral attention network that reorients attention to unexpected events. Its fibres are glutamatergic association axons.",
+"lesion": "Left-sided damage is the modern candidate for conduction aphasia: fluent speech and good comprehension, but poor repetition with phonemic errors and word-finding pauses, classically after infarcts of the supramarginal gyrus and underlying white matter. Electrical stimulation of this branch during awake surgery halts articulation or produces anarthria, and left parieto-premotor disconnection contributes to ideomotor apraxia. Right-sided damage adds to spatial neglect, particularly its motor and personal components, when the second branch is also injured.",
+"facts": [
+"In the three-segment model of the arcuate published in 2005, this branch is the anterior indirect segment, connecting Geschwind's territory in the inferior parietal lobule to Broca's area.",
+"It is the most right-lateralised of the three branches in volume, even though its best-known role, repetition of speech, is a left-hemisphere function.",
+"The phonological loop that Baddeley proposed in working-memory theory has a plausible anatomical substrate in exactly this parietal-to-frontal link.",
+"Its monkey homologue joins areas PF and PFG with ventral premotor area F5, where mirror neurons were first recorded."
+],
+"missing": "",
+"refs": [
+{
+"title": "Segmentation of subcomponents within the superior longitudinal fascicle in humans: a quantitative, in vivo, DT-MRI study",
+"authors": "Makris N et al.",
+"year": 2005,
+"pmid": "15590909"
+},
+{
+"title": "A lateralized brain network for visuospatial attention",
+"authors": "Thiebaut de Schotten M et al.",
+"year": 2011,
+"pmid": "21926985"
+}
+]
+},
+{
 "name": "Vestibulo-ocular reflex",
 "system": "Vestibular",
 "stations": [
@@ -729,6 +1544,384 @@
 "authors": "Wilson DA et al.",
 "year": 2011,
 "pmid": "22099455"
+}
+]
+},
+{
+"name": "Perforant path (entorhinal cortex to hippocampus)",
+"system": "Memory",
+"stations": [
+"Parahippocampal gyrus",
+"Entorhinal cortex",
+"Hippocampus",
+"Fornix"
+],
+"cross": [],
+"summary": "The entorhinal cortex gathers processed input from the whole neocortex via the parahippocampal and perirhinal cortices and sends it through the perforant path, which pierces the subiculum to reach the dentate gyrus, CA3 and CA1. It is the front door of the hippocampus and completes the Papez loop on its return leg.",
+"function": "Layer II entorhinal neurons project to the dentate gyrus and CA3, starting the trisynaptic circuit (dentate granule cells to CA3 by mossy fibres, CA3 to CA1 by Schaffer collaterals); layer III neurons project directly to CA1 and subiculum. The medial entorhinal cortex supplies spatial information from grid cells, the lateral entorhinal cortex supplies object and odour information, and the hippocampus binds the two into an episodic memory of what happened where. Long-term potentiation, the synaptic model of memory, was first demonstrated at perforant path synapses in the dentate gyrus. The transmitter is glutamate, with dense NMDA receptors at the target synapses. Output leaves through the subiculum and fornix and returns to entorhinal layer V for consolidation into neocortex.",
+"lesion": "The entorhinal cortex is the first cortical region to accumulate neurofibrillary tangles in Alzheimer's disease (Braak stages I-II), and its layer II neurons are lost early, so the perforant path is effectively disconnected before the hippocampus itself degenerates; this is why early Alzheimer's memory loss resembles hippocampal amnesia. Herpes simplex encephalitis and medial temporal surgery (as in patient H.M.) remove the entorhinal cortex together with the hippocampus. The region is also the usual seizure focus in mesial temporal lobe epilepsy, and the perforant path is the route by which seizure activity enters the hippocampus. Complete bilateral disconnection produces dense anterograde amnesia with preserved working memory and skill learning.",
+"facts": [
+"Bliss and Lomo discovered long-term potentiation in 1973 by tetanising the perforant path in anaesthetised rabbits and recording enhanced dentate responses lasting hours.",
+"Grid cells, discovered in the medial entorhinal cortex in 2005 by the Mosers, fire in a hexagonal lattice of locations and earned the 2014 Nobel Prize with O'Keefe's place cells.",
+"Ramon y Cajal drew the perforant path in the 1890s and correctly inferred its direction of conduction from the shapes of the cells.",
+"Neurons of entorhinal layer II are reduced by half or more in the earliest clinical stages of Alzheimer's disease, whereas they are largely preserved in normal ageing."
+],
+"missing": "The dentate gyrus, CA fields and subiculum are not separated within the Hippocampus mesh, and the perirhinal cortex is not modelled at this level.",
+"refs": [
+{
+"title": "The perforant path: projections from the entorhinal cortex to the dentate gyrus",
+"authors": "Witter MP",
+"year": 2007,
+"pmid": "17765711"
+},
+{
+"title": "Long-lasting potentiation of synaptic transmission in the dentate area of the anaesthetized rabbit following stimulation of the perforant path",
+"authors": "Bliss TV et al.",
+"year": 1973,
+"pmid": "4727084"
+},
+{
+"title": "Neuropathological stageing of Alzheimer-related changes",
+"authors": "Braak H et al.",
+"year": 1991,
+"pmid": "1759558"
+}
+]
+},
+{
+"name": "Amygdala-prefrontal pathway (uncinate fasciculus)",
+"system": "Limbic",
+"stations": [
+"Basolateral complex",
+"Uncinate fasciculus",
+"Medial orbitofrontal cortex",
+"Rostral anterior cingulate cortex"
+],
+"cross": [],
+"summary": "The basolateral amygdala and the orbitofrontal and ventromedial prefrontal cortex are linked by a dense two-way projection that hooks around the stem of the sylvian fissure in the uncinate fasciculus. It lets the amygdala inform prefrontal valuation and lets prefrontal cortex regulate the amygdala.",
+"function": "Ascending fibres carry the emotional significance of stimuli, especially learned fear and reward associations, to orbitofrontal and subgenual cingulate cortex, where they are combined with context and goals to compute value. Descending fibres from ventromedial prefrontal cortex end on intercalated GABAergic cells and on the basolateral complex, suppressing amygdala output; this is the circuit of fear extinction, in which a conditioned fear is not erased but actively inhibited. Barbas and colleagues showed the projections are asymmetric: the amygdala reaches nearly all prefrontal areas, while prefrontal control comes mainly from orbital and medial regions. The pathway is glutamatergic in both directions and matures late, its myelination continuing into the third decade.",
+"lesion": "Damage to the ventromedial prefrontal end (Phineas Gage, patients in Damasio's Iowa studies) leaves intelligence intact but impairs decision-making, produces flat autonomic responses to emotional scenes and disrupts social behaviour. Loss of the amygdala end (Urbach-Wiethe disease, patient S.M.) abolishes the recognition and experience of fear. Weak prefrontal control over the amygdala is a recurring finding in post-traumatic stress disorder, generalised anxiety and borderline personality disorder, and stronger coupling predicts successful extinction and response to cognitive therapy. The uncinate fasciculus is stretched or cut in anterior temporal lobectomy and is damaged early in behavioural-variant frontotemporal dementia and in semantic dementia.",
+"facts": [
+"The uncinate fasciculus is one of the last white-matter tracts to finish myelinating, with fractional anisotropy still rising past age 30, coinciding with the maturation of emotional regulation.",
+"Extinction learning in rats requires the infralimbic cortex, the rodent counterpart of ventromedial prefrontal cortex; stimulating it mimics extinction and lesioning it prevents recall of extinction.",
+"In Damasio's gambling task, patients with ventromedial prefrontal damage fail to develop the anticipatory skin-conductance response that steers healthy players away from bad decks.",
+"The tract's name comes from its hook shape (Latin uncus), curving around the limen insulae between temporal pole and orbital cortex."
+],
+"missing": "The intercalated cell masses and the subgenual cingulate (area 25) are not distinct meshes at this level; the ventromedial prefrontal target is represented by Medial orbitofrontal cortex and Rostral anterior cingulate cortex.",
+"refs": [
+{
+"title": "Sequence of information processing for emotions based on the anatomic dialogue between prefrontal cortex and amygdala",
+"authors": "Ghashghaei HT et al.",
+"year": 2007,
+"pmid": "17126037"
+},
+{
+"title": "Dissecting the uncinate fasciculus: disorders, controversies and a hypothesis",
+"authors": "Von Der Heide RJ et al.",
+"year": 2013,
+"pmid": "23649697"
+}
+]
+},
+{
+"name": "Pallido-habenulo-nigral (anti-reward) pathway",
+"system": "Reward",
+"stations": [
+"Globus pallidus internal",
+"Stria medullaris thalami",
+"Habenula",
+"Substantia nigra"
+],
+"cross": [],
+"summary": "Neurons at the border of the internal pallidum send axons in the stria medullaris to the lateral habenula, which in turn projects through the fasciculus retroflexus to the rostromedial tegmental nucleus and the dopamine cells of the ventral tegmental area and substantia nigra. It is the brain's main route for signalling disappointment: outcomes worse than expected excite the habenula and silence dopamine neurons.",
+"function": "Dopamine neurons fire a burst when a reward is better than predicted and pause when it is worse; the pause is generated largely here. Lateral habenula neurons are excited by omitted rewards, punishments and cues that predict them, and inhibited by rewards, the mirror image of dopamine cells, and they act on dopamine neurons through GABAergic neurons of the rostromedial tegmental nucleus. The pallidal input carries value signals computed within the basal ganglia; the habenula also receives from the lateral hypothalamus and prefrontal cortex and projects to the serotonergic raphe. Through these links it steers behaviour away from options that have failed and contributes to the learned helplessness that follows uncontrollable stress. The pallido-habenular fibres are glutamatergic, unusual for pallidal output, and the habenular projection is glutamatergic as well.",
+"lesion": "Habenular overactivity has been recorded in animal models of depression and in some depressed patients on PET, and deep brain stimulation of the lateral habenula has been tried for treatment-resistant depression with anecdotal benefit. Habenular lesions in animals blunt the response to punishment and impair the ability to abandon an unrewarded strategy. Because the stria medullaris and habenula lie beside the third ventricle, tumours and hydrocephalus there can disturb reward processing, and the fasciculus retroflexus is a site of selective degeneration after chronic nicotine or stimulant exposure in rodents. Ketamine's rapid antidepressant effect has been linked in animal studies to suppression of burst firing in the lateral habenula, though the human relevance is still being tested.",
+"facts": [
+"Matsumoto and Hikosaka showed in 2007 that lateral habenula neurons fire to cues predicting no reward and that stimulating the habenula silences dopamine neurons within a few milliseconds.",
+"The habenula is one of the most evolutionarily conserved forebrain structures, present in lampreys, and in fish and amphibians it is markedly asymmetric between the two sides.",
+"The lateral habenula is one of the few sites in the brain that is excited rather than inhibited by pallidal output.",
+"Pineal tumours and habenular calcification are the reason the habenular commissure is often visible on skull X-rays as a small midline spot."
+],
+"missing": "The rostromedial tegmental nucleus, the ventral tegmental area and the fasciculus retroflexus are not modelled; Substantia nigra stands in for the dopamine target.",
+"refs": [
+{
+"title": "Lateral habenula as a source of negative reward signals in dopamine neurons",
+"authors": "Matsumoto M et al.",
+"year": 2007,
+"pmid": "17522629"
+},
+{
+"title": "The globus pallidus sends reward-related signals to the lateral habenula",
+"authors": "Hong S et al.",
+"year": 2008,
+"pmid": "19038227"
+},
+{
+"title": "The habenula: from stress evasion to value-based decision-making",
+"authors": "Hikosaka O",
+"year": 2010,
+"pmid": "20559337"
+}
+]
+},
+{
+"name": "Ascending reticular activating system",
+"system": "Association",
+"stations": [
+"Medulla oblongata",
+"Pons",
+"Midbrain",
+"Intralaminar and lateral posterior nuclei",
+"Caudal anterior cingulate cortex",
+"Superior frontal gyrus"
+],
+"cross": [],
+"summary": "A loose assembly of brainstem nuclei in the reticular core of the medulla, pons and midbrain whose ascending fibres reach the intralaminar thalamus and, by a second route through the hypothalamus and basal forebrain, the whole cortex. It maintains wakefulness and the cortical activation on which consciousness depends.",
+"function": "Several chemically distinct systems run in parallel: cholinergic neurons of the pedunculopontine and laterodorsal tegmental nuclei drive the thalamus into the tonic firing mode that lets sensory information pass; noradrenergic locus coeruleus, serotonergic raphe, dopaminergic ventral periaqueductal grey and histaminergic tuberomammillary neurons project diffusely to cortex; orexin (hypocretin) neurons of the lateral hypothalamus stabilise the whole system in the waking state. The intralaminar thalamic nuclei, receiving the brainstem input, project broadly to cortex and striatum and set cortical excitability. Moruzzi and Magoun showed in 1949 that stimulating the pontine reticular formation converted the slow-wave EEG of an anaesthetised cat into an awake pattern, whereas sensory pathways alone did not. Sleep is imposed by GABAergic neurons of the ventrolateral preoptic area switching these systems off.",
+"lesion": "A lesion of the paramedian upper pons and midbrain tegmentum, even a small one, causes coma, while large hemispheric lesions do not unless they compress the brainstem; this is why transtentorial herniation kills consciousness before it kills the patient. Bilateral thalamic infarction from occlusion of the artery of Percheron produces sudden coma or hypersomnolence followed by amnesia and apathy. Narcolepsy is the loss of orexin neurons, so wake and sleep boundaries collapse. Lesions of the intralaminar thalamus contribute to the vegetative and minimally conscious states, and deep brain stimulation of the central thalamus has restored responsiveness in a single well-documented case. Encephalitis lethargica, the 1917-1927 epidemic described by von Economo, damaged the posterior hypothalamus and midbrain and left patients in prolonged sleep.",
+"facts": [
+"Moruzzi and Magoun's 1949 experiment established that wakefulness is actively generated by the brainstem rather than being the default state of the cortex.",
+"Constantin von Economo predicted a hypothalamic waking centre in the 1920s from the lesions of encephalitis lethargica, decades before orexin was found.",
+"The locus coeruleus contains only about 15,000 neurons per side in humans yet innervates the entire cerebral cortex and cerebellum.",
+"The reticular formation has no sharp borders and was named for the net-like appearance of its interwoven fibres in nineteenth-century stains."
+],
+"missing": "The pedunculopontine nucleus, locus coeruleus, raphe nuclei, tuberomammillary nucleus, basal forebrain relay and the ventrolateral preoptic area are not distinct meshes; the brainstem divisions stand in for them.",
+"refs": [
+{
+"title": "Brain stem reticular formation and activation of the EEG",
+"authors": "Moruzzi G et al.",
+"year": 1949,
+"pmid": "18421835"
+},
+{
+"title": "Neuroanatomic connectivity of the human ascending arousal system critical to consciousness and its disorders",
+"authors": "Edlow BL et al.",
+"year": 2012,
+"pmid": "22592840"
+}
+]
+},
+{
+"name": "Olivocerebellar climbing fibres",
+"system": "Cerebellar",
+"stations": [
+"Olive",
+"Inferior cerebellar peduncle",
+"Cerebellum"
+],
+"cross": [
+"Olive"
+],
+"summary": "Neurons of the inferior olivary nucleus send their axons across the midline of the medulla and through the opposite inferior cerebellar peduncle to become climbing fibres, each wrapping the dendritic tree of a single Purkinje cell. They deliver the error signal that teaches the cerebellum.",
+"function": "Every Purkinje cell receives exactly one climbing fibre, and each climbing fibre discharge evokes a massive complex spike that can depress the parallel-fibre synapses active at the same moment (long-term depression). The olive integrates instructions from the red nucleus and cortex with feedback from the spinal cord and vestibular system, and fires when a movement or reflex deviates from what was intended: retinal slip during the vestibulo-ocular reflex, an unexpected contact during reaching, an air puff during eyeblink conditioning. Olivary neurons are electrically coupled by gap junctions and oscillate at 5-10 Hz, so they can fire in synchronised groups that time movements. The transmitter is glutamate. Marr, Albus and Ito built the standard theory of cerebellar learning on this arrangement, and it has held up in the flocculus and in eyeblink conditioning.",
+"lesion": "Interruption of the olivocerebellar path removes the cerebellum's ability to adapt: animals with olivary lesions can still move but cannot recalibrate the vestibulo-ocular reflex or learn a conditioned eyeblink, and their Purkinje cells fire at abnormally high simple-spike rates. In humans olivary hypertrophy follows a lesion of the Guillain-Mollaret triangle (dentate nucleus, red nucleus, inferior olive), producing palatal tremor, a rhythmic 1-3 Hz twitch of the palate that persists in sleep, sometimes with an audible ear click. Degeneration of the olives is part of multiple system atrophy and of some spinocerebellar ataxias. Because the fibres cross, a unilateral olivary lesion affects the opposite cerebellar hemisphere, whereas cerebellar signs themselves are expressed on the same side as the cerebellar damage.",
+"facts": [
+"Purkinje cells receive up to 200,000 parallel-fibre synapses but only one climbing fibre, whose single discharge outweighs them all.",
+"The inferior olive is one of the largest nuclei in the human medulla, its crumpled ribbon of grey matter containing over a million neurons.",
+"Climbing-fibre synchrony, produced by gap junctions in the olive, is one of the few known examples of electrical coupling shaping mammalian motor timing.",
+"Eyeblink conditioning, the best understood form of mammalian associative learning, requires the climbing-fibre pathway to carry the air-puff signal."
+],
+"missing": "The individual olivary subnuclei and the cerebellar nuclei that also receive olivary collaterals are not modelled; the whole cerebellum is shown as the target.",
+"refs": [
+{
+"title": "Microcircuitry and function of the inferior olive",
+"authors": "De Zeeuw CI et al.",
+"year": 1998,
+"pmid": "9735947"
+},
+{
+"title": "Cerebellar circuitry as a neuronal machine",
+"authors": "Ito M",
+"year": 2006,
+"pmid": "16759785"
+}
+]
+},
+{
+"name": "Spinocerebellar tracts (cerebellar entry)",
+"system": "Cerebellar",
+"stations": [
+"Medulla oblongata",
+"Inferior cerebellar peduncle",
+"Culmen",
+"Central lobule"
+],
+"cross": [],
+"summary": "Proprioceptive information from muscle spindles, tendon organs and joints of the trunk and legs climbs the dorsal spinocerebellar tract (from Clarke's column) and its arm equivalent, the cuneocerebellar tract, and enters the cerebellum through the inferior cerebellar peduncle to end as mossy fibres in the anterior lobe vermis and paravermis. The ventral spinocerebellar tract takes a different route, crossing twice and entering through the superior peduncle.",
+"function": "The dorsal and cuneocerebellar tracts report what the limbs are actually doing, at high fidelity and with the fastest conduction velocities in the nervous system (up to 120 m/s); the ventral tract instead reports the state of spinal interneuron pools, a copy of the spinal cord's own motor commands. The cerebellar cortex of the anterior lobe compares these signals with the intended movement relayed by the pontine nuclei and corrects posture and gait through the fastigial and interposed nuclei. Because the dorsal tract stays uncrossed and the ventral tract crosses twice, both deliver information about the same side of the body to the same cerebellar hemisphere, preserving the cerebellum's ipsilateral rule. The transmitter of mossy fibres is glutamate.",
+"lesion": "Loss of these tracts produces a sensory ataxia that worsens when the eyes are closed. Friedreich's ataxia degenerates Clarke's column and the dorsal spinocerebellar tracts along with the dorsal columns, giving a broad-based gait, absent reflexes and scoliosis from the teens onward. Alcoholic cerebellar degeneration destroys the anterior lobe vermis where the tracts end, so the legs and trunk are ataxic while the arms and speech are spared. Lateral medullary infarction (Wallenberg) interrupts the inferior cerebellar peduncle and gives ipsilateral limb ataxia, and the posterior spinal artery territory includes the dorsal tract in the cord. Hemisection of the cord (Brown-Sequard) cuts the dorsal tract on the side of the lesion, though the deficit is masked by the accompanying corticospinal loss.",
+"facts": [
+"Dorsal spinocerebellar axons are the fastest-conducting fibres in the human body, some exceeding 100 metres per second.",
+"Clarke's column, the origin of the dorsal tract, exists only from T1 to L2; below and above, afferents travel up the dorsal columns to reach it or its cuneate equivalent.",
+"The ventral spinocerebellar tract crosses in the cord and again in the cerebellum, so its double decussation was a nineteenth-century puzzle until the ipsilateral organisation of the cerebellum was understood.",
+"Friedreich's ataxia, the commonest inherited ataxia, results from a GAA-repeat expansion in the frataxin gene, described by Nikolaus Friedreich in the 1860s from the tract degeneration alone."
+],
+"missing": "The spinal cord, Clarke's column and the accessory cuneate nucleus are absent from the model; the tracts are drawn from the medulla onward.",
+"refs": [
+{
+"title": "Proprioception from a spinocerebellar perspective",
+"authors": "Bosco G et al.",
+"year": 2001,
+"pmid": "11274339"
+},
+{
+"title": "Functional organization of the spino- and cuneocerebellar tracts",
+"authors": "Oscarsson O",
+"year": 1965,
+"pmid": "14337566"
+}
+]
+},
+{
+"name": "Retino-tecto-pulvinar route (blindsight)",
+"system": "Visual",
+"stations": [
+"Optic nerve (II)",
+"Optic chiasm",
+"Optic tract",
+"Superior colliculus",
+"Pulvinar",
+"Lateral occipital cortex",
+"Inferior parietal lobule"
+],
+"cross": [
+"Optic chiasm"
+],
+"summary": "About a tenth of retinal ganglion cell axons bypass the lateral geniculate nucleus and end in the superior colliculus, which relays through the pulvinar to the motion area MT/V5 and the posterior parietal cortex. This ancient route survives destruction of primary visual cortex and underlies blindsight, the ability to respond to stimuli one cannot consciously see.",
+"function": "The superficial layers of the colliculus build a retinotopic map used to orient eyes and head toward sudden events; its deeper layers combine vision with hearing and touch and issue saccade commands. The pulvinar, the largest thalamic nucleus, forwards collicular signals to extrastriate cortex and also connects cortical visual areas with one another, coordinating attention. Because this pathway is fast and coarse, it excels at detecting motion, flicker and the location of a stimulus and at driving reflexive responses, including the startle to a looming object and the amygdala's rapid response to fearful faces, but it cannot support fine form or colour vision. The nasal-retinal crossing at the chiasm applies here as in the geniculate pathway, so each colliculus maps the opposite visual hemifield.",
+"lesion": "After destruction of primary visual cortex the patient reports blindness in the opposite hemifield, yet, when forced to guess, can point to targets, discriminate direction of motion and react to the emotion of faces at levels far above chance: Weiskrantz's patient DB after occipital surgery and patient GY after childhood stroke are the classic cases. Monkeys with V1 removed retain similar abilities, and lesioning the colliculus or pulvinar abolishes them. Pulvinar damage in humans causes neglect-like deficits of attention and can slow the detection of contralateral targets. Collicular damage, rare in isolation, is part of Parinaud's dorsal midbrain syndrome, in which upward gaze is lost. Progressive supranuclear palsy degenerates the colliculus and surrounding midbrain, and the loss of vertical saccades is one of its diagnostic signs.",
+"facts": [
+"Weiskrantz coined the word blindsight in 1974 after showing that patient DB could locate flashes in his blind field while insisting he saw nothing.",
+"In fish, amphibians and birds the optic tectum, the homologue of the colliculus, is the main visual centre; mammals shifted the job to cortex but kept the tectum for orienting.",
+"Patient TN, blind after bilateral occipital strokes, walked down a cluttered corridor avoiding every obstacle without knowing he was doing so.",
+"The pulvinar was named for its cushion-like bulge (Latin pulvinus) at the back of the thalamus; it has expanded enormously in primates in parallel with visual cortex."
+],
+"missing": "The retina and the individual pulvinar subnuclei are not modelled, and MT/V5 is represented by Lateral occipital cortex.",
+"refs": [
+{
+"title": "Visual capacity in the hemianopic field following a restricted occipital ablation",
+"authors": "Weiskrantz L et al.",
+"year": 1974,
+"pmid": "4434190"
+},
+{
+"title": "The blindsight saga",
+"authors": "Cowey A",
+"year": 2010,
+"pmid": "19568736"
+}
+]
+},
+{
+"name": "Mammillothalamic tract and anterior thalamic projection to cingulate cortex",
+"system": "Memory",
+"stations": [
+"Mamillary body",
+"Anterior nuclei of thalamus",
+"Caudal anterior cingulate cortex",
+"Posterior cingulate cortex",
+"Isthmus of cingulate gyrus"
+],
+"cross": [],
+"summary": "The mammillary bodies, having received the postcommissural fornix, send the mammillothalamic tract (bundle of Vicq d'Azyr) to the anterior thalamic nuclei, which project through the cingulum to the anterior and posterior cingulate and retrosplenial cortex. This diencephalic limb of the Papez circuit is where the amnesias of alcoholism and thalamic stroke arise.",
+"function": "Aggleton and Brown argued that the hippocampus, mammillary bodies and anterior thalamus form a single extended system for recollection, distinct from the perirhinal system for familiarity. The anterior thalamic nuclei contain head-direction cells, the brain's compass, whose signal originates in the vestibular system and is passed to the retrosplenial cortex and hippocampus for navigation. Theta rhythm from the medial mammillary nucleus and the anterior thalamus helps synchronise hippocampal and cingulate activity during encoding. The tract is glutamatergic and uncrossed, and the anterior thalamus also projects back to the hippocampal formation, so the loop is closed on more than one side.",
+"lesion": "Wernicke's encephalopathy, from thiamine deficiency in alcoholism or hyperemesis, haemorrhages into the mammillary bodies and medial thalamus and, if untreated, leaves Korsakoff's syndrome: dense anterograde amnesia with confabulation and preserved intelligence. Harding and colleagues showed that loss of the anterior thalamic nuclei, more than the mammillary damage, separates alcoholic patients with amnesia from those without. Infarcts of the anterior thalamus in the polar (tuberothalamic) artery territory cause amnesia and apathy, and bilateral paramedian thalamic infarcts add hypersomnolence. Craniopharyngiomas and third-ventricle surgery can damage the mammillary bodies and produce a similar memory loss; the cingulate targets, when lesioned bilaterally, produce akinetic mutism rather than amnesia.",
+"facts": [
+"The mammillothalamic tract was described by Felix Vicq d'Azyr in 1786, one of the first fibre tracts to be named after its discoverer.",
+"Head-direction cells in the anterior thalamus keep firing in the dark and are updated by vestibular signals, letting rats navigate a maze with no visual cues.",
+"Mammillary body atrophy is visible on MRI in most patients with Korsakoff's syndrome and is one of its diagnostic features.",
+"The lateral mammillary nucleus is tiny but holds the head-direction signal, whereas the much larger medial nucleus carries theta and memory-related activity."
+],
+"missing": "The mammillothalamic tract itself and the cingulum bundle are not separate meshes, and the retrosplenial cortex is represented by Isthmus of cingulate gyrus.",
+"refs": [
+{
+"title": "The mammillary bodies: two memory systems in one?",
+"authors": "Vann SD et al.",
+"year": 2004,
+"pmid": "14708002"
+},
+{
+"title": "Episodic memory, amnesia, and the hippocampal-anterior thalamic axis",
+"authors": "Aggleton JP et al.",
+"year": 1999,
+"pmid": "11301518"
+},
+{
+"title": "Degeneration of anterior thalamic nuclei differentiates alcoholics with amnesia",
+"authors": "Harding A et al.",
+"year": 2000,
+"pmid": "10611128"
+}
+]
+},
+{
+"name": "Mediodorsal thalamus to prefrontal cortex",
+"system": "Association",
+"stations": [
+"Mediodorsal nucleus",
+"Anterior thalamic radiation",
+"Rostral middle frontal gyrus"
+],
+"cross": [],
+"summary": "The mediodorsal nucleus, the largest of the association nuclei, projects through the anterior limb of the internal capsule (anterior thalamic radiation) to the entire prefrontal cortex and receives a matching projection back. Its input comes from the amygdala, olfactory cortex, ventral pallidum and basal ganglia, so it channels emotional and reward signals into executive cortex.",
+"function": "Prefrontal cortex is defined anatomically as the cortex that receives mediodorsal projections. The magnocellular medial division links amygdala and olfactory cortex to orbitofrontal cortex; the parvocellular lateral division links the basal ganglia output to dorsolateral prefrontal cortex. Rather than simply relaying, the nucleus sustains and sharpens prefrontal activity during working memory and decision-making: in mice, silencing mediodorsal neurons weakens the persistent firing of prefrontal cells and impairs delayed choices, while enhancing them improves performance. The projection is glutamatergic and its reciprocal cortico-thalamic fibres are ten times more numerous than the ascending ones, consistent with the thalamus being under cortical control.",
+"lesion": "Mediodorsal infarction, usually with the adjacent intralaminar and anterior nuclei in the paramedian artery territory, produces a thalamic dementia: apathy, poor executive function, confabulation and an amnesia that resembles Korsakoff's syndrome, in which the mediodorsal nucleus is also damaged by thiamine deficiency. Reduced mediodorsal volume and neuron number have been reported in schizophrenia, and weakened mediodorsal-prefrontal connectivity is one of the more consistent imaging findings in the disorder. The prefrontal leucotomies of the mid-twentieth century worked by cutting this thalamic radiation; Egas Moniz received the 1949 Nobel Prize for the procedure, which produced apathy and personality change along with any calming effect. Anterior capsulotomy for refractory obsessive-compulsive disorder targets the same fibres more selectively.",
+"facts": [
+"Rose and Woolsey proposed in 1948 that prefrontal cortex be defined as the projection field of the mediodorsal nucleus, a definition still used across species.",
+"The mediodorsal nucleus is disproportionately enlarged in humans and apes compared with monkeys, in step with prefrontal expansion.",
+"Corticothalamic feedback to the mediodorsal nucleus outnumbers thalamocortical fibres by roughly an order of magnitude.",
+"Deep brain stimulation of the anterior limb of the internal capsule, which carries this radiation, is an approved treatment for severe obsessive-compulsive disorder."
+],
+"missing": "The internal capsule is represented by the anterior thalamic radiation mesh, and the orbitofrontal and cingulate terminals of the nucleus are not drawn separately.",
+"refs": [
+{
+"title": "The mediodorsal thalamus as a higher order thalamic relay nucleus important for learning and decision-making",
+"authors": "Mitchell AS",
+"year": 2015,
+"pmid": "25757689"
+},
+{
+"title": "The Mediodorsal Thalamus: An Essential Partner of the Prefrontal Cortex for Cognition",
+"authors": "Parnaudeau S et al.",
+"year": 2018,
+"pmid": "29275841"
+}
+]
+},
+{
+"name": "Corticostriatal associative loop (prefrontal-caudate)",
+"system": "Basal ganglia",
+"stations": [
+"Rostral middle frontal gyrus",
+"Corticostriatal tract (anterior)",
+"Caudate nucleus",
+"Globus pallidus internal",
+"Mediodorsal nucleus",
+"Rostral middle frontal gyrus"
+],
+"cross": [],
+"summary": "Dorsolateral prefrontal cortex projects through the anterior corticostriatal fibres to the head of the caudate nucleus, which drives the dorsomedial internal pallidum and substantia nigra pars reticulata; these return the signal through the mediodorsal and ventral anterior thalamus to the same prefrontal cortex. It is the cognitive counterpart of the motor loop through the putamen described by Alexander, DeLong and Strick.",
+"function": "The basal ganglia run several parallel loops that share one architecture but serve different cortical territories: motor cortex through the putamen (superior corticostriatal tract), prefrontal cortex through the caudate head (anterior tract), and temporal and parietal cortex through the caudate body and tail (posterior tract), with the limbic loop through the accumbens. The associative loop selects among competing thoughts and strategies the way the motor loop selects among movements, supporting working memory updating, set-shifting, planning and the learning of stimulus-response habits from dopamine-mediated reward signals. The corticostriatal projection is glutamatergic; striatal output is GABAergic and inhibits the pallidum, which in turn releases the thalamus. Haber showed that the loops are not fully closed: prefrontal projections spill into neighbouring striatal territories, letting reward information influence motor selection in a spiral toward the motor loop.",
+"lesion": "Caudate damage, from the anterior cerebral or lenticulostriate arteries, produces abulia and executive dysfunction that mimic frontal lobe lesions, and can cause a frontal-type behavioural change with intact strength. Huntington's disease strikes the caudate first and its early symptoms are cognitive and psychiatric, not choreic. Obsessive-compulsive disorder shows overactivity in the orbitofrontal-caudate loop on imaging, and cutting or stimulating the loop (capsulotomy, deep brain stimulation of the anterior capsule or ventral striatum) relieves severe cases. Parkinson's disease impairs the loop when dopamine loss spreads to the caudate, causing the slowed thinking and impaired set-shifting that go with the motor signs. Tourette's syndrome and attention-deficit disorder have both been linked to altered caudate volume and corticostriatal connectivity.",
+"facts": [
+"Alexander, DeLong and Strick's 1986 paper defined five parallel cortico-basal ganglia-thalamocortical loops, a framework that still organises the field.",
+"Neurons in the caudate head fire in anticipation of reward and their responses shift with learning, an early demonstration that the basal ganglia compute value.",
+"In Huntington's disease the caudate head can shrink until the frontal horns of the lateral ventricles take on a boxcar shape on MRI.",
+"Individual striatal projection neurons integrate input from thousands of cortical axons, and each cortical axon contacts few striatal neurons, making the striatum a massive convergence zone."
+],
+"missing": "The substantia nigra pars reticulata, which shares the output role with the internal pallidum, and the ventral anterior thalamic nucleus are not drawn on this loop.",
+"refs": [
+{
+"title": "Parallel organization of functionally segregated circuits linking basal ganglia and cortex",
+"authors": "Alexander GE et al.",
+"year": 1986,
+"pmid": "3085570"
+},
+{
+"title": "Corticostriatal circuitry",
+"authors": "Haber SN",
+"year": 2016,
+"pmid": "27069376"
 }
 ]
 }

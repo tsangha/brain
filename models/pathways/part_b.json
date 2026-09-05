@@ -1,0 +1,170 @@
+[
+ {
+  "name": "Uncinate fasciculus",
+  "system": "Limbic",
+  "stations": [
+   "Temporal pole",
+   "Amygdaloid body",
+   "Uncinate fasciculus",
+   "Lateral orbitofrontal cortex"
+  ],
+  "cross": [],
+  "summary": "A short, hook-shaped bundle that curls around the stem of the lateral fissure to join the anterior temporal lobe (temporal pole, amygdala and the entorhinal and perirhinal region) with the orbitofrontal cortex and frontal pole. Fibres run in both directions, so it is the main direct channel between temporal-lobe memory and emotion circuits and the frontal areas that assign value and choose actions.",
+  "function": "The tract lets frontal decision circuits consult what the anterior temporal lobe knows: who a person is, what an object has meant in the past, and how a situation felt. Its temporal end contributes person-specific and socio-emotional knowledge and amygdalar signals, while its orbitofrontal end weighs reward and punishment. Integrity of the bundle predicts performance on tasks that pair a name with a face, on reversal learning (changing a choice when the payoff changes) and on tests of social conduct, and its slow maturation, still rising in diffusion measures into the third decade, parallels the late development of judgement and impulse control. Like other cortical association bundles it is glutamatergic and carries no single classical neuromodulator.",
+  "lesion": "It is rarely destroyed alone, so its role is inferred from surgery, epilepsy and degeneration. Left anterior temporal lobectomy for epilepsy, which cuts the temporal end, characteristically worsens recall of proper names and name-face associations while leaving general language intact. In semantic dementia the bundle degenerates on both sides, worse on the left, alongside the loss of word and object meaning; in the behavioural variant of frontotemporal dementia its loss accompanies disinhibition and socially inappropriate conduct. Reduced microstructural integrity has been reported in antisocial and psychopathic groups, but these are group-level correlations rather than a defined syndrome. Electrical stimulation of the left tract during awake surgery seldom disturbs language, and it can be resected with few lasting deficits, which is usually attributed to a parallel route through the inferior fronto-occipital fasciculus.",
+  "facts": [
+   "It was one of the first association bundles ever described, by Johann Christian Reil in the early nineteenth century; its name means hooked.",
+   "Post-mortem fibre counts found roughly a quarter more axons in the right uncinate than the left, whereas imaging studies of asymmetry disagree with one another.",
+   "It is among the last white-matter tracts to mature: diffusion measures continue to change past the age of 30, later than almost any other bundle.",
+   "It runs through the temporal stem, the narrow isthmus of white matter that also carries the inferior fronto-occipital fasciculus and the anterior commissure, so a single small lesion there disconnects several systems at once.",
+   "In monkeys, removing the anterior temporal lobe (the Kluver-Bucy preparation) removes the temporal end of this bundle, and the animals lose the ability to attach emotional significance to what they see."
+  ],
+  "missing": "",
+  "refs": [
+   {
+    "title": "Dissecting the uncinate fasciculus: disorders, controversies and a hypothesis",
+    "authors": "Von Der Heide RJ et al.",
+    "year": 2013,
+    "pmid": "23649697"
+   }
+  ]
+ },
+ {
+  "name": "Inferior longitudinal fasciculus",
+  "system": "Visual",
+  "stations": [
+   "Lateral occipital cortex",
+   "Inferior longitudinal fasciculus",
+   "Temporal pole"
+  ],
+  "cross": [],
+  "summary": "A long bundle running the length of the ventral temporal lobe, from the occipital visual cortices (lateral occipital, lingual and fusiform regions) forward to the temporal pole, amygdala and hippocampal region. It is the direct occipito-temporal highway of the ventral visual stream, carrying processed shape, face and word-form information to the areas that attach identity, meaning and emotional weight.",
+  "function": "Vision arrives at the occipital pole as edges and colours; by the time it reaches the anterior temporal lobe it has become a recognised object, a familiar face or a word. This tract carries that transformation forward, lying just lateral to the optic radiation and passing under the fusiform gyrus, where face-selective and word-selective cortex sits. The left bundle serves reading and picture naming (linking the visual word-form area to lexical and semantic regions), the right bundle serves face recognition, and both feed visual information to the amygdala and hippocampus so that a seen scene can be remembered and can move us. Fibres are glutamatergic association axons; some run the whole length while others hop between neighbouring gyri as shorter U-fibres.",
+  "lesion": "Disconnection of the occipital lobe from the anterior temporal lobe produces the classic visual recognition syndromes. Associative visual agnosia (seeing but not recognising objects) and prosopagnosia (failure to recognise faces) follow ventral occipito-temporal damage, usually right-sided or bilateral posterior cerebral artery infarcts that also involve the fusiform gyrus. Pure alexia, described by Dejerine in 1892, follows left occipito-temporal damage that isolates the word-form area, and visual hypoemotionality, in which pictures no longer evoke feeling, has been traced to bilateral damage to this bundle. Stimulation or resection of the left tract during awake surgery can produce transient anomia and reading difficulty, and its degeneration accompanies the semantic variant of primary progressive aphasia. Congenital prosopagnosia is associated with reduced microstructure of the right bundle even without any lesion.",
+  "facts": [
+   "For twenty years its very existence was doubted: monkey tracing studies in the 1980s suggested the occipito-temporal connection was only a chain of short U-fibres, until human tractography in 2003 showed a long direct bundle running alongside them.",
+   "Dejerine's 1892 case of alexia without agraphia, a man who could write but no longer read what he had written, remains the founding example of a disconnection syndrome in this territory.",
+   "Charcot-Wilbrand syndrome, the loss of the ability to revisualise images and of visual dreaming, follows damage to the same ventral occipito-temporal white matter.",
+   "The bundle lies lateral to the optic radiation in the sagittal stratum, so temporal-lobe surgery that spares vision can still disconnect recognition, and vice versa.",
+   "Individual differences in the right bundle's microstructure predict face-recognition ability in people with no brain injury at all."
+  ],
+  "missing": "",
+  "refs": [
+   {
+    "title": "Occipito-temporal connections in the human brain",
+    "authors": "Catani M et al.",
+    "year": 2003,
+    "pmid": "12821517"
+   },
+   {
+    "title": "The inferior longitudinal fasciculus: anatomy, function and surgical considerations",
+    "authors": "Zemmoura I et al.",
+    "year": 2021,
+    "pmid": "33940783"
+   }
+  ]
+ },
+ {
+  "name": "Superior longitudinal fasciculus I",
+  "system": "Association",
+  "stations": [
+   "Superior parietal lobule",
+   "Superior longitudinal fasciculus I",
+   "Superior frontal gyrus"
+  ],
+  "cross": [],
+  "summary": "The dorsal branch of the superior longitudinal fasciculus, running in the white matter of the superior parietal and superior frontal gyri, medial to the corona radiata and above the cingulum. It joins the superior parietal lobule and precuneus (body-centred space and limb position) with the superior frontal gyrus (supplementary and dorsal premotor areas and the frontal eye field) in both directions.",
+  "function": "This is the link between the parietal map of where the limbs and targets are and the frontal areas that plan reaching, grasping and eye movements. It belongs to the dorsal attention network, which directs attention voluntarily to a location, and it carries the proprioceptive and spatial updates that keep an ongoing movement on target. In monkeys the same branch joins area PE and the medial parietal cortex with areas 6, 8 and 9. Unlike the second and third branches, it is roughly symmetrical between the hemispheres, consistent with a role in bilateral limb control rather than lateralised attention. Its fibres are glutamatergic cortical association axons.",
+  "lesion": "Isolated damage is rare because the bundle lies deep beneath the paracentral and superior parietal cortex, but it is cut in parasagittal and interhemispheric surgical approaches and in strokes of the anterior and posterior cerebral artery watershed. Parieto-frontal disconnection on the left contributes to ideomotor apraxia, the inability to pantomime or copy skilled gestures despite intact strength, and bilateral dorsal parietal damage produces the optic ataxia of Balint's syndrome, in which the hand misreaches for what the eyes see. Damage in the right hemisphere adds to spatial neglect when the second branch is also involved, and the transient mutism and akinesia of the supplementary motor area syndrome after medial frontal resection partly reflects interruption of fibres arriving through this route.",
+  "facts": [
+   "The three-branch scheme of the superior longitudinal fasciculus came from tracer injections in monkeys and was only confirmed in living humans by diffusion imaging in 2005.",
+   "It is the one branch that shows no consistent left-right asymmetry, whereas the second and third branches are larger on the right in most people.",
+   "Some anatomists regard the first branch as partly overlapping the dorsal cingulum, and whether the two can be cleanly separated is still debated.",
+   "The superior longitudinal fasciculus was long equated with the arcuate fasciculus; the modern view treats the arcuate as a separate temporal-projecting bundle running underneath it."
+  ],
+  "missing": "",
+  "refs": [
+   {
+    "title": "Segmentation of subcomponents within the superior longitudinal fascicle in humans: a quantitative, in vivo, DT-MRI study",
+    "authors": "Makris N et al.",
+    "year": 2005,
+    "pmid": "15590909"
+   },
+   {
+    "title": "A lateralized brain network for visuospatial attention",
+    "authors": "Thiebaut de Schotten M et al.",
+    "year": 2011,
+    "pmid": "21926985"
+   }
+  ]
+ },
+ {
+  "name": "Superior longitudinal fasciculus II",
+  "system": "Association",
+  "stations": [
+   "Inferior parietal lobule",
+   "Superior longitudinal fasciculus II",
+   "Caudal middle frontal gyrus",
+   "Rostral middle frontal gyrus"
+  ],
+  "cross": [],
+  "summary": "The middle branch of the superior longitudinal fasciculus, lying in the white matter of the inferior parietal lobule and middle frontal gyrus, lateral to the corona radiata. It joins the angular gyrus and intraparietal region with the posterior and mid dorsolateral prefrontal cortex (areas 6, 8, 9 and 46), and carries spatial attention and working-memory signals in both directions.",
+  "function": "This bundle is the backbone of the attention system in the right hemisphere: it links the parietal areas that hold a map of salient locations with the frontal areas that hold goals and control eye movements, and it bridges the dorsal (voluntary) and ventral (stimulus-driven) attention networks. It is larger on the right in most people, and the degree of that asymmetry predicts a person's slight leftward bias when bisecting a line and how quickly they notice targets on the left. On the left it supports spatial working memory and the manipulation of information held in mind. As a cortical association bundle its axons are glutamatergic.",
+  "lesion": "Damage to the right bundle is one of the strongest predictors of persistent left hemispatial neglect, in which a patient fails to notice, eat from or dress the left side of the world despite seeing it. During awake surgery, stimulating the white matter beneath the right supramarginal and angular gyri, where this branch runs, makes patients momentarily bisect lines far to the right, and in stroke the extent of damage to this fronto-parietal white matter predicts whether neglect will still be present months later, better than the cortical lesion does. Left-sided damage produces subtler deficits in spatial working memory and contributes to limb apraxia.",
+  "facts": [
+   "The finding that a brief current applied to this white matter shifts a patient's line bisection was published in 2005 and gave direct evidence that spatial awareness depends on a parieto-frontal tract, not just on cortex.",
+   "The rightward asymmetry of this branch is the best-supported anatomical explanation for the right hemisphere's dominance in spatial attention.",
+   "Neglect after stroke is now understood as a disconnection syndrome as much as a cortical one: patients whose fronto-parietal white matter is spared recover far better.",
+   "In the monkey the corresponding branch links the caudal inferior parietal lobule with areas 6, 8 and 46, the same regions the human tract reaches."
+  ],
+  "missing": "",
+  "refs": [
+   {
+    "title": "A lateralized brain network for visuospatial attention",
+    "authors": "Thiebaut de Schotten M et al.",
+    "year": 2011,
+    "pmid": "21926985"
+   },
+   {
+    "title": "Segmentation of subcomponents within the superior longitudinal fascicle in humans: a quantitative, in vivo, DT-MRI study",
+    "authors": "Makris N et al.",
+    "year": 2005,
+    "pmid": "15590909"
+   }
+  ]
+ },
+ {
+  "name": "Superior longitudinal fasciculus III",
+  "system": "Association",
+  "stations": [
+   "Supramarginal gyrus",
+   "Superior longitudinal fasciculus III",
+   "Pars opercularis"
+  ],
+  "cross": [],
+  "summary": "The ventral branch of the superior longitudinal fasciculus, running through the white matter of the frontoparietal operculum just above the insula. It joins the supramarginal gyrus and the parietal operculum with the ventral premotor cortex and the pars opercularis of the inferior frontal gyrus, and corresponds to the anterior indirect segment of the arcuate in the three-segment model of the language network.",
+  "function": "This is the tract of the mouth and the hand. On the left it closes the phonological loop: the supramarginal gyrus holds a string of speech sounds while the inferior frontal and premotor cortex rehearse and articulate them, which is how we repeat an unfamiliar word or keep a phone number in mind. It also carries somatosensory feedback from the face and hand to the motor areas that shape articulation and grasp, and links parietal representations of tools and gestures with frontal action plans, the human counterpart of the monkey's parieto-premotor mirror circuit. On the right it forms part of the ventral attention network that reorients attention to unexpected events. Its fibres are glutamatergic association axons.",
+  "lesion": "Left-sided damage is the modern candidate for conduction aphasia: fluent speech and good comprehension, but poor repetition with phonemic errors and word-finding pauses, classically after infarcts of the supramarginal gyrus and underlying white matter. Electrical stimulation of this branch during awake surgery halts articulation or produces anarthria, and left parieto-premotor disconnection contributes to ideomotor apraxia. Right-sided damage adds to spatial neglect, particularly its motor and personal components, when the second branch is also injured.",
+  "facts": [
+   "In the three-segment model of the arcuate published in 2005, this branch is the anterior indirect segment, connecting Geschwind's territory in the inferior parietal lobule to Broca's area.",
+   "It is the most right-lateralised of the three branches in volume, even though its best-known role, repetition of speech, is a left-hemisphere function.",
+   "The phonological loop that Baddeley proposed in working-memory theory has a plausible anatomical substrate in exactly this parietal-to-frontal link.",
+   "Its monkey homologue joins areas PF and PFG with ventral premotor area F5, where mirror neurons were first recorded."
+  ],
+  "missing": "",
+  "refs": [
+   {
+    "title": "Segmentation of subcomponents within the superior longitudinal fascicle in humans: a quantitative, in vivo, DT-MRI study",
+    "authors": "Makris N et al.",
+    "year": 2005,
+    "pmid": "15590909"
+   },
+   {
+    "title": "A lateralized brain network for visuospatial attention",
+    "authors": "Thiebaut de Schotten M et al.",
+    "year": 2011,
+    "pmid": "21926985"
+   }
+  ]
+ }
+]
