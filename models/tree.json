@@ -1,0 +1,3069 @@
+{
+"name": "All",
+"children": [
+{
+"name": "Cardiovascular system",
+"children": [
+{
+"name": "Arteries",
+"children": [
+{
+"name": "Aorta",
+"children": [
+{
+"name": "Anterior cerebral artery",
+"ids": [
+13,
+14
+],
+"cat": "arteries",
+"sides": {
+"left": 13,
+"right": 14
+}
+},
+{
+"name": "Callosomarginal artery",
+"ids": [
+47,
+48
+],
+"cat": "arteries",
+"sides": {
+"left": 47,
+"right": 48
+}
+},
+{
+"name": "Distal lateral striate branches",
+"ids": [
+99,
+100
+],
+"cat": "arteries",
+"sides": {
+"left": 99,
+"right": 100
+}
+},
+{
+"name": "Frontal branches of callosomarginal artery",
+"ids": [
+112,
+113
+],
+"cat": "arteries",
+"sides": {
+"left": 112,
+"right": 113
+}
+},
+{
+"name": "Insular branches of middle cerebral artery (M2)",
+"ids": [
+147
+],
+"cat": "arteries",
+"sides": {
+"right": 147
+}
+},
+{
+"name": "Insular branches of middle cerebral artery (M2-segment)",
+"ids": [
+148
+],
+"cat": "arteries",
+"sides": {
+"left": 148
+}
+},
+{
+"name": "Internal carotid artery",
+"ids": [
+149,
+150
+],
+"cat": "arteries",
+"sides": {
+"left": 149,
+"right": 150
+}
+},
+{
+"name": "Middle cerebral artery (M1-segment)",
+"ids": [
+204,
+205
+],
+"cat": "arteries",
+"sides": {
+"left": 204,
+"right": 205
+}
+},
+{
+"name": "Middle cerebral artery (M3 segment)",
+"ids": [
+206
+],
+"cat": "arteries",
+"sides": {
+"left": 206
+}
+},
+{
+"name": "Middle cerebral artery (M3-segment)",
+"ids": [
+207
+],
+"cat": "arteries",
+"sides": {
+"right": 207
+}
+},
+{
+"name": "Ophthalmic artery",
+"ids": [
+237,
+238
+],
+"cat": "arteries",
+"sides": {
+"left": 237,
+"right": 238
+}
+},
+{
+"name": "Orbitofrontal branches of anterior cerebral artery",
+"ids": [
+259,
+260
+],
+"cat": "arteries",
+"sides": {
+"left": 259,
+"right": 260
+}
+},
+{
+"name": "Parietal branches of middle cerebral artery",
+"ids": [
+263,
+264
+],
+"cat": "arteries",
+"sides": {
+"left": 263,
+"right": 264
+}
+},
+{
+"name": "Pericallosal artery",
+"ids": [
+267,
+268
+],
+"cat": "arteries",
+"sides": {
+"left": 267,
+"right": 268
+}
+},
+{
+"name": "Proximal lateral striate branches",
+"ids": [
+323,
+324
+],
+"cat": "arteries",
+"sides": {
+"left": 323,
+"right": 324
+}
+},
+{
+"name": "Temporal branches of middle cerebral artery",
+"ids": [
+388,
+389
+],
+"cat": "arteries",
+"sides": {
+"left": 388,
+"right": 389
+}
+}
+]
+},
+{
+"name": "Subclavian artery",
+"children": [
+{
+"name": "Anterior inferior cerebellar artery",
+"ids": [
+21,
+22
+],
+"cat": "arteries",
+"sides": {
+"left": 21,
+"right": 22
+}
+},
+{
+"name": "Basilar artery",
+"ids": [
+37
+],
+"cat": "arteries",
+"sides": {
+"median": 37
+}
+},
+{
+"name": "Lateral pontine branches of basilar artery",
+"ids": [
+171,
+172
+],
+"cat": "arteries",
+"sides": {
+"left": 171,
+"right": 172
+}
+},
+{
+"name": "Medial pontine branches of basilar artery",
+"ids": [
+192,
+193
+],
+"cat": "arteries",
+"sides": {
+"left": 192,
+"right": 193
+}
+},
+{
+"name": "Posterior cerebral artery",
+"ids": [
+271,
+272
+],
+"cat": "arteries",
+"sides": {
+"left": 271,
+"right": 272
+}
+},
+{
+"name": "Posterior inferior cerebellar artery",
+"ids": [
+280,
+281
+],
+"cat": "arteries",
+"sides": {
+"left": 280,
+"right": 281
+}
+},
+{
+"name": "Superior cerebellar artery",
+"ids": [
+350,
+351
+],
+"cat": "arteries",
+"sides": {
+"left": 350,
+"right": 351
+}
+},
+{
+"name": "Vertebral artery",
+"ids": [
+427,
+428
+],
+"cat": "arteries",
+"sides": {
+"left": 427,
+"right": 428
+}
+}
+]
+},
+{
+"name": "Anterior communicating artery",
+"ids": [
+16
+],
+"cat": "arteries",
+"sides": {
+"median": 16
+}
+},
+{
+"name": "Anterior spinal artery",
+"ids": [
+30,
+31
+],
+"cat": "arteries",
+"sides": {
+"left": 30,
+"right": 31
+}
+},
+{
+"name": "Posterior communicating artery",
+"ids": [
+274,
+275
+],
+"cat": "arteries",
+"sides": {
+"left": 274,
+"right": 275
+}
+}
+]
+},
+{
+"name": "Systemic veins",
+"children": [
+{
+"name": "Anterior intercavernous sinus",
+"ids": [
+23
+],
+"cat": "veins_sinuses",
+"sides": {
+"median": 23
+}
+},
+{
+"name": "Basilar venous plexus",
+"ids": [
+38
+],
+"cat": "veins_sinuses",
+"sides": {
+"median": 38
+}
+},
+{
+"name": "Cavernous sinus",
+"ids": [
+51,
+52
+],
+"cat": "veins_sinuses",
+"sides": {
+"left": 51,
+"right": 52
+}
+},
+{
+"name": "Inferior petrosal sinus",
+"ids": [
+138,
+139
+],
+"cat": "veins_sinuses",
+"sides": {
+"left": 138,
+"right": 139
+}
+},
+{
+"name": "Inferior sagittal sinus",
+"ids": [
+140
+],
+"cat": "veins_sinuses",
+"sides": {
+"median": 140
+}
+},
+{
+"name": "Occipital sinus",
+"ids": [
+228
+],
+"cat": "veins_sinuses",
+"sides": {
+"median": 228
+}
+},
+{
+"name": "Posterior intercavernous sinus",
+"ids": [
+316
+],
+"cat": "veins_sinuses",
+"sides": {
+"median": 316
+}
+},
+{
+"name": "Sigmoid sinus",
+"ids": [
+333,
+334
+],
+"cat": "veins_sinuses",
+"sides": {
+"left": 333,
+"right": 334
+}
+},
+{
+"name": "Straight sinus",
+"ids": [
+337
+],
+"cat": "veins_sinuses",
+"sides": {
+"median": 337
+}
+},
+{
+"name": "Superior petrosal sinus",
+"ids": [
+373,
+374
+],
+"cat": "veins_sinuses",
+"sides": {
+"left": 373,
+"right": 374
+}
+},
+{
+"name": "Superior sagittal sinus",
+"ids": [
+375
+],
+"cat": "veins_sinuses",
+"sides": {
+"median": 375
+}
+},
+{
+"name": "Transverse sinus",
+"ids": [
+403,
+404
+],
+"cat": "veins_sinuses",
+"sides": {
+"left": 403,
+"right": 404
+}
+}
+]
+}
+]
+},
+{
+"name": "Nervous system",
+"children": [
+{
+"name": "Central nervous system",
+"children": [
+{
+"name": "Brain",
+"children": [
+{
+"name": "Brainstem",
+"children": [
+{
+"name": "Medulla oblongata",
+"children": [
+{
+"name": "Olive",
+"ids": [
+235,
+236
+],
+"cat": "brainstem",
+"sides": {
+"left": 235,
+"right": 236
+}
+},
+{
+"name": "Pyramid of medulla oblongata",
+"ids": [
+327,
+328
+],
+"cat": "brainstem",
+"sides": {
+"left": 327,
+"right": 328
+}
+}
+]
+},
+{
+"name": "Midbrain",
+"children": [
+{
+"name": "Central mesencephalic structures",
+"children": [
+{
+"name": "Aqueduct of midbrain",
+"ids": [
+34
+],
+"cat": "brainstem",
+"sides": {
+"median": 34
+}
+}
+]
+},
+{
+"name": "Cerebral peduncle",
+"children": [
+{
+"name": "Oculomotor complex",
+"children": [
+{
+"name": "Accessory nucleus of oculomotor nerve",
+"ids": [
+6,
+7
+],
+"cat": "brainstem",
+"sides": {
+"left": 6,
+"right": 7
+}
+},
+{
+"name": "Nucleus of oculomotor nerve",
+"ids": [
+224,
+225
+],
+"cat": "brainstem",
+"sides": {
+"left": 224,
+"right": 225
+}
+}
+]
+},
+{
+"name": "Red nucleus",
+"ids": [
+292,
+293
+],
+"cat": "brainstem",
+"sides": {
+"left": 292,
+"right": 293
+}
+}
+]
+},
+{
+"name": "Tectum of midbrain",
+"children": [
+{
+"name": "Inferior colliculus",
+"ids": [
+130,
+131
+],
+"cat": "brainstem",
+"sides": {
+"left": 130,
+"right": 131
+}
+},
+{
+"name": "Superior colliculus",
+"ids": [
+357,
+358
+],
+"cat": "brainstem",
+"sides": {
+"left": 357,
+"right": 358
+}
+}
+]
+},
+{
+"name": "Interpeduncular fossa",
+"ids": [
+151,
+152
+],
+"cat": "brainstem",
+"sides": {
+"left": 151,
+"right": 152
+}
+}
+]
+},
+{
+"name": "Pons",
+"children": [
+{
+"name": "Motor nucleus of facial nerve",
+"ids": [
+214,
+215
+],
+"cat": "brainstem",
+"sides": {
+"left": 214,
+"right": 215
+}
+},
+{
+"name": "Nucleus of abducens nerve",
+"ids": [
+222,
+223
+],
+"cat": "brainstem",
+"sides": {
+"left": 222,
+"right": 223
+}
+},
+{
+"name": "Superior salivatory nucleus",
+"ids": [
+376,
+377
+],
+"cat": "brainstem",
+"sides": {
+"left": 376,
+"right": 377
+}
+},
+{
+"name": "Vestibular nuclei",
+"ids": [
+431,
+432
+],
+"cat": "brainstem",
+"sides": {
+"left": 431,
+"right": 432
+}
+}
+]
+},
+{
+"name": "Medulla oblongata",
+"ids": [
+196
+],
+"cat": "brainstem",
+"sides": {
+"left": 196
+}
+},
+{
+"name": "Midbrain",
+"ids": [
+201,
+202
+],
+"cat": "brainstem",
+"sides": {
+"left": 201,
+"right": 202
+}
+},
+{
+"name": "Pons",
+"ids": [
+312,
+313
+],
+"cat": "brainstem",
+"sides": {
+"left": 312,
+"right": 313
+}
+}
+]
+},
+{
+"name": "Cerebellum",
+"children": [
+{
+"name": "Cerebellar peduncles",
+"children": [
+{
+"name": "Base of peduncle",
+"ids": [
+352,
+353
+],
+"cat": "cerebellum",
+"sides": {
+"left": 352,
+"right": 353
+}
+}
+]
+},
+{
+"name": "Anterior quadrangular lobule",
+"ids": [
+28,
+29
+],
+"cat": "cerebellum",
+"sides": {
+"left": 28,
+"right": 29
+}
+},
+{
+"name": "Biventral lobule",
+"ids": [
+41,
+42
+],
+"cat": "cerebellum",
+"sides": {
+"left": 41,
+"right": 42
+}
+},
+{
+"name": "Central lobule",
+"ids": [
+53
+],
+"cat": "cerebellum",
+"sides": {
+"median": 53
+}
+},
+{
+"name": "Culmen",
+"ids": [
+93
+],
+"cat": "cerebellum",
+"sides": {
+"median": 93
+}
+},
+{
+"name": "Declive",
+"ids": [
+96
+],
+"cat": "cerebellum",
+"sides": {
+"median": 96
+}
+},
+{
+"name": "Flocculus",
+"ids": [
+104,
+105
+],
+"cat": "cerebellum",
+"sides": {
+"left": 104,
+"right": 105
+}
+},
+{
+"name": "Folium of vermis",
+"ids": [
+106
+],
+"cat": "cerebellum",
+"sides": {
+"median": 106
+}
+},
+{
+"name": "Gracile lobule",
+"ids": [
+118,
+119
+],
+"cat": "cerebellum",
+"sides": {
+"left": 118,
+"right": 119
+}
+},
+{
+"name": "Inferior semilunar lobule",
+"ids": [
+141,
+142
+],
+"cat": "cerebellum",
+"sides": {
+"left": 141,
+"right": 142
+}
+},
+{
+"name": "Lingula of cerebellum",
+"ids": [
+179
+],
+"cat": "cerebellum",
+"sides": {
+"median": 179
+}
+},
+{
+"name": "Nodule of vermis",
+"ids": [
+219
+],
+"cat": "cerebellum",
+"sides": {
+"median": 219
+}
+},
+{
+"name": "Peduncle of flocculus",
+"ids": [
+265,
+266
+],
+"cat": "cerebellum",
+"sides": {
+"left": 265,
+"right": 266
+}
+},
+{
+"name": "Posterior quadrangular lobule",
+"ids": [
+317,
+318
+],
+"cat": "cerebellum",
+"sides": {
+"left": 317,
+"right": 318
+}
+},
+{
+"name": "Pyramis of vermis",
+"ids": [
+329
+],
+"cat": "cerebellum",
+"sides": {
+"median": 329
+}
+},
+{
+"name": "Superior semilunar lobule",
+"ids": [
+378,
+379
+],
+"cat": "cerebellum",
+"sides": {
+"left": 378,
+"right": 379
+}
+},
+{
+"name": "Tonsil of cerebellum",
+"ids": [
+397,
+398
+],
+"cat": "cerebellum",
+"sides": {
+"left": 397,
+"right": 398
+}
+},
+{
+"name": "Tuber of vermis",
+"ids": [
+413
+],
+"cat": "cerebellum",
+"sides": {
+"median": 413
+}
+},
+{
+"name": "Uvula of vermis",
+"ids": [
+418
+],
+"cat": "cerebellum",
+"sides": {
+"median": 418
+}
+},
+{
+"name": "Wing of central lobule",
+"ids": [
+435,
+436
+],
+"cat": "cerebellum",
+"sides": {
+"left": 435,
+"right": 436
+}
+}
+]
+},
+{
+"name": "Cerebrum",
+"children": [
+{
+"name": "Diencephalon",
+"children": [
+{
+"name": "Endocrine glands",
+"children": [
+{
+"name": "Pituitary gland",
+"children": [
+{
+"name": "Adenohypophysis",
+"ids": [
+10
+],
+"cat": "diencephalon",
+"sides": {
+"median": 10
+}
+},
+{
+"name": "Neurohypophysis",
+"ids": [
+218
+],
+"cat": "diencephalon",
+"sides": {
+"median": 218
+}
+}
+]
+},
+{
+"name": "Pineal gland",
+"ids": [
+311
+],
+"cat": "diencephalon",
+"sides": {
+"median": 311
+}
+}
+]
+},
+{
+"name": "Hypothalamus",
+"children": [
+{
+"name": "Anterior hypothalamus",
+"ids": [
+19,
+20
+],
+"cat": "diencephalon",
+"sides": {
+"left": 19,
+"right": 20
+}
+},
+{
+"name": "Lateral hypothalamus",
+"ids": [
+163,
+164
+],
+"cat": "diencephalon",
+"sides": {
+"left": 163,
+"right": 164
+}
+},
+{
+"name": "Posterior hypothalamus",
+"ids": [
+278,
+279
+],
+"cat": "diencephalon",
+"sides": {
+"left": 278,
+"right": 279
+}
+},
+{
+"name": "Preoptic hypothalamus",
+"ids": [
+288,
+289
+],
+"cat": "diencephalon",
+"sides": {
+"left": 288,
+"right": 289
+}
+},
+{
+"name": "Tuberal hypothalamus",
+"ids": [
+414,
+415
+],
+"cat": "diencephalon",
+"sides": {
+"left": 414,
+"right": 415
+}
+}
+]
+},
+{
+"name": "Thalamus",
+"children": [
+{
+"name": "Anterior nuclei of thalamus",
+"ids": [
+24,
+25
+],
+"cat": "diencephalon",
+"sides": {
+"left": 24,
+"right": 25
+}
+},
+{
+"name": "Intralaminar and lateral posterior nuclei",
+"ids": [
+153,
+154
+],
+"cat": "diencephalon",
+"sides": {
+"left": 153,
+"right": 154
+}
+},
+{
+"name": "Mediodorsal nucleus",
+"ids": [
+194,
+195
+],
+"cat": "diencephalon",
+"sides": {
+"left": 194,
+"right": 195
+}
+},
+{
+"name": "Pulvinar",
+"ids": [
+290,
+291
+],
+"cat": "diencephalon",
+"sides": {
+"left": 290,
+"right": 291
+}
+},
+{
+"name": "Ventral anterior nucleus",
+"ids": [
+421,
+422
+],
+"cat": "diencephalon",
+"sides": {
+"left": 421,
+"right": 422
+}
+},
+{
+"name": "Ventral laterodorsal nucleus",
+"ids": [
+423,
+424
+],
+"cat": "diencephalon",
+"sides": {
+"left": 423,
+"right": 424
+}
+},
+{
+"name": "Ventral lateroventral nucleus",
+"ids": [
+425,
+426
+],
+"cat": "diencephalon",
+"sides": {
+"left": 425,
+"right": 426
+}
+}
+]
+},
+{
+"name": "White matter of diencephalon",
+"children": [
+{
+"name": "Posterior commissure",
+"ids": [
+273
+],
+"cat": "diencephalon",
+"sides": {
+"median": 273
+}
+},
+{
+"name": "Stria medullaris thalami",
+"ids": [
+338,
+339
+],
+"cat": "diencephalon",
+"sides": {
+"left": 338,
+"right": 339
+}
+}
+]
+},
+{
+"name": "Habenula",
+"ids": [
+120
+],
+"cat": "diencephalon",
+"sides": {
+"median": 120
+}
+},
+{
+"name": "Lateral geniculate body",
+"ids": [
+161,
+162
+],
+"cat": "diencephalon",
+"sides": {
+"left": 161,
+"right": 162
+}
+},
+{
+"name": "Mamillary body",
+"ids": [
+182,
+183
+],
+"cat": "diencephalon",
+"sides": {
+"left": 182,
+"right": 183
+}
+},
+{
+"name": "Medial geniculate body",
+"ids": [
+186,
+187
+],
+"cat": "diencephalon",
+"sides": {
+"left": 186,
+"right": 187
+}
+},
+{
+"name": "Optic chiasm",
+"ids": [
+241,
+242
+],
+"cat": "diencephalon",
+"sides": {
+"left": 241,
+"right": 242
+}
+},
+{
+"name": "Optic tract",
+"ids": [
+247,
+248
+],
+"cat": "diencephalon",
+"sides": {
+"left": 247,
+"right": 248
+}
+}
+]
+},
+{
+"name": "Telencephalon",
+"children": [
+{
+"name": "Basal forebrain",
+"children": [
+{
+"name": "Amygdaloid body",
+"children": [
+{
+"name": "Basolateral complex",
+"ids": [
+39,
+40
+],
+"cat": "deep_grey",
+"sides": {
+"left": 39,
+"right": 40
+}
+},
+{
+"name": "Central nucleus",
+"ids": [
+54,
+55
+],
+"cat": "deep_grey",
+"sides": {
+"left": 54,
+"right": 55
+}
+},
+{
+"name": "Corticomedial group",
+"ids": [
+77,
+78
+],
+"cat": "deep_grey",
+"sides": {
+"left": 77,
+"right": 78
+}
+},
+{
+"name": "Lateral nucleus",
+"ids": [
+165,
+166
+],
+"cat": "deep_grey",
+"sides": {
+"left": 165,
+"right": 166
+}
+}
+]
+},
+{
+"name": "Septal nuclei",
+"ids": [
+296
+],
+"cat": "deep_grey",
+"sides": {
+"median": 296
+}
+}
+]
+},
+{
+"name": "Corpus striatum",
+"children": [
+{
+"name": "Dorsal striatum",
+"children": [
+{
+"name": "Caudate nucleus",
+"ids": [
+49,
+50
+],
+"cat": "deep_grey",
+"sides": {
+"left": 49,
+"right": 50
+}
+},
+{
+"name": "Putamen",
+"ids": [
+325,
+326
+],
+"cat": "deep_grey",
+"sides": {
+"left": 325,
+"right": 326
+}
+}
+]
+},
+{
+"name": "Globus pallidus",
+"children": [
+{
+"name": "Globus pallidus external",
+"ids": [
+114,
+115
+],
+"cat": "deep_grey",
+"sides": {
+"left": 114,
+"right": 115
+}
+},
+{
+"name": "Globus pallidus internal",
+"ids": [
+116,
+117
+],
+"cat": "deep_grey",
+"sides": {
+"left": 116,
+"right": 117
+}
+},
+{
+"name": "Nucleus accumbens",
+"ids": [
+220,
+221
+],
+"cat": "deep_grey",
+"sides": {
+"left": 220,
+"right": 221
+}
+},
+{
+"name": "Substantia nigra",
+"ids": [
+344,
+345
+],
+"cat": "deep_grey",
+"sides": {
+"left": 344,
+"right": 345
+}
+},
+{
+"name": "Subthalamic nucleus",
+"ids": [
+346,
+347
+],
+"cat": "deep_grey",
+"sides": {
+"left": 346,
+"right": 347
+}
+}
+]
+}
+]
+},
+{
+"name": "Limbic lobe",
+"children": [
+{
+"name": "Limbic gyrus",
+"children": [
+{
+"name": "Cingulate gyrus (Posteroventral part)",
+"ids": [
+60,
+61
+],
+"cat": "cortex",
+"sides": {
+"left": 60,
+"right": 61
+}
+},
+{
+"name": "Cingulate gyrus and sulcus (Middle anterior part)",
+"ids": [
+62,
+63
+],
+"cat": "cortex",
+"sides": {
+"left": 62,
+"right": 63
+}
+},
+{
+"name": "Cingulate gyrus and sulcus (Middle posterior part)",
+"ids": [
+64,
+65
+],
+"cat": "cortex",
+"sides": {
+"left": 64,
+"right": 65
+}
+},
+{
+"name": "Cingulate gyrus and sulcus (Posterior dorsal part)",
+"ids": [
+66,
+67
+],
+"cat": "cortex",
+"sides": {
+"left": 66,
+"right": 67
+}
+}
+]
+},
+{
+"name": "Cingulate sulcus (Marginal part)",
+"ids": [
+68,
+69
+],
+"cat": "cortex",
+"sides": {
+"left": 68,
+"right": 69
+}
+},
+{
+"name": "Hippocampus",
+"ids": [
+122,
+123
+],
+"cat": "cortex",
+"sides": {
+"left": 122,
+"right": 123
+}
+}
+]
+},
+{
+"name": "Neo-cortex",
+"children": [
+{
+"name": "Cerebral hemisphere",
+"children": []
+},
+{
+"name": "Frontal lobe",
+"children": [
+{
+"name": "Inferior frontal gyrus",
+"children": [
+{
+"name": "Opercular part of inferior frontal gyrus",
+"ids": [
+305,
+306
+],
+"cat": "cortex",
+"sides": {
+"left": 305,
+"right": 306
+}
+},
+{
+"name": "Orbital part of inferior frontal gyrus",
+"ids": [
+253,
+254
+],
+"cat": "cortex",
+"sides": {
+"left": 253,
+"right": 254
+}
+},
+{
+"name": "Triangular part of inferior frontal gyrus",
+"ids": [
+407,
+408
+],
+"cat": "cortex",
+"sides": {
+"left": 407,
+"right": 408
+}
+}
+]
+},
+{
+"name": "Inferior frontal sulcus",
+"ids": [
+297,
+298
+],
+"cat": "cortex",
+"sides": {
+"left": 297,
+"right": 298
+}
+},
+{
+"name": "Lat Fis-ant-Horizont",
+"ids": [
+155,
+156
+],
+"cat": "cortex",
+"sides": {
+"left": 155,
+"right": 156
+}
+},
+{
+"name": "Lat Fis-ant-Vertical",
+"ids": [
+157,
+158
+],
+"cat": "cortex",
+"sides": {
+"left": 157,
+"right": 158
+}
+},
+{
+"name": "Middle frontal gyrus",
+"ids": [
+208,
+209
+],
+"cat": "cortex",
+"sides": {
+"left": 208,
+"right": 209
+}
+},
+{
+"name": "Olfactory sulcus",
+"ids": [
+303,
+304
+],
+"cat": "cortex",
+"sides": {
+"left": 303,
+"right": 304
+}
+},
+{
+"name": "Orbital gyri",
+"ids": [
+251,
+252
+],
+"cat": "cortex",
+"sides": {
+"left": 251,
+"right": 252
+}
+},
+{
+"name": "Orbital gyri (Frontomarginal gyrus and sulcus)",
+"ids": [
+249,
+250
+],
+"cat": "cortex",
+"sides": {
+"left": 249,
+"right": 250
+}
+},
+{
+"name": "Orbital sulci (H-shaped orbital sulci)",
+"ids": [
+255,
+256
+],
+"cat": "cortex",
+"sides": {
+"left": 255,
+"right": 256
+}
+},
+{
+"name": "Orbital sulci (Lateral Orbital sulcus)",
+"ids": [
+257,
+258
+],
+"cat": "cortex",
+"sides": {
+"left": 257,
+"right": 258
+}
+},
+{
+"name": "Paracentral gyrus and sulcus",
+"ids": [
+261,
+262
+],
+"cat": "cortex",
+"sides": {
+"left": 261,
+"right": 262
+}
+},
+{
+"name": "Paracentral sulcus",
+"ids": [
+307,
+308
+],
+"cat": "cortex",
+"sides": {
+"left": 307,
+"right": 308
+}
+},
+{
+"name": "Precentral gyrus",
+"ids": [
+284,
+285
+],
+"cat": "cortex",
+"sides": {
+"left": 284,
+"right": 285
+}
+},
+{
+"name": "Precentral sulcus (Superior part)",
+"ids": [
+321,
+322
+],
+"cat": "cortex",
+"sides": {
+"left": 321,
+"right": 322
+}
+},
+{
+"name": "Precentral sulcus (inferior part)",
+"ids": [
+319,
+320
+],
+"cat": "cortex",
+"sides": {
+"left": 319,
+"right": 320
+}
+},
+{
+"name": "Straight gyrus (Gyrus rectus)",
+"ids": [
+335,
+336
+],
+"cat": "cortex",
+"sides": {
+"left": 335,
+"right": 336
+}
+},
+{
+"name": "Superior frontal gyrus",
+"ids": [
+359,
+360
+],
+"cat": "cortex",
+"sides": {
+"left": 359,
+"right": 360
+}
+},
+{
+"name": "Superior frontal sulcus",
+"ids": [
+361,
+362
+],
+"cat": "cortex",
+"sides": {
+"left": 361,
+"right": 362
+}
+},
+{
+"name": "Transverse frontopolar gyrus and sulcus",
+"ids": [
+399,
+400
+],
+"cat": "cortex",
+"sides": {
+"left": 399,
+"right": 400
+}
+}
+]
+},
+{
+"name": "Insula",
+"children": [
+{
+"name": "Insula (Subcentral gyrus and ant. and post. sulci)",
+"ids": [
+145,
+146
+],
+"cat": "cortex",
+"sides": {
+"left": 145,
+"right": 146
+}
+}
+]
+},
+{
+"name": "Interlobular sulci",
+"children": [
+{
+"name": "Anterior occipital sulcus",
+"ids": [
+26,
+27
+],
+"cat": "cortex",
+"sides": {
+"left": 26,
+"right": 27
+}
+},
+{
+"name": "Central sulcus",
+"ids": [
+56,
+57
+],
+"cat": "cortex",
+"sides": {
+"left": 56,
+"right": 57
+}
+},
+{
+"name": "Circular sulcus of insula",
+"ids": [
+70,
+71
+],
+"cat": "cortex",
+"sides": {
+"left": 70,
+"right": 71
+}
+},
+{
+"name": "Collateral sulcus",
+"ids": [
+72,
+73
+],
+"cat": "cortex",
+"sides": {
+"left": 72,
+"right": 73
+}
+},
+{
+"name": "Lat Fis-post",
+"ids": [
+159,
+160
+],
+"cat": "cortex",
+"sides": {
+"left": 159,
+"right": 160
+}
+},
+{
+"name": "Parieto-occipital sulcus",
+"ids": [
+309,
+310
+],
+"cat": "cortex",
+"sides": {
+"left": 309,
+"right": 310
+}
+},
+{
+"name": "Subparietal sulcus",
+"ids": [
+342,
+343
+],
+"cat": "cortex",
+"sides": {
+"left": 342,
+"right": 343
+}
+},
+{
+"name": "Sulcus interm prim-Jensen",
+"ids": [
+348,
+349
+],
+"cat": "cortex",
+"sides": {
+"left": 348,
+"right": 349
+}
+}
+]
+},
+{
+"name": "Occipital lobe",
+"children": [
+{
+"name": "Calcarine sulcus",
+"ids": [
+45,
+46
+],
+"cat": "cortex",
+"sides": {
+"left": 45,
+"right": 46
+}
+},
+{
+"name": "Cuneus",
+"ids": [
+94,
+95
+],
+"cat": "cortex",
+"sides": {
+"left": 94,
+"right": 95
+}
+},
+{
+"name": "Inferior occipital gyrus and sulcus",
+"ids": [
+136,
+137
+],
+"cat": "cortex",
+"sides": {
+"left": 136,
+"right": 137
+}
+},
+{
+"name": "Lateral occipital gyrus (Middle occipital gyrus)",
+"ids": [
+167,
+168
+],
+"cat": "cortex",
+"sides": {
+"left": 167,
+"right": 168
+}
+},
+{
+"name": "Lingual gyrus",
+"ids": [
+175,
+176
+],
+"cat": "cortex",
+"sides": {
+"left": 175,
+"right": 176
+}
+},
+{
+"name": "Lunate sulcus",
+"ids": [
+180,
+181
+],
+"cat": "cortex",
+"sides": {
+"left": 180,
+"right": 181
+}
+},
+{
+"name": "Occipital pole",
+"ids": [
+226,
+227
+],
+"cat": "cortex",
+"sides": {
+"left": 226,
+"right": 227
+}
+},
+{
+"name": "Superior occipital gyri",
+"ids": [
+369,
+370
+],
+"cat": "cortex",
+"sides": {
+"left": 369,
+"right": 370
+}
+},
+{
+"name": "Transverse occipital sulcus",
+"ids": [
+401,
+402
+],
+"cat": "cortex",
+"sides": {
+"left": 401,
+"right": 402
+}
+}
+]
+},
+{
+"name": "Parietal lobe",
+"children": [
+{
+"name": "Inferior parietal lobe",
+"children": [
+{
+"name": "Angular gyrus",
+"ids": [
+11,
+12
+],
+"cat": "cortex",
+"sides": {
+"left": 11,
+"right": 12
+}
+},
+{
+"name": "Supramarginal gyrus",
+"ids": [
+386,
+387
+],
+"cat": "cortex",
+"sides": {
+"left": 386,
+"right": 387
+}
+}
+]
+},
+{
+"name": "Intraparietal sulcus",
+"ids": [
+301,
+302
+],
+"cat": "cortex",
+"sides": {
+"left": 301,
+"right": 302
+}
+},
+{
+"name": "Postcentral gyrus",
+"ids": [
+269,
+270
+],
+"cat": "cortex",
+"sides": {
+"left": 269,
+"right": 270
+}
+},
+{
+"name": "Postcentral sulcus",
+"ids": [
+314,
+315
+],
+"cat": "cortex",
+"sides": {
+"left": 314,
+"right": 315
+}
+},
+{
+"name": "Precuneus",
+"ids": [
+286,
+287
+],
+"cat": "cortex",
+"sides": {
+"left": 286,
+"right": 287
+}
+},
+{
+"name": "Superior parietal lobule",
+"ids": [
+371,
+372
+],
+"cat": "cortex",
+"sides": {
+"left": 371,
+"right": 372
+}
+}
+]
+},
+{
+"name": "Temporal lobe",
+"children": [
+{
+"name": "Occipitotemporal gyri",
+"children": [
+{
+"name": "Lateral occipitotemporal gyrus",
+"ids": [
+169,
+170
+],
+"cat": "cortex",
+"sides": {
+"left": 169,
+"right": 170
+}
+},
+{
+"name": "Medial occipitotemporal gyrus (Parahippocampal)",
+"ids": [
+190,
+191
+],
+"cat": "cortex",
+"sides": {
+"left": 190,
+"right": 191
+}
+}
+]
+},
+{
+"name": "Superior temporal gyrus",
+"children": [
+{
+"name": "Superior temporal gyrus (Lateral part)",
+"ids": [
+380,
+381
+],
+"cat": "cortex",
+"sides": {
+"left": 380,
+"right": 381
+}
+},
+{
+"name": "Temporal plane",
+"ids": [
+390,
+391
+],
+"cat": "cortex",
+"sides": {
+"left": 390,
+"right": 391
+}
+},
+{
+"name": "Transverse temporal gyri",
+"ids": [
+405,
+406
+],
+"cat": "cortex",
+"sides": {
+"left": 405,
+"right": 406
+}
+}
+]
+},
+{
+"name": "Inferior temporal gyrus",
+"ids": [
+143,
+144
+],
+"cat": "cortex",
+"sides": {
+"left": 143,
+"right": 144
+}
+},
+{
+"name": "Inferior temporal sulcus",
+"ids": [
+299,
+300
+],
+"cat": "cortex",
+"sides": {
+"left": 299,
+"right": 300
+}
+},
+{
+"name": "Middle temporal gyrus",
+"ids": [
+212,
+213
+],
+"cat": "cortex",
+"sides": {
+"left": 212,
+"right": 213
+}
+},
+{
+"name": "Occipitotemporal sulcus (Lateral part)",
+"ids": [
+229,
+230
+],
+"cat": "cortex",
+"sides": {
+"left": 229,
+"right": 230
+}
+},
+{
+"name": "Superior temporal sulcus",
+"ids": [
+382,
+383
+],
+"cat": "cortex",
+"sides": {
+"left": 382,
+"right": 383
+}
+},
+{
+"name": "Temporal pole",
+"ids": [
+392,
+393
+],
+"cat": "cortex",
+"sides": {
+"left": 392,
+"right": 393
+}
+}
+]
+},
+{
+"name": "Posterior transverse collateral sulcus",
+"ids": [
+0,
+1
+],
+"cat": "cortex",
+"sides": {
+"left": 0,
+"right": 1
+}
+}
+]
+},
+{
+"name": "White matter of telencephalon",
+"children": [
+{
+"name": "Commissural fibres of telencephalon",
+"children": [
+{
+"name": "Anterior commissure",
+"ids": [
+15
+],
+"cat": "white_matter",
+"sides": {
+"median": 15
+}
+},
+{
+"name": "Corpus callosum",
+"ids": [
+74
+],
+"cat": "white_matter",
+"sides": {
+"median": 74
+}
+},
+{
+"name": "Hippocampal commissure",
+"ids": [
+121
+],
+"cat": "white_matter",
+"sides": {
+"median": 121
+}
+}
+]
+},
+{
+"name": "Projection fibers of telencephalon",
+"children": [
+{
+"name": "Fornix",
+"ids": [
+107,
+108
+],
+"cat": "white_matter",
+"sides": {
+"left": 107,
+"right": 108
+}
+}
+]
+},
+{
+"name": "Stria terminalis",
+"ids": [
+340,
+341
+],
+"cat": "white_matter",
+"sides": {
+"left": 340,
+"right": 341
+}
+}
+]
+},
+{
+"name": "White-matter tracts",
+"children": [
+{
+"name": "Acoustic radiation",
+"ids": [
+8,
+9
+],
+"cat": "tracts",
+"sides": {
+"left": 8,
+"right": 9
+}
+},
+{
+"name": "Anterior thalamic radiation",
+"ids": [
+32,
+33
+],
+"cat": "tracts",
+"sides": {
+"left": 32,
+"right": 33
+}
+},
+{
+"name": "Arcuate fasciculus",
+"ids": [
+35,
+36
+],
+"cat": "tracts",
+"sides": {
+"left": 35,
+"right": 36
+}
+},
+{
+"name": "Corticobulbar tract",
+"ids": [
+75,
+76
+],
+"cat": "tracts",
+"sides": {
+"left": 75,
+"right": 76
+}
+},
+{
+"name": "Corticopontine tract (frontal)",
+"ids": [
+79,
+80
+],
+"cat": "tracts",
+"sides": {
+"left": 79,
+"right": 80
+}
+},
+{
+"name": "Corticopontine tract (occipital)",
+"ids": [
+81,
+82
+],
+"cat": "tracts",
+"sides": {
+"left": 81,
+"right": 82
+}
+},
+{
+"name": "Corticopontine tract (parietal)",
+"ids": [
+83,
+84
+],
+"cat": "tracts",
+"sides": {
+"left": 83,
+"right": 84
+}
+},
+{
+"name": "Corticospinal tract",
+"ids": [
+85,
+86
+],
+"cat": "tracts",
+"sides": {
+"left": 85,
+"right": 86
+}
+},
+{
+"name": "Corticostriatal tract (anterior)",
+"ids": [
+87,
+88
+],
+"cat": "tracts",
+"sides": {
+"left": 87,
+"right": 88
+}
+},
+{
+"name": "Corticostriatal tract (posterior)",
+"ids": [
+89,
+90
+],
+"cat": "tracts",
+"sides": {
+"left": 89,
+"right": 90
+}
+},
+{
+"name": "Corticostriatal tract (superior)",
+"ids": [
+91,
+92
+],
+"cat": "tracts",
+"sides": {
+"left": 91,
+"right": 92
+}
+},
+{
+"name": "Dentatorubrothalamic tract",
+"ids": [
+97,
+98
+],
+"cat": "tracts",
+"sides": {
+"left": 97,
+"right": 98
+}
+},
+{
+"name": "Frontal aslant tract",
+"ids": [
+110,
+111
+],
+"cat": "tracts",
+"sides": {
+"left": 110,
+"right": 111
+}
+},
+{
+"name": "Inferior cerebellar peduncle",
+"ids": [
+128,
+129
+],
+"cat": "tracts",
+"sides": {
+"left": 128,
+"right": 129
+}
+},
+{
+"name": "Inferior fronto-occipital fasciculus",
+"ids": [
+132,
+133
+],
+"cat": "tracts",
+"sides": {
+"left": 132,
+"right": 133
+}
+},
+{
+"name": "Inferior longitudinal fasciculus",
+"ids": [
+134,
+135
+],
+"cat": "tracts",
+"sides": {
+"left": 134,
+"right": 135
+}
+},
+{
+"name": "Medial lemniscus",
+"ids": [
+188,
+189
+],
+"cat": "tracts",
+"sides": {
+"left": 188,
+"right": 189
+}
+},
+{
+"name": "Middle cerebellar peduncle",
+"ids": [
+203
+],
+"cat": "tracts",
+"sides": {
+"median": 203
+}
+},
+{
+"name": "Middle longitudinal fasciculus",
+"ids": [
+210,
+211
+],
+"cat": "tracts",
+"sides": {
+"left": 210,
+"right": 211
+}
+},
+{
+"name": "Optic radiation",
+"ids": [
+245,
+246
+],
+"cat": "tracts",
+"sides": {
+"left": 245,
+"right": 246
+}
+},
+{
+"name": "Posterior thalamic radiation",
+"ids": [
+282,
+283
+],
+"cat": "tracts",
+"sides": {
+"left": 282,
+"right": 283
+}
+},
+{
+"name": "Reticulospinal tract",
+"ids": [
+294,
+295
+],
+"cat": "tracts",
+"sides": {
+"left": 294,
+"right": 295
+}
+},
+{
+"name": "Superior longitudinal fasciculus I",
+"ids": [
+363,
+364
+],
+"cat": "tracts",
+"sides": {
+"left": 363,
+"right": 364
+}
+},
+{
+"name": "Superior longitudinal fasciculus II",
+"ids": [
+365,
+366
+],
+"cat": "tracts",
+"sides": {
+"left": 365,
+"right": 366
+}
+},
+{
+"name": "Superior longitudinal fasciculus III",
+"ids": [
+367,
+368
+],
+"cat": "tracts",
+"sides": {
+"left": 367,
+"right": 368
+}
+},
+{
+"name": "Superior thalamic radiation",
+"ids": [
+384,
+385
+],
+"cat": "tracts",
+"sides": {
+"left": 384,
+"right": 385
+}
+},
+{
+"name": "Uncinate fasciculus",
+"ids": [
+416,
+417
+],
+"cat": "tracts",
+"sides": {
+"left": 416,
+"right": 417
+}
+}
+]
+},
+{
+"name": "White matter of telencephalon",
+"ids": [
+433,
+434
+],
+"cat": "white_matter",
+"sides": {
+"left": 433,
+"right": 434
+}
+}
+]
+}
+]
+},
+{
+"name": "Superior cerebellar peduncle",
+"ids": [
+354,
+355,
+356
+],
+"cat": "tracts",
+"sides": {
+"median": 354,
+"left": 355,
+"right": 356
+}
+}
+]
+},
+{
+"name": "Meninges",
+"children": [
+{
+"name": "Dura",
+"children": [
+{
+"name": "Falx cerebri",
+"ids": [
+103
+],
+"cat": "meninges_dura",
+"sides": {
+"median": 103
+}
+},
+{
+"name": "Tentorium cerebelli",
+"ids": [
+394,
+395
+],
+"cat": "meninges_dura",
+"sides": {
+"left": 394,
+"right": 395
+}
+}
+]
+},
+{
+"name": "Pia",
+"children": [
+{
+"name": "Choroid plexus",
+"ids": [
+58,
+59
+],
+"cat": "ventricles",
+"sides": {
+"left": 58,
+"right": 59
+}
+}
+]
+}
+]
+},
+{
+"name": "Ventricular system",
+"children": [
+{
+"name": "Walls of lateral ventricle",
+"children": [
+{
+"name": "Septum pellucidum",
+"ids": [
+332
+],
+"cat": "ventricles",
+"sides": {
+"median": 332
+}
+}
+]
+},
+{
+"name": "Fourth ventricle",
+"ids": [
+109
+],
+"cat": "ventricles",
+"sides": {
+"median": 109
+}
+},
+{
+"name": "Lateral ventricle",
+"ids": [
+173,
+174
+],
+"cat": "ventricles",
+"sides": {
+"left": 173,
+"right": 174
+}
+},
+{
+"name": "Third ventricle",
+"ids": [
+396
+],
+"cat": "ventricles",
+"sides": {
+"median": 396
+}
+}
+]
+}
+]
+},
+{
+"name": "Cranial nerves",
+"children": [
+{
+"name": "Nerves",
+"children": [
+{
+"name": "Spinal nerves",
+"children": [
+{
+"name": "Accessory nerve (XI)",
+"ids": [
+4,
+5
+],
+"cat": "cranial_nerves",
+"sides": {
+"left": 4,
+"right": 5
+}
+}
+]
+},
+{
+"name": "Vestibulocochlear nerve (VIII)",
+"children": [
+{
+"name": "Vestibular nerve",
+"ids": [
+429,
+430
+],
+"cat": "cranial_nerves",
+"sides": {
+"left": 429,
+"right": 430
+}
+}
+]
+},
+{
+"name": "Abducens nerve (VI)",
+"ids": [
+2,
+3
+],
+"cat": "cranial_nerves",
+"sides": {
+"left": 2,
+"right": 3
+}
+},
+{
+"name": "Facial nerve (VII)",
+"ids": [
+101,
+102
+],
+"cat": "cranial_nerves",
+"sides": {
+"left": 101,
+"right": 102
+}
+},
+{
+"name": "Hypoglossal nerve (XII)",
+"ids": [
+124,
+125
+],
+"cat": "cranial_nerves",
+"sides": {
+"left": 124,
+"right": 125
+}
+},
+{
+"name": "Oculomotor nerve (III)",
+"ids": [
+231,
+232
+],
+"cat": "cranial_nerves",
+"sides": {
+"left": 231,
+"right": 232
+}
+},
+{
+"name": "Olfactory nerve (I)",
+"ids": [
+233,
+234
+],
+"cat": "cranial_nerves",
+"sides": {
+"left": 233,
+"right": 234
+}
+},
+{
+"name": "Optic nerve (II)",
+"ids": [
+243,
+244
+],
+"cat": "cranial_nerves",
+"sides": {
+"left": 243,
+"right": 244
+}
+},
+{
+"name": "Trigeminal nerve (V)",
+"ids": [
+409,
+410
+],
+"cat": "cranial_nerves",
+"sides": {
+"left": 409,
+"right": 410
+}
+},
+{
+"name": "Trochlear nerve (IV)",
+"ids": [
+411,
+412
+],
+"cat": "cranial_nerves",
+"sides": {
+"left": 411,
+"right": 412
+}
+},
+{
+"name": "Vagus nerve (X)",
+"ids": [
+419,
+420
+],
+"cat": "cranial_nerves",
+"sides": {
+"left": 419,
+"right": 420
+}
+}
+]
+},
+{
+"name": "Trigeminal nerve (V)",
+"children": [
+{
+"name": "Anterior division of mandibular nerve",
+"ids": [
+17,
+18
+],
+"cat": "cranial_nerves",
+"sides": {
+"left": 17,
+"right": 18
+}
+},
+{
+"name": "Buccal nerve",
+"ids": [
+43,
+44
+],
+"cat": "cranial_nerves",
+"sides": {
+"left": 43,
+"right": 44
+}
+},
+{
+"name": "Inferior alveolar nerve",
+"ids": [
+126,
+127
+],
+"cat": "cranial_nerves",
+"sides": {
+"left": 126,
+"right": 127
+}
+},
+{
+"name": "Lingual nerve",
+"ids": [
+177,
+178
+],
+"cat": "cranial_nerves",
+"sides": {
+"left": 177,
+"right": 178
+}
+},
+{
+"name": "Maxillary nerve",
+"ids": [
+184,
+185
+],
+"cat": "cranial_nerves",
+"sides": {
+"left": 184,
+"right": 185
+}
+},
+{
+"name": "Meningeal branch of maxillary nerve",
+"ids": [
+197,
+198
+],
+"cat": "cranial_nerves",
+"sides": {
+"left": 197,
+"right": 198
+}
+},
+{
+"name": "Mental nerve",
+"ids": [
+199,
+200
+],
+"cat": "cranial_nerves",
+"sides": {
+"left": 199,
+"right": 200
+}
+},
+{
+"name": "Motor root of trigeminal nerve",
+"ids": [
+216,
+217
+],
+"cat": "cranial_nerves",
+"sides": {
+"left": 216,
+"right": 217
+}
+},
+{
+"name": "Ophthalmic nerve",
+"ids": [
+239,
+240
+],
+"cat": "cranial_nerves",
+"sides": {
+"left": 239,
+"right": 240
+}
+},
+{
+"name": "Posterior division of mandibular nerve",
+"ids": [
+276,
+277
+],
+"cat": "cranial_nerves",
+"sides": {
+"left": 276,
+"right": 277
+}
+},
+{
+"name": "Sensory root of trigeminal nerve",
+"ids": [
+330,
+331
+],
+"cat": "cranial_nerves",
+"sides": {
+"left": 330,
+"right": 331
+}
+}
+]
+}
+]
+}
+]
+}
+]
+}

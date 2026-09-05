@@ -7,26 +7,41 @@
   :root { color-scheme: dark; }
   html, body { margin: 0; height: 100%; background: #0a0a0b; color: #e6e6e6; font: 14px/1.5 system-ui, -apple-system, sans-serif; overflow: hidden; }
   canvas { display: block; width: 100vw; height: 100vh; cursor: crosshair; }
+  a { color: #8ab4f8; text-decoration: none; cursor: pointer; }
   #hover { position: fixed; pointer-events: none; padding: 2px 8px; background: #111c; border-radius: 3px; font-size: 12px; color: #ccc; display: none; }
-  #panel { position: fixed; top: 0; right: 0; bottom: 0; width: min(380px, 90vw); padding: 28px 28px 28px 24px; box-sizing: border-box; overflow-y: auto; background: #0f0f11; border-left: 1px solid #1c1c20; transform: translateX(100%); transition: transform .2s; }
+  #nav { position: fixed; top: 14px; left: 16px; font-size: 12px; color: #666; }
+  #nav a { color: #888; margin-right: 12px; }
+  #panel { position: fixed; top: 0; right: 0; bottom: 0; width: min(400px, 92vw); padding: 24px 28px 40px 24px; box-sizing: border-box; overflow-y: auto; background: #0f0f11; border-left: 1px solid #1c1c20; transform: translateX(100%); transition: transform .2s; }
   #panel.open { transform: none; }
-  #panel h1 { font-size: 20px; font-weight: 600; margin: 0 0 2px; }
-  #panel .path { font-size: 11px; color: #777; margin: 0 0 18px; }
-  #panel .side { color: #999; font-weight: 400; }
-  #panel p { margin: 0 0 12px; color: #cfcfcf; }
-  #panel a { color: #8ab4f8; text-decoration: none; }
-  #panel img { max-width: 100%; border-radius: 4px; margin: 0 0 14px; }
+  #panel h1 { font-size: 20px; font-weight: 600; margin: 0 0 4px; line-height: 1.25; }
+  #panel h2 { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; color: #666; margin: 22px 0 6px; }
+  #panel .crumb { font-size: 11px; color: #777; margin: 0 0 12px; line-height: 1.7; }
+  #panel .crumb a { color: #999; }
+  #panel .side { color: #888; font-weight: 400; }
+  #panel p { margin: 0 0 10px; color: #cfcfcf; }
+  #panel img { max-width: 100%; border-radius: 4px; margin: 6px 0 10px; }
+  #panel ul { list-style: none; margin: 0; padding: 0; }
+  #panel li { padding: 3px 0; border-bottom: 1px solid #17171a; }
+  #panel li a { color: #ddd; }
+  #panel li .n { color: #555; font-size: 11px; margin-left: 6px; }
+  #panel li.cur a { color: #8ab4f8; }
+  #panel li.cur::before { content: "▸ "; color: #8ab4f8; }
+  #panel .paper { font-size: 12.5px; color: #bbb; }
+  #panel .paper .m { color: #666; font-size: 11px; }
+  #panel .links a { margin-right: 12px; font-size: 12px; }
   #close { position: absolute; top: 8px; right: 12px; background: none; border: 0; color: #666; font-size: 20px; cursor: pointer; }
   #hint { position: fixed; left: 16px; bottom: 12px; font-size: 11px; color: #555; }
   #hint kbd { color: #888; }
   #loading { position: fixed; inset: 0; display: grid; place-items: center; color: #444; }
+  .dim { color: #666; }
 </style>
 <body>
 <canvas id="c"></canvas>
 <div id="loading">loading</div>
 <div id="hover"></div>
+<div id="nav"><a data-nav="tree">hierarchy</a><a data-nav="paths">pathways</a></div>
 <aside id="panel"><button id="close">×</button><div id="info"></div></aside>
-<div id="hint"><kbd>drag</kbd> orbit · <kbd>scroll</kbd> zoom · <kbd>click</kbd> select · <kbd>c</kbd> fade cortex · <kbd>esc</kbd> deselect</div>
+<div id="hint"><kbd>drag</kbd> orbit · <kbd>scroll</kbd> zoom · <kbd>click</kbd> select · <kbd>c</kbd> fade cortex · <kbd>i</kbd> isolate · <kbd>f</kbd> focus · <kbd>← →</kbd> follow pathway · <kbd>esc</kbd> back</div>
 
 <script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.170.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.170.0/examples/jsm/"}}</script>
 <script type="module">
@@ -39,6 +54,7 @@ const PAL = { cortex: '#9a8f86', white_matter: '#d8d2c8', deep_grey: '#b8875a', 
 const OPACITY = { meninges_dura: 0.25, ventricles: 0.85 };
 const FADE = new Set(['cortex', 'white_matter', 'meninges_dura']);
 
+/* ---------- scene ---------- */
 const canvas = document.getElementById('c');
 const renderer = new T.WebGLRenderer({ canvas, antialias: true });
 renderer.setPixelRatio(devicePixelRatio);
@@ -48,58 +64,77 @@ const camera = new T.PerspectiveCamera(35, 1, 0.01, 100);
 camera.position.set(4.5, 1.6, 4);
 const controls = new OrbitControls(camera, canvas);
 controls.enableDamping = true; controls.zoomSpeed = 0.6;
-
 scene.add(new T.HemisphereLight(0xdde4ff, 0x141418, 0.6));
 const key = new T.DirectionalLight(0xffffff, 1.2); key.position.set(4, 6, 7); scene.add(key);
 const rim = new T.DirectionalLight(0x9ad0ff, 0.6); rim.position.set(-4, 2, -8); scene.add(rim);
 
-const meshes = [];
-const byId = new Map();
+const meshes = [], byId = new Map();
 const ex = o => o.userData.bx_cat != null ? o.userData : (o.parent?.userData ?? {});
 
-const loader = new GLTFLoader().setDRACOLoader(new DRACOLoader().setDecoderPath('./vendor/draco/'));
-loader.load('./models/brain.glb', gltf => {
+/* ---------- data: tree, pathways, meshes ---------- */
+const [tree, pathways] = await Promise.all([fetch('./models/tree.json').then(r => r.json()), fetch('./models/pathways.json').then(r => r.json())]);
+const byName = new Map(), leafOfId = new Map();
+(function index(n, parent) {
+  n.parent = parent;
+  byName.set(n.name, n);
+  n.ids ??= [];
+  for (const c of n.children ?? []) { index(c, n); n.ids = n.ids.concat(c.ids); }
+  if (n.sides) for (const id of n.ids) leafOfId.set(id, n);
+})(tree, null);
+const leaves = n => n.sides ? [n] : (n.children ?? []).flatMap(leaves);
+const ancestors = n => n.parent ? [...ancestors(n.parent), n.parent] : [];
+const idsOnSide = (n, side) => leaves(n).flatMap(l => l.sides[side] != null ? [l.sides[side]] : l.sides.median != null ? [l.sides.median] : l.ids);
+const station = (s, side) => { const [name, forced] = s.split('|'); return { name, ids: idsOnSide(byName.get(name), forced || side) }; };
+const pathwaysThrough = n => pathways.filter(p => p.stations.some(s => { const sn = byName.get(s.split('|')[0]); return sn === n || ancestors(sn).includes(n); }));
+
+await new Promise(res => new GLTFLoader().setDRACOLoader(new DRACOLoader().setDecoderPath('./vendor/draco/')).load('./models/brain.glb', gltf => {
   const core = new T.Box3();
   gltf.scene.traverse(o => {
     if (!o.isMesh) return;
-    const e = ex(o);
-    const cat = e.bx_cat || 'other';
-    const color = new T.Color(PAL[cat] || '#999');
-    o.material = new T.MeshStandardMaterial({ color, roughness: 0.85, transparent: true, opacity: OPACITY[cat] ?? 1, side: cat === 'meninges_dura' ? T.DoubleSide : T.FrontSide });
-    o.userData = { id: e.bx_id, cat, label: e.bx_label, side: e.bx_side, region: e.bx_region, color, opacity: OPACITY[cat] ?? 1 };
-    meshes.push(o);
-    if (!byId.has(e.bx_id)) byId.set(e.bx_id, []);
-    byId.get(e.bx_id).push(o);
+    const e = ex(o), cat = e.bx_cat || 'other';
+    o.material = new T.MeshStandardMaterial({ color: new T.Color(PAL[cat] || '#999'), roughness: 0.85, transparent: true, opacity: OPACITY[cat] ?? 1, side: cat === 'meninges_dura' ? T.DoubleSide : T.FrontSide });
+    o.userData = { id: e.bx_id, cat, label: e.bx_label, side: e.bx_side, opacity: OPACITY[cat] ?? 1 };
+    meshes.push(o); byId.set(e.bx_id, o);
     if (e.bx_core) core.expandByObject(o);
   });
-  const c = core.getCenter(new T.Vector3());
-  gltf.scene.position.sub(c);
+  gltf.scene.position.sub(core.getCenter(new T.Vector3()));
   const g = new T.Group(); g.add(gltf.scene);
   g.scale.setScalar(1.7 / core.getBoundingSphere(new T.Sphere()).radius);
-  scene.add(g);
-  document.getElementById('loading').remove();
-});
+  scene.add(g); g.updateMatrixWorld(true);
+  document.getElementById('loading').remove(); res();
+}));
 
-// picking — precise: raycast against triangles of visible, non-faded meshes
-const ray = new T.Raycaster();
-const ptr = new T.Vector2();
+/* ---------- state ---------- */
+let sel = null;            // { node, ids }  — what is highlighted / described
+let path = null;           // { p, side, i }  — pathway being followed
+let hovered = null, cortexFaded = false, isolate = false;
+const selIds = () => new Set(sel?.ids ?? []);
+
+function paint() {
+  const s = selIds();
+  const cur = path ? new Set(station(path.p.stations[path.i], path.side).ids) : null;
+  const all = path ? new Set(path.p.stations.flatMap(st => station(st, path.side).ids)) : null;
+  for (const m of meshes) {
+    const u = m.userData, id = u.id;
+    const inSel = s.has(id), inPath = all?.has(id), isCur = cur?.has(id);
+    let op = u.opacity;
+    const ghost = u.cat === 'white_matter' ? 0.07 : 0;
+    if (path) op = isCur ? 1 : inPath ? 0.5 : ghost;
+    else if (isolate && sel) op = inSel ? u.opacity : ghost;
+    else if (cortexFaded && FADE.has(u.cat) && !inSel) op = 0.06;
+    m.material.opacity = op;
+    m.material.depthWrite = op > 0.5;
+    m.material.emissive.set(isCur ? 0x4477dd : inSel ? 0x3355aa : inPath ? 0x1a2a55 : hovered === id ? 0x223344 : 0);
+  }
+}
+
+/* ---------- picking ---------- */
+const ray = new T.Raycaster(), ptr = new T.Vector2();
 function pick(e) {
   ptr.set((e.clientX / innerWidth) * 2 - 1, -(e.clientY / innerHeight) * 2 + 1);
   ray.setFromCamera(ptr, camera);
   return ray.intersectObjects(meshes.filter(m => m.material.opacity > 0.1), false)[0]?.object;
 }
-
-let selected = null, hovered = null, cortexFaded = false;
-function paint() {
-  for (const m of meshes) {
-    const sel = selected && m.userData.id === selected;
-    const hov = hovered && m.userData.id === hovered;
-    m.material.emissive.set(sel ? 0x3355aa : hov ? 0x223344 : 0x000000);
-    m.material.opacity = cortexFaded && FADE.has(m.userData.cat) && !sel ? 0.08 : m.userData.opacity;
-    m.material.depthWrite = m.material.opacity > 0.5;
-  }
-}
-
 const hoverEl = document.getElementById('hover');
 canvas.addEventListener('pointermove', e => {
   const o = pick(e);
@@ -113,44 +148,123 @@ canvas.addEventListener('pointerdown', e => down = [e.clientX, e.clientY]);
 canvas.addEventListener('pointerup', e => {
   if (Math.hypot(e.clientX - down[0], e.clientY - down[1]) > 4) return;
   const o = pick(e);
-  o ? select(o.userData) : deselect();
+  if (!o) return back();
+  path = null;
+  select(leafOfId.get(o.userData.id), [o.userData.id]);
 });
-addEventListener('keydown', e => {
-  if (e.key === 'Escape') deselect();
-  if (e.key === 'c') { cortexFaded = !cortexFaded; paint(); }
-});
-document.getElementById('close').onclick = deselect;
 
+/* ---------- camera ---------- */
+let fly = null;
+function focus(ids) {
+  const box = new T.Box3();
+  for (const id of ids) if (byId.get(id)) box.expandByObject(byId.get(id));
+  if (box.isEmpty()) return;
+  hoverEl.style.display = 'none';
+  const sph = box.getBoundingSphere(new T.Sphere());
+  const dist = Math.max(sph.radius, 0.45) / Math.sin(camera.fov * Math.PI / 360) * 1.5;
+  const dir = camera.position.clone().sub(controls.target).normalize();
+  fly = { t0: performance.now(), from: [controls.target.clone(), camera.position.clone()], to: [sph.center, sph.center.clone().add(dir.multiplyScalar(dist))] };
+}
+
+/* ---------- selection / navigation ---------- */
 const panel = document.getElementById('panel'), info = document.getElementById('info');
-const manifest = fetch('./models/manifest.json').then(r => r.json()).then(m => ({ nodes: new Map(m.nodes.map(n => [n.id, n])), cats: m.categories }));
+const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const link = (n, text) => `<a data-node="${esc(n.name)}">${esc(text ?? n.name)}</a>`;
 
-async function select(u) {
-  selected = u.id; paint();
+function select(node, ids = node.ids, side) {
+  sel = { node, ids, side: side ?? byId.get(ids[0])?.userData.side };
+  paint(); focus(ids);
   panel.classList.add('open');
-  const { nodes, cats } = await manifest;
-  const node = nodes.get(u.id);
-  const path = [cats[u.cat]?.label.split(' (')[0].split(' –')[0], u.region !== u.cat && u.region, node?.parent].filter(Boolean).join(' › ');
-  const side = u.side && u.side !== 'median' ? ` <span class="side">${u.side}</span>` : '';
-  info.innerHTML = `<h1>${u.label}${side}</h1><p class="path">${path}</p><p style="color:#555">…</p>`;
-  const w = await wiki(u.label);
-  if (selected !== u.id) return;
-  info.innerHTML = `<h1>${u.label}${side}</h1><p class="path">${path}</p>` +
-    (w ? `${w.thumbnail ? `<img src="${w.thumbnail.source}">` : ''}<p>${w.extract}</p><p><a href="${w.content_urls.desktop.page}" target="_blank">Wikipedia ↗</a></p>`
-       : `<p style="color:#666">No article found.</p>`);
+  const crumb = ancestors(node).map(a => link(a)).join(' › ');
+  const sideTxt = node.sides && ids.length === 1 && sel.side !== 'median' ? ` <span class="side">${sel.side}</span>` : '';
+  const kids = (node.children ?? []).map(c => `<li>${link(c)}<span class="n">${c.sides ? Object.keys(c.sides).join('/') : c.ids.length}</span></li>`).join('');
+  const paths = pathwaysThrough(node).map(p => `<li><a data-path="${esc(p.name)}">${esc(p.name)}</a><span class="n">${esc(p.system)}</span></li>`).join('');
+  const other = node.sides && ids.length === 1 && Object.keys(node.sides).length > 1 ? ` · ${Object.entries(node.sides).filter(([s, id]) => id !== ids[0]).map(([s, id]) => `<a data-node="${esc(node.name)}" data-id="${id}">${s}</a>`).join(' ')} · ${link(node, 'both')}` : '';
+  info.innerHTML = `<p class="crumb">${crumb}</p><h1>${esc(node.name)}${sideTxt}</h1><p class="links dim" style="font-size:12px">${node.ids.length} structure${node.ids.length === 1 ? '' : 's'}${other}</p>`
+    + (kids ? `<h2>Contains</h2><ul>${kids}</ul>` : '')
+    + (paths ? `<h2>Pathways</h2><ul>${paths}</ul>` : '')
+    + `<h2>About</h2><div id="wiki" class="dim">…</div><h2>Research</h2><div id="research" class="dim">…</div>`;
+  const q = node.name.replace(/\s*\(.*?\)\s*/g, ' ').trim();
+  const mine = sel;
+  wiki(q).then(w => { if (sel !== mine) return; document.getElementById('wiki').innerHTML = w ? `${w.thumbnail ? `<img src="${w.thumbnail.source}">` : ''}<p>${esc(w.extract)}</p><p class="links"><a href="${w.content_urls.desktop.page}" target="_blank">Wikipedia ↗</a></p>` : '<p class="dim">No article found.</p>'; });
+  research(q).then(html => { if (sel === mine) document.getElementById('research').innerHTML = html; });
 }
-function deselect() { selected = null; paint(); panel.classList.remove('open'); }
 
-async function wiki(label) {
-  const q = label.replace(/\s*\(.*?\)\s*/g, ' ').trim();
-  const s = await fetch(`https://en.wikipedia.org/w/api.php?action=query&list=search&srlimit=1&format=json&origin=*&srsearch=${encodeURIComponent(q)}`).then(r => r.json()).catch(() => null);
+function followPath(p, i = 0, side = sel?.side && sel.side !== 'median' ? sel.side : 'left') {
+  path = { p, i, side };
+  const st = station(p.stations[i], side);
+  sel = { node: byName.get(st.name), ids: st.ids, side };
+  paint(); focus(st.ids);
+  panel.classList.add('open');
+  const list = p.stations.map((s, j) => { const n = s.split('|')[0], f = s.split('|')[1]; return `<li class="${j === i ? 'cur' : ''}"><a data-step="${j}">${esc(n)}${f ? ` <span class="n">${f}</span>` : ''}</a></li>`; }).join('');
+  info.innerHTML = `<p class="crumb"><a data-nav="paths">Pathways</a> › ${esc(p.system)}</p><h1>${esc(p.name)}</h1><p>${esc(p.note)}</p>`
+    + `<p class="links"><a data-step="${i - 1}">← prev</a><a data-step="${i + 1}">next →</a><a data-node="${esc(st.name)}" data-id="${st.ids[0]}">open ${esc(st.name)}</a></p><h2>Stations</h2><ul>${list}</ul>`;
+}
+
+function showPathways() {
+  path = null; sel = null; isolate = false; paint();
+  panel.classList.add('open');
+  const groups = {};
+  for (const p of pathways) (groups[p.system] ??= []).push(p);
+  info.innerHTML = `<h1>Pathways</h1>` + Object.entries(groups).map(([sys, ps]) => `<h2>${esc(sys)}</h2><ul>${ps.map(p => `<li><a data-path="${esc(p.name)}">${esc(p.name)}</a></li>`).join('')}</ul>`).join('');
+}
+
+function back() {
+  if (path) { path = null; select(sel.node, sel.ids, sel.side); return; }
+  if (sel?.node.parent && sel.node !== tree) return select(sel.node.parent);
+  sel = null; isolate = false; paint(); panel.classList.remove('open');
+}
+
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[data-node],a[data-path],a[data-step],a[data-nav]');
+  if (!a) return;
+  if (a.dataset.nav === 'tree') { path = null; select(tree); }
+  else if (a.dataset.nav === 'paths') showPathways();
+  else if (a.dataset.path) followPath(pathways.find(p => p.name === a.dataset.path));
+  else if (a.dataset.step != null) { const i = +a.dataset.step; if (path && i >= 0 && i < path.p.stations.length) followPath(path.p, i, path.side); }
+  else { path = null; const n = byName.get(a.dataset.node); select(n, a.dataset.id ? [+a.dataset.id] : n.ids); }
+});
+document.getElementById('close').onclick = () => { path = null; sel = null; isolate = false; paint(); panel.classList.remove('open'); };
+addEventListener('keydown', e => {
+  if (e.target.tagName === 'INPUT') return;
+  if (e.key === 'Escape') back();
+  if (e.key === 'c') { cortexFaded = !cortexFaded; paint(); }
+  if (e.key === 'i') { isolate = !isolate; paint(); }
+  if (e.key === 'f' && sel) focus(sel.ids);
+  if (path && e.key === 'ArrowRight' && path.i < path.p.stations.length - 1) followPath(path.p, path.i + 1, path.side);
+  if (path && e.key === 'ArrowLeft' && path.i > 0) followPath(path.p, path.i - 1, path.side);
+});
+
+/* ---------- knowledge ---------- */
+const jget = u => fetch(u).then(r => r.ok ? r.json() : null).catch(() => null);
+async function wiki(q) {
+  const s = await jget(`https://en.wikipedia.org/w/api.php?action=query&list=search&srlimit=1&format=json&origin=*&srsearch=${encodeURIComponent(q)}`);
   const title = s?.query?.search?.[0]?.title;
-  if (!title) return null;
-  return fetch(`https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(title)}`).then(r => r.ok ? r.json() : null).catch(() => null);
+  return title && jget(`https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(title)}`);
+}
+async function research(q) {
+  const base = 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=6&query=';
+  const [top, recent] = await Promise.all([jget(`${base}${encodeURIComponent(`"${q}" AND SRC:MED`)}&sort=CITED%20desc`), jget(`${base}${encodeURIComponent(`"${q}" AND SRC:MED AND PUB_TYPE:review`)}&sort=P_PDATE_D%20desc`)]);
+  const li = r => `<li class="paper"><a href="https://europepmc.org/abstract/MED/${r.pmid}" target="_blank">${esc(r.title)}</a><div class="m">${esc(r.authorString ?? '').split(',')[0]} · ${esc(r.journalTitle ?? '')} · ${r.pubYear} · cited ${r.citedByCount}</div></li>`;
+  const n = top?.hitCount ?? 0;
+  const links = `<p class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/?q=${encodeURIComponent(q)}" target="_blank">PubMed ↗</a><a href="https://scholar.google.com/scholar?q=${encodeURIComponent(q)}" target="_blank">Scholar ↗</a><a href="https://www.semanticscholar.org/search?q=${encodeURIComponent(q)}" target="_blank">Semantic Scholar ↗</a><a href="https://neurosynth.org/analyses/terms/${encodeURIComponent(q.toLowerCase())}" target="_blank">Neurosynth ↗</a></p>`;
+  if (!n) return `<p class="dim">No indexed papers.</p>${links}`;
+  return `<p class="dim" style="font-size:12px">${n.toLocaleString()} papers in PubMed</p>${links}<h2>Most cited</h2><ul>${(top.resultList.result).map(li).join('')}</ul>`
+    + (recent?.resultList?.result?.length ? `<h2>Recent reviews</h2><ul>${recent.resultList.result.map(li).join('')}</ul>` : '');
 }
 
+/* ---------- loop ---------- */
 function resize() { renderer.setSize(innerWidth, innerHeight, false); camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); }
 addEventListener('resize', resize); resize();
-renderer.setAnimationLoop(() => { controls.update(); renderer.render(scene, camera); });
+renderer.setAnimationLoop(now => {
+  if (fly) {
+    const k = Math.min(1, (now - fly.t0) / 700), e = 1 - Math.pow(1 - k, 3);
+    controls.target.lerpVectors(fly.from[0], fly.to[0], e);
+    camera.position.lerpVectors(fly.from[1], fly.to[1], e);
+    if (k === 1) fly = null;
+  }
+  controls.update(); renderer.render(scene, camera);
+});
 </script>
 </body>
 </html>
