@@ -1,8 +1,9 @@
 """manifest.json -> models/tree.json (hierarchy derived from TA2 ancestor sets) and validates pathways.json."""
-import json, sys
+import json, os, sys
 from collections import defaultdict
 
 nodes = json.load(open('models/manifest.json'))['nodes']
+nodes = [n for n in nodes if n['category'] not in ('cortex', 'white_matter') or n['label'] in ('Hippocampus', 'Corpus callosum', 'Fornix', 'Anterior commissure', 'Hippocampal commissure', 'Stria terminalis')]  # legacy cortex/WM shell replaced by the fsaverage cortex
 DROP = {'Bonus collection', 'Scene Collection', 'Regions of human body', 'Main divisions', 'Head', 'Neck', 'Trunk',
         'Left cerebral hemisphere', 'Right cerebal hemisphere', 'Right cerebral hemisphere'}
 CAT_ROOT = {'tracts': 'White-matter tracts', 'arteries': 'Arteries', 'veins_sinuses': 'Dural venous sinuses',
@@ -52,11 +53,40 @@ def build(t):
 
 roots = [build(t) for t in sorted(children[None])]
 tree = {'name': 'All', 'children': roots} if len(roots) > 1 else roots[0]
+
+# graft the fsaverage cortex (build_cortex.py) under Telencephalon; cross-cutting maps as a top-level root
+cx = json.load(open('models/cortex/tree.json'))
+def find(n, name):
+    if n['name'] == name: return n
+    for c in n.get('children', []):
+        r = find(c, name)
+        if r: return r
+tel = find(tree, 'Telencephalon')
+for lobe in cx['cortex']['children']:
+    old = find(tel, lobe['name'])
+    if old: old['children'] = lobe['children'] + [c for c in old['children'] if c.get('ids')]
+    else: tel['children'].append(lobe)
+tel['children'].sort(key=lambda k: ('ids' in k, k['name']))
+tree['children'].append(cx['views'])
+def collect(n):
+    for c in n.get('children', []): yield from collect(c)
+    if 'sides' in n: yield n['name']
+cortex_names = set(collect(cx['cortex'])) | set(collect(cx['views']))
 json.dump(tree, open('models/tree.json', 'w'), indent=0)
 
 # validate pathways
-labels = set(leaves) | set(members)
+labels = set(leaves) | set(members) | cortex_names | {'Cerebral cortex'}
 bad = [(p['name'], s) for p in json.load(open('models/pathways.json')) for s in p['stations'] if s.split('|')[0] not in labels]
 if bad: print('unknown stations:', bad); sys.exit(1)
 def count(n): return 1 + sum(count(c) for c in n.get('children', []))
 print('tree nodes', count(tree), '| roots', [r['name'] for r in roots])
+
+# merge precomputed content parts -> models/content/index.json
+import glob
+content = {}
+for f in sorted(glob.glob('models/content/part*.json')):
+    try: content.update(json.load(open(f)))
+    except Exception as e: print('skip', f, e)
+os.makedirs('models/content', exist_ok=True)
+json.dump(content, open('models/content/index.json', 'w'))
+print('content entries', len(content))

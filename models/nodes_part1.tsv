@@ -1,0 +1,55 @@
+Arteries	All > Cardiovascular system		0
+Distal lateral striate branches	All > Cardiovascular system > Arteries > Aorta	arteries	2
+Internal carotid artery	All > Cardiovascular system > Arteries > Aorta	arteries	2
+Ophthalmic artery	All > Cardiovascular system > Arteries > Aorta	arteries	2
+Proximal lateral striate branches	All > Cardiovascular system > Arteries > Aorta	arteries	2
+Basilar artery	All > Cardiovascular system > Arteries > Subclavian artery	arteries	1
+Posterior inferior cerebellar artery	All > Cardiovascular system > Arteries > Subclavian artery	arteries	2
+Anterior spinal artery	All > Cardiovascular system > Arteries	arteries	2
+Basilar venous plexus	All > Cardiovascular system > Systemic veins	veins_sinuses	1
+Occipital sinus	All > Cardiovascular system > Systemic veins	veins_sinuses	1
+Superior petrosal sinus	All > Cardiovascular system > Systemic veins	veins_sinuses	2
+Central nervous system	All > Nervous system		0
+Olive	All > Nervous system > Central nervous system > Brain > Brainstem > Medulla oblongata	brainstem	2
+Aqueduct of midbrain	All > Nervous system > Central nervous system > Brain > Brainstem > Midbrain > Central mesencephalic structures	brainstem	1
+Nucleus of oculomotor nerve	All > Nervous system > Central nervous system > Brain > Brainstem > Midbrain > Cerebral peduncle > Oculomotor complex	brainstem	2
+Superior colliculus	All > Nervous system > Central nervous system > Brain > Brainstem > Midbrain > Tectum of midbrain	brainstem	2
+Nucleus of abducens nerve	All > Nervous system > Central nervous system > Brain > Brainstem > Pons	brainstem	2
+Midbrain	All > Nervous system > Central nervous system > Brain > Brainstem	brainstem	2
+Base of peduncle	All > Nervous system > Central nervous system > Brain > Cerebellum > Cerebellar peduncles	cerebellum	2
+Culmen	All > Nervous system > Central nervous system > Brain > Cerebellum	cerebellum	1
+Gracile lobule	All > Nervous system > Central nervous system > Brain > Cerebellum	cerebellum	2
+Peduncle of flocculus	All > Nervous system > Central nervous system > Brain > Cerebellum	cerebellum	2
+Tonsil of cerebellum	All > Nervous system > Central nervous system > Brain > Cerebellum	cerebellum	2
+Cerebrum	All > Nervous system > Central nervous system > Brain		0
+Adenohypophysis	All > Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > Endocrine glands > Pituitary gland	diencephalon	1
+Anterior hypothalamus	All > Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > Hypothalamus	diencephalon	2
+Tuberal hypothalamus	All > Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > Hypothalamus	diencephalon	2
+Mediodorsal nucleus	All > Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > Thalamus	diencephalon	2
+Ventral lateroventral nucleus	All > Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > Thalamus	diencephalon	2
+Habenula	All > Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon	diencephalon	1
+Optic chiasm	All > Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon	diencephalon	2
+Amygdaloid body	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Basal forebrain		0
+Lateral nucleus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Basal forebrain > Amygdaloid body	deep_grey	2
+Caudate nucleus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Corpus striatum > Dorsal striatum	deep_grey	2
+Globus pallidus internal	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Corpus striatum > Globus pallidus	deep_grey	2
+White matter of telencephalon	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon		0
+Hippocampal commissure	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White matter of telencephalon > Commissural fibres of telencephalon	white_matter	1
+White-matter tracts	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon		0
+Corticobulbar tract	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts	tracts	2
+Corticospinal tract	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts	tracts	2
+Dentatorubrothalamic tract	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts	tracts	2
+Inferior longitudinal fasciculus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts	tracts	2
+Optic radiation	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts	tracts	2
+Superior longitudinal fasciculus II	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts	tracts	2
+White matter of telencephalon	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon	white_matter	2
+Falx cerebri	All > Nervous system > Central nervous system > Meninges > Dura	meninges_dura	1
+Ventricular system	All > Nervous system > Central nervous system		0
+Lateral ventricle	All > Nervous system > Central nervous system > Ventricular system	ventricles	2
+Spinal nerves	All > Nervous system > Cranial nerves > Nerves		0
+Abducens nerve (VI)	All > Nervous system > Cranial nerves > Nerves	cranial_nerves	2
+Olfactory nerve (I)	All > Nervous system > Cranial nerves > Nerves	cranial_nerves	2
+Vagus nerve (X)	All > Nervous system > Cranial nerves > Nerves	cranial_nerves	2
+Inferior alveolar nerve	All > Nervous system > Cranial nerves > Trigeminal nerve (V)	cranial_nerves	2
+Mental nerve	All > Nervous system > Cranial nerves > Trigeminal nerve (V)	cranial_nerves	2
+Sensory root of trigeminal nerve	All > Nervous system > Cranial nerves > Trigeminal nerve (V)	cranial_nerves	2

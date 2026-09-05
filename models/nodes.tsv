@@ -1,0 +1,296 @@
+Cardiovascular system	All		0
+Arteries	All > Cardiovascular system		0
+Aorta	All > Cardiovascular system > Arteries		0
+Anterior cerebral artery	All > Cardiovascular system > Arteries > Aorta	arteries	2
+Callosomarginal artery	All > Cardiovascular system > Arteries > Aorta	arteries	2
+Distal lateral striate branches	All > Cardiovascular system > Arteries > Aorta	arteries	2
+Frontal branches of callosomarginal artery	All > Cardiovascular system > Arteries > Aorta	arteries	2
+Insular branches of middle cerebral artery (M2)	All > Cardiovascular system > Arteries > Aorta	arteries	1
+Insular branches of middle cerebral artery (M2-segment)	All > Cardiovascular system > Arteries > Aorta	arteries	1
+Internal carotid artery	All > Cardiovascular system > Arteries > Aorta	arteries	2
+Middle cerebral artery (M1-segment)	All > Cardiovascular system > Arteries > Aorta	arteries	2
+Middle cerebral artery (M3 segment)	All > Cardiovascular system > Arteries > Aorta	arteries	1
+Middle cerebral artery (M3-segment)	All > Cardiovascular system > Arteries > Aorta	arteries	1
+Ophthalmic artery	All > Cardiovascular system > Arteries > Aorta	arteries	2
+Orbitofrontal branches of anterior cerebral artery	All > Cardiovascular system > Arteries > Aorta	arteries	2
+Parietal branches of middle cerebral artery	All > Cardiovascular system > Arteries > Aorta	arteries	2
+Pericallosal artery	All > Cardiovascular system > Arteries > Aorta	arteries	2
+Proximal lateral striate branches	All > Cardiovascular system > Arteries > Aorta	arteries	2
+Temporal branches of middle cerebral artery	All > Cardiovascular system > Arteries > Aorta	arteries	2
+Subclavian artery	All > Cardiovascular system > Arteries		0
+Anterior inferior cerebellar artery	All > Cardiovascular system > Arteries > Subclavian artery	arteries	2
+Basilar artery	All > Cardiovascular system > Arteries > Subclavian artery	arteries	1
+Lateral pontine branches of basilar artery	All > Cardiovascular system > Arteries > Subclavian artery	arteries	2
+Medial pontine branches of basilar artery	All > Cardiovascular system > Arteries > Subclavian artery	arteries	2
+Posterior cerebral artery	All > Cardiovascular system > Arteries > Subclavian artery	arteries	2
+Posterior inferior cerebellar artery	All > Cardiovascular system > Arteries > Subclavian artery	arteries	2
+Superior cerebellar artery	All > Cardiovascular system > Arteries > Subclavian artery	arteries	2
+Vertebral artery	All > Cardiovascular system > Arteries > Subclavian artery	arteries	2
+Anterior communicating artery	All > Cardiovascular system > Arteries	arteries	1
+Anterior spinal artery	All > Cardiovascular system > Arteries	arteries	2
+Posterior communicating artery	All > Cardiovascular system > Arteries	arteries	2
+Systemic veins	All > Cardiovascular system		0
+Anterior intercavernous sinus	All > Cardiovascular system > Systemic veins	veins_sinuses	1
+Basilar venous plexus	All > Cardiovascular system > Systemic veins	veins_sinuses	1
+Cavernous sinus	All > Cardiovascular system > Systemic veins	veins_sinuses	2
+Inferior petrosal sinus	All > Cardiovascular system > Systemic veins	veins_sinuses	2
+Inferior sagittal sinus	All > Cardiovascular system > Systemic veins	veins_sinuses	1
+Occipital sinus	All > Cardiovascular system > Systemic veins	veins_sinuses	1
+Posterior intercavernous sinus	All > Cardiovascular system > Systemic veins	veins_sinuses	1
+Sigmoid sinus	All > Cardiovascular system > Systemic veins	veins_sinuses	2
+Straight sinus	All > Cardiovascular system > Systemic veins	veins_sinuses	1
+Superior petrosal sinus	All > Cardiovascular system > Systemic veins	veins_sinuses	2
+Superior sagittal sinus	All > Cardiovascular system > Systemic veins	veins_sinuses	1
+Transverse sinus	All > Cardiovascular system > Systemic veins	veins_sinuses	2
+Nervous system	All		0
+Central nervous system	All > Nervous system		0
+Brain	All > Nervous system > Central nervous system		0
+Brainstem	All > Nervous system > Central nervous system > Brain		0
+Medulla oblongata	All > Nervous system > Central nervous system > Brain > Brainstem		0
+Olive	All > Nervous system > Central nervous system > Brain > Brainstem > Medulla oblongata	brainstem	2
+Pyramid of medulla oblongata	All > Nervous system > Central nervous system > Brain > Brainstem > Medulla oblongata	brainstem	2
+Midbrain	All > Nervous system > Central nervous system > Brain > Brainstem		0
+Central mesencephalic structures	All > Nervous system > Central nervous system > Brain > Brainstem > Midbrain		0
+Aqueduct of midbrain	All > Nervous system > Central nervous system > Brain > Brainstem > Midbrain > Central mesencephalic structures	brainstem	1
+Cerebral peduncle	All > Nervous system > Central nervous system > Brain > Brainstem > Midbrain		0
+Oculomotor complex	All > Nervous system > Central nervous system > Brain > Brainstem > Midbrain > Cerebral peduncle		0
+Accessory nucleus of oculomotor nerve	All > Nervous system > Central nervous system > Brain > Brainstem > Midbrain > Cerebral peduncle > Oculomotor complex	brainstem	2
+Nucleus of oculomotor nerve	All > Nervous system > Central nervous system > Brain > Brainstem > Midbrain > Cerebral peduncle > Oculomotor complex	brainstem	2
+Red nucleus	All > Nervous system > Central nervous system > Brain > Brainstem > Midbrain > Cerebral peduncle	brainstem	2
+Tectum of midbrain	All > Nervous system > Central nervous system > Brain > Brainstem > Midbrain		0
+Inferior colliculus	All > Nervous system > Central nervous system > Brain > Brainstem > Midbrain > Tectum of midbrain	brainstem	2
+Superior colliculus	All > Nervous system > Central nervous system > Brain > Brainstem > Midbrain > Tectum of midbrain	brainstem	2
+Interpeduncular fossa	All > Nervous system > Central nervous system > Brain > Brainstem > Midbrain	brainstem	2
+Pons	All > Nervous system > Central nervous system > Brain > Brainstem		0
+Motor nucleus of facial nerve	All > Nervous system > Central nervous system > Brain > Brainstem > Pons	brainstem	2
+Nucleus of abducens nerve	All > Nervous system > Central nervous system > Brain > Brainstem > Pons	brainstem	2
+Superior salivatory nucleus	All > Nervous system > Central nervous system > Brain > Brainstem > Pons	brainstem	2
+Vestibular nuclei	All > Nervous system > Central nervous system > Brain > Brainstem > Pons	brainstem	2
+Medulla oblongata	All > Nervous system > Central nervous system > Brain > Brainstem	brainstem	1
+Midbrain	All > Nervous system > Central nervous system > Brain > Brainstem	brainstem	2
+Pons	All > Nervous system > Central nervous system > Brain > Brainstem	brainstem	2
+Cerebellum	All > Nervous system > Central nervous system > Brain		0
+Cerebellar peduncles	All > Nervous system > Central nervous system > Brain > Cerebellum		0
+Base of peduncle	All > Nervous system > Central nervous system > Brain > Cerebellum > Cerebellar peduncles	cerebellum	2
+Anterior quadrangular lobule	All > Nervous system > Central nervous system > Brain > Cerebellum	cerebellum	2
+Biventral lobule	All > Nervous system > Central nervous system > Brain > Cerebellum	cerebellum	2
+Central lobule	All > Nervous system > Central nervous system > Brain > Cerebellum	cerebellum	1
+Culmen	All > Nervous system > Central nervous system > Brain > Cerebellum	cerebellum	1
+Declive	All > Nervous system > Central nervous system > Brain > Cerebellum	cerebellum	1
+Flocculus	All > Nervous system > Central nervous system > Brain > Cerebellum	cerebellum	2
+Folium of vermis	All > Nervous system > Central nervous system > Brain > Cerebellum	cerebellum	1
+Gracile lobule	All > Nervous system > Central nervous system > Brain > Cerebellum	cerebellum	2
+Inferior semilunar lobule	All > Nervous system > Central nervous system > Brain > Cerebellum	cerebellum	2
+Lingula of cerebellum	All > Nervous system > Central nervous system > Brain > Cerebellum	cerebellum	1
+Nodule of vermis	All > Nervous system > Central nervous system > Brain > Cerebellum	cerebellum	1
+Peduncle of flocculus	All > Nervous system > Central nervous system > Brain > Cerebellum	cerebellum	2
+Posterior quadrangular lobule	All > Nervous system > Central nervous system > Brain > Cerebellum	cerebellum	2
+Pyramis of vermis	All > Nervous system > Central nervous system > Brain > Cerebellum	cerebellum	1
+Superior semilunar lobule	All > Nervous system > Central nervous system > Brain > Cerebellum	cerebellum	2
+Tonsil of cerebellum	All > Nervous system > Central nervous system > Brain > Cerebellum	cerebellum	2
+Tuber of vermis	All > Nervous system > Central nervous system > Brain > Cerebellum	cerebellum	1
+Uvula of vermis	All > Nervous system > Central nervous system > Brain > Cerebellum	cerebellum	1
+Wing of central lobule	All > Nervous system > Central nervous system > Brain > Cerebellum	cerebellum	2
+Cerebrum	All > Nervous system > Central nervous system > Brain		0
+Diencephalon	All > Nervous system > Central nervous system > Brain > Cerebrum		0
+Endocrine glands	All > Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon		0
+Pituitary gland	All > Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > Endocrine glands		0
+Adenohypophysis	All > Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > Endocrine glands > Pituitary gland	diencephalon	1
+Neurohypophysis	All > Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > Endocrine glands > Pituitary gland	diencephalon	1
+Pineal gland	All > Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > Endocrine glands	diencephalon	1
+Hypothalamus	All > Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon		0
+Anterior hypothalamus	All > Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > Hypothalamus	diencephalon	2
+Lateral hypothalamus	All > Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > Hypothalamus	diencephalon	2
+Posterior hypothalamus	All > Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > Hypothalamus	diencephalon	2
+Preoptic hypothalamus	All > Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > Hypothalamus	diencephalon	2
+Tuberal hypothalamus	All > Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > Hypothalamus	diencephalon	2
+Thalamus	All > Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon		0
+Anterior nuclei of thalamus	All > Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > Thalamus	diencephalon	2
+Intralaminar and lateral posterior nuclei	All > Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > Thalamus	diencephalon	2
+Mediodorsal nucleus	All > Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > Thalamus	diencephalon	2
+Pulvinar	All > Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > Thalamus	diencephalon	2
+Ventral anterior nucleus	All > Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > Thalamus	diencephalon	2
+Ventral laterodorsal nucleus	All > Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > Thalamus	diencephalon	2
+Ventral lateroventral nucleus	All > Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > Thalamus	diencephalon	2
+White matter of diencephalon	All > Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon		0
+Posterior commissure	All > Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > White matter of diencephalon	diencephalon	1
+Stria medullaris thalami	All > Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > White matter of diencephalon	diencephalon	2
+Habenula	All > Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon	diencephalon	1
+Lateral geniculate body	All > Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon	diencephalon	2
+Mamillary body	All > Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon	diencephalon	2
+Medial geniculate body	All > Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon	diencephalon	2
+Optic chiasm	All > Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon	diencephalon	2
+Optic tract	All > Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon	diencephalon	2
+Telencephalon	All > Nervous system > Central nervous system > Brain > Cerebrum		0
+Basal forebrain	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon		0
+Amygdaloid body	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Basal forebrain		0
+Basolateral complex	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Basal forebrain > Amygdaloid body	deep_grey	2
+Central nucleus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Basal forebrain > Amygdaloid body	deep_grey	2
+Corticomedial group	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Basal forebrain > Amygdaloid body	deep_grey	2
+Lateral nucleus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Basal forebrain > Amygdaloid body	deep_grey	2
+Septal nuclei	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Basal forebrain	deep_grey	1
+Corpus striatum	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon		0
+Dorsal striatum	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Corpus striatum		0
+Caudate nucleus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Corpus striatum > Dorsal striatum	deep_grey	2
+Putamen	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Corpus striatum > Dorsal striatum	deep_grey	2
+Globus pallidus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Corpus striatum		0
+Globus pallidus external	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Corpus striatum > Globus pallidus	deep_grey	2
+Globus pallidus internal	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Corpus striatum > Globus pallidus	deep_grey	2
+Nucleus accumbens	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Corpus striatum > Globus pallidus	deep_grey	2
+Substantia nigra	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Corpus striatum > Globus pallidus	deep_grey	2
+Subthalamic nucleus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Corpus striatum > Globus pallidus	deep_grey	2
+Limbic lobe	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon		0
+Limbic gyrus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Limbic lobe		0
+Cingulate gyrus (Posteroventral part)	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Limbic lobe > Limbic gyrus	cortex	2
+Cingulate gyrus and sulcus (Middle anterior part)	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Limbic lobe > Limbic gyrus	cortex	2
+Cingulate gyrus and sulcus (Middle posterior part)	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Limbic lobe > Limbic gyrus	cortex	2
+Cingulate gyrus and sulcus (Posterior dorsal part)	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Limbic lobe > Limbic gyrus	cortex	2
+Cingulate sulcus (Marginal part)	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Limbic lobe	cortex	2
+Hippocampus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Limbic lobe	cortex	2
+Neo-cortex	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon		0
+Cerebral hemisphere	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex		0
+Frontal lobe	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex		0
+Inferior frontal gyrus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Frontal lobe		0
+Opercular part of inferior frontal gyrus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Frontal lobe > Inferior frontal gyrus	cortex	2
+Orbital part of inferior frontal gyrus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Frontal lobe > Inferior frontal gyrus	cortex	2
+Triangular part of inferior frontal gyrus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Frontal lobe > Inferior frontal gyrus	cortex	2
+Inferior frontal sulcus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Frontal lobe	cortex	2
+Lat Fis-ant-Horizont	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Frontal lobe	cortex	2
+Lat Fis-ant-Vertical	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Frontal lobe	cortex	2
+Middle frontal gyrus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Frontal lobe	cortex	2
+Olfactory sulcus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Frontal lobe	cortex	2
+Orbital gyri	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Frontal lobe	cortex	2
+Orbital gyri (Frontomarginal gyrus and sulcus)	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Frontal lobe	cortex	2
+Orbital sulci (H-shaped orbital sulci)	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Frontal lobe	cortex	2
+Orbital sulci (Lateral Orbital sulcus)	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Frontal lobe	cortex	2
+Paracentral gyrus and sulcus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Frontal lobe	cortex	2
+Paracentral sulcus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Frontal lobe	cortex	2
+Precentral gyrus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Frontal lobe	cortex	2
+Precentral sulcus (Superior part)	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Frontal lobe	cortex	2
+Precentral sulcus (inferior part)	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Frontal lobe	cortex	2
+Straight gyrus (Gyrus rectus)	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Frontal lobe	cortex	2
+Superior frontal gyrus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Frontal lobe	cortex	2
+Superior frontal sulcus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Frontal lobe	cortex	2
+Transverse frontopolar gyrus and sulcus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Frontal lobe	cortex	2
+Insula	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex		0
+Insula (Subcentral gyrus and ant. and post. sulci)	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Insula	cortex	2
+Interlobular sulci	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex		0
+Anterior occipital sulcus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Interlobular sulci	cortex	2
+Central sulcus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Interlobular sulci	cortex	2
+Circular sulcus of insula	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Interlobular sulci	cortex	2
+Collateral sulcus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Interlobular sulci	cortex	2
+Lat Fis-post	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Interlobular sulci	cortex	2
+Parieto-occipital sulcus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Interlobular sulci	cortex	2
+Subparietal sulcus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Interlobular sulci	cortex	2
+Sulcus interm prim-Jensen	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Interlobular sulci	cortex	2
+Occipital lobe	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex		0
+Calcarine sulcus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Occipital lobe	cortex	2
+Cuneus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Occipital lobe	cortex	2
+Inferior occipital gyrus and sulcus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Occipital lobe	cortex	2
+Lateral occipital gyrus (Middle occipital gyrus)	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Occipital lobe	cortex	2
+Lingual gyrus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Occipital lobe	cortex	2
+Lunate sulcus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Occipital lobe	cortex	2
+Occipital pole	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Occipital lobe	cortex	2
+Superior occipital gyri	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Occipital lobe	cortex	2
+Transverse occipital sulcus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Occipital lobe	cortex	2
+Parietal lobe	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex		0
+Inferior parietal lobe	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Parietal lobe		0
+Angular gyrus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Parietal lobe > Inferior parietal lobe	cortex	2
+Supramarginal gyrus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Parietal lobe > Inferior parietal lobe	cortex	2
+Intraparietal sulcus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Parietal lobe	cortex	2
+Postcentral gyrus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Parietal lobe	cortex	2
+Postcentral sulcus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Parietal lobe	cortex	2
+Precuneus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Parietal lobe	cortex	2
+Superior parietal lobule	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Parietal lobe	cortex	2
+Temporal lobe	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex		0
+Occipitotemporal gyri	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Temporal lobe		0
+Lateral occipitotemporal gyrus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Temporal lobe > Occipitotemporal gyri	cortex	2
+Medial occipitotemporal gyrus (Parahippocampal)	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Temporal lobe > Occipitotemporal gyri	cortex	2
+Superior temporal gyrus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Temporal lobe		0
+Superior temporal gyrus (Lateral part)	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Temporal lobe > Superior temporal gyrus	cortex	2
+Temporal plane	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Temporal lobe > Superior temporal gyrus	cortex	2
+Transverse temporal gyri	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Temporal lobe > Superior temporal gyrus	cortex	2
+Inferior temporal gyrus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Temporal lobe	cortex	2
+Inferior temporal sulcus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Temporal lobe	cortex	2
+Middle temporal gyrus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Temporal lobe	cortex	2
+Occipitotemporal sulcus (Lateral part)	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Temporal lobe	cortex	2
+Superior temporal sulcus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Temporal lobe	cortex	2
+Temporal pole	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex > Temporal lobe	cortex	2
+Posterior transverse collateral sulcus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Neo-cortex	cortex	2
+White matter of telencephalon	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon		0
+Commissural fibres of telencephalon	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White matter of telencephalon		0
+Anterior commissure	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White matter of telencephalon > Commissural fibres of telencephalon	white_matter	1
+Corpus callosum	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White matter of telencephalon > Commissural fibres of telencephalon	white_matter	1
+Hippocampal commissure	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White matter of telencephalon > Commissural fibres of telencephalon	white_matter	1
+Projection fibers of telencephalon	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White matter of telencephalon		0
+Fornix	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White matter of telencephalon > Projection fibers of telencephalon	white_matter	2
+Stria terminalis	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White matter of telencephalon	white_matter	2
+White-matter tracts	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon		0
+Acoustic radiation	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts	tracts	2
+Anterior thalamic radiation	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts	tracts	2
+Arcuate fasciculus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts	tracts	2
+Corticobulbar tract	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts	tracts	2
+Corticopontine tract (frontal)	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts	tracts	2
+Corticopontine tract (occipital)	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts	tracts	2
+Corticopontine tract (parietal)	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts	tracts	2
+Corticospinal tract	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts	tracts	2
+Corticostriatal tract (anterior)	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts	tracts	2
+Corticostriatal tract (posterior)	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts	tracts	2
+Corticostriatal tract (superior)	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts	tracts	2
+Dentatorubrothalamic tract	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts	tracts	2
+Frontal aslant tract	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts	tracts	2
+Inferior cerebellar peduncle	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts	tracts	2
+Inferior fronto-occipital fasciculus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts	tracts	2
+Inferior longitudinal fasciculus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts	tracts	2
+Medial lemniscus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts	tracts	2
+Middle cerebellar peduncle	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts	tracts	1
+Middle longitudinal fasciculus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts	tracts	2
+Optic radiation	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts	tracts	2
+Posterior thalamic radiation	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts	tracts	2
+Reticulospinal tract	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts	tracts	2
+Superior longitudinal fasciculus I	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts	tracts	2
+Superior longitudinal fasciculus II	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts	tracts	2
+Superior longitudinal fasciculus III	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts	tracts	2
+Superior thalamic radiation	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts	tracts	2
+Uncinate fasciculus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts	tracts	2
+White matter of telencephalon	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon	white_matter	2
+Superior cerebellar peduncle	All > Nervous system > Central nervous system > Brain	tracts	3
+Meninges	All > Nervous system > Central nervous system		0
+Dura	All > Nervous system > Central nervous system > Meninges		0
+Falx cerebri	All > Nervous system > Central nervous system > Meninges > Dura	meninges_dura	1
+Tentorium cerebelli	All > Nervous system > Central nervous system > Meninges > Dura	meninges_dura	2
+Pia	All > Nervous system > Central nervous system > Meninges		0
+Choroid plexus	All > Nervous system > Central nervous system > Meninges > Pia	ventricles	2
+Ventricular system	All > Nervous system > Central nervous system		0
+Walls of lateral ventricle	All > Nervous system > Central nervous system > Ventricular system		0
+Septum pellucidum	All > Nervous system > Central nervous system > Ventricular system > Walls of lateral ventricle	ventricles	1
+Fourth ventricle	All > Nervous system > Central nervous system > Ventricular system	ventricles	1
+Lateral ventricle	All > Nervous system > Central nervous system > Ventricular system	ventricles	2
+Third ventricle	All > Nervous system > Central nervous system > Ventricular system	ventricles	1
+Cranial nerves	All > Nervous system		0
+Nerves	All > Nervous system > Cranial nerves		0
+Spinal nerves	All > Nervous system > Cranial nerves > Nerves		0
+Accessory nerve (XI)	All > Nervous system > Cranial nerves > Nerves > Spinal nerves	cranial_nerves	2
+Vestibulocochlear nerve (VIII)	All > Nervous system > Cranial nerves > Nerves		0
+Vestibular nerve	All > Nervous system > Cranial nerves > Nerves > Vestibulocochlear nerve (VIII)	cranial_nerves	2
+Abducens nerve (VI)	All > Nervous system > Cranial nerves > Nerves	cranial_nerves	2
+Facial nerve (VII)	All > Nervous system > Cranial nerves > Nerves	cranial_nerves	2
+Hypoglossal nerve (XII)	All > Nervous system > Cranial nerves > Nerves	cranial_nerves	2
+Oculomotor nerve (III)	All > Nervous system > Cranial nerves > Nerves	cranial_nerves	2
+Olfactory nerve (I)	All > Nervous system > Cranial nerves > Nerves	cranial_nerves	2
+Optic nerve (II)	All > Nervous system > Cranial nerves > Nerves	cranial_nerves	2
+Trigeminal nerve (V)	All > Nervous system > Cranial nerves > Nerves	cranial_nerves	2
+Trochlear nerve (IV)	All > Nervous system > Cranial nerves > Nerves	cranial_nerves	2
+Vagus nerve (X)	All > Nervous system > Cranial nerves > Nerves	cranial_nerves	2
+Trigeminal nerve (V)	All > Nervous system > Cranial nerves		0
+Anterior division of mandibular nerve	All > Nervous system > Cranial nerves > Trigeminal nerve (V)	cranial_nerves	2
+Buccal nerve	All > Nervous system > Cranial nerves > Trigeminal nerve (V)	cranial_nerves	2
+Inferior alveolar nerve	All > Nervous system > Cranial nerves > Trigeminal nerve (V)	cranial_nerves	2
+Lingual nerve	All > Nervous system > Cranial nerves > Trigeminal nerve (V)	cranial_nerves	2
+Maxillary nerve	All > Nervous system > Cranial nerves > Trigeminal nerve (V)	cranial_nerves	2
+Meningeal branch of maxillary nerve	All > Nervous system > Cranial nerves > Trigeminal nerve (V)	cranial_nerves	2
+Mental nerve	All > Nervous system > Cranial nerves > Trigeminal nerve (V)	cranial_nerves	2
+Motor root of trigeminal nerve	All > Nervous system > Cranial nerves > Trigeminal nerve (V)	cranial_nerves	2
+Ophthalmic nerve	All > Nervous system > Cranial nerves > Trigeminal nerve (V)	cranial_nerves	2
+Posterior division of mandibular nerve	All > Nervous system > Cranial nerves > Trigeminal nerve (V)	cranial_nerves	2
+Sensory root of trigeminal nerve	All > Nervous system > Cranial nerves > Trigeminal nerve (V)	cranial_nerves	2

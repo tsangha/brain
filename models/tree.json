@@ -1407,72 +1407,2738 @@
 ]
 },
 {
-"name": "Limbic lobe",
+"name": "Frontal lobe",
 "children": [
 {
-"name": "Limbic gyrus",
-"children": [
-{
-"name": "Cingulate gyrus (Posteroventral part)",
+"name": "Caudal middle frontal gyrus",
+"scheme": "dk",
+"code": "caudalmiddlefrontal",
 "ids": [
+100003,
+105003
+],
+"sides": {
+"left": 100003,
+"right": 105003
+},
+"color": [
+100,
+25,
+0
+],
+"cat": "cortex",
+"children": []
+},
+{
+"name": "Frontal pole",
+"scheme": "dk",
+"code": "frontalpole",
+"ids": [
+100032,
+105032
+],
+"sides": {
+"left": 100032,
+"right": 105032
+},
+"color": [
+100,
+0,
+100
+],
+"cat": "cortex",
+"children": []
+},
+{
+"name": "Lateral orbitofrontal cortex",
+"scheme": "dk",
+"code": "lateralorbitofrontal",
+"ids": [
+100012,
+105012
+],
+"sides": {
+"left": 100012,
+"right": 105012
+},
+"color": [
+35,
+75,
+50
+],
+"cat": "cortex",
+"children": [
+{
+"name": "G_orbital",
+"scheme": "destrieux",
+"code": "G_orbital",
+"ids": [
+110024,
+115024
+],
+"sides": {
+"left": 110024,
+"right": 115024
+},
+"color": [
+220,
 60,
-61
+20
 ],
 "cat": "cortex",
-"sides": {
-"left": 60,
-"right": 61
-}
-},
+"children": [
 {
-"name": "Cingulate gyrus and sulcus (Middle anterior part)",
+"name": "Area 10pp",
+"scheme": "hcp",
+"code": "10pp_ROI",
 "ids": [
+120090,
+125090
+],
+"sides": {
+"left": 120090,
+"right": 125090
+},
+"color": [
+55,
 62,
-63
+58
 ],
-"cat": "cortex",
-"sides": {
-"left": 62,
-"right": 63
-}
+"cat": "cortex"
 },
 {
-"name": "Cingulate gyrus and sulcus (Middle posterior part)",
+"name": "Area 47m",
+"scheme": "hcp",
+"code": "47m_ROI",
 "ids": [
-64,
-65
+120066,
+125066
 ],
-"cat": "cortex",
 "sides": {
-"left": 64,
-"right": 65
-}
+"left": 120066,
+"right": 125066
+},
+"color": [
+96,
+75,
+66
+],
+"cat": "cortex"
 },
 {
-"name": "Cingulate gyrus and sulcus (Posterior dorsal part)",
+"name": "Area 47s",
+"scheme": "hcp",
+"code": "47s_ROI",
 "ids": [
+120094,
+125094
+],
+"sides": {
+"left": 120094,
+"right": 125094
+},
+"color": [
 66,
-67
+35,
+33
 ],
-"cat": "cortex",
+"cat": "cortex"
+},
+{
+"name": "Area a47r",
+"scheme": "hcp",
+"code": "a47r_ROI",
+"ids": [
+120077,
+125077
+],
 "sides": {
-"left": 66,
-"right": 67
-}
+"left": 120077,
+"right": 125077
+},
+"color": [
+77,
+76,
+66
+],
+"cat": "cortex"
 }
 ]
 },
 {
-"name": "Cingulate sulcus (Marginal part)",
+"name": "S_circular_insula_ant",
+"scheme": "destrieux",
+"code": "S_circular_insula_ant",
 "ids": [
-68,
-69
+110048,
+115048
+],
+"sides": {
+"left": 110048,
+"right": 115048
+},
+"color": [
+221,
+60,
+140
 ],
 "cat": "cortex",
+"children": [
+{
+"name": "Area AVI",
+"scheme": "hcp",
+"code": "AVI_ROI",
+"ids": [
+120111,
+125111
+],
 "sides": {
-"left": 68,
-"right": 69
+"left": 120111,
+"right": 125111
+},
+"color": [
+141,
+72,
+83
+],
+"cat": "cortex"
 }
+]
+},
+{
+"name": "S_orbital-H_Shaped",
+"scheme": "destrieux",
+"code": "S_orbital-H_Shaped",
+"ids": [
+110065,
+115065
+],
+"sides": {
+"left": 110065,
+"right": 115065
+},
+"color": [
+101,
+20,
+20
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area 11l",
+"scheme": "hcp",
+"code": "11l_ROI",
+"ids": [
+120091,
+125091
+],
+"sides": {
+"left": 120091,
+"right": 125091
+},
+"color": [
+129,
+106,
+118
+],
+"cat": "cortex"
+},
+{
+"name": "Area 13l",
+"scheme": "hcp",
+"code": "13l_ROI",
+"ids": [
+120092,
+125092
+],
+"sides": {
+"left": 120092,
+"right": 125092
+},
+"color": [
+82,
+60,
+69
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "S_orbital_med-olfact",
+"scheme": "destrieux",
+"code": "S_orbital_med-olfact",
+"ids": [
+110064,
+115064
+],
+"sides": {
+"left": 110064,
+"right": 115064
+},
+"color": [
+181,
+200,
+20
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area OFC",
+"scheme": "hcp",
+"code": "OFC_ROI",
+"ids": [
+120093,
+125093
+],
+"sides": {
+"left": 120093,
+"right": 125093
+},
+"color": [
+40,
+35,
+31
+],
+"cat": "cortex"
+},
+{
+"name": "Area pOFC",
+"scheme": "hcp",
+"code": "pOFC_ROI",
+"ids": [
+120166,
+125166
+],
+"sides": {
+"left": 120166,
+"right": 125166
+},
+"color": [
+76,
+48,
+53
+],
+"cat": "cortex"
+}
+]
+}
+]
+},
+{
+"name": "Medial orbitofrontal cortex",
+"scheme": "dk",
+"code": "medialorbitofrontal",
+"ids": [
+100014,
+105014
+],
+"sides": {
+"left": 100014,
+"right": 105014
+},
+"color": [
+200,
+35,
+75
+],
+"cat": "cortex",
+"children": [
+{
+"name": "G_rectus",
+"scheme": "destrieux",
+"code": "G_rectus",
+"ids": [
+110031,
+115031
+],
+"sides": {
+"left": 110031,
+"right": 115031
+},
+"color": [
+20,
+60,
+100
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area 10v",
+"scheme": "hcp",
+"code": "10v_ROI",
+"ids": [
+120088,
+125088
+],
+"sides": {
+"left": 120088,
+"right": 125088
+},
+"color": [
+14,
+35,
+14
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "G_subcallosal",
+"scheme": "destrieux",
+"code": "G_subcallosal",
+"ids": [
+110032,
+115032
+],
+"sides": {
+"left": 110032,
+"right": 115032
+},
+"color": [
+60,
+220,
+20
+],
+"cat": "cortex",
+"children": []
+},
+{
+"name": "S_suborbital",
+"scheme": "destrieux",
+"code": "S_suborbital",
+"ids": [
+110071,
+115071
+],
+"sides": {
+"left": 110071,
+"right": 115071
+},
+"color": [
+21,
+20,
+60
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area 10r",
+"scheme": "hcp",
+"code": "10r_ROI",
+"ids": [
+120065,
+125065
+],
+"sides": {
+"left": 120065,
+"right": 125065
+},
+"color": [
+25,
+12,
+1
+],
+"cat": "cortex"
+},
+{
+"name": "Area 25",
+"scheme": "hcp",
+"code": "25_ROI",
+"ids": [
+120164,
+125164
+],
+"sides": {
+"left": 120164,
+"right": 125164
+},
+"color": [
+36,
+24,
+14
+],
+"cat": "cortex"
+}
+]
+}
+]
+},
+{
+"name": "Paracentral lobule",
+"scheme": "dk",
+"code": "paracentral",
+"ids": [
+100017,
+105017
+],
+"sides": {
+"left": 100017,
+"right": 105017
+},
+"color": [
+60,
+220,
+60
+],
+"cat": "cortex",
+"children": [
+{
+"name": "G_and_S_paracentral",
+"scheme": "destrieux",
+"code": "G_and_S_paracentral",
+"ids": [
+110003,
+115003
+],
+"sides": {
+"left": 110003,
+"right": 115003
+},
+"color": [
+63,
+100,
+60
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area 5L",
+"scheme": "hcp",
+"code": "5L_ROI",
+"ids": [
+120039,
+125039
+],
+"sides": {
+"left": 120039,
+"right": 125039
+},
+"color": [
+64,
+154,
+64
+],
+"cat": "cortex"
+},
+{
+"name": "Area 5m",
+"scheme": "hcp",
+"code": "5m_ROI",
+"ids": [
+120036,
+125036
+],
+"sides": {
+"left": 120036,
+"right": 125036
+},
+"color": [
+48,
+163,
+48
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "S_cingul-Marginalis",
+"scheme": "destrieux",
+"code": "S_cingul-Marginalis",
+"ids": [
+110047,
+115047
+],
+"sides": {
+"left": 110047,
+"right": 115047
+},
+"color": [
+221,
+20,
+100
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area 23c",
+"scheme": "hcp",
+"code": "23c_ROI",
+"ids": [
+120038,
+125038
+],
+"sides": {
+"left": 120038,
+"right": 125038
+},
+"color": [
+205,
+190,
+194
+],
+"cat": "cortex"
+},
+{
+"name": "Area 5mv",
+"scheme": "hcp",
+"code": "5mv_ROI",
+"ids": [
+120037,
+125037
+],
+"sides": {
+"left": 120037,
+"right": 125037
+},
+"color": [
+153,
+172,
+136
+],
+"cat": "cortex"
+}
+]
+}
+]
+},
+{
+"name": "Pars opercularis",
+"scheme": "dk",
+"code": "parsopercularis",
+"ids": [
+100018,
+105018
+],
+"sides": {
+"left": 100018,
+"right": 105018
+},
+"color": [
+220,
+180,
+140
+],
+"cat": "cortex",
+"children": [
+{
+"name": "G_front_inf-Opercular",
+"scheme": "destrieux",
+"code": "G_front_inf-Opercular",
+"ids": [
+110012,
+115012
+],
+"sides": {
+"left": 110012,
+"right": 115012
+},
+"color": [
+220,
+20,
+100
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area 44",
+"scheme": "hcp",
+"code": "44_ROI",
+"ids": [
+120074,
+125074
+],
+"sides": {
+"left": 120074,
+"right": 125074
+},
+"color": [
+88,
+88,
+62
+],
+"cat": "cortex"
+},
+{
+"name": "Area FOP1",
+"scheme": "hcp",
+"code": "FOP1_ROI",
+"ids": [
+120113,
+125113
+],
+"sides": {
+"left": 120113,
+"right": 125113
+},
+"color": [
+160,
+153,
+88
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "Lat_Fis-ant-Vertical",
+"scheme": "destrieux",
+"code": "Lat_Fis-ant-Vertical",
+"ids": [
+110040,
+115040
+],
+"sides": {
+"left": 110040,
+"right": 115040
+},
+"color": [
+61,
+20,
+60
+],
+"cat": "cortex",
+"children": []
+}
+]
+},
+{
+"name": "Pars orbitalis",
+"scheme": "dk",
+"code": "parsorbitalis",
+"ids": [
+100019,
+105019
+],
+"sides": {
+"left": 100019,
+"right": 105019
+},
+"color": [
+20,
+100,
+50
+],
+"cat": "cortex",
+"children": [
+{
+"name": "G_front_inf-Orbital",
+"scheme": "destrieux",
+"code": "G_front_inf-Orbital",
+"ids": [
+110013,
+115013
+],
+"sides": {
+"left": 110013,
+"right": 115013
+},
+"color": [
+140,
+60,
+60
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area 47l",
+"scheme": "hcp",
+"code": "47l_ROI",
+"ids": [
+120076,
+125076
+],
+"sides": {
+"left": 120076,
+"right": 125076
+},
+"color": [
+51,
+49,
+31
+],
+"cat": "cortex"
+}
+]
+}
+]
+},
+{
+"name": "Pars triangularis",
+"scheme": "dk",
+"code": "parstriangularis",
+"ids": [
+100020,
+105020
+],
+"sides": {
+"left": 100020,
+"right": 105020
+},
+"color": [
+220,
+60,
+20
+],
+"cat": "cortex",
+"children": [
+{
+"name": "G_front_inf-Triangul",
+"scheme": "destrieux",
+"code": "G_front_inf-Triangul",
+"ids": [
+110014,
+115014
+],
+"sides": {
+"left": 110014,
+"right": 115014
+},
+"color": [
+180,
+220,
+140
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area 45",
+"scheme": "hcp",
+"code": "45_ROI",
+"ids": [
+120075,
+125075
+],
+"sides": {
+"left": 120075,
+"right": 125075
+},
+"color": [
+60,
+63,
+42
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "Lat_Fis-ant-Horizont",
+"scheme": "destrieux",
+"code": "Lat_Fis-ant-Horizont",
+"ids": [
+110039,
+115039
+],
+"sides": {
+"left": 110039,
+"right": 115039
+},
+"color": [
+61,
+20,
+220
+],
+"cat": "cortex",
+"children": []
+}
+]
+},
+{
+"name": "Precentral gyrus",
+"scheme": "dk",
+"code": "precentral",
+"ids": [
+100024,
+105024
+],
+"sides": {
+"left": 100024,
+"right": 105024
+},
+"color": [
+60,
+20,
+220
+],
+"cat": "cortex",
+"children": [
+{
+"name": "G_precentral",
+"scheme": "destrieux",
+"code": "G_precentral",
+"ids": [
+110029,
+115029
+],
+"sides": {
+"left": 110029,
+"right": 115029
+},
+"color": [
+60,
+140,
+180
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area 55b",
+"scheme": "hcp",
+"code": "55b_ROI",
+"ids": [
+120012,
+125012
+],
+"sides": {
+"left": 120012,
+"right": 125012
+},
+"color": [
+62,
+88,
+47
+],
+"cat": "cortex"
+},
+{
+"name": "Area 6d",
+"scheme": "hcp",
+"code": "6d_ROI",
+"ids": [
+120054,
+125054
+],
+"sides": {
+"left": 120054,
+"right": 125054
+},
+"color": [
+26,
+158,
+32
+],
+"cat": "cortex"
+},
+{
+"name": "Area 6v",
+"scheme": "hcp",
+"code": "6v_ROI",
+"ids": [
+120056,
+125056
+],
+"sides": {
+"left": 120056,
+"right": 125056
+},
+"color": [
+71,
+168,
+50
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "S_central",
+"scheme": "destrieux",
+"code": "S_central",
+"ids": [
+110046,
+115046
+],
+"sides": {
+"left": 110046,
+"right": 115046
+},
+"color": [
+221,
+20,
+10
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area 3a",
+"scheme": "hcp",
+"code": "3a_ROI",
+"ids": [
+120053,
+125053
+],
+"sides": {
+"left": 120053,
+"right": 125053
+},
+"color": [
+47,
+216,
+22
+],
+"cat": "cortex"
+},
+{
+"name": "Area 3b",
+"scheme": "hcp",
+"code": "3b_ROI",
+"ids": [
+120009,
+125009
+],
+"sides": {
+"left": 120009,
+"right": 125009
+},
+"color": [
+35,
+205,
+21
+],
+"cat": "cortex"
+},
+{
+"name": "Area 4",
+"scheme": "hcp",
+"code": "4_ROI",
+"ids": [
+120008,
+125008
+],
+"sides": {
+"left": 120008,
+"right": 125008
+},
+"color": [
+33,
+178,
+20
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "S_precentral-inf-part",
+"scheme": "destrieux",
+"code": "S_precentral-inf-part",
+"ids": [
+110069,
+115069
+],
+"sides": {
+"left": 110069,
+"right": 115069
+},
+"color": [
+21,
+20,
+240
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area 6r",
+"scheme": "hcp",
+"code": "6r_ROI",
+"ids": [
+120078,
+125078
+],
+"sides": {
+"left": 120078,
+"right": 125078
+},
+"color": [
+178,
+214,
+151
+],
+"cat": "cortex"
+},
+{
+"name": "Area IFJp",
+"scheme": "hcp",
+"code": "IFJp_ROI",
+"ids": [
+120080,
+125080
+],
+"sides": {
+"left": 120080,
+"right": 125080
+},
+"color": [
+137,
+160,
+132
+],
+"cat": "cortex"
+},
+{
+"name": "Area PEF",
+"scheme": "hcp",
+"code": "PEF_ROI",
+"ids": [
+120011,
+125011
+],
+"sides": {
+"left": 120011,
+"right": 125011
+},
+"color": [
+141,
+166,
+152
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "S_precentral-sup-part",
+"scheme": "destrieux",
+"code": "S_precentral-sup-part",
+"ids": [
+110070,
+115070
+],
+"sides": {
+"left": 110070,
+"right": 115070
+},
+"color": [
+21,
+20,
+200
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area 6a",
+"scheme": "hcp",
+"code": "6a_ROI",
+"ids": [
+120096,
+125096
+],
+"sides": {
+"left": 120096,
+"right": 125096
+},
+"color": [
+121,
+192,
+136
+],
+"cat": "cortex"
+},
+{
+"name": "Area FEF",
+"scheme": "hcp",
+"code": "FEF_ROI",
+"ids": [
+120010,
+125010
+],
+"sides": {
+"left": 120010,
+"right": 125010
+},
+"color": [
+134,
+143,
+137
+],
+"cat": "cortex"
+}
+]
+}
+]
+},
+{
+"name": "Rostral middle frontal gyrus",
+"scheme": "dk",
+"code": "rostralmiddlefrontal",
+"ids": [
+100027,
+105027
+],
+"sides": {
+"left": 100027,
+"right": 105027
+},
+"color": [
+75,
+50,
+125
+],
+"cat": "cortex",
+"children": [
+{
+"name": "G_and_S_frontomargin",
+"scheme": "destrieux",
+"code": "G_and_S_frontomargin",
+"ids": [
+110001,
+115001
+],
+"sides": {
+"left": 110001,
+"right": 115001
+},
+"color": [
+23,
+220,
+60
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area a10p",
+"scheme": "hcp",
+"code": "a10p_ROI",
+"ids": [
+120089,
+125089
+],
+"sides": {
+"left": 120089,
+"right": 125089
+},
+"color": [
+98,
+75,
+89
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "G_and_S_transv_frontopol",
+"scheme": "destrieux",
+"code": "G_and_S_transv_frontopol",
+"ids": [
+110005,
+115005
+],
+"sides": {
+"left": 110005,
+"right": 115005
+},
+"color": [
+13,
+0,
+250
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area p10p",
+"scheme": "hcp",
+"code": "p10p_ROI",
+"ids": [
+120170,
+125170
+],
+"sides": {
+"left": 120170,
+"right": 125170
+},
+"color": [
+89,
+64,
+76
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "G_front_middle",
+"scheme": "destrieux",
+"code": "G_front_middle",
+"ids": [
+110015,
+115015
+],
+"sides": {
+"left": 110015,
+"right": 115015
+},
+"color": [
+140,
+100,
+180
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area 46",
+"scheme": "hcp",
+"code": "46_ROI",
+"ids": [
+120084,
+125084
+],
+"sides": {
+"left": 120084,
+"right": 125084
+},
+"color": [
+207,
+217,
+200
+],
+"cat": "cortex"
+},
+{
+"name": "Area 8Av",
+"scheme": "hcp",
+"code": "8Av_ROI",
+"ids": [
+120067,
+125067
+],
+"sides": {
+"left": 120067,
+"right": 125067
+},
+"color": [
+53,
+54,
+43
+],
+"cat": "cortex"
+},
+{
+"name": "Area a9-46v",
+"scheme": "hcp",
+"code": "a9-46v_ROI",
+"ids": [
+120085,
+125085
+],
+"sides": {
+"left": 120085,
+"right": 125085
+},
+"color": [
+145,
+112,
+128
+],
+"cat": "cortex"
+},
+{
+"name": "Area i6-8",
+"scheme": "hcp",
+"code": "i6-8_ROI",
+"ids": [
+120097,
+125097
+],
+"sides": {
+"left": 120097,
+"right": 125097
+},
+"color": [
+90,
+98,
+83
+],
+"cat": "cortex"
+},
+{
+"name": "Area p9-46v",
+"scheme": "hcp",
+"code": "p9-46v_ROI",
+"ids": [
+120083,
+125083
+],
+"sides": {
+"left": 120083,
+"right": 125083
+},
+"color": [
+138,
+149,
+134
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "S_front_inf",
+"scheme": "destrieux",
+"code": "S_front_inf",
+"ids": [
+110053,
+115053
+],
+"sides": {
+"left": 110053,
+"right": 115053
+},
+"color": [
+221,
+220,
+20
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area 8C",
+"scheme": "hcp",
+"code": "8C_ROI",
+"ids": [
+120073,
+125073
+],
+"sides": {
+"left": 120073,
+"right": 125073
+},
+"color": [
+101,
+85,
+84
+],
+"cat": "cortex"
+},
+{
+"name": "Area IFJa",
+"scheme": "hcp",
+"code": "IFJa_ROI",
+"ids": [
+120079,
+125079
+],
+"sides": {
+"left": 120079,
+"right": 125079
+},
+"color": [
+126,
+119,
+95
+],
+"cat": "cortex"
+},
+{
+"name": "Area IFSa",
+"scheme": "hcp",
+"code": "IFSa_ROI",
+"ids": [
+120082,
+125082
+],
+"sides": {
+"left": 120082,
+"right": 125082
+},
+"color": [
+188,
+201,
+178
+],
+"cat": "cortex"
+},
+{
+"name": "Area IFSp",
+"scheme": "hcp",
+"code": "IFSp_ROI",
+"ids": [
+120081,
+125081
+],
+"sides": {
+"left": 120081,
+"right": 125081
+},
+"color": [
+97,
+98,
+87
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "S_front_middle",
+"scheme": "destrieux",
+"code": "S_front_middle",
+"ids": [
+110054,
+115054
+],
+"sides": {
+"left": 110054,
+"right": 115054
+},
+"color": [
+141,
+20,
+100
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area 9-46d",
+"scheme": "hcp",
+"code": "9-46d_ROI",
+"ids": [
+120086,
+125086
+],
+"sides": {
+"left": 120086,
+"right": 125086
+},
+"color": [
+140,
+117,
+131
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "S_orbital_lateral",
+"scheme": "destrieux",
+"code": "S_orbital_lateral",
+"ids": [
+110063,
+115063
+],
+"sides": {
+"left": 110063,
+"right": 115063
+},
+"color": [
+221,
+100,
+20
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area p47r",
+"scheme": "hcp",
+"code": "p47r_ROI",
+"ids": [
+120171,
+125171
+],
+"sides": {
+"left": 120171,
+"right": 125171
+},
+"color": [
+126,
+123,
+112
+],
+"cat": "cortex"
+}
+]
+}
+]
+},
+{
+"name": "Superior frontal gyrus",
+"scheme": "dk",
+"code": "superiorfrontal",
+"ids": [
+100028,
+105028
+],
+"sides": {
+"left": 100028,
+"right": 105028
+},
+"color": [
+20,
+220,
+160
+],
+"cat": "cortex",
+"children": [
+{
+"name": "G_and_S_cingul-Ant",
+"scheme": "destrieux",
+"code": "G_and_S_cingul-Ant",
+"ids": [
+110006,
+115006
+],
+"sides": {
+"left": 110006,
+"right": 115006
+},
+"color": [
+26,
+60,
+0
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area a24",
+"scheme": "hcp",
+"code": "a24_ROI",
+"ids": [
+120061,
+125061
+],
+"sides": {
+"left": 120061,
+"right": 125061
+},
+"color": [
+67,
+12,
+25
+],
+"cat": "cortex"
+},
+{
+"name": "Area a32pr",
+"scheme": "hcp",
+"code": "a32pr_ROI",
+"ids": [
+120179,
+125179
+],
+"sides": {
+"left": 120179,
+"right": 125179
+},
+"color": [
+130,
+63,
+87
+],
+"cat": "cortex"
+},
+{
+"name": "Area d32",
+"scheme": "hcp",
+"code": "d32_ROI",
+"ids": [
+120062,
+125062
+],
+"sides": {
+"left": 120062,
+"right": 125062
+},
+"color": [
+90,
+41,
+50
+],
+"cat": "cortex"
+},
+{
+"name": "Area p24",
+"scheme": "hcp",
+"code": "p24_ROI",
+"ids": [
+120180,
+125180
+],
+"sides": {
+"left": 120180,
+"right": 125180
+},
+"color": [
+123,
+35,
+74
+],
+"cat": "cortex"
+},
+{
+"name": "Area p32",
+"scheme": "hcp",
+"code": "p32_ROI",
+"ids": [
+120064,
+125064
+],
+"sides": {
+"left": 120064,
+"right": 125064
+},
+"color": [
+95,
+32,
+52
+],
+"cat": "cortex"
+},
+{
+"name": "Area s32",
+"scheme": "hcp",
+"code": "s32_ROI",
+"ids": [
+120165,
+125165
+],
+"sides": {
+"left": 120165,
+"right": 125165
+},
+"color": [
+46,
+35,
+21
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "G_and_S_cingul-Mid-Ant",
+"scheme": "destrieux",
+"code": "G_and_S_cingul-Mid-Ant",
+"ids": [
+110007,
+115007
+],
+"sides": {
+"left": 110007,
+"right": 115007
+},
+"color": [
+26,
+60,
+75
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area a24pr",
+"scheme": "hcp",
+"code": "a24pr_ROI",
+"ids": [
+120059,
+125059
+],
+"sides": {
+"left": 120059,
+"right": 125059
+},
+"color": [
+176,
+133,
+130
+],
+"cat": "cortex"
+},
+{
+"name": "Area p32pr",
+"scheme": "hcp",
+"code": "p32pr_ROI",
+"ids": [
+120060,
+125060
+],
+"sides": {
+"left": 120060,
+"right": 125060
+},
+"color": [
+163,
+142,
+121
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "G_front_sup",
+"scheme": "destrieux",
+"code": "G_front_sup",
+"ids": [
+110016,
+115016
+],
+"sides": {
+"left": 110016,
+"right": 115016
+},
+"color": [
+180,
+20,
+140
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area 10d",
+"scheme": "hcp",
+"code": "10d_ROI",
+"ids": [
+120072,
+125072
+],
+"sides": {
+"left": 120072,
+"right": 125072
+},
+"color": [
+38,
+35,
+24
+],
+"cat": "cortex"
+},
+{
+"name": "Area 6ma",
+"scheme": "hcp",
+"code": "6ma_ROI",
+"ids": [
+120044,
+125044
+],
+"sides": {
+"left": 120044,
+"right": 125044
+},
+"color": [
+144,
+179,
+135
+],
+"cat": "cortex"
+},
+{
+"name": "Area 6mp",
+"scheme": "hcp",
+"code": "6mp_ROI",
+"ids": [
+120055,
+125055
+],
+"sides": {
+"left": 120055,
+"right": 125055
+},
+"color": [
+64,
+159,
+38
+],
+"cat": "cortex"
+},
+{
+"name": "Area 8BL",
+"scheme": "hcp",
+"code": "8BL_ROI",
+"ids": [
+120070,
+125070
+],
+"sides": {
+"left": 120070,
+"right": 125070
+},
+"color": [
+34,
+39,
+20
+],
+"cat": "cortex"
+},
+{
+"name": "Area 8BM",
+"scheme": "hcp",
+"code": "8BM_ROI",
+"ids": [
+120063,
+125063
+],
+"sides": {
+"left": 120063,
+"right": 125063
+},
+"color": [
+105,
+83,
+81
+],
+"cat": "cortex"
+},
+{
+"name": "Area 9a",
+"scheme": "hcp",
+"code": "9a_ROI",
+"ids": [
+120087,
+125087
+],
+"sides": {
+"left": 120087,
+"right": 125087
+},
+"color": [
+55,
+52,
+45
+],
+"cat": "cortex"
+},
+{
+"name": "Area 9m",
+"scheme": "hcp",
+"code": "9m_ROI",
+"ids": [
+120069,
+125069
+],
+"sides": {
+"left": 120069,
+"right": 125069
+},
+"color": [
+43,
+35,
+18
+],
+"cat": "cortex"
+},
+{
+"name": "Area 9p",
+"scheme": "hcp",
+"code": "9p_ROI",
+"ids": [
+120071,
+125071
+],
+"sides": {
+"left": 120071,
+"right": 125071
+},
+"color": [
+38,
+43,
+28
+],
+"cat": "cortex"
+},
+{
+"name": "Area SCEF",
+"scheme": "hcp",
+"code": "SCEF_ROI",
+"ids": [
+120043,
+125043
+],
+"sides": {
+"left": 120043,
+"right": 125043
+},
+"color": [
+110,
+146,
+86
+],
+"cat": "cortex"
+},
+{
+"name": "Area SFL",
+"scheme": "hcp",
+"code": "SFL_ROI",
+"ids": [
+120026,
+125026
+],
+"sides": {
+"left": 120026,
+"right": 125026
+},
+"color": [
+31,
+49,
+22
+],
+"cat": "cortex"
+},
+{
+"name": "Area s6-8",
+"scheme": "hcp",
+"code": "s6-8_ROI",
+"ids": [
+120098,
+125098
+],
+"sides": {
+"left": 120098,
+"right": 125098
+},
+"color": [
+88,
+92,
+73
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "S_front_sup",
+"scheme": "destrieux",
+"code": "S_front_sup",
+"ids": [
+110055,
+115055
+],
+"sides": {
+"left": 110055,
+"right": 115055
+},
+"color": [
+61,
+220,
+100
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area 8Ad",
+"scheme": "hcp",
+"code": "8Ad_ROI",
+"ids": [
+120068,
+125068
+],
+"sides": {
+"left": 120068,
+"right": 125068
+},
+"color": [
+63,
+67,
+48
+],
+"cat": "cortex"
+}
+]
+}
+]
+}
+]
+},
+{
+"name": "Insula",
+"children": [
+{
+"name": "Insula",
+"scheme": "dk",
+"code": "insula",
+"ids": [
+100035,
+105035
+],
+"sides": {
+"left": 100035,
+"right": 105035
+},
+"color": [
+255,
+192,
+32
+],
+"cat": "cortex",
+"children": [
+{
+"name": "G_Ins_lg_and_S_cent_ins",
+"scheme": "destrieux",
+"code": "G_Ins_lg_and_S_cent_ins",
+"ids": [
+110017,
+115017
+],
+"sides": {
+"left": 110017,
+"right": 115017
+},
+"color": [
+23,
+10,
+10
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area PoI2",
+"scheme": "hcp",
+"code": "PoI2_ROI",
+"ids": [
+120106,
+125106
+],
+"sides": {
+"left": 120106,
+"right": 125106
+},
+"color": [
+131,
+124,
+83
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "G_insular_short",
+"scheme": "destrieux",
+"code": "G_insular_short",
+"ids": [
+110018,
+115018
+],
+"sides": {
+"left": 110018,
+"right": 115018
+},
+"color": [
+225,
+140,
+140
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area AAIC",
+"scheme": "hcp",
+"code": "AAIC_ROI",
+"ids": [
+120112,
+125112
+],
+"sides": {
+"left": 120112,
+"right": 125112
+},
+"color": [
+85,
+35,
+44
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "S_circular_insula_sup",
+"scheme": "destrieux",
+"code": "S_circular_insula_sup",
+"ids": [
+110050,
+115050
+],
+"sides": {
+"left": 110050,
+"right": 115050
+},
+"color": [
+61,
+220,
+220
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area FOP2",
+"scheme": "hcp",
+"code": "FOP2_ROI",
+"ids": [
+120115,
+125115
+],
+"sides": {
+"left": 120115,
+"right": 125115
+},
+"color": [
+99,
+156,
+51
+],
+"cat": "cortex"
+},
+{
+"name": "Area FOP3",
+"scheme": "hcp",
+"code": "FOP3_ROI",
+"ids": [
+120114,
+125114
+],
+"sides": {
+"left": 120114,
+"right": 125114
+},
+"color": [
+175,
+137,
+99
+],
+"cat": "cortex"
+},
+{
+"name": "Area FOP4",
+"scheme": "hcp",
+"code": "FOP4_ROI",
+"ids": [
+120108,
+125108
+],
+"sides": {
+"left": 120108,
+"right": 125108
+},
+"color": [
+182,
+148,
+129
+],
+"cat": "cortex"
+},
+{
+"name": "Area FOP5",
+"scheme": "hcp",
+"code": "FOP5_ROI",
+"ids": [
+120169,
+125169
+],
+"sides": {
+"left": 120169,
+"right": 125169
+},
+"color": [
+163,
+102,
+105
+],
+"cat": "cortex"
+},
+{
+"name": "Area Ig",
+"scheme": "hcp",
+"code": "Ig_ROI",
+"ids": [
+120168,
+125168
+],
+"sides": {
+"left": 120168,
+"right": 125168
+},
+"color": [
+110,
+123,
+36
+],
+"cat": "cortex"
+},
+{
+"name": "Area MI",
+"scheme": "hcp",
+"code": "MI_ROI",
+"ids": [
+120109,
+125109
+],
+"sides": {
+"left": 120109,
+"right": 125109
+},
+"color": [
+157,
+116,
+106
+],
+"cat": "cortex"
+}
+]
+}
+]
+}
+]
+},
+{
+"name": "Limbic lobe",
+"children": [
+{
+"name": "Caudal anterior cingulate cortex",
+"scheme": "dk",
+"code": "caudalanteriorcingulate",
+"ids": [
+100002,
+105002
+],
+"sides": {
+"left": 100002,
+"right": 105002
+},
+"color": [
+125,
+100,
+160
+],
+"cat": "cortex",
+"children": []
+},
+{
+"name": "Entorhinal cortex",
+"scheme": "dk",
+"code": "entorhinal",
+"ids": [
+100006,
+105006
+],
+"sides": {
+"left": 100006,
+"right": 105006
+},
+"color": [
+220,
+20,
+10
+],
+"cat": "cortex",
+"children": []
+},
+{
+"name": "Isthmus of cingulate gyrus",
+"scheme": "dk",
+"code": "isthmuscingulate",
+"ids": [
+100010,
+105010
+],
+"sides": {
+"left": 100010,
+"right": 105010
+},
+"color": [
+140,
+20,
+140
+],
+"cat": "cortex",
+"children": [
+{
+"name": "G_cingul-Post-dorsal",
+"scheme": "destrieux",
+"code": "G_cingul-Post-dorsal",
+"ids": [
+110009,
+115009
+],
+"sides": {
+"left": 110009,
+"right": 115009
+},
+"color": [
+25,
+60,
+250
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area d23ab",
+"scheme": "hcp",
+"code": "d23ab_ROI",
+"ids": [
+120034,
+125034
+],
+"sides": {
+"left": 120034,
+"right": 125034
+},
+"color": [
+63,
+17,
+47
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "G_cingul-Post-ventral",
+"scheme": "destrieux",
+"code": "G_cingul-Post-ventral",
+"ids": [
+110010,
+115010
+],
+"sides": {
+"left": 110010,
+"right": 115010
+},
+"color": [
+60,
+25,
+25
+],
+"cat": "cortex",
+"children": []
+}
+]
+},
+{
+"name": "Parahippocampal gyrus",
+"scheme": "dk",
+"code": "parahippocampal",
+"ids": [
+100016,
+105016
+],
+"sides": {
+"left": 100016,
+"right": 105016
+},
+"color": [
+20,
+220,
+60
+],
+"cat": "cortex",
+"children": [
+{
+"name": "G_oc-temp_med-Parahip",
+"scheme": "destrieux",
+"code": "G_oc-temp_med-Parahip",
+"ids": [
+110023,
+115023
+],
+"sides": {
+"left": 110023,
+"right": 115023
+},
+"color": [
+65,
+100,
+20
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area EC",
+"scheme": "hcp",
+"code": "EC_ROI",
+"ids": [
+120118,
+125118
+],
+"sides": {
+"left": 120118,
+"right": 125118
+},
+"color": [
+49,
+48,
+35
+],
+"cat": "cortex"
+},
+{
+"name": "Area H",
+"scheme": "hcp",
+"code": "H_ROI",
+"ids": [
+120120,
+125120
+],
+"sides": {
+"left": 120120,
+"right": 125120
+},
+"color": [
+60,
+57,
+40
+],
+"cat": "cortex"
+},
+{
+"name": "Area PHA1",
+"scheme": "hcp",
+"code": "PHA1_ROI",
+"ids": [
+120126,
+125126
+],
+"sides": {
+"left": 120126,
+"right": 125126
+},
+"color": [
+69,
+50,
+75
+],
+"cat": "cortex"
+},
+{
+"name": "Area PeEc",
+"scheme": "hcp",
+"code": "PeEc_ROI",
+"ids": [
+120122,
+125122
+],
+"sides": {
+"left": 120122,
+"right": 125122
+},
+"color": [
+61,
+62,
+51
+],
+"cat": "cortex"
+},
+{
+"name": "Area PreS",
+"scheme": "hcp",
+"code": "PreS_ROI",
+"ids": [
+120119,
+125119
+],
+"sides": {
+"left": 120119,
+"right": 125119
+},
+"color": [
+86,
+57,
+83
+],
+"cat": "cortex"
+}
+]
+}
+]
+},
+{
+"name": "Posterior cingulate cortex",
+"scheme": "dk",
+"code": "posteriorcingulate",
+"ids": [
+100023,
+105023
+],
+"sides": {
+"left": 100023,
+"right": 105023
+},
+"color": [
+220,
+180,
+220
+],
+"cat": "cortex",
+"children": [
+{
+"name": "G_and_S_cingul-Mid-Post",
+"scheme": "destrieux",
+"code": "G_and_S_cingul-Mid-Post",
+"ids": [
+110008,
+115008
+],
+"sides": {
+"left": 110008,
+"right": 115008
+},
+"color": [
+26,
+60,
+150
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area 23d",
+"scheme": "hcp",
+"code": "23d_ROI",
+"ids": [
+120032,
+125032
+],
+"sides": {
+"left": 120032,
+"right": 125032
+},
+"color": [
+127,
+56,
+91
+],
+"cat": "cortex"
+},
+{
+"name": "Area 24dd",
+"scheme": "hcp",
+"code": "24dd_ROI",
+"ids": [
+120040,
+125040
+],
+"sides": {
+"left": 120040,
+"right": 125040
+},
+"color": [
+69,
+161,
+44
+],
+"cat": "cortex"
+},
+{
+"name": "Area 24dv",
+"scheme": "hcp",
+"code": "24dv_ROI",
+"ids": [
+120041,
+125041
+],
+"sides": {
+"left": 120041,
+"right": 125041
+},
+"color": [
+119,
+159,
+66
+],
+"cat": "cortex"
+},
+{
+"name": "Area p24pr",
+"scheme": "hcp",
+"code": "p24pr_ROI",
+"ids": [
+120057,
+125057
+],
+"sides": {
+"left": 120057,
+"right": 125057
+},
+"color": [
+146,
+136,
+107
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "S_pericallosal",
+"scheme": "destrieux",
+"code": "S_pericallosal",
+"ids": [
+110067,
+115067
+],
+"sides": {
+"left": 110067,
+"right": 115067
+},
+"color": [
+181,
+220,
+20
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area 33pr",
+"scheme": "hcp",
+"code": "33pr_ROI",
+"ids": [
+120058,
+125058
+],
+"sides": {
+"left": 120058,
+"right": 125058
+},
+"color": [
+129,
+106,
+103
+],
+"cat": "cortex"
+},
+{
+"name": "Area RSC",
+"scheme": "hcp",
+"code": "RSC_ROI",
+"ids": [
+120014,
+125014
+],
+"sides": {
+"left": 120014,
+"right": 125014
+},
+"color": [
+153,
+64,
+133
+],
+"cat": "cortex"
+}
+]
+}
+]
+},
+{
+"name": "Rostral anterior cingulate cortex",
+"scheme": "dk",
+"code": "rostralanteriorcingulate",
+"ids": [
+100026,
+105026
+],
+"sides": {
+"left": 100026,
+"right": 105026
+},
+"color": [
+80,
+20,
+140
+],
+"cat": "cortex",
+"children": []
 },
 {
 "name": "Hippocampus",
@@ -1489,502 +4155,562 @@
 ]
 },
 {
-"name": "Neo-cortex",
-"children": [
-{
-"name": "Cerebral hemisphere",
-"children": []
-},
-{
-"name": "Frontal lobe",
-"children": [
-{
-"name": "Inferior frontal gyrus",
-"children": [
-{
-"name": "Opercular part of inferior frontal gyrus",
-"ids": [
-305,
-306
-],
-"cat": "cortex",
-"sides": {
-"left": 305,
-"right": 306
-}
-},
-{
-"name": "Orbital part of inferior frontal gyrus",
-"ids": [
-253,
-254
-],
-"cat": "cortex",
-"sides": {
-"left": 253,
-"right": 254
-}
-},
-{
-"name": "Triangular part of inferior frontal gyrus",
-"ids": [
-407,
-408
-],
-"cat": "cortex",
-"sides": {
-"left": 407,
-"right": 408
-}
-}
-]
-},
-{
-"name": "Inferior frontal sulcus",
-"ids": [
-297,
-298
-],
-"cat": "cortex",
-"sides": {
-"left": 297,
-"right": 298
-}
-},
-{
-"name": "Lat Fis-ant-Horizont",
-"ids": [
-155,
-156
-],
-"cat": "cortex",
-"sides": {
-"left": 155,
-"right": 156
-}
-},
-{
-"name": "Lat Fis-ant-Vertical",
-"ids": [
-157,
-158
-],
-"cat": "cortex",
-"sides": {
-"left": 157,
-"right": 158
-}
-},
-{
-"name": "Middle frontal gyrus",
-"ids": [
-208,
-209
-],
-"cat": "cortex",
-"sides": {
-"left": 208,
-"right": 209
-}
-},
-{
-"name": "Olfactory sulcus",
-"ids": [
-303,
-304
-],
-"cat": "cortex",
-"sides": {
-"left": 303,
-"right": 304
-}
-},
-{
-"name": "Orbital gyri",
-"ids": [
-251,
-252
-],
-"cat": "cortex",
-"sides": {
-"left": 251,
-"right": 252
-}
-},
-{
-"name": "Orbital gyri (Frontomarginal gyrus and sulcus)",
-"ids": [
-249,
-250
-],
-"cat": "cortex",
-"sides": {
-"left": 249,
-"right": 250
-}
-},
-{
-"name": "Orbital sulci (H-shaped orbital sulci)",
-"ids": [
-255,
-256
-],
-"cat": "cortex",
-"sides": {
-"left": 255,
-"right": 256
-}
-},
-{
-"name": "Orbital sulci (Lateral Orbital sulcus)",
-"ids": [
-257,
-258
-],
-"cat": "cortex",
-"sides": {
-"left": 257,
-"right": 258
-}
-},
-{
-"name": "Paracentral gyrus and sulcus",
-"ids": [
-261,
-262
-],
-"cat": "cortex",
-"sides": {
-"left": 261,
-"right": 262
-}
-},
-{
-"name": "Paracentral sulcus",
-"ids": [
-307,
-308
-],
-"cat": "cortex",
-"sides": {
-"left": 307,
-"right": 308
-}
-},
-{
-"name": "Precentral gyrus",
-"ids": [
-284,
-285
-],
-"cat": "cortex",
-"sides": {
-"left": 284,
-"right": 285
-}
-},
-{
-"name": "Precentral sulcus (Superior part)",
-"ids": [
-321,
-322
-],
-"cat": "cortex",
-"sides": {
-"left": 321,
-"right": 322
-}
-},
-{
-"name": "Precentral sulcus (inferior part)",
-"ids": [
-319,
-320
-],
-"cat": "cortex",
-"sides": {
-"left": 319,
-"right": 320
-}
-},
-{
-"name": "Straight gyrus (Gyrus rectus)",
-"ids": [
-335,
-336
-],
-"cat": "cortex",
-"sides": {
-"left": 335,
-"right": 336
-}
-},
-{
-"name": "Superior frontal gyrus",
-"ids": [
-359,
-360
-],
-"cat": "cortex",
-"sides": {
-"left": 359,
-"right": 360
-}
-},
-{
-"name": "Superior frontal sulcus",
-"ids": [
-361,
-362
-],
-"cat": "cortex",
-"sides": {
-"left": 361,
-"right": 362
-}
-},
-{
-"name": "Transverse frontopolar gyrus and sulcus",
-"ids": [
-399,
-400
-],
-"cat": "cortex",
-"sides": {
-"left": 399,
-"right": 400
-}
-}
-]
-},
-{
-"name": "Insula",
-"children": [
-{
-"name": "Insula (Subcentral gyrus and ant. and post. sulci)",
-"ids": [
-145,
-146
-],
-"cat": "cortex",
-"sides": {
-"left": 145,
-"right": 146
-}
-}
-]
-},
-{
-"name": "Interlobular sulci",
-"children": [
-{
-"name": "Anterior occipital sulcus",
-"ids": [
-26,
-27
-],
-"cat": "cortex",
-"sides": {
-"left": 26,
-"right": 27
-}
-},
-{
-"name": "Central sulcus",
-"ids": [
-56,
-57
-],
-"cat": "cortex",
-"sides": {
-"left": 56,
-"right": 57
-}
-},
-{
-"name": "Circular sulcus of insula",
-"ids": [
-70,
-71
-],
-"cat": "cortex",
-"sides": {
-"left": 70,
-"right": 71
-}
-},
-{
-"name": "Collateral sulcus",
-"ids": [
-72,
-73
-],
-"cat": "cortex",
-"sides": {
-"left": 72,
-"right": 73
-}
-},
-{
-"name": "Lat Fis-post",
-"ids": [
-159,
-160
-],
-"cat": "cortex",
-"sides": {
-"left": 159,
-"right": 160
-}
-},
-{
-"name": "Parieto-occipital sulcus",
-"ids": [
-309,
-310
-],
-"cat": "cortex",
-"sides": {
-"left": 309,
-"right": 310
-}
-},
-{
-"name": "Subparietal sulcus",
-"ids": [
-342,
-343
-],
-"cat": "cortex",
-"sides": {
-"left": 342,
-"right": 343
-}
-},
-{
-"name": "Sulcus interm prim-Jensen",
-"ids": [
-348,
-349
-],
-"cat": "cortex",
-"sides": {
-"left": 348,
-"right": 349
-}
-}
-]
-},
-{
 "name": "Occipital lobe",
 "children": [
 {
-"name": "Calcarine sulcus",
-"ids": [
-45,
-46
-],
-"cat": "cortex",
-"sides": {
-"left": 45,
-"right": 46
-}
-},
-{
 "name": "Cuneus",
+"scheme": "dk",
+"code": "cuneus",
 "ids": [
+100005,
+105005
+],
+"sides": {
+"left": 100005,
+"right": 105005
+},
+"color": [
+220,
+20,
+100
+],
+"cat": "cortex",
+"children": [
+{
+"name": "G_cuneus",
+"scheme": "destrieux",
+"code": "G_cuneus",
+"ids": [
+110011,
+115011
+],
+"sides": {
+"left": 110011,
+"right": 115011
+},
+"color": [
+180,
+20,
+20
+],
+"cat": "cortex",
+"children": []
+}
+]
+},
+{
+"name": "Lateral occipital cortex",
+"scheme": "dk",
+"code": "lateraloccipital",
+"ids": [
+100011,
+105011
+],
+"sides": {
+"left": 100011,
+"right": 105011
+},
+"color": [
+20,
+30,
+140
+],
+"cat": "cortex",
+"children": [
+{
+"name": "G_and_S_occipital_inf",
+"scheme": "destrieux",
+"code": "G_and_S_occipital_inf",
+"ids": [
+110002,
+115002
+],
+"sides": {
+"left": 110002,
+"right": 115002
+},
+"color": [
+23,
+60,
+180
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area LO2",
+"scheme": "hcp",
+"code": "LO2_ROI",
+"ids": [
+120021,
+125021
+],
+"sides": {
+"left": 120021,
+"right": 125021
+},
+"color": [
+18,
+33,
+181
+],
+"cat": "cortex"
+},
+{
+"name": "Area PIT",
+"scheme": "hcp",
+"code": "PIT_ROI",
+"ids": [
+120022,
+125022
+],
+"sides": {
+"left": 120022,
+"right": 125022
+},
+"color": [
+34,
+43,
+171
+],
+"cat": "cortex"
+},
+{
+"name": "Area V4",
+"scheme": "hcp",
+"code": "V4_ROI",
+"ids": [
+120006,
+125006
+],
+"sides": {
+"left": 120006,
+"right": 125006
+},
+"color": [
+14,
+28,
+214
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "G_occipital_middle",
+"scheme": "destrieux",
+"code": "G_occipital_middle",
+"ids": [
+110019,
+115019
+],
+"sides": {
+"left": 110019,
+"right": 115019
+},
+"color": [
+180,
+60,
+180
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area LO3",
+"scheme": "hcp",
+"code": "LO3_ROI",
+"ids": [
+120159,
+125159
+],
+"sides": {
+"left": 120159,
+"right": 125159
+},
+"color": [
+54,
 94,
-95
+160
 ],
-"cat": "cortex",
-"sides": {
-"left": 94,
-"right": 95
-}
+"cat": "cortex"
 },
 {
-"name": "Inferior occipital gyrus and sulcus",
+"name": "Area PGp",
+"scheme": "hcp",
+"code": "PGp_ROI",
 "ids": [
-136,
-137
+120143,
+125143
 ],
-"cat": "cortex",
 "sides": {
-"left": 136,
-"right": 137
-}
+"left": 120143,
+"right": 125143
+},
+"color": [
+155,
+190,
+228
+],
+"cat": "cortex"
 },
 {
-"name": "Lateral occipital gyrus (Middle occipital gyrus)",
+"name": "Area V3CD",
+"scheme": "hcp",
+"code": "V3CD_ROI",
 "ids": [
-167,
-168
+120158,
+125158
+],
+"sides": {
+"left": 120158,
+"right": 125158
+},
+"color": [
+15,
+46,
+182
+],
+"cat": "cortex"
+},
+{
+"name": "Area V4t",
+"scheme": "hcp",
+"code": "V4t_ROI",
+"ids": [
+120156,
+125156
+],
+"sides": {
+"left": 120156,
+"right": 125156
+},
+"color": [
+14,
+79,
+128
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "Pole_occipital",
+"scheme": "destrieux",
+"code": "Pole_occipital",
+"ids": [
+110043,
+115043
+],
+"sides": {
+"left": 110043,
+"right": 115043
+},
+"color": [
+140,
+20,
+60
 ],
 "cat": "cortex",
+"children": [
+{
+"name": "Area V3",
+"scheme": "hcp",
+"code": "V3_ROI",
+"ids": [
+120005,
+125005
+],
 "sides": {
-"left": 167,
-"right": 168
+"left": 120005,
+"right": 125005
+},
+"color": [
+15,
+40,
+226
+],
+"cat": "cortex"
 }
+]
+},
+{
+"name": "S_oc_middle_and_Lunatus",
+"scheme": "destrieux",
+"code": "S_oc_middle_and_Lunatus",
+"ids": [
+110058,
+115058
+],
+"sides": {
+"left": 110058,
+"right": 115058
+},
+"color": [
+101,
+60,
+220
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area LO1",
+"scheme": "hcp",
+"code": "LO1_ROI",
+"ids": [
+120020,
+125020
+],
+"sides": {
+"left": 120020,
+"right": 125020
+},
+"color": [
+0,
+49,
+184
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "S_occipital_ant",
+"scheme": "destrieux",
+"code": "S_occipital_ant",
+"ids": [
+110060,
+115060
+],
+"sides": {
+"left": 110060,
+"right": 115060
+},
+"color": [
+61,
+20,
+180
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area FST",
+"scheme": "hcp",
+"code": "FST_ROI",
+"ids": [
+120157,
+125157
+],
+"sides": {
+"left": 120157,
+"right": 125157
+},
+"color": [
+92,
+157,
+153
+],
+"cat": "cortex"
+},
+{
+"name": "Area MST",
+"scheme": "hcp",
+"code": "MST_ROI",
+"ids": [
+120002,
+125002
+],
+"sides": {
+"left": 120002,
+"right": 125002
+},
+"color": [
+54,
+103,
+129
+],
+"cat": "cortex"
+},
+{
+"name": "Area MT",
+"scheme": "hcp",
+"code": "MT_ROI",
+"ids": [
+120023,
+125023
+],
+"sides": {
+"left": 120023,
+"right": 125023
+},
+"color": [
+31,
+86,
+104
+],
+"cat": "cortex"
+}
+]
+}
+]
 },
 {
 "name": "Lingual gyrus",
+"scheme": "dk",
+"code": "lingual",
 "ids": [
-175,
+100013,
+105013
+],
+"sides": {
+"left": 100013,
+"right": 105013
+},
+"color": [
+225,
+140,
+140
+],
+"cat": "cortex",
+"children": [
+{
+"name": "G_oc-temp_med-Lingual",
+"scheme": "destrieux",
+"code": "G_oc-temp_med-Lingual",
+"ids": [
+110022,
+115022
+],
+"sides": {
+"left": 110022,
+"right": 115022
+},
+"color": [
+220,
+180,
+140
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area V2",
+"scheme": "hcp",
+"code": "V2_ROI",
+"ids": [
+120004,
+125004
+],
+"sides": {
+"left": 120004,
+"right": 125004
+},
+"color": [
+23,
+50,
+233
+],
+"cat": "cortex"
+},
+{
+"name": "Area VMV1",
+"scheme": "hcp",
+"code": "VMV1_ROI",
+"ids": [
+120153,
+125153
+],
+"sides": {
+"left": 120153,
+"right": 125153
+},
+"color": [
+62,
+61,
+155
+],
+"cat": "cortex"
+}
+]
+}
+]
+},
+{
+"name": "Pericalcarine cortex",
+"scheme": "dk",
+"code": "pericalcarine",
+"ids": [
+100021,
+105021
+],
+"sides": {
+"left": 100021,
+"right": 105021
+},
+"color": [
+120,
+100,
+60
+],
+"cat": "cortex",
+"children": [
+{
+"name": "S_calcarine",
+"scheme": "destrieux",
+"code": "S_calcarine",
+"ids": [
+110045,
+115045
+],
+"sides": {
+"left": 110045,
+"right": 115045
+},
+"color": [
+63,
+180,
+180
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area ProS",
+"scheme": "hcp",
+"code": "ProS_ROI",
+"ids": [
+120121,
+125121
+],
+"sides": {
+"left": 120121,
+"right": 125121
+},
+"color": [
+87,
+59,
 176
 ],
-"cat": "cortex",
-"sides": {
-"left": 175,
-"right": 176
-}
+"cat": "cortex"
 },
 {
-"name": "Lunate sulcus",
+"name": "Area V1",
+"scheme": "hcp",
+"code": "V1_ROI",
 "ids": [
-180,
-181
+120001,
+125001
 ],
-"cat": "cortex",
 "sides": {
-"left": 180,
-"right": 181
-}
+"left": 120001,
+"right": 125001
 },
-{
-"name": "Occipital pole",
-"ids": [
-226,
-227
+"color": [
+63,
+5,
+255
 ],
-"cat": "cortex",
-"sides": {
-"left": 226,
-"right": 227
+"cat": "cortex"
 }
-},
-{
-"name": "Superior occipital gyri",
-"ids": [
-369,
-370
-],
-"cat": "cortex",
-"sides": {
-"left": 369,
-"right": 370
+]
 }
-},
-{
-"name": "Transverse occipital sulcus",
-"ids": [
-401,
-402
-],
-"cat": "cortex",
-"sides": {
-"left": 401,
-"right": 402
-}
+]
 }
 ]
 },
@@ -1992,93 +4718,1373 @@
 "name": "Parietal lobe",
 "children": [
 {
-"name": "Inferior parietal lobe",
+"name": "Inferior parietal lobule",
+"scheme": "dk",
+"code": "inferiorparietal",
+"ids": [
+100008,
+105008
+],
+"sides": {
+"left": 100008,
+"right": 105008
+},
+"color": [
+220,
+60,
+220
+],
+"cat": "cortex",
 "children": [
 {
-"name": "Angular gyrus",
+"name": "G_pariet_inf-Angular",
+"scheme": "destrieux",
+"code": "G_pariet_inf-Angular",
 "ids": [
-11,
-12
+110025,
+115025
+],
+"sides": {
+"left": 110025,
+"right": 115025
+},
+"color": [
+20,
+60,
+220
 ],
 "cat": "cortex",
+"children": [
+{
+"name": "Area PFm",
+"scheme": "hcp",
+"code": "PFm_ROI",
+"ids": [
+120149,
+125149
+],
 "sides": {
-"left": 11,
-"right": 12
-}
+"left": 120149,
+"right": 125149
+},
+"color": [
+133,
+105,
+114
+],
+"cat": "cortex"
 },
 {
-"name": "Supramarginal gyrus",
+"name": "Area PGs",
+"scheme": "hcp",
+"code": "PGs_ROI",
 "ids": [
-386,
-387
+120151,
+125151
 ],
-"cat": "cortex",
 "sides": {
-"left": 386,
-"right": 387
-}
+"left": 120151,
+"right": 125151
+},
+"color": [
+62,
+67,
+57
+],
+"cat": "cortex"
 }
 ]
 },
 {
-"name": "Intraparietal sulcus",
+"name": "S_temporal_sup",
+"scheme": "destrieux",
+"code": "S_temporal_sup",
 "ids": [
-301,
-302
+110074,
+115074
+],
+"sides": {
+"left": 110074,
+"right": 115074
+},
+"color": [
+223,
+220,
+60
 ],
 "cat": "cortex",
+"children": [
+{
+"name": "Area PGi",
+"scheme": "hcp",
+"code": "PGi_ROI",
+"ids": [
+120150,
+125150
+],
 "sides": {
-"left": 301,
-"right": 302
+"left": 120150,
+"right": 125150
+},
+"color": [
+53,
+62,
+46
+],
+"cat": "cortex"
+},
+{
+"name": "Area STSda",
+"scheme": "hcp",
+"code": "STSda_ROI",
+"ids": [
+120128,
+125128
+],
+"sides": {
+"left": 120128,
+"right": 125128
+},
+"color": [
+77,
+51,
+34
+],
+"cat": "cortex"
+},
+{
+"name": "Area STSdp",
+"scheme": "hcp",
+"code": "STSdp_ROI",
+"ids": [
+120129,
+125129
+],
+"sides": {
+"left": 120129,
+"right": 125129
+},
+"color": [
+73,
+57,
+39
+],
+"cat": "cortex"
+},
+{
+"name": "Area STSva",
+"scheme": "hcp",
+"code": "STSva_ROI",
+"ids": [
+120176,
+125176
+],
+"sides": {
+"left": 120176,
+"right": 125176
+},
+"color": [
+40,
+33,
+22
+],
+"cat": "cortex"
+},
+{
+"name": "Area STSvp",
+"scheme": "hcp",
+"code": "STSvp_ROI",
+"ids": [
+120130,
+125130
+],
+"sides": {
+"left": 120130,
+"right": 125130
+},
+"color": [
+71,
+59,
+57
+],
+"cat": "cortex"
+},
+{
+"name": "Area STV",
+"scheme": "hcp",
+"code": "STV_ROI",
+"ids": [
+120028,
+125028
+],
+"sides": {
+"left": 120028,
+"right": 125028
+},
+"color": [
+142,
+87,
+76
+],
+"cat": "cortex"
+},
+{
+"name": "Area TPOJ1",
+"scheme": "hcp",
+"code": "TPOJ1_ROI",
+"ids": [
+120139,
+125139
+],
+"sides": {
+"left": 120139,
+"right": 125139
+},
+"color": [
+125,
+90,
+64
+],
+"cat": "cortex"
+},
+{
+"name": "Area TPOJ2",
+"scheme": "hcp",
+"code": "TPOJ2_ROI",
+"ids": [
+120140,
+125140
+],
+"sides": {
+"left": 120140,
+"right": 125140
+},
+"color": [
+156,
+162,
+138
+],
+"cat": "cortex"
+},
+{
+"name": "Area TPOJ3",
+"scheme": "hcp",
+"code": "TPOJ3_ROI",
+"ids": [
+120141,
+125141
+],
+"sides": {
+"left": 120141,
+"right": 125141
+},
+"color": [
+121,
+148,
+145
+],
+"cat": "cortex"
 }
+]
+}
+]
 },
 {
 "name": "Postcentral gyrus",
+"scheme": "dk",
+"code": "postcentral",
 "ids": [
-269,
-270
+100022,
+105022
+],
+"sides": {
+"left": 100022,
+"right": 105022
+},
+"color": [
+220,
+20,
+20
 ],
 "cat": "cortex",
+"children": [
+{
+"name": "G_and_S_subcentral",
+"scheme": "destrieux",
+"code": "G_and_S_subcentral",
+"ids": [
+110004,
+115004
+],
 "sides": {
-"left": 269,
-"right": 270
-}
+"left": 110004,
+"right": 115004
+},
+"color": [
+63,
+20,
+220
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area 43",
+"scheme": "hcp",
+"code": "43_ROI",
+"ids": [
+120099,
+125099
+],
+"sides": {
+"left": 120099,
+"right": 125099
+},
+"color": [
+145,
+138,
+64
+],
+"cat": "cortex"
 },
 {
-"name": "Postcentral sulcus",
+"name": "Area OP1",
+"scheme": "hcp",
+"code": "OP1_ROI",
 "ids": [
-314,
-315
+120101,
+125101
+],
+"sides": {
+"left": 120101,
+"right": 125101
+},
+"color": [
+99,
+158,
+35
+],
+"cat": "cortex"
+},
+{
+"name": "Area OP4",
+"scheme": "hcp",
+"code": "OP4_ROI",
+"ids": [
+120100,
+125100
+],
+"sides": {
+"left": 120100,
+"right": 125100
+},
+"color": [
+114,
+157,
+49
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "G_postcentral",
+"scheme": "destrieux",
+"code": "G_postcentral",
+"ids": [
+110028,
+115028
+],
+"sides": {
+"left": 110028,
+"right": 115028
+},
+"color": [
+20,
+180,
+140
 ],
 "cat": "cortex",
+"children": [
+{
+"name": "Area 1",
+"scheme": "hcp",
+"code": "1_ROI",
+"ids": [
+120051,
+125051
+],
 "sides": {
-"left": 314,
-"right": 315
+"left": 120051,
+"right": 125051
+},
+"color": [
+20,
+191,
+38
+],
+"cat": "cortex"
 }
+]
+},
+{
+"name": "S_postcentral",
+"scheme": "destrieux",
+"code": "S_postcentral",
+"ids": [
+110068,
+115068
+],
+"sides": {
+"left": 110068,
+"right": 115068
+},
+"color": [
+21,
+140,
+200
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area 2",
+"scheme": "hcp",
+"code": "2_ROI",
+"ids": [
+120052,
+125052
+],
+"sides": {
+"left": 120052,
+"right": 125052
+},
+"color": [
+48,
+176,
+62
+],
+"cat": "cortex"
+},
+{
+"name": "Area AIP",
+"scheme": "hcp",
+"code": "AIP_ROI",
+"ids": [
+120117,
+125117
+],
+"sides": {
+"left": 120117,
+"right": 125117
+},
+"color": [
+136,
+220,
+166
+],
+"cat": "cortex"
+},
+{
+"name": "Area PFt",
+"scheme": "hcp",
+"code": "PFt_ROI",
+"ids": [
+120116,
+125116
+],
+"sides": {
+"left": 120116,
+"right": 125116
+},
+"color": [
+129,
+222,
+134
+],
+"cat": "cortex"
+}
+]
+}
+]
 },
 {
 "name": "Precuneus",
+"scheme": "dk",
+"code": "precuneus",
 "ids": [
-286,
-287
+100025,
+105025
+],
+"sides": {
+"left": 100025,
+"right": 105025
+},
+"color": [
+160,
+140,
+180
 ],
 "cat": "cortex",
+"children": [
+{
+"name": "G_precuneus",
+"scheme": "destrieux",
+"code": "G_precuneus",
+"ids": [
+110030,
+115030
+],
 "sides": {
-"left": 286,
-"right": 287
+"left": 110030,
+"right": 115030
+},
+"color": [
+25,
+20,
+140
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area 7Am",
+"scheme": "hcp",
+"code": "7Am_ROI",
+"ids": [
+120045,
+125045
+],
+"sides": {
+"left": 120045,
+"right": 125045
+},
+"color": [
+184,
+243,
+224
+],
+"cat": "cortex"
+},
+{
+"name": "Area 7Pm",
+"scheme": "hcp",
+"code": "7Pm_ROI",
+"ids": [
+120029,
+125029
+],
+"sides": {
+"left": 120029,
+"right": 125029
+},
+"color": [
+149,
+181,
+188
+],
+"cat": "cortex"
+},
+{
+"name": "Area 7m",
+"scheme": "hcp",
+"code": "7m_ROI",
+"ids": [
+120030,
+125030
+],
+"sides": {
+"left": 120030,
+"right": 125030
+},
+"color": [
+42,
+31,
+44
+],
+"cat": "cortex"
+},
+{
+"name": "Area PCV",
+"scheme": "hcp",
+"code": "PCV_ROI",
+"ids": [
+120027,
+125027
+],
+"sides": {
+"left": 120027,
+"right": 125027
+},
+"color": [
+138,
+128,
+153
+],
+"cat": "cortex"
+},
+{
+"name": "Area v23ab",
+"scheme": "hcp",
+"code": "v23ab_ROI",
+"ids": [
+120033,
+125033
+],
+"sides": {
+"left": 120033,
+"right": 125033
+},
+"color": [
+29,
+0,
+14
+],
+"cat": "cortex"
 }
+]
+},
+{
+"name": "S_parieto_occipital",
+"scheme": "destrieux",
+"code": "S_parieto_occipital",
+"ids": [
+110066,
+115066
+],
+"sides": {
+"left": 110066,
+"right": 115066
+},
+"color": [
+101,
+100,
+180
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area DVT",
+"scheme": "hcp",
+"code": "DVT_ROI",
+"ids": [
+120142,
+125142
+],
+"sides": {
+"left": 120142,
+"right": 125142
+},
+"color": [
+120,
+112,
+190
+],
+"cat": "cortex"
+},
+{
+"name": "Area POS1",
+"scheme": "hcp",
+"code": "POS1_ROI",
+"ids": [
+120031,
+125031
+],
+"sides": {
+"left": 120031,
+"right": 125031
+},
+"color": [
+81,
+54,
+98
+],
+"cat": "cortex"
+},
+{
+"name": "Area POS2",
+"scheme": "hcp",
+"code": "POS2_ROI",
+"ids": [
+120015,
+125015
+],
+"sides": {
+"left": 120015,
+"right": 125015
+},
+"color": [
+186,
+86,
+188
+],
+"cat": "cortex"
+},
+{
+"name": "Area V6",
+"scheme": "hcp",
+"code": "V6_ROI",
+"ids": [
+120003,
+125003
+],
+"sides": {
+"left": 120003,
+"right": 125003
+},
+"color": [
+62,
+78,
+178
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "S_subparietal",
+"scheme": "destrieux",
+"code": "S_subparietal",
+"ids": [
+110072,
+115072
+],
+"sides": {
+"left": 110072,
+"right": 115072
+},
+"color": [
+101,
+60,
+60
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area 31a",
+"scheme": "hcp",
+"code": "31a_ROI",
+"ids": [
+120162,
+125162
+],
+"sides": {
+"left": 120162,
+"right": 125162
+},
+"color": [
+143,
+105,
+133
+],
+"cat": "cortex"
+},
+{
+"name": "Area 31pd",
+"scheme": "hcp",
+"code": "31pd_ROI",
+"ids": [
+120161,
+125161
+],
+"sides": {
+"left": 120161,
+"right": 125161
+},
+"color": [
+56,
+22,
+45
+],
+"cat": "cortex"
+},
+{
+"name": "Area 31pv",
+"scheme": "hcp",
+"code": "31pv_ROI",
+"ids": [
+120035,
+125035
+],
+"sides": {
+"left": 120035,
+"right": 125035
+},
+"color": [
+54,
+11,
+42
+],
+"cat": "cortex"
+}
+]
+}
+]
 },
 {
 "name": "Superior parietal lobule",
+"scheme": "dk",
+"code": "superiorparietal",
 "ids": [
-371,
-372
+100029,
+105029
+],
+"sides": {
+"left": 100029,
+"right": 105029
+},
+"color": [
+20,
+180,
+140
 ],
 "cat": "cortex",
+"children": [
+{
+"name": "G_occipital_sup",
+"scheme": "destrieux",
+"code": "G_occipital_sup",
+"ids": [
+110020,
+115020
+],
 "sides": {
-"left": 371,
-"right": 372
+"left": 110020,
+"right": 115020
+},
+"color": [
+20,
+220,
+60
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area V3A",
+"scheme": "hcp",
+"code": "V3A_ROI",
+"ids": [
+120013,
+125013
+],
+"sides": {
+"left": 120013,
+"right": 125013
+},
+"color": [
+7,
+57,
+246
+],
+"cat": "cortex"
+},
+{
+"name": "Area V6A",
+"scheme": "hcp",
+"code": "V6A_ROI",
+"ids": [
+120152,
+125152
+],
+"sides": {
+"left": 120152,
+"right": 125152
+},
+"color": [
+41,
+89,
+166
+],
+"cat": "cortex"
+},
+{
+"name": "Area V7",
+"scheme": "hcp",
+"code": "V7_ROI",
+"ids": [
+120016,
+125016
+],
+"sides": {
+"left": 120016,
+"right": 125016
+},
+"color": [
+18,
+70,
+195
+],
+"cat": "cortex"
 }
+]
+},
+{
+"name": "G_parietal_sup",
+"scheme": "destrieux",
+"code": "G_parietal_sup",
+"ids": [
+110027,
+115027
+],
+"sides": {
+"left": 110027,
+"right": 115027
+},
+"color": [
+220,
+180,
+220
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area 7AL",
+"scheme": "hcp",
+"code": "7AL_ROI",
+"ids": [
+120042,
+125042
+],
+"sides": {
+"left": 120042,
+"right": 125042
+},
+"color": [
+115,
+194,
+134
+],
+"cat": "cortex"
+},
+{
+"name": "Area 7PC",
+"scheme": "hcp",
+"code": "7PC_ROI",
+"ids": [
+120047,
+125047
+],
+"sides": {
+"left": 120047,
+"right": 125047
+},
+"color": [
+68,
+177,
+108
+],
+"cat": "cortex"
+},
+{
+"name": "Area 7PL",
+"scheme": "hcp",
+"code": "7PL_ROI",
+"ids": [
+120046,
+125046
+],
+"sides": {
+"left": 120046,
+"right": 125046
+},
+"color": [
+169,
+246,
+237
+],
+"cat": "cortex"
+},
+{
+"name": "Area VIP",
+"scheme": "hcp",
+"code": "VIP_ROI",
+"ids": [
+120049,
+125049
+],
+"sides": {
+"left": 120049,
+"right": 125049
+},
+"color": [
+50,
+129,
+137
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "S_intrapariet_and_P_trans",
+"scheme": "destrieux",
+"code": "S_intrapariet_and_P_trans",
+"ids": [
+110057,
+115057
+],
+"sides": {
+"left": 110057,
+"right": 115057
+},
+"color": [
+143,
+20,
+220
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area IP1",
+"scheme": "hcp",
+"code": "IP1_ROI",
+"ids": [
+120145,
+125145
+],
+"sides": {
+"left": 120145,
+"right": 125145
+},
+"color": [
+118,
+121,
+128
+],
+"cat": "cortex"
+},
+{
+"name": "Area IP2",
+"scheme": "hcp",
+"code": "IP2_ROI",
+"ids": [
+120144,
+125144
+],
+"sides": {
+"left": 120144,
+"right": 125144
+},
+"color": [
+176,
+166,
+174
+],
+"cat": "cortex"
+},
+{
+"name": "Area IPS1",
+"scheme": "hcp",
+"code": "IPS1_ROI",
+"ids": [
+120017,
+125017
+],
+"sides": {
+"left": 120017,
+"right": 125017
+},
+"color": [
+57,
+114,
+160
+],
+"cat": "cortex"
+},
+{
+"name": "Area LIPd",
+"scheme": "hcp",
+"code": "LIPd_ROI",
+"ids": [
+120095,
+125095
+],
+"sides": {
+"left": 120095,
+"right": 125095
+},
+"color": [
+155,
+180,
+202
+],
+"cat": "cortex"
+},
+{
+"name": "Area LIPv",
+"scheme": "hcp",
+"code": "LIPv_ROI",
+"ids": [
+120048,
+125048
+],
+"sides": {
+"left": 120048,
+"right": 125048
+},
+"color": [
+63,
+113,
+158
+],
+"cat": "cortex"
+},
+{
+"name": "Area MIP",
+"scheme": "hcp",
+"code": "MIP_ROI",
+"ids": [
+120050,
+125050
+],
+"sides": {
+"left": 120050,
+"right": 125050
+},
+"color": [
+136,
+206,
+204
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "S_oc_sup_and_transversal",
+"scheme": "destrieux",
+"code": "S_oc_sup_and_transversal",
+"ids": [
+110059,
+115059
+],
+"sides": {
+"left": 110059,
+"right": 115059
+},
+"color": [
+21,
+20,
+140
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area IP0",
+"scheme": "hcp",
+"code": "IP0_ROI",
+"ids": [
+120146,
+125146
+],
+"sides": {
+"left": 120146,
+"right": 125146
+},
+"color": [
+112,
+160,
+207
+],
+"cat": "cortex"
+},
+{
+"name": "Area V3B",
+"scheme": "hcp",
+"code": "V3B_ROI",
+"ids": [
+120019,
+125019
+],
+"sides": {
+"left": 120019,
+"right": 125019
+},
+"color": [
+25,
+47,
+206
+],
+"cat": "cortex"
+}
+]
+}
+]
+},
+{
+"name": "Supramarginal gyrus",
+"scheme": "dk",
+"code": "supramarginal",
+"ids": [
+100031,
+105031
+],
+"sides": {
+"left": 100031,
+"right": 105031
+},
+"color": [
+80,
+160,
+20
+],
+"cat": "cortex",
+"children": [
+{
+"name": "G_pariet_inf-Supramar",
+"scheme": "destrieux",
+"code": "G_pariet_inf-Supramar",
+"ids": [
+110026,
+115026
+],
+"sides": {
+"left": 110026,
+"right": 115026
+},
+"color": [
+100,
+100,
+60
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area PF",
+"scheme": "hcp",
+"code": "PF_ROI",
+"ids": [
+120148,
+125148
+],
+"sides": {
+"left": 120148,
+"right": 125148
+},
+"color": [
+255,
+255,
+226
+],
+"cat": "cortex"
+},
+{
+"name": "Area PFcm",
+"scheme": "hcp",
+"code": "PFcm_ROI",
+"ids": [
+120105,
+125105
+],
+"sides": {
+"left": 120105,
+"right": 125105
+},
+"color": [
+190,
+144,
+89
+],
+"cat": "cortex"
+},
+{
+"name": "Area PFop",
+"scheme": "hcp",
+"code": "PFop_ROI",
+"ids": [
+120147,
+125147
+],
+"sides": {
+"left": 120147,
+"right": 125147
+},
+"color": [
+187,
+205,
+145
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "Lat_Fis-post",
+"scheme": "destrieux",
+"code": "Lat_Fis-post",
+"ids": [
+110041,
+115041
+],
+"sides": {
+"left": 110041,
+"right": 115041
+},
+"color": [
+61,
+60,
+100
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area OP2-3",
+"scheme": "hcp",
+"code": "OP2-3_ROI",
+"ids": [
+120102,
+125102
+],
+"sides": {
+"left": 120102,
+"right": 125102
+},
+"color": [
+145,
+127,
+52
+],
+"cat": "cortex"
+},
+{
+"name": "Area RI",
+"scheme": "hcp",
+"code": "RI_ROI",
+"ids": [
+120104,
+125104
+],
+"sides": {
+"left": 120104,
+"right": 125104
+},
+"color": [
+178,
+61,
+23
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "S_interm_prim-Jensen",
+"scheme": "destrieux",
+"code": "S_interm_prim-Jensen",
+"ids": [
+110056,
+115056
+],
+"sides": {
+"left": 110056,
+"right": 115056
+},
+"color": [
+141,
+60,
+20
+],
+"cat": "cortex",
+"children": []
+}
+]
 }
 ]
 },
@@ -2086,160 +6092,1033 @@
 "name": "Temporal lobe",
 "children": [
 {
-"name": "Occipitotemporal gyri",
-"children": [
-{
-"name": "Lateral occipitotemporal gyrus",
+"name": "Banks of superior temporal sulcus",
+"scheme": "dk",
+"code": "bankssts",
 "ids": [
-169,
-170
+100001,
+105001
+],
+"sides": {
+"left": 100001,
+"right": 105001
+},
+"color": [
+25,
+100,
+40
 ],
 "cat": "cortex",
-"sides": {
-"left": 169,
-"right": 170
-}
+"children": []
 },
 {
-"name": "Medial occipitotemporal gyrus (Parahippocampal)",
+"name": "Fusiform gyrus",
+"scheme": "dk",
+"code": "fusiform",
 "ids": [
-190,
-191
+100007,
+105007
+],
+"sides": {
+"left": 100007,
+"right": 105007
+},
+"color": [
+180,
+220,
+140
 ],
 "cat": "cortex",
+"children": [
+{
+"name": "G_oc-temp_lat-fusifor",
+"scheme": "destrieux",
+"code": "G_oc-temp_lat-fusifor",
+"ids": [
+110021,
+115021
+],
 "sides": {
-"left": 190,
-"right": 191
-}
+"left": 110021,
+"right": 115021
+},
+"color": [
+60,
+20,
+140
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area FFC",
+"scheme": "hcp",
+"code": "FFC_ROI",
+"ids": [
+120018,
+125018
+],
+"sides": {
+"left": 120018,
+"right": 125018
+},
+"color": [
+57,
+89,
+117
+],
+"cat": "cortex"
+},
+{
+"name": "Area V8",
+"scheme": "hcp",
+"code": "V8_ROI",
+"ids": [
+120007,
+125007
+],
+"sides": {
+"left": 120007,
+"right": 125007
+},
+"color": [
+26,
+47,
+201
+],
+"cat": "cortex"
+},
+{
+"name": "Area VVC",
+"scheme": "hcp",
+"code": "VVC_ROI",
+"ids": [
+120163,
+125163
+],
+"sides": {
+"left": 120163,
+"right": 125163
+},
+"color": [
+53,
+61,
+124
+],
+"cat": "cortex"
 }
 ]
 },
 {
-"name": "Superior temporal gyrus",
+"name": "S_collat_transv_ant",
+"scheme": "destrieux",
+"code": "S_collat_transv_ant",
+"ids": [
+110051,
+115051
+],
+"sides": {
+"left": 110051,
+"right": 115051
+},
+"color": [
+100,
+200,
+200
+],
+"cat": "cortex",
 "children": [
 {
-"name": "Superior temporal gyrus (Lateral part)",
+"name": "Area TF",
+"scheme": "hcp",
+"code": "TF_ROI",
 "ids": [
-380,
-381
+120135,
+125135
 ],
-"cat": "cortex",
 "sides": {
-"left": 380,
-"right": 381
+"left": 120135,
+"right": 125135
+},
+"color": [
+64,
+72,
+56
+],
+"cat": "cortex"
 }
+]
 },
 {
-"name": "Temporal plane",
+"name": "S_collat_transv_post",
+"scheme": "destrieux",
+"code": "S_collat_transv_post",
 "ids": [
-390,
-391
+110052,
+115052
+],
+"sides": {
+"left": 110052,
+"right": 115052
+},
+"color": [
+10,
+200,
+200
 ],
 "cat": "cortex",
-"sides": {
-"left": 390,
-"right": 391
-}
+"children": []
 },
 {
-"name": "Transverse temporal gyri",
+"name": "S_oc-temp_lat",
+"scheme": "destrieux",
+"code": "S_oc-temp_lat",
 "ids": [
-405,
-406
+110061,
+115061
+],
+"sides": {
+"left": 110061,
+"right": 115061
+},
+"color": [
+221,
+140,
+20
 ],
 "cat": "cortex",
+"children": [
+{
+"name": "Area PH",
+"scheme": "hcp",
+"code": "PH_ROI",
+"ids": [
+120138,
+125138
+],
 "sides": {
-"left": 405,
-"right": 406
+"left": 120138,
+"right": 125138
+},
+"color": [
+88,
+131,
+163
+],
+"cat": "cortex"
+},
+{
+"name": "Area TE2p",
+"scheme": "hcp",
+"code": "TE2p_ROI",
+"ids": [
+120136,
+125136
+],
+"sides": {
+"left": 120136,
+"right": 125136
+},
+"color": [
+105,
+128,
+117
+],
+"cat": "cortex"
 }
+]
+},
+{
+"name": "S_oc-temp_med_and_Lingual",
+"scheme": "destrieux",
+"code": "S_oc-temp_med_and_Lingual",
+"ids": [
+110062,
+115062
+],
+"sides": {
+"left": 110062,
+"right": 115062
+},
+"color": [
+141,
+100,
+220
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area PHA2",
+"scheme": "hcp",
+"code": "PHA2_ROI",
+"ids": [
+120155,
+125155
+],
+"sides": {
+"left": 120155,
+"right": 125155
+},
+"color": [
+88,
+90,
+89
+],
+"cat": "cortex"
+},
+{
+"name": "Area PHA3",
+"scheme": "hcp",
+"code": "PHA3_ROI",
+"ids": [
+120127,
+125127
+],
+"sides": {
+"left": 120127,
+"right": 125127
+},
+"color": [
+96,
+102,
+113
+],
+"cat": "cortex"
+},
+{
+"name": "Area VMV2",
+"scheme": "hcp",
+"code": "VMV2_ROI",
+"ids": [
+120160,
+125160
+],
+"sides": {
+"left": 120160,
+"right": 125160
+},
+"color": [
+67,
+62,
+161
+],
+"cat": "cortex"
+},
+{
+"name": "Area VMV3",
+"scheme": "hcp",
+"code": "VMV3_ROI",
+"ids": [
+120154,
+125154
+],
+"sides": {
+"left": 120154,
+"right": 125154
+},
+"color": [
+49,
+53,
+159
+],
+"cat": "cortex"
+}
+]
 }
 ]
 },
 {
 "name": "Inferior temporal gyrus",
+"scheme": "dk",
+"code": "inferiortemporal",
 "ids": [
-143,
-144
+100009,
+105009
 ],
-"cat": "cortex",
 "sides": {
-"left": 143,
-"right": 144
-}
+"left": 100009,
+"right": 105009
 },
-{
-"name": "Inferior temporal sulcus",
-"ids": [
-299,
-300
+"color": [
+180,
+40,
+120
 ],
 "cat": "cortex",
+"children": [
+{
+"name": "G_temporal_inf",
+"scheme": "destrieux",
+"code": "G_temporal_inf",
+"ids": [
+110037,
+115037
+],
 "sides": {
-"left": 299,
-"right": 300
-}
+"left": 110037,
+"right": 115037
 },
-{
-"name": "Middle temporal gyrus",
-"ids": [
-212,
-213
+"color": [
+220,
+220,
+100
 ],
 "cat": "cortex",
+"children": [
+{
+"name": "Area TE2a",
+"scheme": "hcp",
+"code": "TE2a_ROI",
+"ids": [
+120134,
+125134
+],
 "sides": {
-"left": 212,
-"right": 213
-}
+"left": 120134,
+"right": 125134
 },
-{
-"name": "Occipitotemporal sulcus (Lateral part)",
-"ids": [
-229,
-230
+"color": [
+67,
+64,
+58
 ],
-"cat": "cortex",
-"sides": {
-"left": 229,
-"right": 230
-}
-},
-{
-"name": "Superior temporal sulcus",
-"ids": [
-382,
-383
-],
-"cat": "cortex",
-"sides": {
-"left": 382,
-"right": 383
-}
-},
-{
-"name": "Temporal pole",
-"ids": [
-392,
-393
-],
-"cat": "cortex",
-"sides": {
-"left": 392,
-"right": 393
-}
+"cat": "cortex"
 }
 ]
 },
 {
-"name": "Posterior transverse collateral sulcus",
+"name": "S_temporal_inf",
+"scheme": "destrieux",
+"code": "S_temporal_inf",
 "ids": [
-0,
-1
+110073,
+115073
+],
+"sides": {
+"left": 110073,
+"right": 115073
+},
+"color": [
+21,
+180,
+180
 ],
 "cat": "cortex",
-"sides": {
-"left": 0,
-"right": 1
+"children": []
 }
+]
+},
+{
+"name": "Middle temporal gyrus",
+"scheme": "dk",
+"code": "middletemporal",
+"ids": [
+100015,
+105015
+],
+"sides": {
+"left": 100015,
+"right": 105015
+},
+"color": [
+160,
+100,
+50
+],
+"cat": "cortex",
+"children": [
+{
+"name": "G_temporal_middle",
+"scheme": "destrieux",
+"code": "G_temporal_middle",
+"ids": [
+110038,
+115038
+],
+"sides": {
+"left": 110038,
+"right": 115038
+},
+"color": [
+180,
+60,
+60
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area PHT",
+"scheme": "hcp",
+"code": "PHT_ROI",
+"ids": [
+120137,
+125137
+],
+"sides": {
+"left": 120137,
+"right": 125137
+},
+"color": [
+217,
+252,
+223
+],
+"cat": "cortex"
+},
+{
+"name": "Area TE1a",
+"scheme": "hcp",
+"code": "TE1a_ROI",
+"ids": [
+120132,
+125132
+],
+"sides": {
+"left": 120132,
+"right": 125132
+},
+"color": [
+11,
+14,
+0
+],
+"cat": "cortex"
+},
+{
+"name": "Area TE1m",
+"scheme": "hcp",
+"code": "TE1m_ROI",
+"ids": [
+120177,
+125177
+],
+"sides": {
+"left": 120177,
+"right": 125177
+},
+"color": [
+59,
+45,
+43
+],
+"cat": "cortex"
+},
+{
+"name": "Area TE1p",
+"scheme": "hcp",
+"code": "TE1p_ROI",
+"ids": [
+120133,
+125133
+],
+"sides": {
+"left": 120133,
+"right": 125133
+},
+"color": [
+96,
+102,
+94
+],
+"cat": "cortex"
+}
+]
+}
+]
+},
+{
+"name": "Superior temporal gyrus",
+"scheme": "dk",
+"code": "superiortemporal",
+"ids": [
+100030,
+105030
+],
+"sides": {
+"left": 100030,
+"right": 105030
+},
+"color": [
+140,
+220,
+220
+],
+"cat": "cortex",
+"children": [
+{
+"name": "G_temp_sup-Lateral",
+"scheme": "destrieux",
+"code": "G_temp_sup-Lateral",
+"ids": [
+110034,
+115034
+],
+"sides": {
+"left": 110034,
+"right": 115034
+},
+"color": [
+220,
+60,
+220
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area A4",
+"scheme": "hcp",
+"code": "A4_ROI",
+"ids": [
+120175,
+125175
+],
+"sides": {
+"left": 120175,
+"right": 125175
+},
+"color": [
+152,
+39,
+4
+],
+"cat": "cortex"
+},
+{
+"name": "Area A5",
+"scheme": "hcp",
+"code": "A5_ROI",
+"ids": [
+120125,
+125125
+],
+"sides": {
+"left": 120125,
+"right": 125125
+},
+"color": [
+99,
+39,
+6
+],
+"cat": "cortex"
+},
+{
+"name": "Area STGa",
+"scheme": "hcp",
+"code": "STGa_ROI",
+"ids": [
+120123,
+125123
+],
+"sides": {
+"left": 120123,
+"right": 125123
+},
+"color": [
+58,
+42,
+26
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "G_temp_sup-Plan_polar",
+"scheme": "destrieux",
+"code": "G_temp_sup-Plan_polar",
+"ids": [
+110035,
+115035
+],
+"sides": {
+"left": 110035,
+"right": 115035
+},
+"color": [
+65,
+220,
+60
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area Pir",
+"scheme": "hcp",
+"code": "Pir_ROI",
+"ids": [
+120110,
+125110
+],
+"sides": {
+"left": 120110,
+"right": 125110
+},
+"color": [
+90,
+66,
+65
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "G_temp_sup-Plan_tempo",
+"scheme": "destrieux",
+"code": "G_temp_sup-Plan_tempo",
+"ids": [
+110036,
+115036
+],
+"sides": {
+"left": 110036,
+"right": 115036
+},
+"color": [
+25,
+140,
+20
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area PBelt",
+"scheme": "hcp",
+"code": "PBelt_ROI",
+"ids": [
+120124,
+125124
+],
+"sides": {
+"left": 120124,
+"right": 125124
+},
+"color": [
+195,
+30,
+5
+],
+"cat": "cortex"
+},
+{
+"name": "Area PSL",
+"scheme": "hcp",
+"code": "PSL_ROI",
+"ids": [
+120025,
+125025
+],
+"sides": {
+"left": 120025,
+"right": 125025
+},
+"color": [
+122,
+79,
+56
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "S_circular_insula_inf",
+"scheme": "destrieux",
+"code": "S_circular_insula_inf",
+"ids": [
+110049,
+115049
+],
+"sides": {
+"left": 110049,
+"right": 115049
+},
+"color": [
+221,
+20,
+220
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area 52",
+"scheme": "hcp",
+"code": "52_ROI",
+"ids": [
+120103,
+125103
+],
+"sides": {
+"left": 120103,
+"right": 125103
+},
+"color": [
+208,
+72,
+66
+],
+"cat": "cortex"
+},
+{
+"name": "Area MBelt",
+"scheme": "hcp",
+"code": "MBelt_ROI",
+"ids": [
+120173,
+125173
+],
+"sides": {
+"left": 120173,
+"right": 125173
+},
+"color": [
+187,
+30,
+24
+],
+"cat": "cortex"
+},
+{
+"name": "Area PI",
+"scheme": "hcp",
+"code": "PI_ROI",
+"ids": [
+120178,
+125178
+],
+"sides": {
+"left": 120178,
+"right": 125178
+},
+"color": [
+122,
+50,
+50
+],
+"cat": "cortex"
+},
+{
+"name": "Area PoI1",
+"scheme": "hcp",
+"code": "PoI1_ROI",
+"ids": [
+120167,
+125167
+],
+"sides": {
+"left": 120167,
+"right": 125167
+},
+"color": [
+164,
+104,
+97
+],
+"cat": "cortex"
+},
+{
+"name": "Area TA2",
+"scheme": "hcp",
+"code": "TA2_ROI",
+"ids": [
+120107,
+125107
+],
+"sides": {
+"left": 120107,
+"right": 125107
+},
+"color": [
+130,
+42,
+27
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "S_temporal_transverse",
+"scheme": "destrieux",
+"code": "S_temporal_transverse",
+"ids": [
+110075,
+115075
+],
+"sides": {
+"left": 110075,
+"right": 115075
+},
+"color": [
+221,
+60,
+60
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area LBelt",
+"scheme": "hcp",
+"code": "LBelt_ROI",
+"ids": [
+120174,
+125174
+],
+"sides": {
+"left": 120174,
+"right": 125174
+},
+"color": [
+233,
+18,
+27
+],
+"cat": "cortex"
+}
+]
+}
+]
+},
+{
+"name": "Temporal pole",
+"scheme": "dk",
+"code": "temporalpole",
+"ids": [
+100033,
+105033
+],
+"sides": {
+"left": 100033,
+"right": 105033
+},
+"color": [
+70,
+20,
+170
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Pole_temporal",
+"scheme": "destrieux",
+"code": "Pole_temporal",
+"ids": [
+110044,
+115044
+],
+"sides": {
+"left": 110044,
+"right": 115044
+},
+"color": [
+220,
+180,
+20
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area TGd",
+"scheme": "hcp",
+"code": "TGd_ROI",
+"ids": [
+120131,
+125131
+],
+"sides": {
+"left": 120131,
+"right": 125131
+},
+"color": [
+35,
+34,
+23
+],
+"cat": "cortex"
+},
+{
+"name": "Area TGv",
+"scheme": "hcp",
+"code": "TGv_ROI",
+"ids": [
+120172,
+125172
+],
+"sides": {
+"left": 120172,
+"right": 125172
+},
+"color": [
+46,
+51,
+42
+],
+"cat": "cortex"
+}
+]
+}
+]
+},
+{
+"name": "Transverse temporal gyrus",
+"scheme": "dk",
+"code": "transversetemporal",
+"ids": [
+100034,
+105034
+],
+"sides": {
+"left": 100034,
+"right": 105034
+},
+"color": [
+150,
+150,
+200
+],
+"cat": "cortex",
+"children": [
+{
+"name": "G_temp_sup-G_T_transv",
+"scheme": "destrieux",
+"code": "G_temp_sup-G_T_transv",
+"ids": [
+110033,
+115033
+],
+"sides": {
+"left": 110033,
+"right": 115033
+},
+"color": [
+60,
+60,
+220
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area A1",
+"scheme": "hcp",
+"code": "A1_ROI",
+"ids": [
+120024,
+125024
+],
+"sides": {
+"left": 120024,
+"right": 125024
+},
+"color": [
+235,
+19,
+47
+],
+"cat": "cortex"
+}
+]
+}
+]
 }
 ]
 },
@@ -2638,18 +7517,6 @@
 }
 }
 ]
-},
-{
-"name": "White matter of telencephalon",
-"ids": [
-433,
-434
-],
-"cat": "white_matter",
-"sides": {
-"left": 433,
-"right": 434
-}
 }
 ]
 }
@@ -3059,6 +7926,1951 @@
 "right": 331
 }
 }
+]
+}
+]
+}
+]
+},
+{
+"name": "Cortical maps",
+"children": [
+{
+"name": "Brodmann areas",
+"children": [
+{
+"name": "GYRUS",
+"scheme": "ba",
+"code": "GYRUS",
+"ids": [
+145002
+],
+"sides": {
+"right": 145002
+},
+"color": [
+170,
+170,
+170
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 1",
+"scheme": "ba",
+"code": "Brodmann.1",
+"ids": [
+140008,
+145009
+],
+"sides": {
+"left": 140008,
+"right": 145009
+},
+"color": [
+255,
+136,
+136
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 2",
+"scheme": "ba",
+"code": "Brodmann.2",
+"ids": [
+140011,
+145012
+],
+"sides": {
+"left": 140011,
+"right": 145012
+},
+"color": [
+255,
+102,
+119
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 3",
+"scheme": "ba",
+"code": "Brodmann.3",
+"ids": [
+140007,
+145008
+],
+"sides": {
+"left": 140007,
+"right": 145008
+},
+"color": [
+255,
+187,
+187
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 4",
+"scheme": "ba",
+"code": "Brodmann.4",
+"ids": [
+140004,
+145005
+],
+"sides": {
+"left": 140004,
+"right": 145005
+},
+"color": [
+255,
+17,
+102
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 5",
+"scheme": "ba",
+"code": "Brodmann.5",
+"ids": [
+140009,
+145010
+],
+"sides": {
+"left": 140009,
+"right": 145010
+},
+"color": [
+255,
+68,
+51
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 6",
+"scheme": "ba",
+"code": "Brodmann.6",
+"ids": [
+140003,
+145004
+],
+"sides": {
+"left": 140003,
+"right": 145004
+},
+"color": [
+204,
+0,
+68
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 7",
+"scheme": "ba",
+"code": "Brodmann.7",
+"ids": [
+140010,
+145011
+],
+"sides": {
+"left": 140010,
+"right": 145011
+},
+"color": [
+204,
+68,
+17
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 8",
+"scheme": "ba",
+"code": "Brodmann.8",
+"ids": [
+140002,
+145003
+],
+"sides": {
+"left": 140002,
+"right": 145003
+},
+"color": [
+0,
+118,
+116
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 9",
+"scheme": "ba",
+"code": "Brodmann.9",
+"ids": [
+140005,
+145006
+],
+"sides": {
+"left": 140005,
+"right": 145006
+},
+"color": [
+0,
+119,
+204
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 10",
+"scheme": "ba",
+"code": "Brodmann.10",
+"ids": [
+140043,
+145044
+],
+"sides": {
+"left": 140043,
+"right": 145044
+},
+"color": [
+68,
+204,
+255
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 11",
+"scheme": "ba",
+"code": "Brodmann.11",
+"ids": [
+140045,
+145046
+],
+"sides": {
+"left": 140045,
+"right": 145046
+},
+"color": [
+204,
+102,
+255
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 17",
+"scheme": "ba",
+"code": "Brodmann.17",
+"ids": [
+140047,
+145048
+],
+"sides": {
+"left": 140047,
+"right": 145048
+},
+"color": [
+255,
+255,
+136
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 18",
+"scheme": "ba",
+"code": "Brodmann.18",
+"ids": [
+140048,
+145049
+],
+"sides": {
+"left": 140048,
+"right": 145049
+},
+"color": [
+255,
+255,
+102
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 19",
+"scheme": "ba",
+"code": "Brodmann.19",
+"ids": [
+140024,
+145025
+],
+"sides": {
+"left": 140024,
+"right": 145025
+},
+"color": [
+255,
+221,
+119
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 20",
+"scheme": "ba",
+"code": "Brodmann.20",
+"ids": [
+140038,
+145039
+],
+"sides": {
+"left": 140038,
+"right": 145039
+},
+"color": [
+34,
+51,
+0
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 21",
+"scheme": "ba",
+"code": "Brodmann.21",
+"ids": [
+140032,
+145033
+],
+"sides": {
+"left": 140032,
+"right": 145033
+},
+"color": [
+17,
+221,
+85
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 22",
+"scheme": "ba",
+"code": "Brodmann.22",
+"ids": [
+140029,
+145030
+],
+"sides": {
+"left": 140029,
+"right": 145030
+},
+"color": [
+0,
+204,
+0
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 23",
+"scheme": "ba",
+"code": "Brodmann.23",
+"ids": [
+140018,
+145019
+],
+"sides": {
+"left": 140018,
+"right": 145019
+},
+"color": [
+34,
+34,
+255
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 24",
+"scheme": "ba",
+"code": "Brodmann.24",
+"ids": [
+140042,
+145043
+],
+"sides": {
+"left": 140042,
+"right": 145043
+},
+"color": [
+68,
+68,
+255
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 25",
+"scheme": "ba",
+"code": "Brodmann.25",
+"ids": [
+140044,
+145045
+],
+"sides": {
+"left": 140044,
+"right": 145045
+},
+"color": [
+187,
+255,
+255
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 26",
+"scheme": "ba",
+"code": "Brodmann.26",
+"ids": [
+140054,
+145055
+],
+"sides": {
+"left": 140054,
+"right": 145055
+},
+"color": [
+193,
+51,
+59
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 27",
+"scheme": "ba",
+"code": "Brodmann.27",
+"ids": [
+140049,
+145050
+],
+"sides": {
+"left": 140049,
+"right": 145050
+},
+"color": [
+193,
+87,
+59
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 28",
+"scheme": "ba",
+"code": "Brodmann.28",
+"ids": [
+140052,
+145053
+],
+"sides": {
+"left": 140052,
+"right": 145053
+},
+"color": [
+119,
+87,
+69
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 29",
+"scheme": "ba",
+"code": "Brodmann.29",
+"ids": [
+140053,
+145054
+],
+"sides": {
+"left": 140053,
+"right": 145054
+},
+"color": [
+68,
+0,
+136
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 30",
+"scheme": "ba",
+"code": "Brodmann.30",
+"ids": [
+140028,
+145029
+],
+"sides": {
+"left": 140028,
+"right": 145029
+},
+"color": [
+102,
+0,
+221
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 31",
+"scheme": "ba",
+"code": "Brodmann.31",
+"ids": [
+140012,
+145013
+],
+"sides": {
+"left": 140012,
+"right": 145013
+},
+"color": [
+96,
+60,
+148
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 32",
+"scheme": "ba",
+"code": "Brodmann.32",
+"ids": [
+140041,
+145042
+],
+"sides": {
+"left": 140041,
+"right": 145042
+},
+"color": [
+0,
+170,
+255
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 35",
+"scheme": "ba",
+"code": "Brodmann.35",
+"ids": [
+140051,
+145052
+],
+"sides": {
+"left": 140051,
+"right": 145052
+},
+"color": [
+119,
+17,
+17
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 36",
+"scheme": "ba",
+"code": "Brodmann.36",
+"ids": [
+140050,
+145051
+],
+"sides": {
+"left": 140050,
+"right": 145051
+},
+"color": [
+119,
+0,
+34
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 37",
+"scheme": "ba",
+"code": "Brodmann.37",
+"ids": [
+140035,
+145036
+],
+"sides": {
+"left": 140035,
+"right": 145036
+},
+"color": [
+153,
+255,
+85
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 38",
+"scheme": "ba",
+"code": "Brodmann.38",
+"ids": [
+140033,
+145034
+],
+"sides": {
+"left": 140033,
+"right": 145034
+},
+"color": [
+193,
+3,
+59
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 39",
+"scheme": "ba",
+"code": "Brodmann.39",
+"ids": [
+140019,
+145020
+],
+"sides": {
+"left": 140019,
+"right": 145020
+},
+"color": [
+170,
+68,
+17
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 40",
+"scheme": "ba",
+"code": "Brodmann.40",
+"ids": [
+140014,
+145015
+],
+"sides": {
+"left": 140014,
+"right": 145015
+},
+"color": [
+221,
+17,
+0
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 41",
+"scheme": "ba",
+"code": "Brodmann.41",
+"ids": [
+140027,
+145028
+],
+"sides": {
+"left": 140027,
+"right": 145028
+},
+"color": [
+161,
+128,
+0
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 42",
+"scheme": "ba",
+"code": "Brodmann.42",
+"ids": [
+140030,
+145031
+],
+"sides": {
+"left": 140030,
+"right": 145031
+},
+"color": [
+255,
+67,
+0
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 43",
+"scheme": "ba",
+"code": "Brodmann.43",
+"ids": [
+140020,
+145021
+],
+"sides": {
+"left": 140020,
+"right": 145021
+},
+"color": [
+240,
+30,
+30
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 44",
+"scheme": "ba",
+"code": "Brodmann.44",
+"ids": [
+140015,
+145016
+],
+"sides": {
+"left": 140015,
+"right": 145016
+},
+"color": [
+52,
+0,
+182
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 45",
+"scheme": "ba",
+"code": "Brodmann.45",
+"ids": [
+140016,
+145017
+],
+"sides": {
+"left": 140016,
+"right": 145017
+},
+"color": [
+136,
+0,
+204
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 46",
+"scheme": "ba",
+"code": "Brodmann.46",
+"ids": [
+140046,
+145047
+],
+"sides": {
+"left": 140046,
+"right": 145047
+},
+"color": [
+102,
+68,
+51
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 47",
+"scheme": "ba",
+"code": "Brodmann.47",
+"ids": [
+140026,
+145027
+],
+"sides": {
+"left": 140026,
+"right": 145027
+},
+"color": [
+169,
+67,
+0
+],
+"cat": "cortex"
+},
+{
+"name": "MEDIAL.WALL",
+"scheme": "ba",
+"code": "MEDIAL.WALL",
+"ids": [
+140064,
+145063
+],
+"sides": {
+"left": 140064,
+"right": 145063
+},
+"color": [
+19,
+19,
+19
+],
+"cat": "cortex"
+},
+{
+"name": "WS_deeper_t_3_MedOrbG_Left",
+"scheme": "ba",
+"code": "WS_deeper_t_3_MedOrbG_Left",
+"ids": [
+140123
+],
+"sides": {
+"left": 140123
+},
+"color": [
+255,
+255,
+255
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "Functional networks (Yeo)",
+"children": [
+{
+"name": "7Networks_1",
+"scheme": "yeo7",
+"code": "7Networks_1",
+"ids": [
+150001,
+155001
+],
+"sides": {
+"left": 150001,
+"right": 155001
+},
+"color": [
+120,
+18,
+134
+],
+"cat": "cortex",
+"children": [
+{
+"name": "17Networks_1",
+"scheme": "yeo17",
+"code": "17Networks_1",
+"ids": [
+160001,
+165001
+],
+"sides": {
+"left": 160001,
+"right": 165001
+},
+"color": [
+120,
+18,
+134
+],
+"cat": "cortex"
+},
+{
+"name": "17Networks_2",
+"scheme": "yeo17",
+"code": "17Networks_2",
+"ids": [
+160002,
+165002
+],
+"sides": {
+"left": 160002,
+"right": 165002
+},
+"color": [
+255,
+0,
+0
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "7Networks_2",
+"scheme": "yeo7",
+"code": "7Networks_2",
+"ids": [
+150002,
+155002
+],
+"sides": {
+"left": 150002,
+"right": 155002
+},
+"color": [
+70,
+130,
+180
+],
+"cat": "cortex",
+"children": [
+{
+"name": "17Networks_3",
+"scheme": "yeo17",
+"code": "17Networks_3",
+"ids": [
+160003,
+165003
+],
+"sides": {
+"left": 160003,
+"right": 165003
+},
+"color": [
+70,
+130,
+180
+],
+"cat": "cortex"
+},
+{
+"name": "17Networks_4",
+"scheme": "yeo17",
+"code": "17Networks_4",
+"ids": [
+160004,
+165004
+],
+"sides": {
+"left": 160004,
+"right": 165004
+},
+"color": [
+42,
+204,
+164
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "7Networks_3",
+"scheme": "yeo7",
+"code": "7Networks_3",
+"ids": [
+150003,
+155003
+],
+"sides": {
+"left": 150003,
+"right": 155003
+},
+"color": [
+0,
+118,
+14
+],
+"cat": "cortex",
+"children": [
+{
+"name": "17Networks_5",
+"scheme": "yeo17",
+"code": "17Networks_5",
+"ids": [
+160005,
+165005
+],
+"sides": {
+"left": 160005,
+"right": 165005
+},
+"color": [
+74,
+155,
+60
+],
+"cat": "cortex"
+},
+{
+"name": "17Networks_6",
+"scheme": "yeo17",
+"code": "17Networks_6",
+"ids": [
+160006,
+165006
+],
+"sides": {
+"left": 160006,
+"right": 165006
+},
+"color": [
+0,
+118,
+14
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "7Networks_4",
+"scheme": "yeo7",
+"code": "7Networks_4",
+"ids": [
+150004,
+155004
+],
+"sides": {
+"left": 150004,
+"right": 155004
+},
+"color": [
+196,
+58,
+250
+],
+"cat": "cortex",
+"children": [
+{
+"name": "17Networks_7",
+"scheme": "yeo17",
+"code": "17Networks_7",
+"ids": [
+160007,
+165007
+],
+"sides": {
+"left": 160007,
+"right": 165007
+},
+"color": [
+196,
+58,
+250
+],
+"cat": "cortex"
+},
+{
+"name": "17Networks_8",
+"scheme": "yeo17",
+"code": "17Networks_8",
+"ids": [
+160008,
+165008
+],
+"sides": {
+"left": 160008,
+"right": 165008
+},
+"color": [
+255,
+152,
+213
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "7Networks_5",
+"scheme": "yeo7",
+"code": "7Networks_5",
+"ids": [
+150005,
+155005
+],
+"sides": {
+"left": 150005,
+"right": 155005
+},
+"color": [
+220,
+248,
+164
+],
+"cat": "cortex",
+"children": [
+{
+"name": "17Networks_10",
+"scheme": "yeo17",
+"code": "17Networks_10",
+"ids": [
+160010,
+165010
+],
+"sides": {
+"left": 160010,
+"right": 165010
+},
+"color": [
+122,
+135,
+50
+],
+"cat": "cortex"
+},
+{
+"name": "17Networks_9",
+"scheme": "yeo17",
+"code": "17Networks_9",
+"ids": [
+160009,
+165009
+],
+"sides": {
+"left": 160009,
+"right": 165009
+},
+"color": [
+220,
+248,
+164
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "7Networks_6",
+"scheme": "yeo7",
+"code": "7Networks_6",
+"ids": [
+150006,
+155006
+],
+"sides": {
+"left": 150006,
+"right": 155006
+},
+"color": [
+230,
+148,
+34
+],
+"cat": "cortex",
+"children": [
+{
+"name": "17Networks_11",
+"scheme": "yeo17",
+"code": "17Networks_11",
+"ids": [
+160011,
+165011
+],
+"sides": {
+"left": 160011,
+"right": 165011
+},
+"color": [
+119,
+140,
+176
+],
+"cat": "cortex"
+},
+{
+"name": "17Networks_12",
+"scheme": "yeo17",
+"code": "17Networks_12",
+"ids": [
+160012,
+165012
+],
+"sides": {
+"left": 160012,
+"right": 165012
+},
+"color": [
+230,
+148,
+34
+],
+"cat": "cortex"
+},
+{
+"name": "17Networks_13",
+"scheme": "yeo17",
+"code": "17Networks_13",
+"ids": [
+160013,
+165013
+],
+"sides": {
+"left": 160013,
+"right": 165013
+},
+"color": [
+135,
+50,
+74
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "7Networks_7",
+"scheme": "yeo7",
+"code": "7Networks_7",
+"ids": [
+150007,
+155007
+],
+"sides": {
+"left": 150007,
+"right": 155007
+},
+"color": [
+205,
+62,
+78
+],
+"cat": "cortex",
+"children": [
+{
+"name": "17Networks_14",
+"scheme": "yeo17",
+"code": "17Networks_14",
+"ids": [
+160014,
+165014
+],
+"sides": {
+"left": 160014,
+"right": 165014
+},
+"color": [
+12,
+48,
+255
+],
+"cat": "cortex"
+},
+{
+"name": "17Networks_15",
+"scheme": "yeo17",
+"code": "17Networks_15",
+"ids": [
+160015,
+165015
+],
+"sides": {
+"left": 160015,
+"right": 165015
+},
+"color": [
+0,
+0,
+130
+],
+"cat": "cortex"
+},
+{
+"name": "17Networks_16",
+"scheme": "yeo17",
+"code": "17Networks_16",
+"ids": [
+160016,
+165016
+],
+"sides": {
+"left": 160016,
+"right": 165016
+},
+"color": [
+255,
+255,
+0
+],
+"cat": "cortex"
+},
+{
+"name": "17Networks_17",
+"scheme": "yeo17",
+"code": "17Networks_17",
+"ids": [
+160017,
+165017
+],
+"sides": {
+"left": 160017,
+"right": 165017
+},
+"color": [
+205,
+62,
+78
+],
+"cat": "cortex"
+}
+]
+}
+]
+},
+{
+"name": "Glasser multimodal parcellation",
+"children": [
+{
+"name": "Anterior Cingulate and Medial Prefrontal Cortex",
+"scheme": "hcpsec",
+"code": "Anterior Cingulate and Medial Prefrontal Cortex",
+"ids": [
+130001,
+135001
+],
+"sides": {
+"left": 130001,
+"right": 135001
+},
+"color": [
+89,
+62,
+58
+],
+"cat": "cortex",
+"refs": [
+"Area 10r",
+"Area 10v",
+"Area 25",
+"Area 33pr",
+"Area 8BM",
+"Area 9m",
+"Area a24",
+"Area a24pr",
+"Area a32pr",
+"Area d32",
+"Area p24",
+"Area p24pr",
+"Area p32",
+"Area p32pr",
+"Area s32"
+]
+},
+{
+"name": "Auditory Association Cortex",
+"scheme": "hcpsec",
+"code": "Auditory Association Cortex",
+"ids": [
+130002,
+135002
+],
+"sides": {
+"left": 130002,
+"right": 135002
+},
+"color": [
+89,
+47,
+28
+],
+"cat": "cortex",
+"refs": [
+"Area A4",
+"Area A5",
+"Area STGa",
+"Area STSda",
+"Area STSdp",
+"Area STSva",
+"Area STSvp",
+"Area TA2"
+]
+},
+{
+"name": "Dorsal Stream Visual Cortex",
+"scheme": "hcpsec",
+"code": "Dorsal Stream Visual Cortex",
+"ids": [
+130003,
+135003
+],
+"sides": {
+"left": 130003,
+"right": 135003
+},
+"color": [
+36,
+78,
+194
+],
+"cat": "cortex",
+"refs": [
+"Area IPS1",
+"Area V3A",
+"Area V3B",
+"Area V6A",
+"Area V6",
+"Area V7"
+]
+},
+{
+"name": "DorsoLateral Prefrontal Cortex",
+"scheme": "hcpsec",
+"code": "DorsoLateral Prefrontal Cortex",
+"ids": [
+130004,
+135004
+],
+"sides": {
+"left": 130004,
+"right": 135004
+},
+"color": [
+95,
+93,
+84
+],
+"cat": "cortex",
+"refs": [
+"Area 46",
+"Area 8Ad",
+"Area 8Av",
+"Area 8BL",
+"Area 8C",
+"Area 9-46d",
+"Area 9a",
+"Area 9p",
+"Area SFL",
+"Area a9-46v",
+"Area i6-8",
+"Area p9-46v",
+"Area s6-8"
+]
+},
+{
+"name": "Early Auditory Cortex",
+"scheme": "hcpsec",
+"code": "Early Auditory Cortex",
+"ids": [
+130005,
+135005
+],
+"sides": {
+"left": 130005,
+"right": 135005
+},
+"color": [
+201,
+35,
+23
+],
+"cat": "cortex",
+"refs": [
+"Area A1",
+"Area LBelt",
+"Area MBelt",
+"Area PBelt",
+"Area RI"
+]
+},
+{
+"name": "Early Visual Cortex",
+"scheme": "hcpsec",
+"code": "Early Visual Cortex",
+"ids": [
+130006,
+135006
+],
+"sides": {
+"left": 130006,
+"right": 135006
+},
+"color": [
+18,
+42,
+226
+],
+"cat": "cortex",
+"refs": [
+"Area V2",
+"Area V3",
+"Area V4"
+]
+},
+{
+"name": "Inferior Frontal Cortex",
+"scheme": "hcpsec",
+"code": "Inferior Frontal Cortex",
+"ids": [
+130007,
+135007
+],
+"sides": {
+"left": 130007,
+"right": 135007
+},
+"color": [
+105,
+108,
+88
+],
+"cat": "cortex",
+"refs": [
+"Area 44",
+"Area 45",
+"Area 47l",
+"Area IFJa",
+"Area IFJp",
+"Area IFSa",
+"Area IFSp",
+"Area p47r"
+]
+},
+{
+"name": "Inferior Parietal Cortex",
+"scheme": "hcpsec",
+"code": "Inferior Parietal Cortex",
+"ids": [
+130008,
+135008
+],
+"sides": {
+"left": 130008,
+"right": 135008
+},
+"color": [
+141,
+151,
+137
+],
+"cat": "cortex",
+"refs": [
+"Area IP0",
+"Area IP1",
+"Area IP2",
+"Area PF",
+"Area PFm",
+"Area PFop",
+"Area PFt",
+"Area PGi",
+"Area PGp",
+"Area PGs"
+]
+},
+{
+"name": "Insular and Frontal Opercular Cortex",
+"scheme": "hcpsec",
+"code": "Insular and Frontal Opercular Cortex",
+"ids": [
+130009,
+135009
+],
+"sides": {
+"left": 130009,
+"right": 135009
+},
+"color": [
+143,
+102,
+83
+],
+"cat": "cortex",
+"refs": [
+"Area 52",
+"Area AAIC",
+"Area AVI",
+"Area FOP2",
+"Area FOP3",
+"Area FOP4",
+"Area FOP5",
+"Area Ig",
+"Area MI",
+"Area PI",
+"Area Pir",
+"Area PoI1",
+"Area PoI2"
+]
+},
+{
+"name": "Lateral Temporal Cortex",
+"scheme": "hcpsec",
+"code": "Lateral Temporal Cortex",
+"ids": [
+130010,
+135010
+],
+"sides": {
+"left": 130010,
+"right": 135010
+},
+"color": [
+75,
+81,
+69
+],
+"cat": "cortex",
+"refs": [
+"Area PHT",
+"Area TE1a",
+"Area TE1m",
+"Area TE1p",
+"Area TE2a",
+"Area TE2p",
+"Area TF",
+"Area TGd",
+"Area TGv"
+]
+},
+{
+"name": "MT+ Complex and Neighboring Visual Areas",
+"scheme": "hcpsec",
+"code": "MT+ Complex and Neighboring Visual Areas",
+"ids": [
+130011,
+135011
+],
+"sides": {
+"left": 130011,
+"right": 135011
+},
+"color": [
+53,
+98,
+156
+],
+"cat": "cortex",
+"refs": [
+"Area FST",
+"Area LO1",
+"Area LO2",
+"Area LO3",
+"Area MST",
+"Area MT",
+"Area PH",
+"Area V3CD",
+"Area V4t"
+]
+},
+{
+"name": "Medial Temporal Cortex",
+"scheme": "hcpsec",
+"code": "Medial Temporal Cortex",
+"ids": [
+130012,
+135012
+],
+"sides": {
+"left": 130012,
+"right": 135012
+},
+"color": [
+70,
+64,
+65
+],
+"cat": "cortex",
+"refs": [
+"Area EC",
+"Area H",
+"Area PHA1",
+"Area PHA2",
+"Area PHA3",
+"Area PeEc",
+"Area PreS"
+]
+},
+{
+"name": "Orbital and Polar Frontal Cortex",
+"scheme": "hcpsec",
+"code": "Orbital and Polar Frontal Cortex",
+"ids": [
+130013,
+135013
+],
+"sides": {
+"left": 130013,
+"right": 135013
+},
+"color": [
+73,
+58,
+59
+],
+"cat": "cortex",
+"refs": [
+"Area 10d",
+"Area 10pp",
+"Area 11l",
+"Area 13l",
+"Area 47m",
+"Area 47s",
+"Area OFC",
+"Area a10p",
+"Area a47r",
+"Area p10p",
+"Area pOFC"
+]
+},
+{
+"name": "Paracentral Lobular and Mid Cingulate Cortex",
+"scheme": "hcpsec",
+"code": "Paracentral Lobular and Mid Cingulate Cortex",
+"ids": [
+130014,
+135014
+],
+"sides": {
+"left": 130014,
+"right": 135014
+},
+"color": [
+97,
+161,
+77
+],
+"cat": "cortex",
+"refs": [
+"Area 24dd",
+"Area 24dv",
+"Area 5L",
+"Area 5m",
+"Area 5mv",
+"Area 6ma",
+"Area 6mp",
+"Area SCEF"
+]
+},
+{
+"name": "Posterior Cingulate Cortex",
+"scheme": "hcpsec",
+"code": "Posterior Cingulate Cortex",
+"ids": [
+130015,
+135015
+],
+"sides": {
+"left": 130015,
+"right": 135015
+},
+"color": [
+120,
+78,
+126
+],
+"cat": "cortex",
+"refs": [
+"Area 23c",
+"Area 23d",
+"Area 31a",
+"Area 31pd",
+"Area 31pv",
+"Area 7m",
+"Area DVT",
+"Area PCV",
+"Area POS1",
+"Area POS2",
+"Area ProS",
+"Area RSC",
+"Area d23ab",
+"Area v23ab"
+]
+},
+{
+"name": "Posterior Opercular Cortex",
+"scheme": "hcpsec",
+"code": "Posterior Opercular Cortex",
+"ids": [
+130016,
+135016
+],
+"sides": {
+"left": 130016,
+"right": 135016
+},
+"color": [
+138,
+147,
+59
+],
+"cat": "cortex",
+"refs": [
+"Area 43",
+"Area FOP1",
+"Area OP1",
+"Area OP2-3",
+"Area OP4",
+"Area PFcm"
+]
+},
+{
+"name": "Premotor Cortex",
+"scheme": "hcpsec",
+"code": "Premotor Cortex",
+"ids": [
+130017,
+135017
+],
+"sides": {
+"left": 130017,
+"right": 135017
+},
+"color": [
+111,
+170,
+109
+],
+"cat": "cortex",
+"refs": [
+"Area 55b",
+"Area 6a",
+"Area 6d",
+"Area 6r",
+"Area 6v",
+"Area FEF",
+"Area PEF"
+]
+},
+{
+"name": "Primary Visual Cortex (V1)",
+"scheme": "hcpsec",
+"code": "Primary Visual Cortex (V1)",
+"ids": [
+130018,
+135018
+],
+"sides": {
+"left": 130018,
+"right": 135018
+},
+"color": [
+63,
+5,
+255
+],
+"cat": "cortex",
+"refs": [
+"Area V1"
+]
+},
+{
+"name": "Somatosensory and Motor Cortex",
+"scheme": "hcpsec",
+"code": "Somatosensory and Motor Cortex",
+"ids": [
+130019,
+135019
+],
+"sides": {
+"left": 130019,
+"right": 135019
+},
+"color": [
+36,
+191,
+31
+],
+"cat": "cortex",
+"refs": [
+"Area 1",
+"Area 2",
+"Area 3a",
+"Area 3b",
+"Area 4"
+]
+},
+{
+"name": "Superior Parietal Cortex",
+"scheme": "hcpsec",
+"code": "Superior Parietal Cortex",
+"ids": [
+130020,
+135020
+],
+"sides": {
+"left": 130020,
+"right": 135020
+},
+"color": [
+123,
+193,
+172
+],
+"cat": "cortex",
+"refs": [
+"Area 7AL",
+"Area 7Am",
+"Area 7PC",
+"Area 7PL",
+"Area 7Pm",
+"Area AIP",
+"Area LIPd",
+"Area LIPv",
+"Area MIP",
+"Area VIP"
+]
+},
+{
+"name": "Temporo-Parieto-Occipital Junction",
+"scheme": "hcpsec",
+"code": "Temporo-Parieto-Occipital Junction",
+"ids": [
+130021,
+135021
+],
+"sides": {
+"left": 130021,
+"right": 135021
+},
+"color": [
+133,
+106,
+87
+],
+"cat": "cortex",
+"refs": [
+"Area PSL",
+"Area STV",
+"Area TPOJ1",
+"Area TPOJ2",
+"Area TPOJ3"
+]
+},
+{
+"name": "Ventral Stream Visual Cortex",
+"scheme": "hcpsec",
+"code": "Ventral Stream Visual Cortex",
+"ids": [
+130022,
+135022
+],
+"sides": {
+"left": 130022,
+"right": 135022
+},
+"color": [
+52,
+64,
+146
+],
+"cat": "cortex",
+"refs": [
+"Area FFC",
+"Area PIT",
+"Area V8",
+"Area VMV1",
+"Area VMV2",
+"Area VMV3",
+"Area VVC"
 ]
 }
 ]

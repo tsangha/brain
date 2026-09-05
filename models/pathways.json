@@ -1,80 +1,459 @@
 [
-{"name":"Corticospinal (pyramidal) tract","system":"Motor","note":"Voluntary movement. Fibres from motor cortex descend through the internal capsule and cerebral peduncle; ~90% cross at the pyramidal decussation in the lower medulla and continue into the spinal cord.",
- "stations":["Precentral gyrus","Corticospinal tract","Cerebral peduncle","Pons","Pyramid of medulla oblongata"]},
-{"name":"Corticobulbar tract","system":"Motor","note":"Motor cortex to cranial-nerve motor nuclei; controls face, tongue, pharynx and larynx.",
- "stations":["Precentral gyrus","Corticobulbar tract","Motor nucleus of facial nerve","Facial nerve (VII)"]},
-{"name":"Dorsal column – medial lemniscus","system":"Somatosensory","note":"Fine touch, vibration and proprioception. Second-order fibres cross in the medulla and ascend as the medial lemniscus to the thalamus (VPL), then to primary somatosensory cortex. Dorsal columns and spinal cord are not modelled.",
- "stations":["Medial lemniscus","Thalamus","Superior thalamic radiation","Postcentral gyrus"]},
-{"name":"Trigeminal sensory pathway","system":"Somatosensory","note":"Sensation from the face via the three trigeminal divisions to the pons, then to the thalamus and postcentral gyrus.",
- "stations":["Ophthalmic nerve","Maxillary nerve","Anterior division of mandibular nerve","Trigeminal nerve (V)","Sensory root of trigeminal nerve","Pons","Thalamus","Postcentral gyrus"]},
-{"name":"Visual pathway","system":"Sensory","note":"Retina → optic nerve; nasal fibres cross at the chiasm; the optic tract reaches the lateral geniculate nucleus; the optic radiation (Meyer's loop through the temporal lobe) ends in primary visual cortex around the calcarine sulcus.",
- "stations":["Optic nerve (II)","Optic chiasm","Optic tract","Lateral geniculate body","Optic radiation","Calcarine sulcus","Cuneus","Lingual gyrus"]},
-{"name":"Pupillary light reflex","system":"Reflex","note":"Retinal input reaches the pretectum (near the superior colliculus), then bilaterally the Edinger–Westphal nucleus, whose parasympathetic fibres travel in the oculomotor nerve to constrict both pupils.",
- "stations":["Optic nerve (II)","Optic tract","Superior colliculus","Accessory nucleus of oculomotor nerve","Oculomotor nerve (III)"]},
-{"name":"Auditory pathway","system":"Sensory","note":"Cochlear nucleus and lateral lemniscus are not modelled. From the inferior colliculus the pathway relays in the medial geniculate body and the acoustic radiation ends in Heschl's gyrus (primary auditory cortex).",
- "stations":["Inferior colliculus","Medial geniculate body","Acoustic radiation","Transverse temporal gyri","Temporal plane"]},
-{"name":"Vestibulo-cerebellar pathway","system":"Balance","note":"Vestibular nerve to the vestibular nuclei; fibres enter the cerebellum through the inferior cerebellar peduncle to reach the flocculonodular lobe.",
- "stations":["Vestibular nerve","Vestibular nuclei","Inferior cerebellar peduncle","Flocculus","Nodule of vermis"]},
-{"name":"Olfactory pathway","system":"Sensory","note":"Olfactory bulb and tract are not modelled. Olfactory nerve filaments → bulb → tract along the olfactory sulcus → primary olfactory cortex including the corticomedial amygdala.",
- "stations":["Olfactory nerve (I)","Olfactory sulcus","Straight gyrus (Gyrus rectus)","Corticomedial group"]},
-{"name":"Papez circuit","system":"Memory / limbic","note":"The classic limbic memory loop: hippocampus → fornix → mamillary body → (mammillothalamic tract) → anterior thalamus → cingulate cortex → parahippocampal gyrus → hippocampus.",
- "stations":["Hippocampus","Fornix","Mamillary body","Anterior nuclei of thalamus","Cingulate gyrus and sulcus (Middle anterior part)","Cingulate gyrus (Posteroventral part)","Medial occipitotemporal gyrus (Parahippocampal)","Hippocampus"]},
-{"name":"Amygdala – stria terminalis","system":"Emotion / limbic","note":"The stria terminalis carries amygdala output along the caudate nucleus to the septal nuclei and hypothalamus.",
- "stations":["Amygdaloid body","Stria terminalis","Septal nuclei","Anterior hypothalamus"]},
-{"name":"Habenular pathway","system":"Limbic","note":"Septal and basal forebrain input reaches the habenula via the stria medullaris; the habenula projects (fasciculus retroflexus, not modelled) to the interpeduncular nucleus in the midbrain.",
- "stations":["Septal nuclei","Stria medullaris thalami","Habenula","Interpeduncular fossa"]},
-{"name":"Basal ganglia – direct pathway","system":"Motor","note":"Cortex excites the striatum, which inhibits the internal pallidum, which disinhibits the thalamus, facilitating movement.",
- "stations":["Precentral gyrus","Corticostriatal tract (superior)","Putamen","Globus pallidus internal","Ventral anterior nucleus","Superior frontal gyrus"]},
-{"name":"Basal ganglia – indirect pathway","system":"Motor","note":"Striatum → external pallidum → subthalamic nucleus → internal pallidum → thalamus; net effect suppresses movement.",
- "stations":["Putamen","Globus pallidus external","Subthalamic nucleus","Globus pallidus internal","Ventral anterior nucleus"]},
-{"name":"Nigrostriatal pathway","system":"Motor / dopamine","note":"Dopaminergic projection from the substantia nigra pars compacta to the dorsal striatum; degenerates in Parkinson's disease.",
- "stations":["Substantia nigra","Putamen","Caudate nucleus"]},
-{"name":"Mesolimbic pathway","system":"Reward / dopamine","note":"The ventral tegmental area (adjacent to the substantia nigra, not separately modelled) projects dopamine to the nucleus accumbens.",
- "stations":["Substantia nigra","Nucleus accumbens"]},
-{"name":"Cortico-ponto-cerebello-thalamo-cortical loop","system":"Motor coordination","note":"Cortex → pontine nuclei → middle cerebellar peduncle → cerebellar cortex → dentate nucleus → superior cerebellar peduncle (crosses) → red nucleus / VL thalamus → motor cortex.",
- "stations":["Corticopontine tract (frontal)","Pons","Middle cerebellar peduncle","Cerebellum","Superior cerebellar peduncle","Dentatorubrothalamic tract","Red nucleus","Ventral laterodorsal nucleus","Precentral gyrus"]},
-{"name":"Reticulospinal tract","system":"Motor / posture","note":"From the pontine and medullary reticular formation to the spinal cord; posture, gait and muscle tone.",
- "stations":["Pons","Medulla oblongata","Reticulospinal tract"]},
-{"name":"Arcuate fasciculus (dorsal language stream)","system":"Language","note":"Connects posterior superior temporal cortex (Wernicke's area) to inferior frontal cortex (Broca's area). Damage produces conduction aphasia.",
- "stations":["Superior temporal gyrus (Lateral part)","Supramarginal gyrus","Arcuate fasciculus","Opercular part of inferior frontal gyrus","Triangular part of inferior frontal gyrus"]},
-{"name":"Inferior fronto-occipital fasciculus (ventral language stream)","system":"Language / semantics","note":"Long association bundle from occipital and posterior temporal cortex through the external capsule to the frontal lobe.",
- "stations":["Occipital pole","Middle temporal gyrus","Inferior fronto-occipital fasciculus","Triangular part of inferior frontal gyrus","Orbital gyri"]},
-{"name":"Uncinate fasciculus","system":"Emotion / memory","note":"Hook-shaped bundle linking the anterior temporal lobe and amygdala with orbitofrontal cortex.",
- "stations":["Temporal pole","Uncinate fasciculus","Orbital gyri"]},
-{"name":"Inferior longitudinal fasciculus","system":"Vision / recognition","note":"Occipital to anterior temporal lobe; object and face recognition.",
- "stations":["Occipital pole","Lateral occipitotemporal gyrus","Inferior longitudinal fasciculus","Temporal pole"]},
-{"name":"Superior longitudinal fasciculus I","system":"Association","note":"Dorsal branch: superior parietal lobule to superior frontal gyrus; spatial attention and motor planning.",
- "stations":["Superior parietal lobule","Superior longitudinal fasciculus I","Superior frontal gyrus"]},
-{"name":"Superior longitudinal fasciculus II","system":"Association","note":"Middle branch: angular gyrus to middle frontal gyrus; spatial attention and working memory.",
- "stations":["Angular gyrus","Superior longitudinal fasciculus II","Middle frontal gyrus"]},
-{"name":"Superior longitudinal fasciculus III","system":"Association","note":"Ventral branch: supramarginal gyrus to inferior frontal gyrus; articulation and mirror-neuron system.",
- "stations":["Supramarginal gyrus","Superior longitudinal fasciculus III","Opercular part of inferior frontal gyrus"]},
-{"name":"Frontal aslant tract","system":"Language / motor","note":"Superior frontal gyrus (pre-SMA) to inferior frontal gyrus; speech initiation.",
- "stations":["Superior frontal gyrus","Frontal aslant tract","Opercular part of inferior frontal gyrus"]},
-{"name":"Middle longitudinal fasciculus","system":"Association","note":"Angular gyrus to the temporal pole along the superior temporal gyrus.",
- "stations":["Angular gyrus","Middle longitudinal fasciculus","Superior temporal gyrus (Lateral part)","Temporal pole"]},
-{"name":"Thalamic radiations","system":"Thalamocortical","note":"Anterior (to prefrontal cortex), superior (to sensorimotor cortex) and posterior (pulvinar to parieto-occipital cortex) radiations.",
- "stations":["Thalamus","Anterior thalamic radiation","Superior frontal gyrus","Superior thalamic radiation","Postcentral gyrus","Pulvinar","Posterior thalamic radiation","Superior parietal lobule"]},
-{"name":"Corpus callosum (interhemispheric)","system":"Commissural","note":"The largest commissure; homotopic connections between the hemispheres.",
- "stations":["Middle frontal gyrus|left","Corpus callosum","Middle frontal gyrus|right"]},
-{"name":"Anterior commissure","system":"Commissural","note":"Connects the temporal lobes and olfactory structures of the two hemispheres.",
- "stations":["Temporal pole|left","Anterior commissure","Temporal pole|right"]},
-{"name":"Hypothalamo-hypophyseal system","system":"Endocrine","note":"Hypothalamic neurons release hormones into the posterior pituitary directly and control the anterior pituitary via the portal system.",
- "stations":["Preoptic hypothalamus","Anterior hypothalamus","Tuberal hypothalamus","Neurohypophysis","Adenohypophysis"]},
-{"name":"Facial nerve","system":"Cranial nerve","note":"Motor fibres from the facial motor nucleus and parasympathetic fibres from the superior salivatory nucleus leave the pons in the facial nerve.",
- "stations":["Motor nucleus of facial nerve","Superior salivatory nucleus","Facial nerve (VII)"]},
-{"name":"Oculomotor nerves","system":"Cranial nerve","note":"III (oculomotor nucleus, midbrain), IV (trochlear, midbrain) and VI (abducens nucleus, pons) drive the extraocular muscles.",
- "stations":["Nucleus of oculomotor nerve","Oculomotor nerve (III)","Trochlear nerve (IV)","Nucleus of abducens nerve","Abducens nerve (VI)"]},
-{"name":"Lower cranial nerves","system":"Cranial nerve","note":"IX–XII emerge from the medulla: vagus (X), accessory (XI), hypoglossal (XII).",
- "stations":["Medulla oblongata","Vagus nerve (X)","Accessory nerve (XI)","Hypoglossal nerve (XII)"]},
-{"name":"Cerebrospinal fluid flow","system":"CSF","note":"CSF is produced by the choroid plexus, flows from the lateral ventricles through the interventricular foramina to the third ventricle, through the cerebral aqueduct to the fourth ventricle, and exits to the subarachnoid space.",
- "stations":["Choroid plexus","Lateral ventricle","Third ventricle","Aqueduct of midbrain","Fourth ventricle"]},
-{"name":"Anterior circulation","system":"Arterial","note":"Internal carotid → middle cerebral (lateral hemisphere) and anterior cerebral (medial hemisphere) arteries.",
- "stations":["Internal carotid artery","Ophthalmic artery","Middle cerebral artery (M1-segment)","Insular branches of middle cerebral artery (M2)","Anterior cerebral artery","Pericallosal artery","Callosomarginal artery"]},
-{"name":"Posterior circulation","system":"Arterial","note":"Vertebral arteries join to form the basilar, which supplies the brainstem and cerebellum and ends as the posterior cerebral arteries.",
- "stations":["Vertebral artery","Posterior inferior cerebellar artery","Basilar artery","Anterior inferior cerebellar artery","Superior cerebellar artery","Posterior cerebral artery"]},
-{"name":"Circle of Willis","system":"Arterial","note":"Anastomotic ring joining anterior and posterior circulations at the base of the brain.",
- "stations":["Internal carotid artery","Anterior cerebral artery","Anterior communicating artery","Posterior communicating artery","Posterior cerebral artery","Basilar artery"]},
-{"name":"Venous drainage","system":"Venous","note":"Cortical veins → superior sagittal sinus → confluence → transverse → sigmoid sinus → internal jugular vein. Deep veins drain via the straight sinus.",
- "stations":["Superior sagittal sinus","Inferior sagittal sinus","Straight sinus","Transverse sinus","Sigmoid sinus"]}
+{
+"name": "Corticospinal (pyramidal) tract",
+"system": "Motor",
+"note": "Voluntary movement. Fibres from motor cortex descend through the internal capsule and cerebral peduncle; ~90% cross at the pyramidal decussation in the lower medulla and continue into the spinal cord.",
+"stations": [
+"Precentral gyrus",
+"Corticospinal tract",
+"Cerebral peduncle",
+"Pons",
+"Pyramid of medulla oblongata"
+]
+},
+{
+"name": "Corticobulbar tract",
+"system": "Motor",
+"note": "Motor cortex to cranial-nerve motor nuclei; controls face, tongue, pharynx and larynx.",
+"stations": [
+"Precentral gyrus",
+"Corticobulbar tract",
+"Motor nucleus of facial nerve",
+"Facial nerve (VII)"
+]
+},
+{
+"name": "Dorsal column – medial lemniscus",
+"system": "Somatosensory",
+"note": "Fine touch, vibration and proprioception. Second-order fibres cross in the medulla and ascend as the medial lemniscus to the thalamus (VPL), then to primary somatosensory cortex. Dorsal columns and spinal cord are not modelled.",
+"stations": [
+"Medial lemniscus",
+"Thalamus",
+"Superior thalamic radiation",
+"Postcentral gyrus"
+]
+},
+{
+"name": "Trigeminal sensory pathway",
+"system": "Somatosensory",
+"note": "Sensation from the face via the three trigeminal divisions to the pons, then to the thalamus and postcentral gyrus.",
+"stations": [
+"Ophthalmic nerve",
+"Maxillary nerve",
+"Anterior division of mandibular nerve",
+"Trigeminal nerve (V)",
+"Sensory root of trigeminal nerve",
+"Pons",
+"Thalamus",
+"Postcentral gyrus"
+]
+},
+{
+"name": "Visual pathway",
+"system": "Sensory",
+"note": "Retina → optic nerve; nasal fibres cross at the chiasm; the optic tract reaches the lateral geniculate nucleus; the optic radiation (Meyer's loop through the temporal lobe) ends in primary visual cortex around the calcarine sulcus.",
+"stations": [
+"Optic nerve (II)",
+"Optic chiasm",
+"Optic tract",
+"Lateral geniculate body",
+"Optic radiation",
+"Pericalcarine cortex",
+"Cuneus",
+"Lingual gyrus"
+]
+},
+{
+"name": "Pupillary light reflex",
+"system": "Reflex",
+"note": "Retinal input reaches the pretectum (near the superior colliculus), then bilaterally the Edinger–Westphal nucleus, whose parasympathetic fibres travel in the oculomotor nerve to constrict both pupils.",
+"stations": [
+"Optic nerve (II)",
+"Optic tract",
+"Superior colliculus",
+"Accessory nucleus of oculomotor nerve",
+"Oculomotor nerve (III)"
+]
+},
+{
+"name": "Auditory pathway",
+"system": "Sensory",
+"note": "Cochlear nucleus and lateral lemniscus are not modelled. From the inferior colliculus the pathway relays in the medial geniculate body and the acoustic radiation ends in Heschl's gyrus (primary auditory cortex).",
+"stations": [
+"Inferior colliculus",
+"Medial geniculate body",
+"Acoustic radiation",
+"Transverse temporal gyrus",
+"Superior temporal gyrus"
+]
+},
+{
+"name": "Vestibulo-cerebellar pathway",
+"system": "Balance",
+"note": "Vestibular nerve to the vestibular nuclei; fibres enter the cerebellum through the inferior cerebellar peduncle to reach the flocculonodular lobe.",
+"stations": [
+"Vestibular nerve",
+"Vestibular nuclei",
+"Inferior cerebellar peduncle",
+"Flocculus",
+"Nodule of vermis"
+]
+},
+{
+"name": "Olfactory pathway",
+"system": "Sensory",
+"note": "Olfactory bulb and tract are not modelled. Olfactory nerve filaments → bulb → tract along the olfactory sulcus → primary olfactory cortex including the corticomedial amygdala.",
+"stations": [
+"Olfactory nerve (I)",
+"Medial orbitofrontal cortex",
+"Corticomedial group"
+]
+},
+{
+"name": "Papez circuit",
+"system": "Memory / limbic",
+"note": "The classic limbic memory loop: hippocampus → fornix → mamillary body → (mammillothalamic tract) → anterior thalamus → cingulate cortex → parahippocampal gyrus → hippocampus.",
+"stations": [
+"Hippocampus",
+"Fornix",
+"Mamillary body",
+"Anterior nuclei of thalamus",
+"Caudal anterior cingulate cortex",
+"Isthmus of cingulate gyrus",
+"Parahippocampal gyrus",
+"Hippocampus"
+]
+},
+{
+"name": "Amygdala – stria terminalis",
+"system": "Emotion / limbic",
+"note": "The stria terminalis carries amygdala output along the caudate nucleus to the septal nuclei and hypothalamus.",
+"stations": [
+"Amygdaloid body",
+"Stria terminalis",
+"Septal nuclei",
+"Anterior hypothalamus"
+]
+},
+{
+"name": "Habenular pathway",
+"system": "Limbic",
+"note": "Septal and basal forebrain input reaches the habenula via the stria medullaris; the habenula projects (fasciculus retroflexus, not modelled) to the interpeduncular nucleus in the midbrain.",
+"stations": [
+"Septal nuclei",
+"Stria medullaris thalami",
+"Habenula",
+"Interpeduncular fossa"
+]
+},
+{
+"name": "Basal ganglia – direct pathway",
+"system": "Motor",
+"note": "Cortex excites the striatum, which inhibits the internal pallidum, which disinhibits the thalamus, facilitating movement.",
+"stations": [
+"Precentral gyrus",
+"Corticostriatal tract (superior)",
+"Putamen",
+"Globus pallidus internal",
+"Ventral anterior nucleus",
+"Superior frontal gyrus"
+]
+},
+{
+"name": "Basal ganglia – indirect pathway",
+"system": "Motor",
+"note": "Striatum → external pallidum → subthalamic nucleus → internal pallidum → thalamus; net effect suppresses movement.",
+"stations": [
+"Putamen",
+"Globus pallidus external",
+"Subthalamic nucleus",
+"Globus pallidus internal",
+"Ventral anterior nucleus"
+]
+},
+{
+"name": "Nigrostriatal pathway",
+"system": "Motor / dopamine",
+"note": "Dopaminergic projection from the substantia nigra pars compacta to the dorsal striatum; degenerates in Parkinson's disease.",
+"stations": [
+"Substantia nigra",
+"Putamen",
+"Caudate nucleus"
+]
+},
+{
+"name": "Mesolimbic pathway",
+"system": "Reward / dopamine",
+"note": "The ventral tegmental area (adjacent to the substantia nigra, not separately modelled) projects dopamine to the nucleus accumbens.",
+"stations": [
+"Substantia nigra",
+"Nucleus accumbens"
+]
+},
+{
+"name": "Cortico-ponto-cerebello-thalamo-cortical loop",
+"system": "Motor coordination",
+"note": "Cortex → pontine nuclei → middle cerebellar peduncle → cerebellar cortex → dentate nucleus → superior cerebellar peduncle (crosses) → red nucleus / VL thalamus → motor cortex.",
+"stations": [
+"Corticopontine tract (frontal)",
+"Pons",
+"Middle cerebellar peduncle",
+"Cerebellum",
+"Superior cerebellar peduncle",
+"Dentatorubrothalamic tract",
+"Red nucleus",
+"Ventral laterodorsal nucleus",
+"Precentral gyrus"
+]
+},
+{
+"name": "Reticulospinal tract",
+"system": "Motor / posture",
+"note": "From the pontine and medullary reticular formation to the spinal cord; posture, gait and muscle tone.",
+"stations": [
+"Pons",
+"Medulla oblongata",
+"Reticulospinal tract"
+]
+},
+{
+"name": "Arcuate fasciculus (dorsal language stream)",
+"system": "Language",
+"note": "Connects posterior superior temporal cortex (Wernicke's area) to inferior frontal cortex (Broca's area). Damage produces conduction aphasia.",
+"stations": [
+"Superior temporal gyrus",
+"Supramarginal gyrus",
+"Arcuate fasciculus",
+"Pars opercularis",
+"Pars triangularis"
+]
+},
+{
+"name": "Inferior fronto-occipital fasciculus (ventral language stream)",
+"system": "Language / semantics",
+"note": "Long association bundle from occipital and posterior temporal cortex through the external capsule to the frontal lobe.",
+"stations": [
+"Lateral occipital cortex",
+"Middle temporal gyrus",
+"Inferior fronto-occipital fasciculus",
+"Pars triangularis",
+"Lateral orbitofrontal cortex"
+]
+},
+{
+"name": "Uncinate fasciculus",
+"system": "Emotion / memory",
+"note": "Hook-shaped bundle linking the anterior temporal lobe and amygdala with orbitofrontal cortex.",
+"stations": [
+"Temporal pole",
+"Uncinate fasciculus",
+"Lateral orbitofrontal cortex"
+]
+},
+{
+"name": "Inferior longitudinal fasciculus",
+"system": "Vision / recognition",
+"note": "Occipital to anterior temporal lobe; object and face recognition.",
+"stations": [
+"Lateral occipital cortex",
+"Fusiform gyrus",
+"Inferior longitudinal fasciculus",
+"Temporal pole"
+]
+},
+{
+"name": "Superior longitudinal fasciculus I",
+"system": "Association",
+"note": "Dorsal branch: superior parietal lobule to superior frontal gyrus; spatial attention and motor planning.",
+"stations": [
+"Superior parietal lobule",
+"Superior longitudinal fasciculus I",
+"Superior frontal gyrus"
+]
+},
+{
+"name": "Superior longitudinal fasciculus II",
+"system": "Association",
+"note": "Middle branch: angular gyrus to middle frontal gyrus; spatial attention and working memory.",
+"stations": [
+"Inferior parietal lobule",
+"Superior longitudinal fasciculus II",
+"Rostral middle frontal gyrus"
+]
+},
+{
+"name": "Superior longitudinal fasciculus III",
+"system": "Association",
+"note": "Ventral branch: supramarginal gyrus to inferior frontal gyrus; articulation and mirror-neuron system.",
+"stations": [
+"Supramarginal gyrus",
+"Superior longitudinal fasciculus III",
+"Pars opercularis"
+]
+},
+{
+"name": "Frontal aslant tract",
+"system": "Language / motor",
+"note": "Superior frontal gyrus (pre-SMA) to inferior frontal gyrus; speech initiation.",
+"stations": [
+"Superior frontal gyrus",
+"Frontal aslant tract",
+"Pars opercularis"
+]
+},
+{
+"name": "Middle longitudinal fasciculus",
+"system": "Association",
+"note": "Angular gyrus to the temporal pole along the superior temporal gyrus.",
+"stations": [
+"Inferior parietal lobule",
+"Middle longitudinal fasciculus",
+"Superior temporal gyrus",
+"Temporal pole"
+]
+},
+{
+"name": "Thalamic radiations",
+"system": "Thalamocortical",
+"note": "Anterior (to prefrontal cortex), superior (to sensorimotor cortex) and posterior (pulvinar to parieto-occipital cortex) radiations.",
+"stations": [
+"Thalamus",
+"Anterior thalamic radiation",
+"Superior frontal gyrus",
+"Superior thalamic radiation",
+"Postcentral gyrus",
+"Pulvinar",
+"Posterior thalamic radiation",
+"Superior parietal lobule"
+]
+},
+{
+"name": "Corpus callosum (interhemispheric)",
+"system": "Commissural",
+"note": "The largest commissure; homotopic connections between the hemispheres.",
+"stations": [
+"Rostral middle frontal gyrus|left",
+"Corpus callosum",
+"Rostral middle frontal gyrus|right"
+]
+},
+{
+"name": "Anterior commissure",
+"system": "Commissural",
+"note": "Connects the temporal lobes and olfactory structures of the two hemispheres.",
+"stations": [
+"Temporal pole|left",
+"Anterior commissure",
+"Temporal pole|right"
+]
+},
+{
+"name": "Hypothalamo-hypophyseal system",
+"system": "Endocrine",
+"note": "Hypothalamic neurons release hormones into the posterior pituitary directly and control the anterior pituitary via the portal system.",
+"stations": [
+"Preoptic hypothalamus",
+"Anterior hypothalamus",
+"Tuberal hypothalamus",
+"Neurohypophysis",
+"Adenohypophysis"
+]
+},
+{
+"name": "Facial nerve",
+"system": "Cranial nerve",
+"note": "Motor fibres from the facial motor nucleus and parasympathetic fibres from the superior salivatory nucleus leave the pons in the facial nerve.",
+"stations": [
+"Motor nucleus of facial nerve",
+"Superior salivatory nucleus",
+"Facial nerve (VII)"
+]
+},
+{
+"name": "Oculomotor nerves",
+"system": "Cranial nerve",
+"note": "III (oculomotor nucleus, midbrain), IV (trochlear, midbrain) and VI (abducens nucleus, pons) drive the extraocular muscles.",
+"stations": [
+"Nucleus of oculomotor nerve",
+"Oculomotor nerve (III)",
+"Trochlear nerve (IV)",
+"Nucleus of abducens nerve",
+"Abducens nerve (VI)"
+]
+},
+{
+"name": "Lower cranial nerves",
+"system": "Cranial nerve",
+"note": "IX–XII emerge from the medulla: vagus (X), accessory (XI), hypoglossal (XII).",
+"stations": [
+"Medulla oblongata",
+"Vagus nerve (X)",
+"Accessory nerve (XI)",
+"Hypoglossal nerve (XII)"
+]
+},
+{
+"name": "Cerebrospinal fluid flow",
+"system": "CSF",
+"note": "CSF is produced by the choroid plexus, flows from the lateral ventricles through the interventricular foramina to the third ventricle, through the cerebral aqueduct to the fourth ventricle, and exits to the subarachnoid space.",
+"stations": [
+"Choroid plexus",
+"Lateral ventricle",
+"Third ventricle",
+"Aqueduct of midbrain",
+"Fourth ventricle"
+]
+},
+{
+"name": "Anterior circulation",
+"system": "Arterial",
+"note": "Internal carotid → middle cerebral (lateral hemisphere) and anterior cerebral (medial hemisphere) arteries.",
+"stations": [
+"Internal carotid artery",
+"Ophthalmic artery",
+"Middle cerebral artery (M1-segment)",
+"Insular branches of middle cerebral artery (M2)",
+"Anterior cerebral artery",
+"Pericallosal artery",
+"Callosomarginal artery"
+]
+},
+{
+"name": "Posterior circulation",
+"system": "Arterial",
+"note": "Vertebral arteries join to form the basilar, which supplies the brainstem and cerebellum and ends as the posterior cerebral arteries.",
+"stations": [
+"Vertebral artery",
+"Posterior inferior cerebellar artery",
+"Basilar artery",
+"Anterior inferior cerebellar artery",
+"Superior cerebellar artery",
+"Posterior cerebral artery"
+]
+},
+{
+"name": "Circle of Willis",
+"system": "Arterial",
+"note": "Anastomotic ring joining anterior and posterior circulations at the base of the brain.",
+"stations": [
+"Internal carotid artery",
+"Anterior cerebral artery",
+"Anterior communicating artery",
+"Posterior communicating artery",
+"Posterior cerebral artery",
+"Basilar artery"
+]
+},
+{
+"name": "Venous drainage",
+"system": "Venous",
+"note": "Cortical veins → superior sagittal sinus → confluence → transverse → sigmoid sinus → internal jugular vein. Deep veins drain via the straight sinus.",
+"stations": [
+"Superior sagittal sinus",
+"Inferior sagittal sinus",
+"Straight sinus",
+"Transverse sinus",
+"Sigmoid sinus"
+]
+}
 ]

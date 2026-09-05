@@ -11,6 +11,7 @@
   #hover { position: fixed; pointer-events: none; padding: 2px 8px; background: #111c; border-radius: 3px; font-size: 12px; color: #ccc; display: none; }
   #nav { position: fixed; top: 14px; left: 16px; font-size: 12px; color: #666; }
   #nav a { color: #888; margin-right: 12px; }
+  #nav span { color: #555; }
   #panel { position: fixed; top: 0; right: 0; bottom: 0; width: min(400px, 92vw); padding: 24px 28px 40px 24px; box-sizing: border-box; overflow-y: auto; background: #0f0f11; border-left: 1px solid #1c1c20; transform: translateX(100%); transition: transform .2s; }
   #panel.open { transform: none; }
   #panel h1 { font-size: 20px; font-weight: 600; margin: 0 0 4px; line-height: 1.25; }
@@ -29,6 +30,7 @@
   #panel .paper { font-size: 12.5px; color: #bbb; }
   #panel .paper .m { color: #666; font-size: 11px; }
   #panel .links a { margin-right: 12px; font-size: 12px; }
+  #panel .sw { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
   #close { position: absolute; top: 8px; right: 12px; background: none; border: 0; color: #666; font-size: 20px; cursor: pointer; }
   #hint { position: fixed; left: 16px; bottom: 12px; font-size: 11px; color: #555; }
   #hint kbd { color: #888; }
@@ -39,20 +41,24 @@
 <canvas id="c"></canvas>
 <div id="loading">loading</div>
 <div id="hover"></div>
-<div id="nav"><a data-nav="tree">hierarchy</a><a data-nav="paths">pathways</a></div>
+<div id="nav"><a data-nav="tree">hierarchy</a><a data-nav="paths">pathways</a><span id="scheme"></span></div>
 <aside id="panel"><button id="close">×</button><div id="info"></div></aside>
-<div id="hint"><kbd>drag</kbd> orbit · <kbd>scroll</kbd> zoom · <kbd>click</kbd> select · <kbd>c</kbd> fade cortex · <kbd>i</kbd> isolate · <kbd>f</kbd> focus · <kbd>← →</kbd> follow pathway · <kbd>esc</kbd> back</div>
+<div id="hint"><kbd>drag</kbd> orbit · <kbd>scroll</kbd> zoom · <kbd>click</kbd> select · <kbd>p</kbd> parcellation · <kbd>space</kbd> inflate · <kbd>c</kbd> fade cortex · <kbd>i</kbd> isolate · <kbd>f</kbd> focus · <kbd>← →</kbd> pathway · <kbd>esc</kbd> back</div>
 
-<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.170.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.170.0/examples/jsm/"}}</script>
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.170.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.170.0/examples/jsm/","three-mesh-bvh":"https://unpkg.com/three-mesh-bvh@0.8.3/build/index.module.js"}}</script>
 <script type="module">
 import * as T from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
+import { computeBoundsTree, disposeBoundsTree, acceleratedRaycast } from 'three-mesh-bvh';
+T.BufferGeometry.prototype.computeBoundsTree = computeBoundsTree;
+T.BufferGeometry.prototype.disposeBoundsTree = disposeBoundsTree;
+T.Mesh.prototype.raycast = acceleratedRaycast;
 
 const PAL = { cortex: '#9a8f86', white_matter: '#d8d2c8', deep_grey: '#b8875a', diencephalon: '#c9a24a', brainstem: '#8f9a7a', cerebellum: '#7a8f9a', ventricles: '#4aa3c9', tracts: '#c9c9c9', arteries: '#c94a4a', veins_sinuses: '#4a5ac9', cranial_nerves: '#d9c94a', meninges_dura: '#6a6a70' };
 const OPACITY = { meninges_dura: 0.25, ventricles: 0.85 };
-const FADE = new Set(['cortex', 'white_matter', 'meninges_dura']);
+const RAS = new T.Matrix4().set(1, 0, 0, 0, 0, 0, 1, 0, 0, -1, 0, 0, 0, 0, 0, 1);   // MNI RAS (x right, y anterior, z up) -> three (x right, y up, z toward viewer = posterior)
 
 /* ---------- scene ---------- */
 const canvas = document.getElementById('c');
@@ -60,26 +66,23 @@ const renderer = new T.WebGLRenderer({ canvas, antialias: true });
 renderer.setPixelRatio(devicePixelRatio);
 renderer.setClearColor(0x0a0a0b);
 const scene = new T.Scene();
-const camera = new T.PerspectiveCamera(35, 1, 0.01, 100);
-camera.position.set(4.5, 1.6, 4);
+const camera = new T.PerspectiveCamera(35, 1, 1, 5000);
+camera.position.set(-470, 90, 60);
 const controls = new OrbitControls(camera, canvas);
 controls.enableDamping = true; controls.zoomSpeed = 0.6;
-scene.add(new T.HemisphereLight(0xdde4ff, 0x141418, 0.6));
-const key = new T.DirectionalLight(0xffffff, 1.2); key.position.set(4, 6, 7); scene.add(key);
-const rim = new T.DirectionalLight(0x9ad0ff, 0.6); rim.position.set(-4, 2, -8); scene.add(rim);
+scene.add(new T.HemisphereLight(0xdde4ff, 0x141418, 0.7));
+const key = new T.DirectionalLight(0xffffff, 1.1); key.position.set(-400, 600, 700); scene.add(key);
+const rim = new T.DirectionalLight(0x9ad0ff, 0.5); rim.position.set(400, 200, -800); scene.add(rim);
 
-const meshes = [], byId = new Map();
-const ex = o => o.userData.bx_cat != null ? o.userData : (o.parent?.userData ?? {});
-
-/* ---------- data: tree, pathways, meshes ---------- */
-const [tree, pathways, book] = await Promise.all([fetch('./models/tree.json').then(r => r.json()), fetch('./models/pathways.json').then(r => r.json()), fetch('./models/book.json').then(r => r.ok ? r.json() : {}).catch(() => ({}))]);
+/* ---------- data ---------- */
+const jget = u => fetch(u).then(r => r.ok ? r.json() : null).catch(() => null);
+const [tree, pathways, book, content, cx, reg] = await Promise.all([jget('./models/tree.json'), jget('./models/pathways.json'), jget('./models/book.json').then(b => b ?? {}),
+  jget('./models/content/index.json').then(c => c ?? {}), jget('./models/cortex/cortex.json'), jget('./models/registration.json')]);
 const byName = new Map(), leafOfId = new Map();
 (function index(n, parent) {
-  n.parent = parent;
-  byName.set(n.name, n);
-  n.ids ??= [];
+  n.parent = parent; byName.set(n.name, n); n.ids ??= [];
   for (const c of n.children ?? []) { index(c, n); n.ids = n.ids.concat(c.ids); }
-  if (n.sides) for (const id of n.ids) leafOfId.set(id, n);
+  if (n.sides) for (const id of n.ids) if (!leafOfId.has(id)) leafOfId.set(id, n);
 })(tree, null);
 const leaves = n => n.sides ? [n] : (n.children ?? []).flatMap(leaves);
 const ancestors = n => n.parent ? [...ancestors(n.parent), n.parent] : [];
@@ -87,29 +90,58 @@ const idsOnSide = (n, side) => leaves(n).flatMap(l => l.sides[side] != null ? [l
 const station = (s, side) => { const [name, forced] = s.split('|'); return { name, ids: idsOnSide(byName.get(name), forced || side) }; };
 const pathwaysThrough = n => pathways.filter(p => p.stations.some(s => { const sn = byName.get(s.split('|')[0]); return sn === n || ancestors(sn).includes(n); }));
 
-await new Promise(res => new GLTFLoader().setDRACOLoader(new DRACOLoader().setDecoderPath('./vendor/draco/')).load('./models/brain.glb', gltf => {
-  const core = new T.Box3();
+/* ---------- cortex: one mesh per hemisphere, parcellations as per-vertex labels ---------- */
+const SCHEMES = cx.schemes;                       // ['dk','destrieux','hcp','hcpsec','ba','yeo7','yeo17']
+const SCHEME_NAME = { dk: 'Desikan–Killiany', destrieux: 'Destrieux', hcp: 'Glasser HCP-MMP1', hcpsec: 'Glasser sections', ba: 'Brodmann', yeo7: 'Yeo 7 networks', yeo17: 'Yeo 17 networks' };
+const cortexIds = cx.ids;                          // id -> {scheme, hemi, label, name, side, color}
+const hemis = [];
+let colorScheme = null;                           // null = neutral; else scheme key
+let pickScheme = 'destrieux';
+await Promise.all(['lh', 'rh'].map(async (h, hi) => {
+  const buf = await fetch(`./models/cortex/${h}.bin`).then(r => r.arrayBuffer());
+  const arr = {}; for (const l of cx.hemis[h].layout) arr[l.name] = new ({ int16: Int16Array, uint32: Uint32Array, uint8: Uint8Array, uint16: Uint16Array }[l.dtype])(buf, l.offset, l.count);
+  const n = cx.hemis[h].n;
+  const toThree = q => { const p = new Float32Array(n * 3); for (let i = 0; i < n; i++) { p[i * 3] = q[i * 3] / 100; p[i * 3 + 1] = q[i * 3 + 2] / 100; p[i * 3 + 2] = -q[i * 3 + 1] / 100; } return p; };
+  const pial = toThree(arr.pial), infl = toThree(arr.infl);
+  const g = new T.BufferGeometry();
+  g.setAttribute('position', new T.BufferAttribute(pial.slice(), 3));
+  g.setAttribute('color', new T.BufferAttribute(new Float32Array(n * 3), 3));
+  g.setIndex(new T.BufferAttribute(arr.faces, 1));
+  g.computeVertexNormals(); g.computeBoundsTree();
+  const mesh = new T.Mesh(g, new T.MeshStandardMaterial({ vertexColors: true, roughness: 0.9, metalness: 0, transparent: true, opacity: 1 }));
+  mesh.userData = { cortex: hi };
+  scene.add(mesh);
+  hemis[hi] = { mesh, g, n, pial, infl, sulc: arr.sulc, labels: Object.fromEntries(SCHEMES.map(s => [s, arr[s]])), normalsPial: null, normalsInfl: null };
+}));
+const cid = (scheme, hemi, label) => 100000 + SCHEMES.indexOf(scheme) * 10000 + hemi * 5000 + label;
+const isCortexId = id => id >= 100000;
+document.getElementById('loading').remove();
+
+/* ---------- legacy Z-Anatomy model (subcortex, brainstem, cerebellum, vessels, nerves), registered into MNI mm ---------- */
+const meshes = [], byId = new Map();
+const ex = o => o.userData.bx_cat != null ? o.userData : (o.parent?.userData ?? {});
+new GLTFLoader().setDRACOLoader(new DRACOLoader().setDecoderPath('./vendor/draco/')).load('./models/brain.glb', gltf => {
   gltf.scene.traverse(o => {
     if (!o.isMesh) return;
     const e = ex(o), cat = e.bx_cat || 'other';
+    if (!leafOfId.has(e.bx_id)) { o.visible = false; return; }          // legacy cortex + WM shell: replaced by the fsaverage surface
     o.material = new T.MeshStandardMaterial({ color: new T.Color(PAL[cat] || '#999'), roughness: 0.85, transparent: true, opacity: OPACITY[cat] ?? 1, side: cat === 'meninges_dura' ? T.DoubleSide : T.FrontSide });
     o.userData = { id: e.bx_id, cat, label: e.bx_label, side: e.bx_side, opacity: OPACITY[cat] ?? 1 };
     meshes.push(o); byId.set(e.bx_id, o);
-    if (e.bx_core) core.expandByObject(o);
   });
-  gltf.scene.position.sub(core.getCenter(new T.Vector3()));
-  const g = new T.Group(); g.add(gltf.scene);
-  g.scale.setScalar(1.7 / core.getBoundingSphere(new T.Sphere()).radius);
-  scene.add(g); g.updateMatrixWorld(true);
-  document.getElementById('loading').remove(); res();
-}));
+  const M = new T.Matrix4().set(...reg.matrix.flat());
+  gltf.scene.matrixAutoUpdate = false; gltf.scene.matrix.copy(RAS).multiply(M);
+  scene.add(gltf.scene); gltf.scene.updateMatrixWorld(true);
+  paint();
+});
 
 /* ---------- state ---------- */
-let sel = null;            // { node, ids }  — what is highlighted / described
-let path = null;           // { p, side, i }  — pathway being followed
-let hovered = null, cortexFaded = false, isolate = false;
+let sel = null;            // { node, ids, side }
+let path = null;           // { p, i, side }
+let hovered = null, cortexFaded = false, isolate = false, inflated = false, inflT = 0;
 const selIds = () => new Set(sel?.ids ?? []);
 
+const tmpC = new T.Color();
 function paint() {
   const s = selIds();
   const cur = path ? new Set(station(path.p.stations[path.i], path.side).ids) : null;
@@ -118,30 +150,72 @@ function paint() {
     const u = m.userData, id = u.id;
     const inSel = s.has(id), inPath = all?.has(id), isCur = cur?.has(id);
     let op = u.opacity;
-    const ghost = u.cat === 'white_matter' ? 0.07 : 0;
-    if (path) op = isCur ? 1 : inPath ? 0.5 : ghost;
-    else if (isolate && sel) op = inSel ? u.opacity : ghost;
-    else if (cortexFaded && FADE.has(u.cat) && !inSel) op = 0.06;
-    m.material.opacity = op;
+    if (path) op = isCur ? 1 : inPath ? 0.5 : 0;
+    else if (isolate && sel) op = inSel ? u.opacity : 0;
+    m.material.opacity = op; m.visible = op > 0;
     m.material.depthWrite = op > 0.5;
     m.material.emissive.set(isCur ? 0x4477dd : inSel ? 0x3355aa : inPath ? 0x1a2a55 : hovered === id ? 0x223344 : 0);
   }
+  // cortex: per-vertex colour = base (neutral or parcel colour) × sulcal shading, then selection / hover / pathway tints
+  const marks = [[s, 1], [new Set(hovered != null ? [hovered] : []), 2]];
+  if (cur) marks.push([cur, 3], [all, 4]);
+  for (let hi = 0; hi < 2; hi++) {
+    const H = hemis[hi], col = H.g.attributes.color.array, N = H.n;
+    const masks = marks.map(([set, tag]) => {
+      const bySch = {};
+      for (const id of set) if (isCortexId(id) && cortexIds[id].hemi === hi) (bySch[cortexIds[id].scheme] ??= new Set()).add(cortexIds[id].label);
+      return [Object.entries(bySch).map(([k, v]) => [H.labels[k], v]), tag];
+    }).filter(([m]) => m.length);
+    const anySel = s.size > 0, dimOthers = path || (isolate && anySel);
+    const cs = colorScheme ? H.labels[colorScheme] : null, csName = colorScheme;
+    for (let v = 0; v < N; v++) {
+      let r = 0.62, g = 0.6, b = 0.58;
+      if (cs) { const info = cortexIds[cid(csName, hi, cs[v])]; if (info) { r = info.color[0] / 255; g = info.color[1] / 255; b = info.color[2] / 255; } }
+      const shade = 1 - 0.45 * H.sulc[v] / 255;
+      r *= shade; g *= shade; b *= shade;
+      let tag = 0;
+      for (const [m, t] of masks) { for (const [lab, set] of m) if (set.has(lab[v])) { tag = t; break; } if (tag) break; }
+      if (tag === 1 || tag === 3) { r = r * 0.5 + 0.25; g = g * 0.5 + 0.35; b = b * 0.5 + 0.6; }
+      else if (tag === 2) { r += 0.15; g += 0.15; b += 0.15; }
+      else if (tag === 4) { r = r * 0.6 + 0.1; g = g * 0.6 + 0.15; b = b * 0.6 + 0.3; }
+      else if (dimOthers) { r *= 0.35; g *= 0.35; b *= 0.35; }
+      col[v * 3] = r; col[v * 3 + 1] = g; col[v * 3 + 2] = b;
+    }
+    H.g.attributes.color.needsUpdate = true;
+    H.mesh.material.opacity = cortexFaded && !(path || isolate) ? 0.12 : 1;
+    H.mesh.material.depthWrite = !cortexFaded;
+  }
+  document.getElementById('scheme').textContent = colorScheme ? SCHEME_NAME[colorScheme] : '';
 }
 
 /* ---------- picking ---------- */
 const ray = new T.Raycaster(), ptr = new T.Vector2();
+ray.firstHitOnly = true;
 function pick(e) {
   ptr.set((e.clientX / innerWidth) * 2 - 1, -(e.clientY / innerHeight) * 2 + 1);
   ray.setFromCamera(ptr, camera);
-  return ray.intersectObjects(meshes.filter(m => m.material.opacity > 0.1), false)[0]?.object;
+  const targets = meshes.filter(m => m.visible && m.material.opacity > 0.1);
+  if (!cortexFaded || path || isolate) targets.push(...hemis.map(h => h.mesh));
+  const hit = ray.intersectObjects(targets, false)[0];
+  if (!hit) return null;
+  if (hit.object.userData.cortex != null) {
+    const hi = hit.object.userData.cortex, H = hemis[hi];
+    const v = [hit.face.a, hit.face.b, hit.face.c].reduce((best, i) => dist(hit, H, i) < dist(hit, H, best) ? i : best);
+    const label = H.labels[pickScheme][v];
+    const id = cid(pickScheme, hi, label);
+    return cortexIds[id] ? { id, node: leafOfId.get(id), label: cortexIds[id].name } : null;
+  }
+  return { id: hit.object.userData.id, node: leafOfId.get(hit.object.userData.id), label: hit.object.userData.label };
 }
+function dist(hit, H, i) { const p = H.g.attributes.position.array; return hit.point.distanceToSquared(new T.Vector3(p[i * 3], p[i * 3 + 1], p[i * 3 + 2])); }
+
 const hoverEl = document.getElementById('hover');
 canvas.addEventListener('pointermove', e => {
   const o = pick(e);
-  hovered = o?.userData.id ?? null;
+  const id = o?.id ?? null;
+  if (id !== hovered) { hovered = id; paint(); }
   hoverEl.style.display = o ? 'block' : 'none';
-  if (o) { hoverEl.textContent = o.userData.label; hoverEl.style.left = e.clientX + 14 + 'px'; hoverEl.style.top = e.clientY + 14 + 'px'; }
-  paint();
+  if (o) { hoverEl.textContent = o.label; hoverEl.style.left = e.clientX + 14 + 'px'; hoverEl.style.top = e.clientY + 14 + 'px'; }
 });
 let down = [0, 0];
 canvas.addEventListener('pointerdown', e => down = [e.clientX, e.clientY]);
@@ -150,40 +224,62 @@ canvas.addEventListener('pointerup', e => {
   const o = pick(e);
   if (!o) return back();
   path = null;
-  select(leafOfId.get(o.userData.id), [o.userData.id]);
+  select(o.node, [o.id]);
 });
 
 /* ---------- camera ---------- */
 let fly = null;
-function focus(ids) {
+function boundsOf(ids) {
   const box = new T.Box3();
-  for (const id of ids) if (byId.get(id)) box.expandByObject(byId.get(id));
+  for (const id of ids) {
+    if (!isCortexId(id)) { if (byId.get(id)?.visible) box.expandByObject(byId.get(id)); continue; }
+    const c = cortexIds[id], H = hemis[c.hemi], lab = H.labels[c.scheme], p = H.g.attributes.position.array, v = new T.Vector3();
+    for (let i = 0; i < H.n; i++) if (lab[i] === c.label) box.expandByPoint(v.set(p[i * 3], p[i * 3 + 1], p[i * 3 + 2]));
+  }
+  return box;
+}
+function focus(ids) {
+  const box = boundsOf(ids);
   if (box.isEmpty()) return;
   hoverEl.style.display = 'none';
   const sph = box.getBoundingSphere(new T.Sphere());
-  const dist = Math.max(sph.radius, 0.45) / Math.sin(camera.fov * Math.PI / 360) * 1.5;
+  const dist = Math.max(sph.radius, 60) / Math.sin(camera.fov * Math.PI / 360) * 1.8;
   const dir = camera.position.clone().sub(controls.target).normalize();
   fly = { t0: performance.now(), from: [controls.target.clone(), camera.position.clone()], to: [sph.center, sph.center.clone().add(dir.multiplyScalar(dist))] };
 }
 
 /* ---------- selection / navigation ---------- */
 const panel = document.getElementById('panel'), info = document.getElementById('info');
-const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const link = (n, text) => `<a data-node="${esc(n.name)}">${esc(text ?? n.name)}</a>`;
+const sideOf = id => isCortexId(id) ? cortexIds[id].side : byId.get(id)?.userData.side;
+const swatch = n => n.color ? `<span class="sw" style="background:rgb(${n.color})"></span>` : '';
 
 function select(node, ids = node.ids, side) {
-  sel = { node, ids, side: side ?? byId.get(ids[0])?.userData.side };
+  sel = { node, ids, side: side ?? sideOf(ids[0]) };
+  if (node.scheme && node.scheme !== pickScheme && ['dk', 'destrieux', 'hcp'].includes(node.scheme)) pickScheme = node.scheme;
   paint(); focus(ids);
   panel.classList.add('open');
   const crumb = ancestors(node).map(a => link(a)).join(' › ');
   const sideTxt = node.sides && ids.length === 1 && sel.side !== 'median' ? ` <span class="side">${sel.side}</span>` : '';
-  const kids = (node.children ?? []).map(c => `<li>${link(c)}<span class="n">${c.sides ? Object.keys(c.sides).join('/') : c.ids.length}</span></li>`).join('');
+  const kids = (node.children ?? []).map(c => `<li>${swatch(c)}${link(c)}<span class="n">${c.sides ? Object.keys(c.sides).join('/') : c.ids.length}</span></li>`)
+    .concat((node.refs ?? []).map(r => byName.get(r)).filter(Boolean).map(c => `<li>${swatch(c)}${link(c)}</li>`)).join('');
   const paths = pathwaysThrough(node).map(p => `<li><a data-path="${esc(p.name)}">${esc(p.name)}</a><span class="n">${esc(p.system)}</span></li>`).join('');
   const other = node.sides && ids.length === 1 && Object.keys(node.sides).length > 1 ? ` · ${Object.entries(node.sides).filter(([s, id]) => id !== ids[0]).map(([s, id]) => `<a data-node="${esc(node.name)}" data-id="${id}">${s}</a>`).join(' ')} · ${link(node, 'both')}` : '';
-  info.innerHTML = `<p class="crumb">${crumb}</p><h1>${esc(node.name)}${sideTxt}</h1><p class="links dim" style="font-size:12px">${node.ids.length} structure${node.ids.length === 1 ? '' : 's'}${other}</p>`
+  const scheme = node.scheme ? ` · ${SCHEME_NAME[node.scheme]}${node.code && node.code !== node.name ? ` <span class="dim">${esc(node.code)}</span>` : ''}` : '';
+  const c = content[node.name];
+  const para = t => t ? `<p>${esc(t)}</p>` : '';
+  const body = c ? `<h2>Summary</h2>${para(c.summary)}<h2>Why it matters</h2>${para(c.why)}<h2>Function</h2>${para(c.function)}<h2>When damaged</h2>${para(c.lesion)}`
+    + (c.connections ? `<h2>Connections</h2><p><span class="dim">in</span> ${c.connections.inputs.map(n => byName.has(n) ? link(byName.get(n)) : esc(n)).join(', ')}<br><span class="dim">out</span> ${c.connections.outputs.map(n => byName.has(n) ? link(byName.get(n)) : esc(n)).join(', ')}</p>` : '')
+    + (c.facts?.length ? `<h2>Worth knowing</h2><ul>${c.facts.map(f => `<li class="paper">${esc(f)}</li>`).join('')}</ul>` : '')
+    + (c.related?.length ? `<h2>Explore next</h2><p>${c.related.filter(n => byName.has(n)).map(n => link(byName.get(n))).join(' · ')}</p>` : '')
+    + (c.refs?.length ? `<h2>Key references</h2><ul>${c.refs.map(r => `<li class="paper"><a href="https://pubmed.ncbi.nlm.nih.gov/${r.pmid}" target="_blank">${esc(r.title)}</a><div class="m">${esc(r.authors)} · ${r.year}</div></li>`).join('')}</ul>` : '')
+    : '';
+  info.innerHTML = `<p class="crumb">${crumb}</p><h1>${swatch(node)}${esc(node.name)}${sideTxt}</h1><p class="links dim" style="font-size:12px">${node.ids.length} structure${node.ids.length === 1 ? '' : 's'}${scheme}${other}</p>`
     + (kids ? `<h2>Contains</h2><ul>${kids}</ul>` : '')
     + (paths ? `<h2>Pathways</h2><ul>${paths}</ul>` : '')
-    + `<h2>About</h2><div id="wiki" class="dim">…</div>` + bookHtml(node.name) + `<h2>Research</h2><div id="research" class="dim">…</div>`;
+    + body
+    + `<h2>${c ? 'Encyclopedia' : 'About'}</h2><div id="wiki" class="dim">…</div>` + bookHtml(node.name) + `<h2>Research</h2><div id="research" class="dim">…</div>`;
   const q = node.name.replace(/\s*\(.*?\)\s*/g, ' ').trim();
   const mine = sel;
   wiki(q).then(w => { if (sel !== mine) return; document.getElementById('wiki').innerHTML = w ? `${w.thumbnail ? `<img src="${w.thumbnail.source}">` : ''}<p>${esc(w.extract)}</p><p class="links"><a href="${w.content_urls.desktop.page}" target="_blank">Wikipedia ↗</a></p>` : '<p class="dim">No article found.</p>'; });
@@ -231,6 +327,8 @@ addEventListener('keydown', e => {
   if (e.key === 'c') { cortexFaded = !cortexFaded; paint(); }
   if (e.key === 'i') { isolate = !isolate; paint(); }
   if (e.key === 'f' && sel) focus(sel.ids);
+  if (e.key === 'p') { const order = [null, 'dk', 'destrieux', 'hcp', 'ba', 'yeo7', 'yeo17']; colorScheme = order[(order.indexOf(colorScheme) + 1) % order.length]; if (['dk', 'destrieux', 'hcp'].includes(colorScheme)) pickScheme = colorScheme; paint(); }
+  if (e.key === ' ') { e.preventDefault(); inflated = !inflated; }
   if (path && e.key === 'ArrowRight' && path.i < path.p.stations.length - 1) followPath(path.p, path.i + 1, path.side);
   if (path && e.key === 'ArrowLeft' && path.i > 0) followPath(path.p, path.i - 1, path.side);
 });
@@ -241,7 +339,6 @@ function bookHtml(name) {
   const ch = c => `<li class="paper">Ch. ${c.ch} · ${esc(c.title)}<div class="m links">${c.pages.map(([pdf, p]) => `<a href="book.pdf#page=${pdf}" target="_blank">p.${p}</a>`).join('')}</div></li>`;
   return `<h2>Principles of Neural Science</h2><p class="dim" style="font-size:12px">${b.n} mentions · chapters ranked by relevance</p><ul>${b.chapters.map(ch).join('')}</ul>`;
 }
-const jget = u => fetch(u).then(r => r.ok ? r.json() : null).catch(() => null);
 async function wiki(q) {
   const s = await jget(`https://en.wikipedia.org/w/api.php?action=query&list=search&srlimit=1&format=json&origin=*&srsearch=${encodeURIComponent(q)}`);
   const title = s?.query?.search?.[0]?.title;
@@ -261,12 +358,25 @@ async function research(q) {
 /* ---------- loop ---------- */
 function resize() { renderer.setSize(innerWidth, innerHeight, false); camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); }
 addEventListener('resize', resize); resize();
+paint();
 renderer.setAnimationLoop(now => {
   if (fly) {
     const k = Math.min(1, (now - fly.t0) / 700), e = 1 - Math.pow(1 - k, 3);
     controls.target.lerpVectors(fly.from[0], fly.to[0], e);
     camera.position.lerpVectors(fly.from[1], fly.to[1], e);
     if (k === 1) fly = null;
+  }
+  const goal = inflated ? 1 : 0;
+  if (inflT !== goal) {
+    inflT += Math.sign(goal - inflT) * 0.04; inflT = Math.max(0, Math.min(1, inflT));
+    const t = inflT < 0.5 ? 2 * inflT * inflT : 1 - Math.pow(-2 * inflT + 2, 2) / 2;
+    for (const H of hemis) {
+      const p = H.g.attributes.position.array;
+      for (let i = 0; i < p.length; i++) p[i] = H.pial[i] + (H.infl[i] - H.pial[i]) * t;
+      H.g.attributes.position.needsUpdate = true; H.g.computeVertexNormals();
+      if (inflT === goal) { H.g.boundsTree = null; H.g.computeBoundsTree(); }
+    }
+    if (inflT > 0) for (const m of meshes) m.visible = false; else paint();
   }
   controls.update(); renderer.render(scene, camera);
 });
