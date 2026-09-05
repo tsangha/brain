@@ -214,7 +214,7 @@ await Promise.all(['lh', 'rh'].map(async (h, hi) => {
   const pial = toThree(arr.pial), infl = toThree(arr.infl);
   const g = new T.BufferGeometry();
   g.setAttribute('position', new T.BufferAttribute(pial.slice(), 3));
-  g.setAttribute('color', new T.BufferAttribute(new Float32Array(n * 3), 3));
+  g.setAttribute('color', new T.BufferAttribute(new Float32Array(n * 4), 4));
   g.setIndex(new T.BufferAttribute(arr.faces, 1));
   g.computeVertexNormals(); g.computeBoundsTree();
   const mesh = new T.Mesh(g, new T.MeshStandardMaterial({ vertexColors: true, roughness: 0.9, metalness: 0, transparent: true, opacity: 1 }));
@@ -250,26 +250,34 @@ let path = null;           // { p, i, side }
 let hovered = null, cortexFaded = false, isolate = false, inflated = false, inflT = 0;
 const selIds = () => new Set(sel?.ids ?? []);
 
-const tmpC = new T.Color();
+/* Visual emphasis model. One rule everywhere: what you asked about is bright and solid, everything else recedes.
+   focus set  = selection, or the current pathway station          -> full colour + accent tint, opaque
+   context    = other stations of the pathway                      -> lighter tint, mostly opaque
+   rest       = everything else                                    -> darkened; translucent when the focus is inside the brain
+   The cortex uses per-vertex alpha, so a selected gyrus stays solid while the rest of the sheet turns to glass. */
+const ACC = [0.42, 0.68, 1.0];
 function paint() {
   const s = selIds();
   const sts = path ? stationsOf(path.p, path.side) : null;
   const cur = path ? new Set(sts[path.i].ids) : null;
   const all = path ? new Set(sts.flatMap(st => st.ids)) : null;
   if (!path && pathGroup.children.length) pathGroup.clear();
+  const focusIds = cur ?? s;
+  const active = focusIds.size > 0;
+  const interior = cortexFaded || (active && [...focusIds].some(id => !isCortexId(id)));   // something inside the brain is in focus: turn the cortex to glass
+  const restAlpha = isolate && active ? 0 : interior ? 0.1 : 1;
+  const restMeshOp = isolate && active ? 0 : path ? 0.06 : active ? 0.12 : 1;
   for (const m of meshes) {
     const u = m.userData, id = u.id;
-    const inSel = s.has(id), inPath = all?.has(id), isCur = cur?.has(id);
-    let op = u.opacity;
-    if (path) op = isCur ? 1 : inPath ? 0.5 : 0;
-    else if (isolate && sel) op = inSel ? u.opacity : 0;
-    m.material.opacity = op; m.visible = op > 0;
+    const isCur = focusIds.has(id), inPath = all?.has(id);
+    const op = isCur ? 1 : inPath ? 0.75 : restMeshOp * u.opacity;
+    m.material.opacity = op; m.visible = op > 0.01;
     m.material.depthWrite = op > 0.5;
-    m.material.emissive.set(isCur ? 0x4477dd : inSel ? 0x3355aa : inPath ? 0x1a2a55 : hovered === id ? 0x223344 : 0);
+    m.material.emissive.set(isCur ? 0x3a6fd8 : inPath ? 0x1e3a70 : hovered === id ? 0x2a3f66 : 0);
+    m.material.color.copy(u.base ??= m.material.color.clone()); if (!isCur && !inPath && active) m.material.color.multiplyScalar(0.7);
+    m.renderOrder = isCur ? 2 : inPath ? 1 : 0;
   }
-  // cortex: per-vertex colour = base (neutral or parcel colour) × sulcal shading, then selection / hover / pathway tints
-  const marks = [[s, 1], [new Set(hovered != null ? [hovered] : []), 2]];
-  if (cur) marks.push([cur, 3], [all, 4]);
+  const marks = [[focusIds, 1], [all ?? new Set(), 2], [new Set(hovered != null ? [hovered] : []), 3]];
   for (let hi = 0; hi < 2; hi++) {
     const H = hemis[hi], col = H.g.attributes.color.array, N = H.n;
     const masks = marks.map(([set, tag]) => {
@@ -277,8 +285,8 @@ function paint() {
       for (const id of set) if (isCortexId(id) && cortexIds[id].hemi === hi) (bySch[cortexIds[id].scheme] ??= new Set()).add(cortexIds[id].label);
       return [Object.entries(bySch).map(([k, v]) => [H.labels[k], v]), tag];
     }).filter(([m]) => m.length);
-    const anySel = s.size > 0, dimOthers = path || (isolate && anySel);
     const cs = colorScheme ? H.labels[colorScheme] : null, csName = colorScheme;
+    let anyGlass = false;
     for (let v = 0; v < N; v++) {
       let r = 0.62, g = 0.6, b = 0.58;
       if (cs) { const info = cortexIds[cid(csName, hi, cs[v])]; if (info) { r = info.color[0] / 255; g = info.color[1] / 255; b = info.color[2] / 255; } }
@@ -286,15 +294,17 @@ function paint() {
       r *= shade; g *= shade; b *= shade;
       let tag = 0;
       for (const [m, t] of masks) { for (const [lab, set] of m) if (set.has(lab[v])) { tag = t; break; } if (tag) break; }
-      if (tag === 1 || tag === 3) { r = r * 0.5 + 0.25; g = g * 0.5 + 0.35; b = b * 0.5 + 0.6; }
-      else if (tag === 2) { r += 0.15; g += 0.15; b += 0.15; }
-      else if (tag === 4) { r = r * 0.6 + 0.1; g = g * 0.6 + 0.15; b = b * 0.6 + 0.3; }
-      else if (dimOthers) { r *= 0.35; g *= 0.35; b *= 0.35; }
-      col[v * 3] = r; col[v * 3 + 1] = g; col[v * 3 + 2] = b;
+      let a = 1;
+      if (tag === 1) { r = r * 0.35 + ACC[0] * 0.65; g = g * 0.35 + ACC[1] * 0.65; b = b * 0.35 + ACC[2] * 0.65; }
+      else if (tag === 2) { r = r * 0.6 + ACC[0] * 0.4; g = g * 0.6 + ACC[1] * 0.4; b = b * 0.6 + ACC[2] * 0.4; a = 0.9; }
+      else if (tag === 3) { r += 0.14; g += 0.14; b += 0.14; }
+      else if (active || cortexFaded) { r *= 0.42; g *= 0.42; b *= 0.42; a = restAlpha; }
+      if (a < 1) anyGlass = true;
+      col[v * 4] = r; col[v * 4 + 1] = g; col[v * 4 + 2] = b; col[v * 4 + 3] = a;
     }
     H.g.attributes.color.needsUpdate = true;
-    H.mesh.material.opacity = cortexFaded && !(path || isolate) ? 0.12 : 1;
-    H.mesh.material.depthWrite = !cortexFaded;
+    H.mesh.material.depthWrite = !anyGlass;
+    H.mesh.renderOrder = anyGlass ? 5 : 0;
   }
   const mb = document.querySelectorAll('#modes button');
   mb[0].classList.toggle('on', cortexFaded); mb[1].classList.toggle('on', inflated); mb[2].classList.toggle('on', !!colorScheme); mb[2].textContent = colorScheme ? SCHEME_NAME[colorScheme] : 'parcellation';
@@ -302,14 +312,13 @@ function paint() {
 
 /* ---------- picking ---------- */
 const ray = new T.Raycaster(), ptr = new T.Vector2();
-ray.firstHitOnly = true;
+ray.firstHitOnly = false;
 function pick(e) {
   const r = canvas.getBoundingClientRect();
   ptr.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
   ray.setFromCamera(ptr, camera);
-  const targets = meshes.filter(m => m.visible && m.material.opacity > 0.1);
-  if (!cortexFaded || path || isolate) targets.push(...hemis.map(h => h.mesh));
-  const hit = ray.intersectObjects(targets, false)[0];
+  const targets = meshes.filter(m => m.visible && m.material.opacity > 0.1).concat(hemis.map(h => h.mesh));
+  const hit = ray.intersectObjects(targets, false).find(h => h.object.userData.cortex == null || hemis[h.object.userData.cortex].g.attributes.color.array[h.face.a * 4 + 3] > 0.3);
   if (!hit) return null;
   if (hit.object.userData.cortex != null) {
     const hi = hit.object.userData.cortex, H = hemis[hi];
