@@ -4,46 +4,91 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Brain</title>
 <style>
-  :root { color-scheme: dark; }
-  html, body { margin: 0; height: 100%; background: #0a0a0b; color: #e6e6e6; font: 14px/1.5 system-ui, -apple-system, sans-serif; overflow: hidden; }
-  canvas { display: block; width: 100vw; height: 100vh; cursor: crosshair; }
-  a { color: #8ab4f8; text-decoration: none; cursor: pointer; }
-  #hover { position: fixed; pointer-events: none; padding: 2px 8px; background: #111c; border-radius: 3px; font-size: 12px; color: #ccc; display: none; }
-  #nav { position: fixed; top: 14px; left: 16px; font-size: 12px; color: #666; }
-  #nav a { color: #888; margin-right: 12px; }
-  #nav span { color: #555; }
-  #panel { position: fixed; top: 0; right: 0; bottom: 0; width: min(400px, 92vw); padding: 24px 28px 40px 24px; box-sizing: border-box; overflow-y: auto; background: #0f0f11; border-left: 1px solid #1c1c20; transform: translateX(100%); transition: transform .2s; }
-  #panel.open { transform: none; }
-  #panel h1 { font-size: 20px; font-weight: 600; margin: 0 0 4px; line-height: 1.25; }
-  #panel h2 { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; color: #666; margin: 22px 0 6px; }
-  #panel .crumb { font-size: 11px; color: #777; margin: 0 0 12px; line-height: 1.7; }
-  #panel .crumb a { color: #999; }
-  #panel .side { color: #888; font-weight: 400; }
-  #panel p { margin: 0 0 10px; color: #cfcfcf; }
-  #panel img { max-width: 100%; border-radius: 4px; margin: 6px 0 10px; }
-  #panel ul { list-style: none; margin: 0; padding: 0; }
-  #panel li { padding: 3px 0; border-bottom: 1px solid #17171a; }
-  #panel li a { color: #ddd; }
-  #panel li .n { color: #555; font-size: 11px; margin-left: 6px; }
-  #panel li.cur a { color: #8ab4f8; }
-  #panel li.cur::before { content: "▸ "; color: #8ab4f8; }
-  #panel .paper { font-size: 12.5px; color: #bbb; }
-  #panel .paper .m { color: #666; font-size: 11px; }
-  #panel .links a { margin-right: 12px; font-size: 12px; }
-  #panel .sw { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
-  #close { position: absolute; top: 8px; right: 12px; background: none; border: 0; color: #666; font-size: 20px; cursor: pointer; }
-  #hint { position: fixed; left: 16px; bottom: 12px; font-size: 11px; color: #555; }
-  #hint kbd { color: #888; }
-  #loading { position: fixed; inset: 0; display: grid; place-items: center; color: #444; }
-  .dim { color: #666; }
+  :root { color-scheme: dark; --bg: #0a0a0b; --pane: #0d0d0f; --line: #1b1b1f; --fg: #e4e4e6; --mute: #6b6b72; --dim: #45454c; --acc: #8ab4f8; --mono: ui-monospace, SFMono-Regular, Menlo, monospace; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--fg); font: 13.5px/1.5 system-ui, -apple-system, "Inter", sans-serif; overflow: hidden; }
+  body { display: grid; grid-template-columns: 280px 1fr 410px; height: 100vh; }
+  a { color: var(--acc); text-decoration: none; cursor: pointer; }
+  #left, #right { background: var(--pane); overflow-y: auto; overflow-x: hidden; box-sizing: border-box; scrollbar-width: thin; scrollbar-color: #222 transparent; }
+  #left { border-right: 1px solid var(--line); padding: 14px 0 0; display: flex; flex-direction: column; overflow: hidden; }
+  #right { border-left: 1px solid var(--line); padding: 18px 26px 60px 24px; }
+  #stage { position: relative; min-width: 0; }
+  canvas { display: block; width: 100%; height: 100%; cursor: crosshair; }
+  #hover { position: fixed; pointer-events: none; padding: 2px 8px; background: #111c; border-radius: 3px; font-size: 12px; color: #ccc; display: none; z-index: 5; }
+  #loading { position: absolute; inset: 0; display: grid; place-items: center; color: var(--dim); }
+  #hint { position: absolute; left: 14px; bottom: 10px; font: 11px var(--mono); color: var(--dim); letter-spacing: .02em; }
+  #hint b { color: var(--mute); font-weight: 500; }
+  #modes { position: absolute; right: 12px; top: 10px; display: flex; gap: 6px; }
+  #modes button { background: #141417; border: 1px solid #222; color: #9a9aa2; font: 11.5px system-ui; padding: 4px 9px; border-radius: 5px; cursor: pointer; }
+  #modes button.on { background: #1d2a44; border-color: #2f4a7a; color: #cfe0ff; }
+  /* left pane */
+  .lh { display: flex; justify-content: space-between; align-items: baseline; padding: 0 14px 8px; }
+  .lh b { font-weight: 600; font-size: 14px; }
+  .lh span { font: 11px var(--mono); color: var(--mute); }
+  #search { margin: 0 12px 8px; padding: 6px 10px; background: #141417; border: 1px solid #202024; border-radius: 6px; color: var(--fg); font: 13px system-ui; width: calc(100% - 24px); box-sizing: border-box; outline: none; }
+  #search:focus { border-color: #2f4a7a; }
+  #tree { flex: 1; min-height: 0; overflow-y: auto; padding: 0 6px; font-size: 13px; scrollbar-width: thin; scrollbar-color: #222 transparent; }
+  #tree details { margin: 0; }
+  #tree summary { list-style: none; display: flex; align-items: center; cursor: pointer; padding: 3px 6px 3px 0; border-radius: 5px; color: #d6d6da; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #tree summary::-webkit-details-marker { display: none; }
+  #tree summary::before { content: "+"; display: inline-block; width: 14px; color: var(--dim); font: 12px var(--mono); flex: none; }
+  #tree details[open] > summary::before { content: "–"; }
+  #tree .leaf::before { content: ""; }
+  #tree summary:hover, #tree .leaf:hover { background: #151519; }
+  #tree .sel > summary, #tree .leaf.sel { background: #1a2036; color: #fff; font-weight: 600; }
+  #tree .leaf { display: flex; align-items: center; padding: 3px 6px 3px 0; border-radius: 5px; color: #c9c9cf; cursor: pointer; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #tree details > div { padding-left: 11px; }
+  #tree .sw { width: 7px; height: 7px; border-radius: 2px; margin-right: 6px; flex: none; }
+  #tree.filtering details:not(.hit) { display: none; } #tree.filtering .leaf:not(.hit) { display: none; }
+  .sec { font: 10.5px var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--mute); margin: 22px 0 8px; }
+  #left .sec { padding: 0 14px; margin-top: 14px; border-top: 1px solid var(--line); padding-top: 14px; }
+  #paths { padding: 0 6px 16px; max-height: 34vh; overflow-y: auto; flex: none; scrollbar-width: thin; scrollbar-color: #222 transparent; }
+  #paths a { display: flex; align-items: center; gap: 8px; padding: 3px 8px; border-radius: 5px; color: #c9c9cf; font-size: 13px; }
+  #paths a:hover { background: #151519; } #paths a.sel { background: #1a2036; color: #fff; }
+  #paths i { width: 7px; height: 7px; border-radius: 50%; flex: none; }
+  /* right pane */
+  .crumb { font-size: 11.5px; color: var(--mute); line-height: 1.8; }
+  .crumb a { color: #9a9aa2; } .crumb a:hover { color: #fff; }
+  #right h1 { font-size: 24px; font-weight: 600; margin: 6px 0 4px; line-height: 1.2; letter-spacing: -.01em; }
+  .meta { font: 11.5px var(--mono); color: var(--mute); margin: 0 0 14px; }
+  .meta i { font-style: italic; color: #8e8e96; } .meta a { color: #9a9aa2; }
+  .lead { font-size: 14px; color: #d8d8dc; margin: 0 0 4px; }
+  #right p { margin: 0 0 10px; color: #c9c9cf; }
+  #right p.dim, .dim { color: var(--mute); }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; background: #16161a; border: 1px solid #202025; border-radius: 14px; font-size: 12.5px; color: #d0d0d5; cursor: pointer; }
+  .chip:hover { border-color: #3a4a70; color: #fff; }
+  .chip.on { background: #1d2a44; border-color: #2f4a7a; color: #dfe9ff; }
+  .chip .sw { width: 8px; height: 8px; border-radius: 2px; }
+  .chip.st { background: transparent; }
+  ul.b { margin: 0; padding: 0 0 0 16px; color: #c9c9cf; } ul.b li { margin: 0 0 5px; }
+  .ref { display: grid; grid-template-columns: 44px 1fr; gap: 8px; margin: 0 0 10px; }
+  .ref .y { font: 11.5px var(--mono); color: var(--mute); padding-top: 2px; }
+  .ref b { font-weight: 600; color: #e0e0e4; } .ref div { color: #b8b8be; font-size: 12.5px; } .ref .m { color: var(--mute); font-size: 11.5px; }
+  .ref a { color: #e0e0e4; } .ref a:hover { color: var(--acc); }
+  .links a { margin-right: 12px; font-size: 12px; }
+  #right img { max-width: 100%; border-radius: 4px; margin: 6px 0 8px; }
+  .steps a { display: block; padding: 4px 0 4px 18px; color: #c9c9cf; position: relative; border-bottom: 1px solid #141418; }
+  .steps a.cur { color: #fff; } .steps a.cur::before { content: "▸"; position: absolute; left: 2px; color: var(--acc); }
+  .steps .n { font: 11px var(--mono); color: var(--mute); margin-left: 8px; }
+  .steps .x { font-size: 11px; color: var(--mute); padding: 0 0 4px 18px; }
+  .kbd { font: 11px var(--mono); color: #9a9aa2; background: #141417; border: 1px solid #222; border-radius: 4px; padding: 0 5px; }
 </style>
 <body>
-<canvas id="c"></canvas>
-<div id="loading">loading</div>
+<nav id="left">
+  <div class="lh"><b>Brain</b><span id="count"></span></div>
+  <input id="search" placeholder="Search structures" autocomplete="off">
+  <div id="tree"></div>
+  <div class="sec">Pathways</div>
+  <div id="paths"></div>
+</nav>
+<main id="stage">
+  <canvas id="c"></canvas>
+  <div id="loading">loading</div>
+  <div id="modes"><button data-mode="interior">interior</button><button data-mode="inflate">inflate</button><button data-mode="scheme">parcellation</button></div>
+  <div id="hint"><b>drag</b> rotate · <b>scroll</b> zoom · <b>click</b> select · <b>p</b> parcellation · <b>space</b> inflate · <b>c</b> interior · <b>i</b> isolate · <b>f</b> focus · <b>←→</b> pathway · <b>esc</b> back</div>
+</main>
+<aside id="right"><div id="info"></div></aside>
 <div id="hover"></div>
-<div id="nav"><a data-nav="tree">hierarchy</a><a data-nav="paths">pathways</a><span id="scheme"></span></div>
-<aside id="panel"><button id="close">×</button><div id="info"></div></aside>
-<div id="hint"><kbd>drag</kbd> orbit · <kbd>scroll</kbd> zoom · <kbd>click</kbd> select · <kbd>p</kbd> parcellation · <kbd>space</kbd> inflate · <kbd>c</kbd> fade cortex · <kbd>i</kbd> isolate · <kbd>f</kbd> focus · <kbd>← →</kbd> pathway · <kbd>esc</kbd> back</div>
 
 <script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.170.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.170.0/examples/jsm/","three-mesh-bvh":"https://unpkg.com/three-mesh-bvh@0.8.3/build/index.module.js"}}</script>
 <script type="module">
@@ -85,6 +130,7 @@ const byName = new Map(), leafOfId = new Map();
   if (n.sides) for (const id of n.ids) if (!leafOfId.has(id)) leafOfId.set(id, n);
 })(tree, null);
 const leaves = n => n.sides ? [n] : (n.children ?? []).flatMap(leaves);
+const allLeaves = n => (n.sides ? [n] : []).concat((n.children ?? []).flatMap(allLeaves));
 const ancestors = n => n.parent ? [...ancestors(n.parent), n.parent] : [];
 const idsOnSide = (n, side) => leaves(n).flatMap(l => l.sides[side] != null ? [l.sides[side]] : l.sides.median != null ? [l.sides.median] : l.ids);
 const flip = side => side === 'left' ? 'right' : side === 'right' ? 'left' : side;
@@ -138,7 +184,8 @@ function drawPath(sts, cur) {
   const clean = pts.filter((p, i) => i === 0 || p.distanceTo(pts[i - 1]) > 0.5);
   if (clean.length < 2) return;
   const curve = new T.CatmullRomCurve3(clean, false, 'centripetal', 0.5);
-  const mat = new T.MeshStandardMaterial({ color: 0x5b8def, emissive: 0x1a3a8a, roughness: 0.4, transparent: true, opacity: 0.95, depthTest: false });
+  const col = new T.Color(pathColor(path.p));
+  const mat = new T.MeshStandardMaterial({ color: col, emissive: col.clone().multiplyScalar(0.35), roughness: 0.4, transparent: true, opacity: 0.95, depthTest: false });
   mat.onBeforeCompile = sh => {
     sh.uniforms.uTime = flowU.uTime;
     sh.vertexShader = 'varying vec2 vUvF;\n' + sh.vertexShader.replace('#include <uv_vertex>', '#include <uv_vertex>\nvUvF = uv;');
@@ -249,14 +296,16 @@ function paint() {
     H.mesh.material.opacity = cortexFaded && !(path || isolate) ? 0.12 : 1;
     H.mesh.material.depthWrite = !cortexFaded;
   }
-  document.getElementById('scheme').textContent = colorScheme ? SCHEME_NAME[colorScheme] : '';
+  const mb = document.querySelectorAll('#modes button');
+  mb[0].classList.toggle('on', cortexFaded); mb[1].classList.toggle('on', inflated); mb[2].classList.toggle('on', !!colorScheme); mb[2].textContent = colorScheme ? SCHEME_NAME[colorScheme] : 'parcellation';
 }
 
 /* ---------- picking ---------- */
 const ray = new T.Raycaster(), ptr = new T.Vector2();
 ray.firstHitOnly = true;
 function pick(e) {
-  ptr.set((e.clientX / innerWidth) * 2 - 1, -(e.clientY / innerHeight) * 2 + 1);
+  const r = canvas.getBoundingClientRect();
+  ptr.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
   ray.setFromCamera(ptr, camera);
   const targets = meshes.filter(m => m.visible && m.material.opacity > 0.1);
   if (!cortexFaded || path || isolate) targets.push(...hemis.map(h => h.mesh));
@@ -313,40 +362,49 @@ function focus(ids) {
 }
 
 /* ---------- selection / navigation ---------- */
-const panel = document.getElementById('panel'), info = document.getElementById('info');
+const info = document.getElementById('info');
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const link = (n, text) => `<a data-node="${esc(n.name)}">${esc(text ?? n.name)}</a>`;
 const sideOf = id => isCortexId(id) ? cortexIds[id].side : byId.get(id)?.userData.side;
 const swatch = n => n.color ? `<span class="sw" style="background:rgb(${n.color})"></span>` : '';
 
+const SYS_COLOR = { Motor: '#f0a35e', Somatosensory: '#5ed6c3', Sensory: '#5ed6c3', Visual: '#b39ddb', Auditory: '#7fc8f8', Vestibular: '#7fc8f8', Balance: '#7fc8f8', Olfactory: '#c5e1a5', Gustatory: '#c5e1a5', Limbic: '#f48fb1', Memory: '#f48fb1', 'Memory / limbic': '#f48fb1', 'Emotion / limbic': '#f48fb1', Reward: '#ffd54f', 'Reward / dopamine': '#ffd54f', 'Motor / dopamine': '#ffd54f', Language: '#90caf9', Association: '#a5b4c8', Commissural: '#a5b4c8', Cerebellar: '#80cbc4', 'Motor coordination': '#80cbc4', 'Basal ganglia': '#f0a35e', Autonomic: '#bcaaa4', Endocrine: '#bcaaa4', 'Cranial nerve': '#dce775', Reflex: '#dce775', CSF: '#4dd0e1', Arterial: '#ef5350', Venous: '#5c6bc0', Thalamocortical: '#a5b4c8', 'Motor / posture': '#f0a35e' };
+const pathColor = p => SYS_COLOR[p.system] ?? '#8ab4f8';
+const chip = (n, extra = '') => `<span class="chip${extra}" data-node="${esc(n.name)}">${n.color ? `<span class="sw" style="background:rgb(${n.color})"></span>` : ''}${esc(n.name)}</span>`;
+const nameChip = name => byName.has(name) ? chip(byName.get(name)) : `<span class="chip st">${esc(name)}</span>`;
+const kind = node => node.scheme ? ({ dk: 'gyrus-level region', destrieux: /^S_|sulcus|fissure/i.test(node.code || node.name) ? 'sulcus' : 'gyrus', hcp: 'cortical area', hcpsec: 'cortical section', ba: 'cytoarchitectonic area', yeo7: 'functional network', yeo17: 'functional sub-network' })[node.scheme]
+  : node.cat ? ({ deep_grey: 'nucleus', diencephalon: 'diencephalic structure', brainstem: 'brainstem structure', cerebellum: 'cerebellar structure', ventricles: 'CSF space', tracts: 'white-matter tract', white_matter: 'white matter', arteries: 'artery', veins_sinuses: 'venous sinus', cranial_nerves: 'nerve', meninges_dura: 'dura', cortex: 'structure' })[node.cat] ?? 'structure' : 'group';
+const refItem = r => `<div class="ref"><span class="y">${esc(r.year ?? '')}</span><div><b>${esc((r.authors ?? '').replace(/ et al\.?/, ''))}</b>${r.authors?.includes('et al') ? ' <span class="m">et al.</span>' : ''}<div><a href="https://pubmed.ncbi.nlm.nih.gov/${esc(r.pmid ?? '')}" target="_blank">${esc(r.title)}</a></div></div></div>`;
+
 function select(node, ids = node.ids, side) {
   sel = { node, ids, side: side ?? sideOf(ids[0]) };
   if (node.scheme && node.scheme !== pickScheme && ['dk', 'destrieux', 'hcp'].includes(node.scheme)) pickScheme = node.scheme;
-  paint(); focus(ids);
-  panel.classList.add('open');
-  const crumb = ancestors(node).map(a => link(a)).join(' › ');
-  const sideTxt = node.sides && ids.length === 1 && sel.side !== 'median' ? ` <span class="side">${sel.side}</span>` : '';
-  const kids = (node.children ?? []).map(c => `<li>${swatch(c)}${link(c)}<span class="n">${c.sides ? Object.keys(c.sides).join('/') : c.ids.length}</span></li>`)
-    .concat((node.refs ?? []).map(r => byName.get(r)).filter(Boolean).map(c => `<li>${swatch(c)}${link(c)}</li>`)).join('');
-  const paths = pathwaysThrough(node).map(p => `<li><a data-path="${esc(p.name)}">${esc(p.name)}</a><span class="n">${esc(p.system)}</span></li>`).join('');
-  const other = node.sides && ids.length === 1 && Object.keys(node.sides).length > 1 ? ` · ${Object.entries(node.sides).filter(([s, id]) => id !== ids[0]).map(([s, id]) => `<a data-node="${esc(node.name)}" data-id="${id}">${s}</a>`).join(' ')} · ${link(node, 'both')}` : '';
-  const scheme = node.scheme ? ` · ${SCHEME_NAME[node.scheme]}${node.code && node.code !== node.name ? ` <span class="dim">${esc(node.code)}</span>` : ''}` : '';
+  paint(); focus(ids); markTree();
+  const crumb = ancestors(node).filter(a => a !== tree).map(a => link(a)).join(' <span class="dim">/</span> ');
+  const lat = node.sides ? (ids.length === 1 && sel.side !== 'median' ? sel.side : Object.keys(node.sides).length > 1 ? 'bilateral' : 'midline') : `${node.ids.length} structures`;
+  const other = node.sides && Object.keys(node.sides).length > 1 ? ' · ' + [...Object.entries(node.sides).map(([s, id]) => `<a data-node="${esc(node.name)}" data-id="${id}" class="${ids.length === 1 && ids[0] === id ? 'on' : ''}">${s}</a>`), `<a data-node="${esc(node.name)}">both</a>`].join(' ') : '';
+  const meta = `<p class="meta">${node.code && node.code !== node.name ? `<i>${esc(node.code)}</i> · ` : ''}${kind(node)} · ${lat}${other}${node.scheme ? ` · ${esc(SCHEME_NAME[node.scheme])}` : ''}</p>`;
   const c = content[node.name];
-  const para = t => t ? `<p>${esc(t)}</p>` : '';
   const hcp = node.scheme === 'hcp' ? names.hcp?.[node.code] : null;
-  const areaInfo = hcp ? `<p>${esc(hcp.desc)}</p><p class="dim" style="font-size:12px">Section: ${esc(hcp.section)}${hcp.ba ? ` · Brodmann ${esc(hcp.ba)}` : ''}</p>` : '';
-  const body = c ? `<h2>Summary</h2>${para(c.summary)}<h2>Why it matters</h2>${para(c.why)}<h2>Function</h2>${para(c.function)}<h2>When damaged</h2>${para(c.lesion)}`
-    + (c.connections ? `<h2>Connections</h2><p><span class="dim">in</span> ${c.connections.inputs.map(n => byName.has(n) ? link(byName.get(n)) : esc(n)).join(', ')}<br><span class="dim">out</span> ${c.connections.outputs.map(n => byName.has(n) ? link(byName.get(n)) : esc(n)).join(', ')}</p>` : '')
-    + (c.facts?.length ? `<h2>Worth knowing</h2><ul>${c.facts.map(f => `<li class="paper">${esc(f)}</li>`).join('')}</ul>` : '')
-    + (c.related?.length ? `<h2>Explore next</h2><p>${c.related.filter(n => byName.has(n)).map(n => link(byName.get(n))).join(' · ')}</p>` : '')
-    + (c.refs?.length ? `<h2>Key references</h2><ul>${c.refs.map(r => `<li class="paper"><a href="https://pubmed.ncbi.nlm.nih.gov/${r.pmid}" target="_blank">${esc(r.title)}</a><div class="m">${esc(r.authors)} · ${r.year}</div></li>`).join('')}</ul>` : '')
-    : '';
-  info.innerHTML = `<p class="crumb">${crumb}</p><h1>${swatch(node)}${esc(node.name)}${sideTxt}</h1><p class="links dim" style="font-size:12px">${node.ids.length} structure${node.ids.length === 1 ? '' : 's'}${scheme}${other}</p>`
-    + areaInfo
-    + (kids ? `<h2>Contains</h2><ul>${kids}</ul>` : '')
-    + (paths ? `<h2>Pathways</h2><ul>${paths}</ul>` : '')
-    + body
-    + `<h2>${c ? 'Encyclopedia' : 'About'}</h2><div id="wiki" class="dim">…</div>` + bookHtml(node.name) + `<h2>Research</h2><div id="research" class="dim">…</div>`;
+  const para = t => t ? `<p>${esc(t)}</p>` : '';
+  const kids = (node.children ?? []).concat((node.refs ?? []).map(r => byName.get(r)).filter(Boolean));
+  const paths = pathwaysThrough(node);
+  const conn = c?.connections;
+  info.innerHTML = `<p class="crumb">${crumb}</p><h1>${esc(node.name)}</h1>${meta}`
+    + (c ? `<p class="lead">${esc(c.summary)}</p>` : hcp ? `<p class="lead">${esc(hcp.desc)}</p>` : '')
+    + (hcp ? `<p class="dim" style="font-size:12px">Glasser section: ${esc(hcp.section)}${hcp.ba ? ` · Brodmann ${esc(hcp.ba)}` : ''}</p>` : '')
+    + (kids.length ? `<div class="sec">Contains</div><div class="chips">${kids.map(k => chip(k)).join('')}</div>` : '')
+    + (c?.why ? `<div class="sec">Why it matters</div>${para(c.why)}` : '')
+    + (c?.function ? `<div class="sec">Function</div>${para(c.function)}` : '')
+    + (c?.lesion ? `<div class="sec">When damaged</div>${para(c.lesion)}` : '')
+    + (conn && (conn.inputs?.length || conn.outputs?.length) ? `<div class="sec">Connects with</div>${conn.inputs?.length ? `<p class="dim" style="font-size:11px;margin:0 0 4px">inputs from</p><div class="chips">${conn.inputs.map(nameChip).join('')}</div>` : ''}${conn.outputs?.length ? `<p class="dim" style="font-size:11px;margin:10px 0 4px">outputs to</p><div class="chips">${conn.outputs.map(nameChip).join('')}</div>` : ''}` : '')
+    + (paths.length ? `<div class="sec">Pathways</div><div class="chips">${paths.map(p => `<span class="chip" data-path="${esc(p.name)}"><span class="sw" style="border-radius:50%;background:${pathColor(p)}"></span>${esc(p.name)}</span>`).join('')}</div>` : '')
+    + (c?.facts?.length ? `<div class="sec">Worth knowing</div><ul class="b">${c.facts.map(f => `<li>${esc(f)}</li>`).join('')}</ul>` : '')
+    + (c?.related?.length ? `<div class="sec">Explore next</div><div class="chips">${c.related.filter(n => byName.has(n)).map(n => chip(byName.get(n))).join('')}</div>` : '')
+    + (c?.refs?.length ? `<div class="sec">Key references</div>${c.refs.map(refItem).join('')}` : '')
+    + bookHtml(node.name)
+    + `<div class="sec">${c ? 'Encyclopedia' : 'About'}</div><div id="wiki" class="dim">…</div><div class="sec">Research</div><div id="research" class="dim">…</div>`;
+  document.getElementById('right').scrollTop = 0;
   const q = node.name.replace(/\s*\(.*?\)\s*/g, ' ').trim();
   const mine = sel;
   wiki(q).then(w => { if (sel !== mine) return; document.getElementById('wiki').innerHTML = w ? `${w.thumbnail ? `<img src="${w.thumbnail.source}">` : ''}<p>${esc(w.extract)}</p><p class="links"><a href="${w.content_urls.desktop.page}" target="_blank">Wikipedia ↗</a></p>` : '<p class="dim">No article found.</p>'; });
@@ -358,51 +416,105 @@ function followPath(p, i = 0, side = sel?.side && sel.side !== 'median' ? sel.si
   const sts = stationsOf(p, side), st = sts[i];
   drawPath(sts, i);
   sel = { node: byName.get(st.name), ids: st.ids, side };
-  paint(); focus(st.ids);
-  panel.classList.add('open');
+  paint(); focus(st.ids); markTree();
   const sides = stationSides(p, side);
-  const list = p.stations.map((s, j) => { const n = s.split('|')[0]; const crossed = (p.cross ?? []).includes(n); return `<li class="${j === i ? 'cur' : ''}"><a data-step="${j}">${esc(n)}<span class="n">${sides[j]}</span></a>${crossed ? '<div class="m dim" style="font-size:11px">⤭ crosses the midline</div>' : ''}</li>`; }).join('');
+  const list = p.stations.map((s, j) => { const n = s.split('|')[0]; const crossed = (p.cross ?? []).includes(n); return `<a data-step="${j}" class="${j === i ? 'cur' : ''}">${esc(n)}<span class="n">${sides[j]}</span></a>${crossed ? '<div class="x">⤭ crosses the midline</div>' : ''}`; }).join('');
   const para = t => t ? `<p>${esc(t)}</p>` : '';
-  info.innerHTML = `<p class="crumb"><a data-nav="paths">Pathways</a> › ${esc(p.system)}</p><h1>${esc(p.name)}</h1>${para(p.summary ?? p.note)}`
-    + `<p class="links"><a data-step="${i - 1}">← prev</a><a data-step="${i + 1}">next →</a><a data-node="${esc(st.name)}" data-id="${st.ids[0]}">open ${esc(st.name)}</a></p><h2>Stations</h2><ul>${list}</ul>`
-    + (p.function ? `<h2>Function</h2>${para(p.function)}` : '') + (p.lesion ? `<h2>When interrupted</h2>${para(p.lesion)}` : '')
-    + (p.facts?.length ? `<h2>Worth knowing</h2><ul>${p.facts.map(f => `<li class="paper">${esc(f)}</li>`).join('')}</ul>` : '')
+  info.innerHTML = `<p class="crumb"><a data-nav="paths">Pathways</a> <span class="dim">/</span> ${esc(p.system)}</p><h1>${esc(p.name)}</h1><p class="meta"><span class="sw" style="display:inline-block;width:8px;height:8px;border-radius:50%;background:${pathColor(p)}"></span> ${p.stations.length} stations · ${(p.cross ?? []).length ? 'decussates' : 'uncrossed'} · <span class="kbd">←</span> <span class="kbd">→</span> to step</p>`
+    + `<p class="lead">${esc(p.summary ?? p.note ?? '')}</p>`
+    + `<div class="sec">Route</div><div class="steps">${list}</div><p style="margin-top:8px"><a data-node="${esc(st.name)}" data-id="${st.ids[0]}">Open ${esc(st.name)} →</a></p>`
+    + (p.function ? `<div class="sec">Function</div>${para(p.function)}` : '') + (p.lesion ? `<div class="sec">When interrupted</div>${para(p.lesion)}` : '')
+    + (p.facts?.length ? `<div class="sec">Worth knowing</div><ul class="b">${p.facts.map(f => `<li>${esc(f)}</li>`).join('')}</ul>` : '')
     + (p.missing ? `<p class="dim" style="font-size:12px">Not in the model yet: ${esc(p.missing)}</p>` : '')
-    + (p.refs?.length ? `<h2>Key references</h2><ul>${p.refs.map(r => `<li class="paper"><a href="https://pubmed.ncbi.nlm.nih.gov/${r.pmid}" target="_blank">${esc(r.title)}</a><div class="m">${esc(r.authors)} · ${r.year}</div></li>`).join('')}</ul>` : '');
+    + (p.refs?.length ? `<div class="sec">Key references</div>${p.refs.map(refItem).join('')}` : '');
+  document.getElementById('right').scrollTop = 0;
 }
 
 function showPathways() {
-  path = null; sel = null; isolate = false; paint();
-  panel.classList.add('open');
+  path = null; sel = null; isolate = false; paint(); markTree();
   const groups = {};
   for (const p of pathways) (groups[p.system] ??= []).push(p);
-  info.innerHTML = `<h1>Pathways</h1>` + Object.entries(groups).map(([sys, ps]) => `<h2>${esc(sys)}</h2><ul>${ps.map(p => `<li><a data-path="${esc(p.name)}">${esc(p.name)}</a></li>`).join('')}</ul>`).join('');
+  info.innerHTML = `<h1>Pathways</h1><p class="meta">${pathways.length} routes · click one, then step through its stations</p>` + Object.entries(groups).map(([sys, ps]) => `<div class="sec">${esc(sys)}</div><div class="chips">${ps.map(p => `<span class="chip" data-path="${esc(p.name)}"><span class="sw" style="border-radius:50%;background:${pathColor(p)}"></span>${esc(p.name)}</span>`).join('')}</div>`).join('');
+}
+
+function home() {
+  const leafCount = allLeaves(tree).length;
+  info.innerHTML = `<h1>Brain</h1><p class="meta">${leafCount} structures · ${pathways.length} pathways · MNI152 space</p>`
+    + `<p class="lead">Click anything. Every gyrus, sulcus, nucleus, tract, nerve and vessel opens here with what it does, what happens when it fails, how it connects, and the research behind it.</p>`
+    + `<div class="sec">Start</div><div class="chips">${['Cerebral cortex', 'Thalamus', 'Hippocampus', 'Amygdaloid body', 'Cerebellum', 'Brainstem', 'Basal forebrain'].filter(n => byName.has(n)).map(n => chip(byName.get(n))).join('')}</div>`
+    + `<div class="sec">Keys</div><ul class="b"><li><span class="kbd">p</span> cycle parcellation (Desikan–Killiany, Destrieux, Glasser, Brodmann, Yeo)</li><li><span class="kbd">space</span> inflate the cortex</li><li><span class="kbd">c</span> interior view</li><li><span class="kbd">i</span> isolate selection</li><li><span class="kbd">← →</span> step along a pathway</li><li><span class="kbd">esc</span> up one level</li></ul>`;
 }
 
 function back() {
   if (path) { path = null; select(sel.node, sel.ids, sel.side); return; }
   if (sel?.node.parent && sel.node !== tree) return select(sel.node.parent);
-  sel = null; isolate = false; paint(); panel.classList.remove('open');
+  sel = null; isolate = false; paint(); markTree(); home();
 }
 
+/* ---------- left pane: hierarchy tree + pathway list ---------- */
+const treeEl = document.getElementById('tree');
+function renderTree() {
+  const sw = n => n.color ? `<span class="sw" style="background:rgb(${n.color})"></span>` : '';
+  const node = n => (n.children?.length)
+    ? `<details data-n="${esc(n.name)}"><summary data-node="${esc(n.name)}">${sw(n)}${esc(n.name)}</summary><div>${n.children.map(node).join('')}</div></details>`
+    : `<div class="leaf" data-node="${esc(n.name)}">${sw(n)}${esc(n.name)}</div>`;
+  treeEl.innerHTML = tree.children.map(node).join('');
+  document.getElementById('count').textContent = `${allLeaves(tree).length} structures`;
+  for (const name of ['Nervous system', 'Central nervous system', 'Brain', 'Cerebrum', 'Telencephalon']) { const d = treeEl.querySelector(`details[data-n="${CSS.escape(name)}"]`); if (d) d.open = true; }
+  document.getElementById('paths').innerHTML = pathways.map(p => `<a data-path="${esc(p.name)}"><i style="background:${pathColor(p)}"></i>${esc(p.name)}</a>`).join('');
+}
+function markTree() {
+  treeEl.querySelectorAll('.sel').forEach(e => e.classList.remove('sel'));
+  document.querySelectorAll('#paths a.sel').forEach(e => e.classList.remove('sel'));
+  if (path) document.querySelector(`#paths a[data-path="${CSS.escape(path.p.name)}"]`)?.classList.add('sel');
+  if (!sel) return;
+  const el = treeEl.querySelector(`[data-n="${CSS.escape(sel.node.name)}"], .leaf[data-node="${CSS.escape(sel.node.name)}"]`);
+  if (!el) return;
+  el.classList.add('sel');
+  let d = el.closest('details'); while (d) { d.open = true; d = d.parentElement.closest('details'); }
+  el.scrollIntoView({ block: 'center' });
+}
+treeEl.addEventListener('click', e => {
+  const t = e.target.closest('summary, .leaf'); if (!t) return;
+  if (t.tagName === 'SUMMARY') { const r = t.getBoundingClientRect(); if (e.clientX - r.left < 20) return; e.preventDefault(); }
+  path = null; select(byName.get(t.dataset.node));
+});
+document.getElementById('search').addEventListener('input', e => {
+  const q = e.target.value.trim().toLowerCase();
+  treeEl.classList.toggle('filtering', !!q);
+  treeEl.querySelectorAll('.hit').forEach(el => el.classList.remove('hit'));
+  if (!q) return;
+  for (const el of treeEl.querySelectorAll('summary, .leaf')) if (el.textContent.toLowerCase().includes(q)) {
+    el.closest('details, .leaf').classList.add('hit');
+    let d = el.parentElement.closest('details'); while (d) { d.classList.add('hit'); d.open = true; d = d.parentElement.closest('details'); }
+  }
+});
+document.getElementById('modes').addEventListener('click', e => {
+  const m = e.target.dataset.mode; if (!m) return;
+  if (m === 'interior') { cortexFaded = !cortexFaded; paint(); }
+  if (m === 'inflate') { inflated = !inflated; paint(); }
+  if (m === 'scheme') cycleScheme();
+});
+function cycleScheme() { const order = [null, 'dk', 'destrieux', 'hcp', 'ba', 'yeo7', 'yeo17']; colorScheme = order[(order.indexOf(colorScheme) + 1) % order.length]; if (['dk', 'destrieux', 'hcp'].includes(colorScheme)) pickScheme = colorScheme; paint(); }
+
 document.addEventListener('click', e => {
-  const a = e.target.closest('a[data-node],a[data-path],a[data-step],a[data-nav]');
-  if (!a) return;
+  const a = e.target.closest('[data-node],[data-path],[data-step],[data-nav]');
+  if (!a || a.tagName === 'SUMMARY' || a.classList.contains('leaf')) return;
   if (a.dataset.nav === 'tree') { path = null; select(tree); }
   else if (a.dataset.nav === 'paths') showPathways();
   else if (a.dataset.path) followPath(pathways.find(p => p.name === a.dataset.path));
   else if (a.dataset.step != null) { const i = +a.dataset.step; if (path && i >= 0 && i < path.p.stations.length) followPath(path.p, i, path.side); }
-  else { path = null; const n = byName.get(a.dataset.node); select(n, a.dataset.id ? [+a.dataset.id] : n.ids); }
+  else { path = null; const n = byName.get(a.dataset.node); if (n) select(n, a.dataset.id ? [+a.dataset.id] : n.ids); }
 });
-document.getElementById('close').onclick = () => { path = null; sel = null; isolate = false; paint(); panel.classList.remove('open'); };
 addEventListener('keydown', e => {
-  if (e.target.tagName === 'INPUT') return;
+  if (e.target.tagName === 'INPUT') { if (e.key === 'Escape') { e.target.value = ''; e.target.dispatchEvent(new Event('input')); e.target.blur(); } return; }
   if (e.key === 'Escape') back();
   if (e.key === 'c') { cortexFaded = !cortexFaded; paint(); }
   if (e.key === 'i') { isolate = !isolate; paint(); }
   if (e.key === 'f' && sel) focus(sel.ids);
-  if (e.key === 'p') { const order = [null, 'dk', 'destrieux', 'hcp', 'ba', 'yeo7', 'yeo17']; colorScheme = order[(order.indexOf(colorScheme) + 1) % order.length]; if (['dk', 'destrieux', 'hcp'].includes(colorScheme)) pickScheme = colorScheme; paint(); }
-  if (e.key === ' ') { e.preventDefault(); inflated = !inflated; }
+  if (e.key === 'p') cycleScheme();
+  if (e.key === ' ') { e.preventDefault(); inflated = !inflated; paint(); }
+  if (e.key === '/') { e.preventDefault(); document.getElementById('search').focus(); }
   if (path && e.key === 'ArrowRight' && path.i < path.p.stations.length - 1) followPath(path.p, path.i + 1, path.side);
   if (path && e.key === 'ArrowLeft' && path.i > 0) followPath(path.p, path.i - 1, path.side);
 });
@@ -410,8 +522,8 @@ addEventListener('keydown', e => {
 /* ---------- knowledge ---------- */
 function bookHtml(name) {
   const b = book[name]; if (!b) return '';
-  const ch = c => `<li class="paper">Ch. ${c.ch} · ${esc(c.title)}<div class="m links">${c.pages.map(([pdf, p]) => `<a href="book.pdf#page=${pdf}" target="_blank">p.${p}</a>`).join('')}</div></li>`;
-  return `<h2>Principles of Neural Science</h2><p class="dim" style="font-size:12px">${b.n} mentions · chapters ranked by relevance</p><ul>${b.chapters.map(ch).join('')}</ul>`;
+  const ch = c => `<div class="ref"><span class="y">ch. ${c.ch}</span><div><b>${esc(c.title)}</b><div class="m links">${c.pages.map(([pdf, p]) => `<a href="book.pdf#page=${pdf}" target="_blank">p.${p}</a>`).join('')}</div></div></div>`;
+  return `<div class="sec">Principles of Neural Science</div><p class="dim" style="font-size:12px">${b.n} mentions · chapters ranked by relevance</p>${b.chapters.map(ch).join('')}`;
 }
 async function wiki(q) {
   const s = await jget(`https://en.wikipedia.org/w/api.php?action=query&list=search&srlimit=1&format=json&origin=*&srsearch=${encodeURIComponent(q)}`);
@@ -421,18 +533,19 @@ async function wiki(q) {
 async function research(q) {
   const base = 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=6&query=';
   const [top, recent] = await Promise.all([jget(`${base}${encodeURIComponent(`"${q}" AND SRC:MED`)}&sort=CITED%20desc`), jget(`${base}${encodeURIComponent(`"${q}" AND SRC:MED AND PUB_TYPE:review`)}&sort=P_PDATE_D%20desc`)]);
-  const li = r => `<li class="paper"><a href="https://europepmc.org/abstract/MED/${r.pmid}" target="_blank">${esc(r.title)}</a><div class="m">${esc(r.authorString ?? '').split(',')[0]} · ${esc(r.journalTitle ?? '')} · ${r.pubYear} · cited ${r.citedByCount}</div></li>`;
+  const li = r => `<div class="ref"><span class="y">${esc(r.pubYear ?? '')}</span><div><b>${esc((r.authorString ?? '').split(',')[0].replace(/ [A-Z]+\.?$/, ''))}</b> <span class="m">· ${esc(r.journalTitle ?? '')} · cited ${r.citedByCount}</span><div><a href="https://europepmc.org/abstract/MED/${r.pmid}" target="_blank">${esc(r.title)}</a></div></div></div>`;
   const n = top?.hitCount ?? 0;
   const links = `<p class="links"><a href="https://pubmed.ncbi.nlm.nih.gov/?q=${encodeURIComponent(q)}" target="_blank">PubMed ↗</a><a href="https://scholar.google.com/scholar?q=${encodeURIComponent(q)}" target="_blank">Scholar ↗</a><a href="https://www.semanticscholar.org/search?q=${encodeURIComponent(q)}" target="_blank">Semantic Scholar ↗</a><a href="https://neurosynth.org/analyses/terms/${encodeURIComponent(q.toLowerCase())}" target="_blank">Neurosynth ↗</a></p>`;
   if (!n) return `<p class="dim">No indexed papers.</p>${links}`;
-  return `<p class="dim" style="font-size:12px">${n.toLocaleString()} papers in PubMed</p>${links}<h2>Most cited</h2><ul>${(top.resultList.result).map(li).join('')}</ul>`
-    + (recent?.resultList?.result?.length ? `<h2>Recent reviews</h2><ul>${recent.resultList.result.map(li).join('')}</ul>` : '');
+  return `<p class="dim" style="font-size:12px">${n.toLocaleString()} papers in PubMed</p>${links}<p class="dim" style="font-size:11px;margin:8px 0 6px">most cited</p>${(top.resultList.result).map(li).join('')}`
+    + (recent?.resultList?.result?.length ? `<p class="dim" style="font-size:11px;margin:8px 0 6px">recent reviews</p>${recent.resultList.result.map(li).join('')}` : '');
 }
 
 /* ---------- loop ---------- */
-function resize() { renderer.setSize(innerWidth, innerHeight, false); camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); }
+const stage = document.getElementById('stage');
+function resize() { const w = stage.clientWidth, h = stage.clientHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); }
 addEventListener('resize', resize); resize();
-paint();
+renderTree(); home(); paint();
 renderer.setAnimationLoop(now => {
   if (fly) {
     const k = Math.min(1, (now - fly.t0) / 700), e = 1 - Math.pow(1 - k, 3);

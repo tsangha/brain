@@ -1,0 +1,49 @@
+Frontal pole	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe	dk	frontalpole
+Orbital gyri	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Lateral orbitofrontal cortex	destrieux	G_orbital
+Orbital sulci (H-shaped sulci)	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Lateral orbitofrontal cortex	destrieux	S_orbital-H_Shaped
+Medial orbitofrontal cortex	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe	dk	medialorbitofrontal
+Subcallosal area (subcallosal gyrus)	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Medial orbitofrontal cortex	destrieux	G_subcallosal
+Paracentral lobule	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe	dk	paracentral
+Marginal branch of the cingulate sulcus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Paracentral lobule	destrieux	S_cingul-Marginalis
+Inferior frontal gyrus, opercular part (pars opercularis)	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Pars opercularis	destrieux	G_front_inf-Opercular
+Pars orbitalis	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe	dk	parsorbitalis
+Pars triangularis	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe	dk	parstriangularis
+Lateral fissure, anterior horizontal ramus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Pars triangularis	destrieux	Lat_Fis-ant-Horizont
+Central sulcus (fissure of Rolando)	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Precentral gyrus	destrieux	S_central
+Precentral sulcus, superior part	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Precentral gyrus	destrieux	S_precentral-sup-part
+Frontomarginal gyrus and sulcus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Rostral middle frontal gyrus	destrieux	G_and_S_frontomargin
+Middle frontal gyrus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Rostral middle frontal gyrus	destrieux	G_front_middle
+Middle frontal sulcus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Rostral middle frontal gyrus	destrieux	S_front_middle
+Superior frontal gyrus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe	dk	superiorfrontal
+Middle-anterior cingulate gyrus and sulcus (anterior midcingulate)	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Superior frontal gyrus	destrieux	G_and_S_cingul-Mid-Ant
+Insula	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Insula	dk	insula
+Short insular gyri	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Insula > Insula	destrieux	G_insular_short
+Caudal anterior cingulate cortex	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Limbic lobe	dk	caudalanteriorcingulate
+Isthmus of cingulate gyrus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Limbic lobe	dk	isthmuscingulate
+Posterior cingulate gyrus, ventral part (isthmus)	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Limbic lobe > Isthmus of cingulate gyrus	destrieux	G_cingul-Post-ventral
+Parahippocampal gyrus (medial occipitotemporal gyrus, parahippocampal part)	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Limbic lobe > Parahippocampal gyrus	destrieux	G_oc-temp_med-Parahip
+Middle-posterior cingulate gyrus and sulcus (posterior midcingulate)	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Limbic lobe > Posterior cingulate cortex	destrieux	G_and_S_cingul-Mid-Post
+Rostral anterior cingulate cortex	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Limbic lobe	dk	rostralanteriorcingulate
+Lateral occipital cortex	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Occipital lobe	dk	lateraloccipital
+Middle occipital gyrus (lateral occipital gyrus)	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Occipital lobe > Lateral occipital cortex	destrieux	G_occipital_middle
+Middle occipital sulcus and lunate sulcus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Occipital lobe > Lateral occipital cortex	destrieux	S_oc_middle_and_Lunatus
+Lingual gyrus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Occipital lobe	dk	lingual
+Pericalcarine cortex	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Occipital lobe	dk	pericalcarine
+Inferior parietal lobule	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe	dk	inferiorparietal
+Superior temporal sulcus (parallel sulcus)	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Inferior parietal lobule	destrieux	S_temporal_sup
+Subcentral gyrus (central operculum) and sulci	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Postcentral gyrus	destrieux	G_and_S_subcentral
+Precuneus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe	dk	precuneus
+Subparietal sulcus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Precuneus	destrieux	S_subparietal
+Superior occipital gyrus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Superior parietal lobule	destrieux	G_occipital_sup
+Superior occipital sulcus and transverse occipital sulcus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Superior parietal lobule	destrieux	S_oc_sup_and_transversal
+Supramarginal gyrus (inferior parietal lobule)	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Supramarginal gyrus	destrieux	G_pariet_inf-Supramar
+Sulcus intermedius primus (of Jensen)	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Supramarginal gyrus	destrieux	S_interm_prim-Jensen
+Fusiform gyrus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe	dk	fusiform
+Anterior transverse collateral sulcus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Fusiform gyrus	destrieux	S_collat_transv_ant
+Lateral occipitotemporal sulcus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Fusiform gyrus	destrieux	S_oc-temp_lat
+Inferior temporal gyrus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe	dk	inferiortemporal
+Middle temporal gyrus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe	dk	middletemporal
+Superior temporal gyrus, lateral aspect	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Superior temporal gyrus	destrieux	G_temp_sup-Lateral
+Planum temporale (superior temporal gyrus)	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Superior temporal gyrus	destrieux	G_temp_sup-Plan_tempo
+Transverse temporal sulcus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Superior temporal gyrus	destrieux	S_temporal_transverse
+Transverse temporal gyrus	All > Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe	dk	transversetemporal

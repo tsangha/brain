@@ -634,5 +634,736 @@
     "pmid": "15858188"
    }
   ]
+ },
+ "Brain": {
+  "summary": "The brain is the part of the central nervous system housed in the skull. It has four broad divisions: the cerebrum with its two hemispheres and buried deep nuclei, the diencephalon (thalamus and hypothalamus) at its core, the brainstem that connects it to the spinal cord, and the cerebellum tucked behind the brainstem. An adult brain weighs about 1.3 to 1.4 kg and contains roughly 86 billion neurons.",
+  "why": "Everything a person perceives, remembers, feels, decides and does is produced here. This atlas is organised as a tree with the brain near its root; every structure you click on is a piece of this organ, and understanding any part means understanding where it sits in the whole and what it exchanges with its neighbours.",
+  "function": "The cerebral cortex, a folded sheet a few millimetres thick, analyses the senses, plans and commands movement, holds language and reasoning, and stores experience; the deep telencephalic nuclei (basal ganglia, amygdala, septal region) select actions, assign value and drive emotion. The thalamus routes almost every sensory and motor signal to the cortex, and the hypothalamus governs hormones, appetite, temperature and sleep. The brainstem holds the cranial nerve nuclei for the face, eyes, hearing and balance, the circuits that keep us breathing and our blood pressure stable, and the arousal systems that make wakefulness possible. The cerebellum, with more neurons than all the rest combined, refines the timing and precision of movement and, as is now clear, of thought. These parts are bound together by long white-matter tracts and by two arterial systems, the carotid and vertebrobasilar, that meet in the circle of Willis at the base of the brain.",
+  "lesion": "Because functions are localised, the effects of damage depend on where it occurs, a principle established by Paul Broca in 1861 when the autopsy of a patient known as Tan, who could say only that one syllable, showed destruction of the left inferior frontal gyrus. Stroke follows arterial territories, producing sudden focal deficits; tumours and abscesses cause slowly progressive ones; head injury adds diffuse shearing of white matter to focal bruising. Degenerative diseases each begin in a preferred region, Alzheimer disease in the medial temporal lobe and Parkinson disease in the brainstem, and spread along connected pathways. Consciousness itself can be lost by small lesions of the brainstem arousal systems or by widespread damage to both hemispheres, but not by destroying a single cortical area. The famous case studies of neurology, Phineas Gage's frontal lobe injury, H.M.'s bilateral hippocampal removal, the split-brain patients of Sperry and Gazzaniga, each showed that a specific piece of the brain could be removed while the person, in most other respects, remained.",
+  "connections": {
+   "inputs": [
+    "Spinal cord",
+    "Olfactory nerve (I)",
+    "Optic nerve (II)",
+    "Trigeminal nerve (V)",
+    "Vestibulocochlear nerve (VIII)",
+    "Vagus nerve (X)",
+    "Internal carotid artery",
+    "Vertebral artery"
+   ],
+   "outputs": [
+    "Spinal cord",
+    "Oculomotor nerve (III)",
+    "Facial nerve (VII)",
+    "Vagus nerve (X)",
+    "Hypoglossal nerve (XII)",
+    "Adenohypophysis",
+    "Neurohypophysis"
+   ]
+  },
+  "facts": [
+   "Careful cell counting in 2009 gave about 86 billion neurons and a roughly equal number of glial cells, overturning the long-repeated figure of 100 billion neurons and ten times as many glia.",
+   "Around 80 percent of those neurons are packed into the cerebellum, which makes up only a tenth of the brain's weight.",
+   "The brain uses about a fifth of the body's resting energy, roughly 20 watts, despite being only two percent of body weight.",
+   "Brain tissue has no pain receptors of its own, which is why neurosurgeons can operate on awake patients to map language and movement, a technique introduced by Wilder Penfield in the 1930s.",
+   "The human brain is not unusual for a primate of our size in its cell count or structure; what is unusual is the size of our body-to-brain ratio and the sheer number of neurons that a primate-style scaling rule delivers at our brain size."
+  ],
+  "related": [
+   "Cerebrum",
+   "Brainstem",
+   "Cerebellum",
+   "Diencephalon",
+   "Telencephalon",
+   "Thalamus",
+   "Hippocampus",
+   "Precentral gyrus"
+  ],
+  "refs": [
+   {
+    "title": "Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled-up primate brain.",
+    "authors": "Azevedo FA et al.",
+    "year": 2009,
+    "pmid": "19226510"
+   },
+   {
+    "title": "The human brain in numbers: a linearly scaled-up primate brain.",
+    "authors": "Herculano-Houzel S",
+    "year": 2009,
+    "pmid": "19915731"
+   }
+  ]
+ },
+ "Pyramid of medulla oblongata": {
+  "summary": "The pyramids are two elongated ridges on the front of the medulla, one on each side of the midline. Each is a bundle of about a million axons descending from the motor cortex, and at the lower end of the medulla most of them cross to the other side in the pyramidal decussation before continuing into the spinal cord as the corticospinal tract.",
+  "why": "This is where the brain's direct command line to the spinal cord becomes visible on the surface, and where it changes sides, which is why the left hemisphere moves the right hand. The whole descending motor system is called pyramidal after this structure, and pyramidal signs such as spasticity and the Babinski reflex are among the most useful findings in neurology.",
+  "function": "The pyramid carries the corticospinal fibres that have travelled from the precentral, premotor and parietal cortex through the internal capsule, cerebral peduncle and pons. In humans this pathway is particularly important for skilled, fractionated movements of the fingers and for speed and precision generally; coarser postural and locomotor control can be handled by older brainstem pathways. About 85 to 90 percent of the fibres cross in the decussation to form the lateral corticospinal tract, which controls the limbs of the opposite side. The remaining 10 to 15 percent stay uncrossed as the anterior corticospinal tract, which mainly serves trunk and neck muscles on both sides. By the level of the pyramid most corticobulbar fibres to cranial nerve nuclei have already left, so the pyramid is almost purely a spinal pathway.",
+  "lesion": "Infarction of the pyramid and its neighbours, from occlusion of paramedian branches of the vertebral or anterior spinal artery, produces the medial medullary syndrome first described by Dejerine: weakness of the opposite arm and leg that spares the face, loss of position and vibration sense on the same side as the weakness from the adjacent medial lemniscus, and a tongue that deviates towards the side of the lesion when the hypoglossal nerve is caught. A lesion exactly at the decussation can produce the rare hemiplegia cruciata, with weakness of one arm and the opposite leg. Bilateral pyramidal disease occurs in amyotrophic lateral sclerosis, where the pyramids become shrunken and pale at autopsy. Experiments in monkeys in which the pyramids were cut showed permanent loss of independent finger movements while walking and reaching recovered, revealing what the pathway uniquely contributes. Because the pyramid lies far from the lateral medulla, medial lesions spare pain and temperature sensation, swallowing and balance.",
+  "connections": {
+   "inputs": [
+    "Corticospinal tract",
+    "Precentral gyrus",
+    "Postcentral gyrus",
+    "Paracentral gyrus and sulcus",
+    "Cerebral peduncle",
+    "Pons"
+   ],
+   "outputs": [
+    "Spinal cord",
+    "Lateral corticospinal tract",
+    "Anterior corticospinal tract"
+   ]
+  },
+  "facts": [
+   "The crossing of the pyramids was described by Domenico Mistichelli in 1709 and independently by François Pourfour du Petit in 1710, explaining for the first time why a head injury on one side paralyses the other.",
+   "Each pyramid contains about one million axons, only a small minority of the roughly twenty million fibres in the cerebral peduncle; the rest ended in the pontine nuclei.",
+   "Direct connections from cortex to spinal motor neurons exist only in a few species with dexterous forelimbs, including primates and raccoons, and are most extensive in humans.",
+   "Joseph Babinski described in 1896 that stroking the sole of the foot makes the big toe go up rather than down when the pyramidal tract is damaged, a sign still tested at every neurological examination."
+  ],
+  "related": [
+   "Corticospinal tract",
+   "Corticobulbar tract",
+   "Medulla oblongata",
+   "Olive",
+   "Precentral gyrus",
+   "Cerebral peduncle",
+   "Medial lemniscus",
+   "Hypoglossal nerve (XII)"
+  ],
+  "refs": [
+   {
+    "title": "Descending pathways in motor control.",
+    "authors": "Lemon RN",
+    "year": 2008,
+    "pmid": "18558853"
+   },
+   {
+    "title": "Medial medullary infarction: clinical, imaging, and outcome study in 86 consecutive patients.",
+    "authors": "Kim JS et al.",
+    "year": 2009,
+    "pmid": "19628797"
+   },
+   {
+    "title": "Spectrum of medial medullary infarction: clinical and magnetic resonance imaging findings.",
+    "authors": "Kumral E et al.",
+    "year": 2002,
+    "pmid": "11954873"
+   }
+  ]
+ },
+ "Cerebral peduncle": {
+  "summary": "The cerebral peduncles are the two thick stalks on the front of the midbrain that connect the cerebral hemispheres to the brainstem below. In the narrow sense the term means the crus cerebri, a massive bundle of descending fibres on the ventral surface; in the broader sense used in this atlas it includes the midbrain tegmentum behind it, with the red nucleus and oculomotor nuclei, everything in the midbrain except the tectum on its roof.",
+  "why": "Every command the cortex sends to the body and the cerebellum funnels through the crus cerebri, and the tegmentum behind it carries the ascending sensory pathways and the nerve that moves the eye. A single small stroke here can therefore paralyse half the body and one eye at once, and pressure from a swelling hemisphere crushing the peduncle against the tentorium is one of the classic emergencies of neurosurgery.",
+  "function": "The crus cerebri contains around twenty million axons arranged in an orderly way: frontopontine fibres in the inner third, corticospinal and corticobulbar fibres for the limbs and face in the middle third, and parieto-temporo-occipitopontine fibres in the outer third. Most of these end in the pontine nuclei and are the cortex's route into the cerebellum; only about a million continue to the spinal cord. Directly behind the crus lies the substantia nigra, and behind that the tegmentum with the red nucleus, the oculomotor and Edinger-Westphal nuclei, the medial longitudinal fasciculus that coordinates the two eyes, the medial lemniscus and spinothalamic tract carrying touch, position, pain and temperature from the opposite side of the body, and the reticular formation that maintains wakefulness. The two peduncles diverge as they ascend, leaving the interpeduncular fossa between them.",
+  "lesion": "Occlusion of paramedian branches from the top of the basilar artery or the posterior cerebral artery produces the classic midbrain syndromes. Weber syndrome combines an oculomotor palsy on the side of the lesion, with a drooping lid, an eye turned down and out and a large pupil, with weakness of the opposite face, arm and leg from the crus. Benedikt syndrome adds a contralateral tremor and involuntary movements from involvement of the red nucleus, and Claude syndrome pairs the third nerve palsy with contralateral limb ataxia when the cerebellar outflow fibres are damaged. When a hemisphere swells and the temporal lobe herniates through the tentorial opening, the opposite peduncle can be pressed against the tentorial edge, producing weakness on the same side as the mass, a false localising sign described by Kernohan in 1929. Small lesions of the peduncle or nearby thalamus can trigger peduncular hallucinosis, vivid, often pleasant visual hallucinations of people and animals that the patient knows are unreal. After a large hemispheric stroke the corticospinal fibres in the crus degenerate and shrink, a change visible on MRI months later and predictive of poor motor recovery.",
+  "connections": {
+   "inputs": [
+    "Corticospinal tract",
+    "Corticobulbar tract",
+    "Corticopontine tract (frontal)",
+    "Corticopontine tract (parietal)",
+    "Corticopontine tract (occipital)",
+    "White matter of telencephalon",
+    "Superior cerebellar peduncle",
+    "Medial lemniscus"
+   ],
+   "outputs": [
+    "Pons",
+    "Pyramid of medulla oblongata",
+    "Red nucleus",
+    "Nucleus of oculomotor nerve",
+    "Oculomotor nerve (III)",
+    "Thalamus"
+   ]
+  },
+  "facts": [
+   "Only about one fibre in twenty in the crus cerebri reaches the spinal cord; the great majority are bound for the cerebellum by way of the pontine nuclei.",
+   "Hermann Weber described his syndrome in 1863 from a single patient with a haemorrhage into the crus; it remains the most reliable bedside sign of a ventral midbrain lesion.",
+   "The Kernohan notch phenomenon, in which a mass on the right causes weakness on the right, once misled surgeons into operating on the wrong side before brain imaging existed.",
+   "Jean Lhermitte described peduncular hallucinosis in 1922 in a woman with a midbrain lesion who saw brightly dressed children and animals each evening."
+  ],
+  "related": [
+   "Red nucleus",
+   "Nucleus of oculomotor nerve",
+   "Substantia nigra",
+   "Interpeduncular fossa",
+   "Corticospinal tract",
+   "Corticopontine tract (frontal)",
+   "Midbrain",
+   "Oculomotor nerve (III)"
+  ],
+  "refs": [
+   {
+    "title": "Pure midbrain infarction: clinical, radiologic, and pathophysiologic findings.",
+    "authors": "Kim JS et al.",
+    "year": 2005,
+    "pmid": "15824351"
+   },
+   {
+    "title": "Pure midbrain infarction: clinical syndromes, MRI, and etiologic patterns.",
+    "authors": "Bogousslavsky J et al.",
+    "year": 1994,
+    "pmid": "7969955"
+   },
+   {
+    "title": "Mesencephalic and associated posterior circulation infarcts.",
+    "authors": "Kumral E et al.",
+    "year": 2002,
+    "pmid": "12215591"
+   }
+  ]
+ },
+ "Red nucleus": {
+  "summary": "The red nucleus is an egg-shaped mass of neurons about a centimetre across in the middle of each half of the midbrain, at the level of the superior colliculus. It sits in the path of the cerebellum's main output, just behind the substantia nigra, and takes its name from the pinkish tinge it shows in fresh brain tissue.",
+  "why": "It is a hub where the cerebellum, the motor cortex and the inferior olive talk to one another, and it lies on the loop that must be intact for movements to be smooth and for motor skills to be learned. Damage to this loop produces a distinctive, disabling tremor and helps explain several classic midbrain stroke syndromes.",
+  "function": "The nucleus has two parts with different jobs. The small-celled (parvocellular) part, which makes up nearly the whole nucleus in humans, receives fibres from the dentate nucleus through the superior cerebellar peduncle and from motor and premotor cortex, and sends its output down the central tegmental tract to the inferior olive. The olive in turn projects back to the cerebellum, closing a triangle (dentate nucleus, red nucleus, inferior olive) that is thought to carry the error signals underlying motor learning and the timing of movements. The large-celled (magnocellular) part gives rise to the rubrospinal tract, which crosses and descends to the spinal cord where it excites flexor muscles of the limbs. In cats and rodents this tract is a major route for skilled limb movement; in humans it is small and reaches only the cervical cord, its role having been largely taken over by the corticospinal tract. Fibres from the dentate nucleus bound for the thalamus also pass through and around the nucleus without stopping.",
+  "lesion": "Lesions of the red nucleus or of the cerebellar and nigral fibres passing through it produce Holmes tremor (formerly rubral or midbrain tremor): a slow, coarse, irregular shaking of the opposite limb that is present at rest, worse when the arm is held up, and worst during movement. It typically appears weeks to months after a stroke, haemorrhage or head injury and is often resistant to treatment, though some patients improve with levodopa or with deep brain stimulation of the thalamus. Benedikt syndrome combines this tremor and other involuntary movements with a same-side oculomotor palsy, and Claude syndrome pairs the third nerve palsy with limb ataxia. When the triangle between dentate, red nucleus and olive is interrupted, the inferior olive paradoxically enlarges (hypertrophic olivary degeneration) and the patient may develop rhythmic jerking of the soft palate. In the traditional account of posturing in coma, lesions above the red nucleus leave its flexor influence intact and produce flexed arms (decorticate posturing), whereas lesions below it remove that influence and produce rigid extension (decerebrate posturing); the extent to which this applies to the human rubrospinal tract is uncertain.",
+  "connections": {
+   "inputs": [
+    "Dentate nucleus",
+    "Superior cerebellar peduncle",
+    "Precentral gyrus",
+    "Interposed nuclei of cerebellum"
+   ],
+   "outputs": [
+    "Olive",
+    "Spinal cord",
+    "Ventral laterodorsal nucleus",
+    "Dentatorubrothalamic tract"
+   ]
+  },
+  "facts": [
+   "The red colour, visible only in freshly cut brain, comes from iron-containing pigment in its neurons and a dense blood supply; it fades to grey in preserved specimens.",
+   "Comparative studies show that as primates evolved, the large-celled part that drives the rubrospinal tract shrank while the small-celled part connected to the cerebellum and olive expanded, tracking the rise of the corticospinal system.",
+   "The triangle of dentate nucleus, red nucleus and inferior olive was described by Guillain and Mollaret in 1931 to explain palatal tremor, and still bears their names.",
+   "Gordon Holmes described the tremor that now carries his name in 1904, decades before imaging could confirm where the lesions lay.",
+   "A cat whose corticospinal tracts are cut recovers skilled paw movements using its rubrospinal tract; a monkey with the same lesion does not, and a human would be expected to fare worse still."
+  ],
+  "related": [
+   "Superior cerebellar peduncle",
+   "Dentatorubrothalamic tract",
+   "Olive",
+   "Substantia nigra",
+   "Nucleus of oculomotor nerve",
+   "Cerebral peduncle",
+   "Ventral laterodorsal nucleus",
+   "Midbrain"
+  ],
+  "refs": [
+   {
+    "title": "A comparative neuroanatomical study of the red nucleus of the cat, macaque and human.",
+    "authors": "Onodera S et al.",
+    "year": 2009,
+    "pmid": "19675676"
+   },
+   {
+    "title": "Red nucleus structure and function: from anatomy to clinical neurosciences.",
+    "authors": "Basile GA et al.",
+    "year": 2021,
+    "pmid": "33180142"
+   },
+   {
+    "title": "Holmes tremor: Clinical description, lesion localization, and treatment in a series of 29 cases.",
+    "authors": "Raina GB et al.",
+    "year": 2016,
+    "pmid": "26865524"
+   },
+   {
+    "title": "Red nucleus: past and future.",
+    "authors": "Massion J",
+    "year": 1988,
+    "pmid": "3289561"
+   }
+  ]
+ },
+ "Interpeduncular fossa": {
+  "summary": "The interpeduncular fossa is the deep, roughly triangular hollow on the underside of the midbrain between the two cerebral peduncles. Its front boundary is the optic chiasm and mamillary bodies, its back the top of the pons, and its floor is the posterior perforated substance, a patch of grey matter pierced by many small arteries. The oculomotor nerves emerge from its side walls.",
+  "why": "It is one of the busiest crossroads at the base of the brain: the basilar artery ends here, the posterior cerebral and posterior communicating arteries run through it, and the perforating arteries that keep the thalamus alive rise from its floor. A pool of cerebrospinal fluid fills it, which is why blood collecting here on a scan after a haemorrhage has a very specific meaning.",
+  "function": "The fossa is not itself functional brain tissue but a space, the interpeduncular cistern, filled with cerebrospinal fluid and closed below by a thin arachnoid sheet called Liliequist's membrane. Through it pass the terminal basilar artery and its bifurcation, the first segments of both posterior cerebral arteries, the posterior communicating arteries, and the thalamoperforating arteries that enter the posterior perforated substance to supply the medial thalamus and upper midbrain. The oculomotor nerves cross it on their way to the cavernous sinus. In its roof, buried in the midbrain tegmentum, lies the interpeduncular nucleus, a small structure that receives the habenula's output through the fasciculus retroflexus and is involved in aversion, nicotine responses and mood; it is the reason this obscure hollow has become interesting to addiction researchers.",
+  "lesion": "Aneurysms of the basilar tip and the origin of the posterior cerebral artery sit in the fossa and may compress the oculomotor nerve or rupture into the cistern. A haemorrhage confined to the interpeduncular and prepontine cisterns with no aneurysm found on angiography is called perimesencephalic subarachnoid haemorrhage; recognised as a distinct entity in 1985, it has an excellent prognosis and is thought to arise from a vein rather than an artery. Occlusion of the thalamoperforating arteries arising here, especially when a single artery of Percheron supplies both sides, causes bilateral paramedian thalamic infarction with sudden coma or profound sleepiness, memory loss and vertical gaze palsy. In endoscopic third ventriculostomy for hydrocephalus the surgeon perforates the floor of the third ventricle into this cistern and must open Liliequist's membrane for the diversion to work. Uncal herniation drives the temporal lobe into the fossa, compressing the third nerve and peduncle and producing the fixed dilated pupil that signals a neurosurgical emergency.",
+  "connections": {
+   "inputs": [
+    "Basilar artery",
+    "Habenula",
+    "Stria medullaris thalami"
+   ],
+   "outputs": [
+    "Oculomotor nerve (III)",
+    "Posterior cerebral artery",
+    "Posterior communicating artery",
+    "Thalamus",
+    "Mamillary body"
+   ]
+  },
+  "facts": [
+   "The arachnoid membrane closing the fossa was described by the Swedish radiologist Bengt Liliequist in 1959 from air-contrast X-rays, years before it could be seen directly on MRI.",
+   "The posterior perforated substance in its floor is named for the dozens of tiny holes left when the thalamoperforating arteries are pulled away at dissection.",
+   "Perimesencephalic haemorrhage accounts for roughly one in ten cases of spontaneous subarachnoid bleeding and almost never recurs, unlike aneurysmal bleeding.",
+   "The interpeduncular nucleus in the roof of the fossa has one of the highest densities of nicotinic receptors in the brain, and a variant in one receptor subunit expressed there alters how many cigarettes people smoke."
+  ],
+  "related": [
+   "Cerebral peduncle",
+   "Oculomotor nerve (III)",
+   "Basilar artery",
+   "Posterior cerebral artery",
+   "Posterior communicating artery",
+   "Mamillary body",
+   "Habenula",
+   "Optic chiasm"
+  ],
+  "refs": [
+   {
+    "title": "Perimesencephalic hemorrhage: a nonaneurysmal and benign form of subarachnoid hemorrhage.",
+    "authors": "van Gijn J et al.",
+    "year": 1985,
+    "pmid": "3982634"
+   },
+   {
+    "title": "Nonaneurysmal perimesencephalic subarachnoid hemorrhage: CT and MR patterns that differ from aneurysmal rupture.",
+    "authors": "Rinkel GJ et al.",
+    "year": 1991,
+    "pmid": "1950905"
+   },
+   {
+    "title": "Liliequist membrane: three-dimensional constructive interference in steady state MR imaging.",
+    "authors": "Fushimi Y et al.",
+    "year": 2003,
+    "pmid": "14595139"
+   }
+  ]
+ },
+ "Superior salivatory nucleus": {
+  "summary": "The superior salivatory nucleus is a small, loosely arranged group of parasympathetic neurons in the lower pons, lying near the facial nucleus. Its axons leave the brainstem with the facial nerve and, after relaying in ganglia in the face, drive secretion by the tear glands, the glands of the nose and palate, and the submandibular and sublingual salivary glands under the tongue.",
+  "why": "This nucleus is why we cry, why our mouths water and why our noses run. Clinically it matters because its fibres travel inside the facial nerve, so testing tearing and salivation tells a neurologist how far along the nerve a lesion lies, and because miswiring after nerve injury produces the strange phenomenon of weeping while eating.",
+  "function": "The nucleus contains two functional divisions. A lacrimal group sends fibres through the nervus intermedius and greater petrosal nerve to the pterygopalatine ganglion, whose neurons supply the lacrimal gland and the mucous glands of the nasal cavity, palate and pharynx. A salivary group sends fibres through the chorda tympani, which joins the lingual nerve, to the submandibular ganglion and thence to the submandibular and sublingual glands, which together produce the majority of resting saliva. Both divisions also dilate the blood vessels of their glands. The nucleus is driven by taste and touch signals from the mouth relayed through the solitary nucleus, by irritation of the eye and nose through the trigeminal system (reflex tearing), by the hypothalamus and limbic system (emotional tears, salivation at the thought or smell of food), and by higher centres, which is what Pavlov's dogs were demonstrating.",
+  "lesion": "Lesions of the facial nerve at or proximal to the geniculate ganglion, as in a temporal bone fracture, a tumour of the internal auditory canal, or a severe case of Bell palsy, reduce tearing on that side (measurable with the Schirmer test) and diminish saliva from the submandibular gland, along with loss of taste on the front of the tongue and facial weakness. A lesion distal to the origin of the greater petrosal nerve spares tearing, and one beyond the chorda tympani spares taste and salivation as well, so these functions map the level of injury. During regeneration after facial nerve damage, fibres destined for the salivary glands can grow into the lacrimal pathway, so that the sight or taste of food produces tears instead of saliva, the syndrome of crocodile tears described by Bogorad in 1928. Damage to the nucleus itself, from pontine stroke, tumour or demyelination, is rarely isolated but adds a dry eye and dry mouth to the other signs of a lower pontine lesion. Anticholinergic drugs block the nucleus's transmitter at the gland and cause the familiar dry mouth, and injecting botulinum toxin into the submandibular glands is used to control drooling in Parkinson disease and cerebral palsy.",
+  "connections": {
+   "inputs": [
+    "Solitary nucleus",
+    "Lateral hypothalamus",
+    "Sensory root of trigeminal nerve",
+    "Amygdaloid body",
+    "Pons"
+   ],
+   "outputs": [
+    "Facial nerve (VII)",
+    "Pterygopalatine ganglion",
+    "Submandibular ganglion",
+    "Lacrimal gland",
+    "Lingual nerve"
+   ]
+  },
+  "facts": [
+   "The nucleus was defined not by its appearance, which is unremarkable, but by tracing experiments in animals in which dye injected into the salivary and lacrimal glands travelled back along the nerves to label the cells.",
+   "The so-called lacrimal nucleus is not a separate structure but a subdivision of the superior salivatory nucleus, as tracing with a neurotropic virus showed in 1999.",
+   "It is called superior to distinguish it from the inferior salivatory nucleus in the medulla, which serves the parotid gland through the glossopharyngeal nerve.",
+   "Healthy adults secrete roughly half a litre to a litre and a half of saliva a day, most of it from the two glands this nucleus controls.",
+   "Emotional weeping, driven through this nucleus from the limbic system and hypothalamus, appears to be unique to humans; other animals produce tears only to lubricate and protect the eye."
+  ],
+  "related": [
+   "Facial nerve (VII)",
+   "Motor nucleus of facial nerve",
+   "Lingual nerve",
+   "Pons",
+   "Nucleus of abducens nerve",
+   "Lateral hypothalamus",
+   "Maxillary nerve"
+  ],
+  "refs": [
+   {
+    "title": "Central origins of cranial nerve parasympathetic neurons in the rat.",
+    "authors": "Contreras RJ et al.",
+    "year": 1980,
+    "pmid": "7381063"
+   },
+   {
+    "title": "Lacrimal preganglionic neurons form a subdivision of the superior salivatory nucleus of rat: transneuronal labelling by pseudorabies virus.",
+    "authors": "Tóth IE et al.",
+    "year": 1999,
+    "pmid": "10494749"
+   },
+   {
+    "title": "The superior and inferior salivatory nuclei in the rat.",
+    "authors": "Nicholson JE et al.",
+    "year": 1981,
+    "pmid": "7219865"
+   },
+   {
+    "title": "Regulation of salivary gland function by autonomic nerves.",
+    "authors": "Proctor GB et al.",
+    "year": 2007,
+    "pmid": "17157080"
+   }
+  ]
+ },
+ "Pons": {
+  "summary": "The pons is the bulging middle section of the brainstem, about 2.5 cm long, sitting between the midbrain above and the medulla below, with the cerebellum attached behind it. Its front half (the basis pontis) is a mass of crossing fibres and nuclei that relay cortical signals to the cerebellum; its back half (the tegmentum) contains the nuclei of cranial nerves V to VIII, the ascending sensory pathways and part of the reticular formation.",
+  "why": "The pons is the brain's bridge, the word itself meaning bridge in Latin, linking the cerebral cortex to the cerebellum and the upper brain to the spinal cord. It also holds the machinery for facial sensation and expression, chewing, horizontal eye movements, hearing and balance, and the circuits that generate REM sleep and set the rhythm of breathing. A stroke here can leave a fully conscious mind inside a body that cannot move.",
+  "function": "Descending fibres from the entire cortex end in the pontine nuclei, whose axons cross the midline and enter the opposite cerebellar hemisphere through the middle cerebellar peduncle; this is the largest input to the cerebellum and the route by which motor plans and cognitive information reach it. Corticospinal fibres pass through in scattered bundles among these nuclei. In the tegmentum, the trigeminal nuclei handle sensation from the face and the muscles of chewing, the facial nucleus drives facial expression, the abducens nucleus and the neighbouring paramedian pontine reticular formation generate conjugate horizontal gaze, and the cochlear and vestibular nuclei receive hearing and balance signals. The locus coeruleus, the brain's main source of noradrenaline, and the pontine raphe nuclei, a source of serotonin, sit here and regulate arousal, attention and mood. Neurons in the dorsolateral pons switch on REM sleep and paralyse the body during dreams; the parabrachial and Kölliker-Fuse nuclei shape the breathing rhythm; and Barrington's nucleus coordinates bladder emptying.",
+  "lesion": "Infarction of the whole ventral pons from basilar artery occlusion produces the locked-in syndrome: the patient cannot move any limb, speak or swallow and cannot move the eyes sideways, yet remains fully awake and aware, able to blink and look up and down. Pontine haemorrhage from hypertension causes sudden coma, pinpoint but reactive pupils, quadriplegia, fever and abnormal eye movements, and is often fatal. Smaller strokes produce the named crossed syndromes: Millard-Gubler with facial and abducens palsies on one side and hemiplegia on the other, Foville with a gaze palsy added, and the one-and-a-half syndrome in which the only remaining horizontal movement is abduction of one eye. Rapid correction of low blood sodium can strip the myelin from the centre of the pons (central pontine myelinolysis), causing quadriparesis and pseudobulbar palsy days later. Diffuse intrinsic pontine glioma is the most lethal childhood brain tumour, inoperable because of the structures it infiltrates. Degeneration of the REM sleep circuits allows people to act out their dreams, a condition that often precedes Parkinson disease by years. Multiple system atrophy produces a cross-shaped signal change in the pons on MRI as the transverse fibres degenerate.",
+  "connections": {
+   "inputs": [
+    "Corticopontine tract (frontal)",
+    "Corticopontine tract (parietal)",
+    "Corticopontine tract (occipital)",
+    "Corticospinal tract",
+    "Corticobulbar tract",
+    "Trigeminal nerve (V)",
+    "Vestibulocochlear nerve (VIII)",
+    "Medial lemniscus",
+    "Superior cerebellar peduncle"
+   ],
+   "outputs": [
+    "Middle cerebellar peduncle",
+    "Facial nerve (VII)",
+    "Abducens nerve (VI)",
+    "Trigeminal nerve (V)",
+    "Pyramid of medulla oblongata",
+    "Thalamus",
+    "Spinal cord"
+   ]
+  },
+  "facts": [
+   "The Italian anatomist Costanzo Varolio named the pons in 1573, seeing it as a bridge between the two halves of the cerebellum; it is still sometimes called the pons Varolii.",
+   "The pontine nuclei contain about twenty million neurons, making them the largest single source of input to the cerebellum.",
+   "The term locked-in syndrome was coined by Plum and Posner in 1966; the journalist Jean-Dominique Bauby dictated an entire memoir from this state by blinking one eyelid.",
+   "In the 1960s Michel Jouvet showed that cats with small lesions in the pons rose during REM sleep and appeared to stalk and pounce on dream prey, the first evidence that the pons paralyses us while we dream.",
+   "The locus coeruleus, only about fifteen thousand neurons on each side, sends noradrenaline fibres to almost every part of the brain and is among the first structures to accumulate the tau protein of Alzheimer disease."
+  ],
+  "related": [
+   "Midbrain",
+   "Medulla oblongata",
+   "Middle cerebellar peduncle",
+   "Motor nucleus of facial nerve",
+   "Nucleus of abducens nerve",
+   "Vestibular nuclei",
+   "Basilar artery",
+   "Fourth ventricle"
+  ],
+  "refs": [
+   {
+    "title": "Isolated infarcts of the pons.",
+    "authors": "Bassetti C et al.",
+    "year": 1996,
+    "pmid": "8559368"
+   },
+   {
+    "title": "Locked-in syndrome: a review of 139 cases.",
+    "authors": "Patterson JR et al.",
+    "year": 1986,
+    "pmid": "3738962"
+   },
+   {
+    "title": "The Biology of REM Sleep.",
+    "authors": "Peever J et al.",
+    "year": 2017,
+    "pmid": "29161567"
+   },
+   {
+    "title": "Clinical spectrum of pontine infarction. Clinical-MRI correlations.",
+    "authors": "Kumral E et al.",
+    "year": 2002,
+    "pmid": "12529787"
+   }
+  ]
+ },
+ "Anterior quadrangular lobule": {
+  "summary": "The anterior quadrangular lobule is the largest part of the anterior lobe of the cerebellum on each side. It lies on the upper surface of the hemisphere in front of the primary fissure and is the outward continuation of the culmen of the vermis. In the numbered scheme used in imaging it corresponds to hemispheric lobules IV and V.",
+  "why": "This is the part of the cerebellum most directly concerned with the body: it holds a map of the limbs, receives touch and muscle-spindle information from the spinal cord, and helps keep movements smooth and accurately aimed. It is also the region that shrinks in the cerebellar degeneration of long-term alcohol use, which is why that condition affects walking far more than speech or thought.",
+  "function": "Lobules IV and V receive spinocerebellar fibres carrying the state of the muscles and joints, mainly of the same side of the body, together with motor signals from the cerebral cortex relayed through the pontine nuclei. Functional imaging and stimulation mapping show a body map here with the foot and leg toward the midline and front, the hand and arm further back and out, and the face at the border with lobule VI. The Purkinje cells of this cortex project to the interposed and dentate nuclei, and from there, through the superior cerebellar peduncle, the corrected signal reaches the red nucleus and motor thalamus and back to the motor cortex. The lobule appears to compare intended with actual movement in real time and adjust the timing and force of muscle activity, functions engaged during walking, reaching, and learning new motor skills. It is also active during passive limb movement and in tasks of tactile discrimination.",
+  "lesion": "Damage to the anterior lobe produces ataxia of the limbs on the same side: the arm overshoots targets, the fingers cannot rapidly alternate, and the leg swings clumsily during walking. Because the vermis and adjacent anterior lobe are also involved in gait and stance, patients stand with feet apart and walk unsteadily. Alcohol-related cerebellar degeneration selectively destroys the Purkinje cells of the anterior superior vermis and adjacent quadrangular lobules, producing a slowly progressive wide-based gait and leg incoordination with the arms, eyes and speech relatively spared, a pattern that fits the map of this region. Strokes in the superior cerebellar artery territory, which supplies this lobule, produce ipsilateral limb ataxia, and tumours here in children (astrocytomas, medulloblastomas) present with clumsiness and headache from hydrocephalus. Cognitive functions are typically preserved after anterior lobe lesions, a contrast with posterior lobe damage that supports the idea of a motor-versus-cognitive division across the primary fissure.",
+  "connections": {
+   "inputs": [
+    "Middle cerebellar peduncle",
+    "Inferior cerebellar peduncle",
+    "Spinocerebellar tracts",
+    "Pons",
+    "Superior cerebellar artery"
+   ],
+   "outputs": [
+    "Interposed nuclei of cerebellum",
+    "Dentate nucleus",
+    "Superior cerebellar peduncle"
+   ]
+  },
+  "facts": [
+   "The Swedish-American anatomist Olof Larsell gave the cerebellar lobules their Roman numerals in the 1940s and 1950s so that the same lobule could be identified across species from frog to human.",
+   "The primary fissure behind this lobule is the deepest cleft in the cerebellum and appears earliest in the embryo, dividing the anterior from the posterior lobe.",
+   "Mapping the body onto the cerebellum was first attempted by Adrian and by Snider and Stowell in the 1940s using recordings in anaesthetised animals; a debate about how precise the map is continues today.",
+   "The anterior lobe map is duplicated upside down in lobule VIII on the underside of the cerebellum, so the cerebellum contains at least two body maps."
+  ],
+  "related": [
+   "Culmen",
+   "Central lobule",
+   "Posterior quadrangular lobule",
+   "Wing of central lobule",
+   "Superior cerebellar artery",
+   "Superior cerebellar peduncle",
+   "Middle cerebellar peduncle",
+   "Declive"
+  ],
+  "refs": [
+   {
+    "title": "Sensorimotor mapping of the human cerebellum: fMRI evidence of somatotopic organization.",
+    "authors": "Grodd W et al.",
+    "year": 2001,
+    "pmid": "11346886"
+   },
+   {
+    "title": "Functional topography in the human cerebellum: a meta-analysis of neuroimaging studies.",
+    "authors": "Stoodley CJ et al.",
+    "year": 2009,
+    "pmid": "18835452"
+   },
+   {
+    "title": "A century of cerebellar somatotopy: a debated representation.",
+    "authors": "Manni E et al.",
+    "year": 2004,
+    "pmid": "14976523"
+   },
+   {
+    "title": "Mapping motor representations in the human cerebellum.",
+    "authors": "Mottolese C et al.",
+    "year": 2013,
+    "pmid": "22945964"
+   }
+  ]
+ },
+ "Declive": {
+  "summary": "The declive is the part of the cerebellar vermis that lies immediately behind the primary fissure, sloping down toward the back of the cerebellum, which is what its Latin name describes. It is lobule VI of the vermis and the first lobule of the posterior lobe; its outward continuation into the hemisphere is the posterior quadrangular lobule.",
+  "why": "Though only a small strip of tissue, the declive and its neighbours in lobules VI and VII form the oculomotor vermis, the part of the cerebellum that keeps our eye movements accurate, and they carry the face, mouth and tongue portion of the cerebellar body map that matters for clear speech.",
+  "function": "The declive receives climbing fibres from the inferior olive, mossy fibres from the pontine nuclei relaying visual, oculomotor and motor cortex, and signals from the vestibular system. Together with the folium and tuber behind it, it controls the amplitude of saccades and the smoothness of pursuit eye movements by acting through the fastigial nucleus on the brainstem gaze centres, and it adapts these movements when the eye muscles weaken or spectacles change the visual world. The paravermal cortex of lobule VI on the upper surface also contains the representation of the lips, tongue and larynx, and is engaged when people speak, particularly when articulation is demanding. Imaging studies consistently find lobule VI activated by motor tasks of the face and hands and by tasks requiring attention to timing.",
+  "lesion": "Damage to the vermis around the declive produces saccadic dysmetria: the eyes overshoot or undershoot a target and need corrective jumps, and pursuit becomes jerky. Lesions of paravermal lobule VI, particularly on the right and along with the adjacent hemisphere, are the commonest cerebellar cause of dysarthria, a slow, slurred, irregularly stressed speech sometimes called scanning speech. Medulloblastomas, the most frequent malignant brain tumour of childhood, typically arise in the vermis around this region and fill the fourth ventricle beneath it, presenting with morning headache and vomiting from hydrocephalus and truncal unsteadiness. Surgery that splits the vermis to remove such tumours can be followed by cerebellar mutism, a temporary loss of speech and emotional lability that appears a day or two after the operation. Limb coordination is often spared by pure vermal lesions because the limb maps lie further out in the hemispheres.",
+  "connections": {
+   "inputs": [
+    "Olive",
+    "Pons",
+    "Middle cerebellar peduncle",
+    "Vestibular nuclei",
+    "Superior cerebellar artery"
+   ],
+   "outputs": [
+    "Fastigial nucleus",
+    "Interposed nuclei of cerebellum",
+    "Superior cerebellar peduncle"
+   ]
+  },
+  "facts": [
+   "The declive, folium and tuber were named by 18th- and 19th-century anatomists for their shapes, slope, leaf and swelling, long before anyone knew what they did.",
+   "The oculomotor vermis is so sensitive to alcohol that the jerky pursuit and inaccurate saccades it produces can be measured before other signs of intoxication appear.",
+   "Cerebellar speech was described by Gordon Holmes in soldiers with gunshot wounds of the cerebellum in the First World War; a century later imaging placed the critical region in paravermal lobule VI.",
+   "Vermal lobule VI is one of the few cerebellar regions active in almost every kind of task studied with functional MRI, whether motor, sensory, linguistic or emotional."
+  ],
+  "related": [
+   "Posterior quadrangular lobule",
+   "Culmen",
+   "Folium of vermis",
+   "Tuber of vermis",
+   "Anterior quadrangular lobule",
+   "Fourth ventricle",
+   "Superior cerebellar artery",
+   "Vestibular nuclei"
+  ],
+  "refs": [
+   {
+    "title": "Functional topography in the human cerebellum: a meta-analysis of neuroimaging studies.",
+    "authors": "Stoodley CJ et al.",
+    "year": 2009,
+    "pmid": "18835452"
+   },
+   {
+    "title": "Cerebellar speech representation: lesion topography in dysarthria as derived from cerebellar ischemia and functional magnetic resonance imaging.",
+    "authors": "Urban PP et al.",
+    "year": 2003,
+    "pmid": "12873853"
+   },
+   {
+    "title": "Cerebellar contributions to speech production and speech perception: psycholinguistic and neurobiological perspectives.",
+    "authors": "Ackermann H",
+    "year": 2008,
+    "pmid": "18471906"
+   }
+  ]
+ },
+ "Inferior semilunar lobule": {
+  "summary": "The inferior semilunar lobule is a large crescent of cerebellar cortex on the back and underside of each hemisphere, below the horizontal fissure and above the gracile lobule. In the numbered scheme it is hemispheric lobule VIIA, Crus II, and with the superior semilunar lobule above it forms the widest part of the posterior lobe.",
+  "why": "This is one of the regions that expanded most as the human brain evolved and it is wired not to the spinal cord but to the frontal and parietal association cortex. It is where the idea that the cerebellum contributes to thinking, language and emotion, as well as movement, finds its anatomical footing.",
+  "function": "Crus II receives its input almost entirely from the cerebral cortex by way of the pontine nuclei, with a heavy contribution from prefrontal cortex, the inferior parietal lobule and temporal association areas, and it projects back to the same regions through the dentate nucleus and thalamus, forming closed loops of the kind tracing studies demonstrated in monkeys. Resting-state imaging shows that Crus I and II are the cerebellar partners of the default mode and frontoparietal control networks. In task studies the region is active during language processing (on the right, mirroring left-hemisphere language cortex), working memory, planning, and judging other people's mental states. Whether the cerebellum performs on these signals the same kind of predictive timing computation it performs on movement is a leading hypothesis but remains unproven.",
+  "lesion": "Isolated lesions of the inferior semilunar lobule are uncommon, but strokes of the posterior inferior cerebellar artery and tumours of the posterior lobe frequently involve it. Patients with posterior lobe damage often have surprisingly little limb ataxia but show what Schmahmann and Sherman named the cerebellar cognitive affective syndrome: difficulties with planning, set-shifting and working memory, impaired visuospatial organisation, reduced verbal fluency and word-finding, and a flattened or disinhibited affect. Right-sided lesions tend to produce language deficits and left-sided lesions visuospatial ones, the reverse of the cerebral pattern because the pathways cross. In children, resection of posterior lobe tumours can be followed by mutism and behavioural change. Motor function is largely preserved after lesions confined to this lobule, which is one of the strongest arguments that its job is not movement.",
+  "connections": {
+   "inputs": [
+    "Middle cerebellar peduncle",
+    "Pons",
+    "Posterior inferior cerebellar artery"
+   ],
+   "outputs": [
+    "Dentate nucleus",
+    "Superior cerebellar peduncle"
+   ]
+  },
+  "facts": [
+   "Crus I and II have grown far more than the rest of the cerebellum in primate evolution, roughly in step with the expansion of the prefrontal cortex they connect to.",
+   "Tracing with a virus that jumps across synapses showed in 2003 that the prefrontal cortex and the cerebellum are linked in closed loops entirely separate from the loops serving the motor cortex.",
+   "The cerebellar cognitive affective syndrome was described in 1998 from twenty patients with cerebellar disease and was initially met with scepticism because the cerebellum was assumed to be purely motor.",
+   "Right cerebellar Crus I and II light up during language tasks that activate the left cerebral hemisphere, a mirror-image lateralisation created by the crossing of the pontocerebellar and dentatothalamic fibres."
+  ],
+  "related": [
+   "Superior semilunar lobule",
+   "Gracile lobule",
+   "Biventral lobule",
+   "Tonsil of cerebellum",
+   "Posterior inferior cerebellar artery",
+   "Middle cerebellar peduncle",
+   "Superior cerebellar peduncle",
+   "Tuber of vermis"
+  ],
+  "refs": [
+   {
+    "title": "The cerebellar cognitive affective syndrome.",
+    "authors": "Schmahmann JD et al.",
+    "year": 1998,
+    "pmid": "9577385"
+   },
+   {
+    "title": "Cerebellar loops with motor cortex and prefrontal cortex of a nonhuman primate.",
+    "authors": "Kelly RM et al.",
+    "year": 2003,
+    "pmid": "12968006"
+   },
+   {
+    "title": "Functional boundaries in the human cerebellum revealed by a multi-domain task battery.",
+    "authors": "King M et al.",
+    "year": 2019,
+    "pmid": "31285616"
+   },
+   {
+    "title": "Triple representation of language, working memory, social and emotion processing in the cerebellum: convergent evidence from task and seed-based resting-state fMRI analyses in a single large cohort.",
+    "authors": "Guell X et al.",
+    "year": 2018,
+    "pmid": "29408539"
+   }
+  ]
+ },
+ "Posterior quadrangular lobule": {
+  "summary": "The posterior quadrangular lobule, also called the lobulus simplex, is the strip of cerebellar hemisphere immediately behind the primary fissure on the upper surface, between the anterior quadrangular lobule in front and the superior semilunar lobule behind. It is the outward continuation of the declive of the vermis and corresponds to hemispheric lobule VI.",
+  "why": "Lobule VI is the transition between the movement-related anterior lobe and the cognition-related posterior lobe, and it does a bit of both. It carries the cerebellar representation of the hand, face and mouth, is central to fluent speech and to learning new movement sequences, and is one of the cerebellar regions most consistently involved in emotional processing.",
+  "function": "The lobule receives cortical input through the pontine nuclei from motor, premotor and somatosensory cortex and, further laterally, from prefrontal and parietal areas; it receives relatively little direct spinal input. Functional imaging places the hand and the face, lips and tongue here, completing the body map that begins in lobules IV and V. It is strongly active during speech articulation, finger tapping and the learning of new motor sequences, and its activity falls as a skill becomes automatic. The same lobule, together with vermal lobule VII, responds to emotional pictures and to pain, and belongs to the cerebellar territory of the salience and attention networks. Its output leaves through the interposed and dentate nuclei to the red nucleus and thalamus.",
+  "lesion": "Lesions that include lobule VI cause clumsiness of the hand and irregular, slurred speech on the same side, with the paravermal part being the most important region for cerebellar dysarthria. Because this lobule and the declive are in the territory of the superior cerebellar artery, strokes of that artery commonly produce limb ataxia with dysarthria while sparing vertigo. Children who have had posterior fossa tumours removed show deficits in speech fluency, motor sequence learning and the regulation of emotion that follow the pattern of this region's connections. Structural imaging studies report reduced volume of lobule VI in several developmental conditions, including autism and dyslexia, though the findings are variable and their meaning is not settled. Cognition in the strict sense of reasoning and memory is usually spared by lesions confined to lobule VI.",
+  "connections": {
+   "inputs": [
+    "Middle cerebellar peduncle",
+    "Pons",
+    "Olive",
+    "Superior cerebellar artery"
+   ],
+   "outputs": [
+    "Interposed nuclei of cerebellum",
+    "Dentate nucleus",
+    "Superior cerebellar peduncle"
+   ]
+  },
+  "facts": [
+   "The older name lobulus simplex reflects its appearance as a single, simple band of folia between two more complex lobules.",
+   "In functional MRI, lobule VI is engaged by almost every task ever studied, from tapping a finger to reading a word, earning it a reputation as the cerebellum's generalist.",
+   "Stimulating the cerebellar hemisphere during awake surgery in humans evokes movements or sensations of the face and hand mostly from lobules V and VI.",
+   "Lobule VI is the most anterior cerebellar region that shows activity when people watch emotional films or anticipate pain."
+  ],
+  "related": [
+   "Declive",
+   "Anterior quadrangular lobule",
+   "Superior semilunar lobule",
+   "Culmen",
+   "Superior cerebellar artery",
+   "Superior cerebellar peduncle",
+   "Middle cerebellar peduncle",
+   "Folium of vermis"
+  ],
+  "refs": [
+   {
+    "title": "Sensorimotor mapping of the human cerebellum: fMRI evidence of somatotopic organization.",
+    "authors": "Grodd W et al.",
+    "year": 2001,
+    "pmid": "11346886"
+   },
+   {
+    "title": "Functional topography in the human cerebellum: a meta-analysis of neuroimaging studies.",
+    "authors": "Stoodley CJ et al.",
+    "year": 2009,
+    "pmid": "18835452"
+   },
+   {
+    "title": "Mapping motor representations in the human cerebellum.",
+    "authors": "Mottolese C et al.",
+    "year": 2013,
+    "pmid": "22945964"
+   },
+   {
+    "title": "The cerebellum contributes to higher functions during development: evidence from a series of children surgically treated for posterior fossa tumours.",
+    "authors": "Riva D et al.",
+    "year": 2000,
+    "pmid": "10775549"
+   }
+  ]
+ },
+ "Tuber of vermis": {
+  "summary": "The tuber is a small lobule of the cerebellar vermis on the underside of the cerebellum, lying between the folium above and the pyramis below. It is vermal lobule VIIB in the numbered scheme, and its outward continuation into the hemispheres is the gracile lobule, with the semilunar lobules belonging to the adjacent lobule VIIA.",
+  "why": "The tuber belongs to the oculomotor vermis that keeps eye movements accurate and to the so-called limbic cerebellum that influences mood and behaviour. It is one of the structures damaged when surgeons open the vermis to remove childhood tumours, and injury here is implicated in the puzzling mutism that can follow.",
+  "function": "Lobule VII of the vermis, comprising the folium and tuber, receives visual and eye-movement signals relayed from the cortex and superior colliculus through the pontine nuclei, and vestibular input. Its Purkinje cells project to the fastigial nucleus, whose output adjusts the brainstem burst generators for saccades and the pursuit system, so that the eyes land on target and track a moving object smoothly. This region calibrates eye movements continuously, compensating for fatigue, ageing and optical changes. The posterior vermis also has connections with the hypothalamus, the periaqueductal grey and, via the thalamus, with limbic cortex, and imaging shows it active during emotional and autonomic tasks, which has led to its description as the limbic cerebellum.",
+  "lesion": "Lesions of the posterior vermis including the tuber produce inaccurate saccades that overshoot their target and require corrective movements, together with impaired smooth pursuit and sometimes a truncal unsteadiness. In children, medulloblastomas grow in and beneath this part of the vermis, and after removal roughly one child in four develops cerebellar mutism syndrome: a complete loss of speech emerging a day or two after surgery, with irritability, emotional lability and reduced movement, resolving over weeks to months but often leaving lasting speech and behavioural problems. The syndrome is attributed to injury of the vermis and the deep nuclei and their outflow to the thalamus. Reduced size of the posterior vermis has been reported in autism and in schizophrenia, and animal and older human studies of vermal stimulation altered aggression and mood, but these links remain uncertain. Limb coordination and cognition are typically preserved after lesions confined to the tuber.",
+  "connections": {
+   "inputs": [
+    "Pons",
+    "Middle cerebellar peduncle",
+    "Superior colliculus",
+    "Vestibular nuclei",
+    "Posterior inferior cerebellar artery"
+   ],
+   "outputs": [
+    "Fastigial nucleus",
+    "Vestibular nuclei",
+    "Superior cerebellar peduncle"
+   ]
+  },
+  "facts": [
+   "The name means swelling in Latin, given by early anatomists for its slightly bulging appearance on the underside of the vermis.",
+   "Post-operative cerebellar mutism was recognised as a distinct syndrome only in the 1980s, and an international consensus definition was agreed in 2016.",
+   "The fastigial nucleus that the tuber controls is the oldest of the deep cerebellar nuclei and the one most directly tied to balance and eye movements.",
+   "In the 1970s the psychiatrist Robert Heath implanted stimulators in the vermis of patients with severe psychiatric illness, one of the earliest attempts at deep brain stimulation, based on the idea that the vermis regulates emotion."
+  ],
+  "related": [
+   "Folium of vermis",
+   "Pyramis of vermis",
+   "Declive",
+   "Gracile lobule",
+   "Inferior semilunar lobule",
+   "Uvula of vermis",
+   "Vestibular nuclei",
+   "Fourth ventricle"
+  ],
+  "refs": [
+   {
+    "title": "Three-dimensional MRI atlas of the human cerebellum in proportional stereotaxic space.",
+    "authors": "Schmahmann JD et al.",
+    "year": 1999,
+    "pmid": "10458940"
+   },
+   {
+    "title": "Consensus paper on post-operative pediatric cerebellar mutism syndrome: the Iceland Delphi results.",
+    "authors": "Gudrunardottir T et al.",
+    "year": 2016,
+    "pmid": "27142103"
+   },
+   {
+    "title": "Functional topography in the human cerebellum: a meta-analysis of neuroimaging studies.",
+    "authors": "Stoodley CJ et al.",
+    "year": 2009,
+    "pmid": "18835452"
+   },
+   {
+    "title": "The cerebellum contributes to higher functions during development: evidence from a series of children surgically treated for posterior fossa tumours.",
+    "authors": "Riva D et al.",
+    "year": 2000,
+    "pmid": "10775549"
+   }
+  ]
  }
 }

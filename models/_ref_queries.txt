@@ -1,0 +1,170 @@
+cst1|Lemon|descending pathways in motor control
+cst2|Welniarz|corticospinal tract evolution development human disorders
+cbt1|Morecraft|cortical innervation of the facial nucleus
+cbt2|Urban|corticohypoglossal OR "cortico-hypoglossal" OR "hypoglossal nucleus" transcranial magnetic
+rst1|Baker|primate reticulospinal tract hand function
+vsp1|Wilson|peripheral and central substrates of vestibulospinal reflexes
+vsp2|Cullen|vestibular system multimodal integration encoding self-motion motor control
+dcml1|Abraira|sensory neurons of touch
+dcml2|Loutit|dorsal column nuclei complex sensorimotor integration
+stt1|Willis|neuroanatomy of the pain system and of the pathways that modulate pain
+stt2|Craig|how do you feel interoception sense of the physiological condition
+trig1|Bathla|trigeminal nerve illustrated review imaging anatomy pathology
+trig2|Henssen|new insights in trigeminal anatomy double orofacial tract
+v3_1|Rodella|review of the mandibular and maxillary nerve supplies clinical relevance
+vis1|Zhang|homonymous hemianopias clinical-anatomic correlations in 904 cases
+vis2|Ebeling|neurosurgical topography of the optic radiation
+vis3|Prasad|anatomy and physiology of the afferent visual system
+plr1|McDougal|autonomic control of the eye
+plr2|Gamlin|human and macaque pupil responses driven by melanopsin
+dors1|Goodale|separate visual pathways for perception and action
+dors2|Kravitz|new neural framework for visuospatial processing
+vent1|Kravitz|ventral visual pathway expanded neural framework object quality
+vent2|Grill-Spector|functional architecture of the ventral temporal cortex categorization
+vent3|Kanwisher|fusiform face area module in human extrastriate cortex
+tect1|Tamietto|neural bases of the non-conscious perception of emotional signals
+tect2|Kinoshita|dissecting the circuit for blindsight pulvinar superior colliculus
+tect3|Weiskrantz|visual capacity in the hemianopic field following a restricted occipital ablation
+aud1|Pickles|auditory pathways anatomy and physiology
+aud2|Grothe|mechanisms of sound localization in mammals
+aud3|Moore|human auditory brain stem comparative view
+vcb1|Barmack|central vestibular system vestibular nuclei and posterior cerebellum
+vor1|Angelaki|vestibular system many facets of a multimodal sense
+vor2|Halmagyi|clinical sign of canal paresis
+vor3|Kattah|HINTS to diagnose stroke in the acute vestibular syndrome
+olf1|Gottfried|central mechanisms of odour object perception
+olf2|Doty|olfactory dysfunction in Parkinson disease
+olf3|Wilson|cortical processing of odor objects
+gust1|Small|taste representation in the human insula
+gust2|Simon|neural mechanisms of gustation distributed processing code
+corn1|Cruccu|clinical use of brainstem reflexes and hand-muscle reflexes
+corn2|Ongerboer de Visser|late blink reflex changes in lateral medullary lesions
+gag1|Jean|brain stem control of swallowing neuronal network and cellular mechanisms
+gag2|Davies|pharyngeal sensation and gag reflex in healthy subjects
+fac1|Peitersen|spontaneous course of 2,500 peripheral facial nerve palsies
+fac2|Gilden|Bell's palsy
+fac3|Baugh|clinical practice guideline Bell's palsy
+ocul1|Keane|third nerve palsy analysis of 1400
+ocul2|Bruce|third nerve palsies
+troch1|Brazis|palsies of the trochlear nerve diagnosis and localization
+troch2|Keane|fourth nerve palsy historical review and study of 215 inpatients
+gaze1|Sparks|brainstem control of saccadic eye movements
+gaze2|Keane|internuclear ophthalmoplegia unusual causes in 114 of 410 patients
+gaze3|Büttner-Ennever|anatomical substrates of oculomotor control
+papez1|Papez|proposed mechanism of emotion
+papez2|Aggleton|episodic memory amnesia and the hippocampal-anterior thalamic axis
+papez3|Vann|re-evaluating the role of the mammillary bodies in memory
+chol1|Mesulam|cholinergic circuitry of the human nucleus basalis and its fate in Alzheimer's disease
+chol2|Whitehouse|Alzheimer's disease and senile dementia loss of neurons in the basal forebrain
+chol3|Buzsáki|theta oscillations in the hippocampus
+st1|Lebow|overshadowed by the amygdala bed nucleus of the stria terminalis
+st2|Avery|human BNST functional role in anxiety and addiction
+cea1|LeDoux|emotion circuits in the brain
+cea2|Fadok|new perspectives on central amygdala function
+cea3|Davis|role of the amygdala in fear and anxiety
+apf1|Ghashghaei|sequence of information processing for emotions anatomic dialogue prefrontal cortex amygdala
+apf2|Von Der Heide|dissecting the uncinate fasciculus disorders controversies and a hypothesis
+unc1|Papagno|what is the role of the uncinate fasciculus surgical removal and proper name retrieval
+hab1|Hikosaka|habenula from stress evasion to value-based decision-making
+hab2|Matsumoto|lateral habenula as a source of negative reward signals in dopamine neurons
+hab3|Sartorius|remission of major depression under deep brain stimulation of the lateral habenula
+dmn1|Raichle|default mode of brain function
+dmn2|Buckner|brain's default network anatomy function and relevance to disease
+dmn3|Raichle|brain's default mode network
+nig1|Kish|uneven pattern of dopamine loss in the striatum of patients with idiopathic Parkinson's disease
+nig2|Fearnley|ageing and Parkinson's disease substantia nigra regional selectivity
+nig3|Hornykiewicz|distribution of noradrenaline and dopamine in the human brain
+meso1|Wise|dopamine learning and motivation
+meso2|Schultz|neural substrate of prediction and reward
+meso3|Olds|positive reinforcement produced by electrical stimulation of septal area
+mcx1|Williams|modulation of memory fields by dopamine D1 receptors in prefrontal cortex
+mcx2|Björklund|dopamine neuron systems in the brain an update
+mcx3|Cools|inverted-U-shaped dopamine actions on human working memory and cognitive control
+tida1|Ben-Jonathan|dopamine as a prolactin inhibitor
+tida2|Grattan|60 years of neuroendocrinology hypothalamo-prolactin axis
+bg1|Albin|functional anatomy of basal ganglia disorders
+bg2|DeLong|primate models of movement disorders of basal ganglia origin
+bg3|Kravitz|regulation of parkinsonian motor behaviours by optogenetic control of basal ganglia circuitry
+bg4|Bergman|reversal of experimental parkinsonism by lesions of the subthalamic nucleus
+bg5|Nambu|functional significance of the cortico-subthalamo-pallidal hyperdirect pathway
+bg6|Alexander|parallel organization of functionally segregated circuits linking basal ganglia and cortex
+bg7|Mallet|subthalamic nucleus stimulation in severe obsessive-compulsive disorder
+bg8|Haber|corticostriatal circuitry
+cb1|Strick|cerebellum and nonmotor function
+cb2|Kelly|cerebellar loops with motor cortex and prefrontal cortex of a nonhuman primate
+cb3|Schmahmann|cerebellar cognitive affective syndrome
+oliv1|De Zeeuw|microcircuitry and function of the inferior olive
+oliv2|Goyal|hypertrophic olivary degeneration metaanalysis of the temporal evolution
+oliv3|Marr|theory of cerebellar cortex
+spcb1|Bosco|proprioception from a spinocerebellar perspective
+spcb2|Koeppen|Friedreich's ataxia pathology pathogenesis and molecular genetics
+arc1|Catani|perisylvian language networks of the human brain
+arc2|Bernal|role of the arcuate fasciculus in conduction aphasia
+arc3|Geschwind|disconnexion syndromes in animals and man
+ifof1|Duffau|new insights into the anatomo-functional connectivity of the semantic system
+ifof2|Sarubbo|frontal terminations for the inferior fronto-occipital fascicle
+fat1|Catani|novel frontal pathway underlies verbal fluency in primary progressive aphasia
+fat2|Dick|frontal aslant tract and its role in speech language and executive function
+mdlf1|Makris|delineation of the middle longitudinal fascicle in humans
+mdlf2|Menjot de Champfleur|middle longitudinal fasciculus delineation within language pathways
+ilf1|Catani|occipito-temporal connections in the human brain
+ilf2|Herbet|functional anatomy of the inferior longitudinal fasciculus
+slf1|Makris|segmentation of subcomponents within the superior longitudinal fascicle in humans
+slf2|Thiebaut de Schotten|lateralized brain network for visuospatial attention
+slf3|Wang|subcomponents and connectivity of the superior longitudinal fasciculus in the human brain
+slf4|Petrides|projections to the frontal cortex from the posterior parietal region in the rhesus monkey
+atr1|Behrens|non-invasive mapping of connections between human thalamus and cortex using diffusion imaging
+atr2|Mitchell|mediodorsal thalamus as a higher order thalamic relay nucleus
+atr3|Goldman-Rakic|primate mediodorsal nucleus and its projection to the frontal lobe
+ras1|Moruzzi|brain stem reticular formation and activation of the EEG
+ras2|Edlow|neuroanatomic connectivity of the human ascending arousal system critical to consciousness
+ras3|Schiff|behavioural improvements with thalamic stimulation after severe traumatic brain injury
+ras4|Parvizi|consciousness and the brainstem
+cc1|Gazzaniga|cerebral specialization and interhemispheric communication does the corpus callosum enable the human condition
+cc2|Aboitiz|fiber composition of the human corpus callosum
+cc3|Paul|agenesis of the corpus callosum genetic developmental and functional aspects of connectivity
+spl1|Bub|Jules Dejerine and his interpretation of pure alexia
+spl2|Binder|topography of callosal reading pathways
+spl3|Epelbaum|pure alexia as a disconnection syndrome new diffusion imaging evidence
+ac1|Di Virgilio|cortical regions contributing to the anterior commissure in man
+ac2|Peltier|anterior commissure
+ac3|Patel|anterior commissure tractography
+hc1|Gloor|human dorsal hippocampal commissure
+hc2|Wilson|functional connections in the human temporal lobe analysis of limbic system pathways
+aut1|Saper|central autonomic nervous system conscious visceral perception and autonomic pattern generation
+aut2|Benarroch|central autonomic network functional organization dysfunction and perspective
+aut3|Walton|Horner syndrome
+nhp1|Brownstein|synthesis transport and release of posterior pituitary hormones
+nhp2|Christ-Crain|diabetes insipidus
+port1|Harris|neural control of the pituitary gland
+port2|Guillemin|peptides in the brain the new endocrinology of the neuron
+csf1|Sakka|anatomy and physiology of cerebrospinal fluid
+csf2|Brinker|new look at cerebrospinal fluid circulation
+csf3|Iliff|paravascular pathway facilitates CSF flow through the brain parenchyma
+mca1|Gibo|microsurgical anatomy of the middle cerebral artery
+mca2|Berkhemer|randomized trial of intraarterial treatment for acute ischemic stroke
+mca3|Heinsius|large infarcts in the middle cerebral artery territory etiology and outcome patterns
+aca1|Perlmutter|microsurgical anatomy of the anterior cerebral-anterior communicating-recurrent artery complex
+aca2|Kang|anterior cerebral artery infarction stroke mechanism and clinical-imaging study in 100 patients
+lent1|Marinković|perforating branches of the middle cerebral artery microanatomy and clinical significance
+lent2|Feekes|vascular supply of the functional compartments of the human striatum
+vb1|Caplan|New England Medical Center posterior circulation registry
+vb2|Mattle|basilar artery occlusion
+vb3|Schmahmann|vascular syndromes of the thalamus
+pica1|Kim|pure lateral medullary infarction clinical-radiological correlation of 130 acute consecutive patients
+pica2|Lister|microsurgical anatomy of the posterior inferior cerebellar artery
+pica3|Pearce|Wallenberg's syndrome
+asa1|Kim|medial medullary syndrome report of 18 new patients
+asa2|Kumral|spectrum of medial medullary infarction
+pca1|Brandt|posterior cerebral artery territory infarcts clinical features infarct topography causes and outcome
+pca2|Zeal|microsurgical anatomy of the posterior cerebral artery
+cow1|Krabbe-Hartkamp|circle of Willis morphologic variation on three-dimensional time-of-flight MR angiograms
+cow2|Vrselja|function of circle of Willis
+cow3|Riggs|variation in form of circle of Willis
+ven1|Saposnik|diagnosis and management of cerebral venous thrombosis statement for healthcare professionals
+ven2|Ferro|prognosis of cerebral vein and dural sinus thrombosis results of the International Study
+ven3|Kiliç|anatomy of cerebral veins and sinuses
+ven4|Rhoton|cerebral veins
+cav1|Yasuda|microsurgical anatomy and approaches to the cavernous sinus
+cav2|Ebright|septic thrombosis of the cavernous sinuses
+cav3|Rhoton|cavernous sinus the cavernous venous plexus and the carotid collar
