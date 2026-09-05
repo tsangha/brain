@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brain</title>
+<style>
+  :root { color-scheme: dark; }
+  html, body { margin: 0; height: 100%; background: #0a0a0b; color: #e6e6e6; font: 14px/1.5 system-ui, -apple-system, sans-serif; overflow: hidden; }
+  canvas { display: block; width: 100vw; height: 100vh; cursor: crosshair; }
+  #hover { position: fixed; pointer-events: none; padding: 2px 8px; background: #111c; border-radius: 3px; font-size: 12px; color: #ccc; display: none; }
+  #panel { position: fixed; top: 0; right: 0; bottom: 0; width: min(380px, 90vw); padding: 28px 28px 28px 24px; box-sizing: border-box; overflow-y: auto; background: #0f0f11; border-left: 1px solid #1c1c20; transform: translateX(100%); transition: transform .2s; }
+  #panel.open { transform: none; }
+  #panel h1 { font-size: 20px; font-weight: 600; margin: 0 0 2px; }
+  #panel .path { font-size: 11px; color: #777; margin: 0 0 18px; }
+  #panel .side { color: #999; font-weight: 400; }
+  #panel p { margin: 0 0 12px; color: #cfcfcf; }
+  #panel a { color: #8ab4f8; text-decoration: none; }
+  #panel img { max-width: 100%; border-radius: 4px; margin: 0 0 14px; }
+  #close { position: absolute; top: 8px; right: 12px; background: none; border: 0; color: #666; font-size: 20px; cursor: pointer; }
+  #hint { position: fixed; left: 16px; bottom: 12px; font-size: 11px; color: #555; }
+  #hint kbd { color: #888; }
+  #loading { position: fixed; inset: 0; display: grid; place-items: center; color: #444; }
+</style>
+<body>
+<canvas id="c"></canvas>
+<div id="loading">loading</div>
+<div id="hover"></div>
+<aside id="panel"><button id="close">×</button><div id="info"></div></aside>
+<div id="hint"><kbd>drag</kbd> orbit · <kbd>scroll</kbd> zoom · <kbd>click</kbd> select · <kbd>c</kbd> fade cortex · <kbd>esc</kbd> deselect</div>
+
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.170.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.170.0/examples/jsm/"}}</script>
+<script type="module">
+import * as T from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
+
+const PAL = { cortex: '#9a8f86', white_matter: '#d8d2c8', deep_grey: '#b8875a', diencephalon: '#c9a24a', brainstem: '#8f9a7a', cerebellum: '#7a8f9a', ventricles: '#4aa3c9', tracts: '#c9c9c9', arteries: '#c94a4a', veins_sinuses: '#4a5ac9', cranial_nerves: '#d9c94a', meninges_dura: '#6a6a70' };
+const OPACITY = { meninges_dura: 0.25, ventricles: 0.85 };
+const FADE = new Set(['cortex', 'white_matter', 'meninges_dura']);
+
+const canvas = document.getElementById('c');
+const renderer = new T.WebGLRenderer({ canvas, antialias: true });
+renderer.setPixelRatio(devicePixelRatio);
+renderer.setClearColor(0x0a0a0b);
+const scene = new T.Scene();
+const camera = new T.PerspectiveCamera(35, 1, 0.01, 100);
+camera.position.set(4.5, 1.6, 4);
+const controls = new OrbitControls(camera, canvas);
+controls.enableDamping = true; controls.zoomSpeed = 0.6;
+
+scene.add(new T.HemisphereLight(0xdde4ff, 0x141418, 0.6));
+const key = new T.DirectionalLight(0xffffff, 1.2); key.position.set(4, 6, 7); scene.add(key);
+const rim = new T.DirectionalLight(0x9ad0ff, 0.6); rim.position.set(-4, 2, -8); scene.add(rim);
+
+const meshes = [];
+const byId = new Map();
+const ex = o => o.userData.bx_cat != null ? o.userData : (o.parent?.userData ?? {});
+
+const loader = new GLTFLoader().setDRACOLoader(new DRACOLoader().setDecoderPath('./vendor/draco/'));
+loader.load('./models/brain.glb', gltf => {
+  const core = new T.Box3();
+  gltf.scene.traverse(o => {
+    if (!o.isMesh) return;
+    const e = ex(o);
+    const cat = e.bx_cat || 'other';
+    const color = new T.Color(PAL[cat] || '#999');
+    o.material = new T.MeshStandardMaterial({ color, roughness: 0.85, transparent: true, opacity: OPACITY[cat] ?? 1, side: cat === 'meninges_dura' ? T.DoubleSide : T.FrontSide });
+    o.userData = { id: e.bx_id, cat, label: e.bx_label, side: e.bx_side, region: e.bx_region, color, opacity: OPACITY[cat] ?? 1 };
+    meshes.push(o);
+    if (!byId.has(e.bx_id)) byId.set(e.bx_id, []);
+    byId.get(e.bx_id).push(o);
+    if (e.bx_core) core.expandByObject(o);
+  });
+  const c = core.getCenter(new T.Vector3());
+  gltf.scene.position.sub(c);
+  const g = new T.Group(); g.add(gltf.scene);
+  g.scale.setScalar(1.7 / core.getBoundingSphere(new T.Sphere()).radius);
+  scene.add(g);
+  document.getElementById('loading').remove();
+});
+
+// picking — precise: raycast against triangles of visible, non-faded meshes
+const ray = new T.Raycaster();
+const ptr = new T.Vector2();
+function pick(e) {
+  ptr.set((e.clientX / innerWidth) * 2 - 1, -(e.clientY / innerHeight) * 2 + 1);
+  ray.setFromCamera(ptr, camera);
+  return ray.intersectObjects(meshes.filter(m => m.material.opacity > 0.1), false)[0]?.object;
+}
+
+let selected = null, hovered = null, cortexFaded = false;
+function paint() {
+  for (const m of meshes) {
+    const sel = selected && m.userData.id === selected;
+    const hov = hovered && m.userData.id === hovered;
+    m.material.emissive.set(sel ? 0x3355aa : hov ? 0x223344 : 0x000000);
+    m.material.opacity = cortexFaded && FADE.has(m.userData.cat) && !sel ? 0.08 : m.userData.opacity;
+    m.material.depthWrite = m.material.opacity > 0.5;
+  }
+}
+
+const hoverEl = document.getElementById('hover');
+canvas.addEventListener('pointermove', e => {
+  const o = pick(e);
+  hovered = o?.userData.id ?? null;
+  hoverEl.style.display = o ? 'block' : 'none';
+  if (o) { hoverEl.textContent = o.userData.label; hoverEl.style.left = e.clientX + 14 + 'px'; hoverEl.style.top = e.clientY + 14 + 'px'; }
+  paint();
+});
+let down = [0, 0];
+canvas.addEventListener('pointerdown', e => down = [e.clientX, e.clientY]);
+canvas.addEventListener('pointerup', e => {
+  if (Math.hypot(e.clientX - down[0], e.clientY - down[1]) > 4) return;
+  const o = pick(e);
+  o ? select(o.userData) : deselect();
+});
+addEventListener('keydown', e => {
+  if (e.key === 'Escape') deselect();
+  if (e.key === 'c') { cortexFaded = !cortexFaded; paint(); }
+});
+document.getElementById('close').onclick = deselect;
+
+const panel = document.getElementById('panel'), info = document.getElementById('info');
+const manifest = fetch('./models/manifest.json').then(r => r.json()).then(m => ({ nodes: new Map(m.nodes.map(n => [n.id, n])), cats: m.categories }));
+
+async function select(u) {
+  selected = u.id; paint();
+  panel.classList.add('open');
+  const { nodes, cats } = await manifest;
+  const node = nodes.get(u.id);
+  const path = [cats[u.cat]?.label.split(' (')[0].split(' –')[0], u.region !== u.cat && u.region, node?.parent].filter(Boolean).join(' › ');
+  const side = u.side && u.side !== 'median' ? ` <span class="side">${u.side}</span>` : '';
+  info.innerHTML = `<h1>${u.label}${side}</h1><p class="path">${path}</p><p style="color:#555">…</p>`;
+  const w = await wiki(u.label);
+  if (selected !== u.id) return;
+  info.innerHTML = `<h1>${u.label}${side}</h1><p class="path">${path}</p>` +
+    (w ? `${w.thumbnail ? `<img src="${w.thumbnail.source}">` : ''}<p>${w.extract}</p><p><a href="${w.content_urls.desktop.page}" target="_blank">Wikipedia ↗</a></p>`
+       : `<p style="color:#666">No article found.</p>`);
+}
+function deselect() { selected = null; paint(); panel.classList.remove('open'); }
+
+async function wiki(label) {
+  const q = label.replace(/\s*\(.*?\)\s*/g, ' ').trim();
+  const s = await fetch(`https://en.wikipedia.org/w/api.php?action=query&list=search&srlimit=1&format=json&origin=*&srsearch=${encodeURIComponent(q)}`).then(r => r.json()).catch(() => null);
+  const title = s?.query?.search?.[0]?.title;
+  if (!title) return null;
+  return fetch(`https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(title)}`).then(r => r.ok ? r.json() : null).catch(() => null);
+}
+
+function resize() { renderer.setSize(innerWidth, innerHeight, false); camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); }
+addEventListener('resize', resize); resize();
+renderer.setAnimationLoop(() => { controls.update(); renderer.render(scene, camera); });
+</script>
+</body>
+</html>
