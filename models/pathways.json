@@ -1226,6 +1226,356 @@
 ]
 },
 {
+"name": "Hypothalamo-hypophyseal system",
+"system": "Endocrine",
+"stations": [
+"Preoptic hypothalamus",
+"Anterior hypothalamus",
+"Tuberal hypothalamus",
+"Neurohypophysis",
+"Adenohypophysis"
+],
+"cross": [],
+"summary": "Two routes carry hypothalamic commands to the pituitary. Large magnocellular neurons of the supraoptic and paraventricular nuclei send axons down the infundibulum to the posterior pituitary, where they release vasopressin and oxytocin directly into the blood; small parvocellular neurons of the preoptic, periventricular, paraventricular and arcuate regions release releasing and inhibiting hormones into capillaries of the median eminence, from which portal veins carry them down the stalk to the anterior pituitary.",
+"function": "This is where the nervous system becomes the endocrine system. The posterior route works like any nerve: osmoreceptor and baroreceptor signals make the supraoptic and paraventricular cells fire, and vasopressin leaves their terminals to make the kidney retain water, while suckling or labour triggers pulses of oxytocin that eject milk and contract the uterus. The anterior route works by blood: corticotropin-releasing hormone drives ACTH and cortisol in the stress response, thyrotropin-releasing hormone drives thyroid hormone, gonadotropin-releasing hormone pulses from preoptic neurons drive LH and FSH and hence puberty and fertility, growth-hormone-releasing hormone and somatostatin set growth hormone, and dopamine from the arcuate nucleus tonically holds prolactin down. Feedback from each target gland returns to the hypothalamus and pituitary, and the whole system is entrained by the suprachiasmatic clock.",
+"lesion": "Interrupting the stalk, by tumour, head injury or surgery, produces central diabetes insipidus (litres of dilute urine and thirst), which after surgery often follows a triphasic course as the severed terminals first fail, then leak stored hormone, then fail again. Loss of hypothalamic drive causes hypopituitarism, and stalk compression paradoxically raises prolactin because dopamine no longer reaches the lactotrophs. Pituitary adenomas and craniopharyngiomas, Sheehan's post-partum pituitary infarction and pituitary apoplexy damage the gland end; excess vasopressin causes the hyponatraemia of SIADH. Failure of gonadotropin-releasing neurons to migrate into the hypothalamus during development causes Kallmann syndrome, absent puberty combined with loss of smell. Posterior pituitary function can recover after stalk section because the cut axons regrow and release hormone from the median eminence.",
+"facts": [
+"Geoffrey Harris proved in the 1940s and 1950s that the brain controls the anterior pituitary through blood-borne factors in the portal veins, a hypothesis that was ridiculed before it was accepted.",
+"Roger Guillemin and Andrew Schally shared the 1977 Nobel Prize for isolating the first releasing hormones, which required extracting millions of sheep and pig hypothalami to obtain a few milligrams.",
+"The posterior pituitary is not a gland but a piece of brain: it consists of the axon terminals of hypothalamic neurons together with supporting glia.",
+"The gonadotropin-releasing neurons are born in the nose, in the olfactory placode, and migrate along the olfactory nerve into the hypothalamus, which is why loss of smell and absent puberty travel together in Kallmann syndrome.",
+"Vasopressin and oxytocin differ by only two of their nine amino acids, and Vincent du Vigneaud received the 1955 Nobel Prize for synthesising oxytocin, the first peptide hormone made in a laboratory."
+],
+"missing": "The supraoptic, paraventricular and arcuate nuclei, the median eminence and the portal veins are not separate structures in the model; the hypothalamic regions stand in for them.",
+"refs": [
+{
+"title": "Neural control of the pituitary gland",
+"authors": "Harris GW",
+"year": 1948,
+"pmid": "18865220"
+},
+{
+"title": "Hypothalamic hormones a.k.a. hypothalamic releasing factors",
+"authors": "Guillemin R",
+"year": 2005,
+"pmid": "15642779"
+}
+]
+},
+{
+"name": "Facial nerve",
+"system": "Cranial nerve",
+"stations": [
+"Precentral gyrus",
+"Corticobulbar tract",
+"Motor nucleus of facial nerve",
+"Superior salivatory nucleus",
+"Facial nerve (VII)"
+],
+"cross": [
+"Corticobulbar tract"
+],
+"summary": "Motor commands for the face leave the precentral gyrus in the corticobulbar tract, cross to the facial motor nucleus in the caudal pons, and travel in the facial nerve to the muscles of expression. The nerve also carries parasympathetic fibres from the superior salivatory nucleus to the lacrimal, submandibular and sublingual glands and brings taste from the front two-thirds of the tongue to the solitary nucleus, these last components travelling as the nervus intermedius.",
+"function": "The motor root supplies every muscle of facial expression together with the stapedius, the posterior belly of digastric and stylohyoid. Its axons first loop around the abducens nucleus, raising the facial colliculus on the floor of the fourth ventricle, exit at the cerebellopontine angle beside the vestibulocochlear nerve, enter the internal acoustic meatus, run through the longest bony canal of any nerve past the geniculate ganglion, and leave through the stylomastoid foramen to fan out within the parotid gland. Cortical input is asymmetric: the upper face receives fibres from both hemispheres, the lower face mainly from the opposite one. Parasympathetic fibres reach the lacrimal and nasal glands through the greater petrosal nerve and the salivary glands through the chorda tympani, which also carries taste. Acetylcholine is the transmitter at the muscles and in the ganglia. Emotional smiles and voluntary smiles use different upstream routes, which is why they can be lost separately.",
+"lesion": "An upper motor neuron lesion, typically a middle cerebral artery stroke or capsular infarct, weakens the opposite lower face but spares forehead wrinkling and eye closure; the patient may still smile symmetrically when genuinely amused. A lower motor neuron lesion paralyses the whole ipsilateral face, so the eye cannot close and the eyeball rolls up on trying (Bell's phenomenon). Bell's palsy, the commonest cause, is an acute inflammatory swelling of the nerve in its canal, probably from herpes simplex reactivation, and most patients recover, more reliably with early steroids. The level of a lesion can be read from the associated signs: dry eye means the lesion is at or above the geniculate ganglion, hyperacusis means the stapedius branch is involved, loss of taste means the chorda tympani is, and a purely motor palsy places it beyond the stylomastoid foramen. Herpes zoster of the geniculate ganglion (Ramsay Hunt syndrome) adds vesicles in the ear; pontine lesions add an abducens palsy or contralateral hemiparesis (Millard-Gubler syndrome); cerebellopontine angle tumours, parotid cancers, temporal bone fractures, Lyme disease and Guillain-Barre syndrome are other causes. Misdirected regrowth after injury produces synkinesis and crocodile tears, weeping while eating.",
+"facts": [
+"The facial canal is about three centimetres long, the longest bony tunnel traversed by any nerve, which is why a swollen nerve so readily strangles itself.",
+"Sir Charles Bell established in 1821 that this nerve, not the trigeminal, moves the face, and the idiopathic palsy carries his name.",
+"Bell's palsy affects roughly 20 to 30 people per 100,000 each year, and about seven in ten recover completely without treatment.",
+"The nerve's internal loop around the abducens nucleus means a single small pontine lesion can knock out both facial movement and lateral gaze on the same side.",
+"Because emotional facial movement is driven from cingulate and limbic areas rather than the precentral gyrus, patients with stroke may smile symmetrically at a joke while unable to smile on command, and patients with medial frontal damage show the reverse."
+],
+"missing": "The nucleus of the solitary tract (taste), the geniculate ganglion, the greater petrosal nerve and chorda tympani, and the facial muscles are not in the model.",
+"refs": [
+{
+"title": "Clinical practice. Bell's Palsy",
+"authors": "Gilden DH",
+"year": 2004,
+"pmid": "15385659"
+},
+{
+"title": "Cortical innervation of the facial nucleus in the non-human primate: a new interpretation of the effects of stroke and related subtotal brain trauma on the muscles of facial expression",
+"authors": "Morecraft RJ et al.",
+"year": 2001,
+"pmid": "11133797"
+}
+]
+},
+{
+"name": "Oculomotor nerves",
+"system": "Cranial nerve",
+"stations": [
+"Accessory nucleus of oculomotor nerve",
+"Nucleus of oculomotor nerve",
+"Oculomotor nerve (III)",
+"Midbrain",
+"Trochlear nerve (IV)",
+"Nucleus of abducens nerve",
+"Abducens nerve (VI)"
+],
+"cross": [],
+"summary": "Three nerves move the eyes. The oculomotor nerve arises from its nucleus in the midbrain at the level of the superior colliculus, with the Edinger-Westphal (accessory) nucleus supplying the pupil and lens; the trochlear nerve arises from a nucleus at the level of the inferior colliculus, crosses, and exits the back of the brainstem; the abducens nerve arises in the caudal pons beneath the facial colliculus. All three cross the cavernous sinus and enter the orbit through the superior orbital fissure. The trochlear nucleus is not in the model, so the midbrain stands in for it and its crossing is not drawn.",
+"function": "The oculomotor nerve drives the superior, inferior and medial recti, the inferior oblique and the levator of the eyelid, and through the ciliary ganglion constricts the pupil and thickens the lens for near vision. The trochlear nerve supplies only the superior oblique, which depresses the eye when it is turned in and intorts it, and the abducens nerve supplies only the lateral rectus. Conjugate horizontal gaze is organised in the abducens nucleus, whose interneurons project across the midline in the medial longitudinal fasciculus to the opposite medial rectus neurons, so both eyes move together; vertical gaze is organised in the midbrain. The nuclei receive commands from the frontal eye fields, superior colliculus and vestibular nuclei, and the motor neurons release acetylcholine onto some of the smallest and fastest motor units in the body. Bedside examination follows the eyes through an H pattern and looks for diplopia, ptosis and unequal pupils.",
+"lesion": "An oculomotor palsy drops the lid and leaves the eye down and out; if the pupil is dilated the cause is usually compression, classically a posterior communicating artery aneurysm or uncal herniation, whereas ischaemic (diabetic) palsies spare the pupil because the pupillary fibres run on the nerve's surface with their own blood supply. Midbrain lesions combine it with contralateral hemiparesis (Weber's syndrome) or tremor and ataxia from the red nucleus (Benedikt's syndrome). A trochlear palsy causes vertical double vision worst on looking down and in, as when descending stairs, with a compensatory head tilt away from the affected side; head trauma is the commonest cause because the nerve is thin and long, and a nuclear lesion affects the opposite eye. An abducens palsy produces horizontal diplopia and failure to abduct; it is the classic false localising sign of raised intracranial pressure, and petrous apex infection adds facial pain (Gradenigo's syndrome). A lesion of the abducens nucleus, unlike the nerve, abolishes conjugate gaze to that side. Lesions in the cavernous sinus or superior orbital fissure affect all three together with the ophthalmic trigeminal division, and myasthenia gravis mimics any of them.",
+"facts": [
+"The trochlear nerve is the thinnest cranial nerve, the only one to leave the brainstem dorsally and the only one to cross completely, and it has the longest intracranial course, about seven and a half centimetres.",
+"The rule of the pupil: a third-nerve palsy that spares the pupil is probably ischaemic, one that involves it is probably compressive and demands urgent imaging for an aneurysm.",
+"The abducens nerve is tethered where it bends over the petrous apex, so any rise in intracranial pressure can stretch it and produce a sixth-nerve palsy that falsely suggests a local lesion.",
+"Extraocular muscles have motor units of only a few fibres each and fire at rates of several hundred per second, making them the most finely controlled muscles in the body.",
+"Internuclear ophthalmoplegia, in which one eye fails to adduct while the other shows nystagmus, results from a lesion of the medial longitudinal fasciculus between the abducens and oculomotor nuclei and in young adults almost always signals multiple sclerosis."
+],
+"missing": "The trochlear nucleus, the medial longitudinal fasciculus, the ciliary ganglion, the nerves' course through the cavernous sinus and the extraocular muscles are not modelled; the midbrain station stands in for the trochlear nucleus.",
+"refs": [
+{
+"title": "The extraocular motor nuclei: organization and functional neuroanatomy",
+"authors": "Buttner-Ennever JA",
+"year": 2006,
+"pmid": "16221587"
+},
+{
+"title": "The anatomy and physiology of the ocular motor system",
+"authors": "Horn AK et al.",
+"year": 2011,
+"pmid": "21601062"
+}
+]
+},
+{
+"name": "Lower cranial nerves",
+"system": "Cranial nerve",
+"stations": [
+"Medulla oblongata",
+"Vagus nerve (X)",
+"Accessory nerve (XI)",
+"Olive",
+"Hypoglossal nerve (XII)"
+],
+"cross": [],
+"summary": "The glossopharyngeal, vagus and cranial accessory nerves leave the medulla behind the olive and exit the skull through the jugular foramen together with the spinal accessory nerve, which has climbed up from the cervical cord; the hypoglossal nerve leaves in front of the olive and exits through its own canal. Their nuclei are the nucleus ambiguus (muscles of the pharynx and larynx), the dorsal motor nucleus of the vagus (parasympathetic outflow to the chest and abdomen), the solitary nucleus (taste and visceral sensation), the spinal trigeminal nucleus (touch and pain from the ear and throat), the hypoglossal nucleus (tongue) and the spinal accessory nucleus (sternocleidomastoid and trapezius).",
+"function": "Between them these nerves run swallowing, speech and the internal organs. The glossopharyngeal nerve senses the back of the tongue and pharynx (the afferent limb of the gag reflex), carries taste from the posterior third, drives the parotid gland and reports blood pressure and oxygen from the carotid sinus and body. The vagus supplies the soft palate, pharynx and larynx (including the recurrent laryngeal nerves that move the vocal cords), slows the heart, constricts the bronchi and drives gut motility and secretion; four-fifths of its fibres are sensory, making it the main channel through which the viscera inform the brain. The accessory nerve turns the head and shrugs the shoulder, and the hypoglossal nerve moves the tongue for speech and swallowing. All motor and parasympathetic terminals use acetylcholine, and the vagal afferents end on the solitary nucleus, the hub of reflex control of breathing, circulation and digestion.",
+"lesion": "Wallenberg's lateral medullary syndrome, from occlusion of the vertebral or posterior inferior cerebellar artery, hits the nucleus ambiguus and produces hoarseness, dysphagia and a palate that fails to rise on the affected side, together with vertigo, ipsilateral facial and contralateral body loss of pain and temperature, Horner's syndrome and limb ataxia, with strength preserved. A medial medullary infarct instead weakens the ipsilateral tongue with contralateral hemiparesis and loss of position sense. Lesions at the jugular foramen, such as glomus tumours and schwannomas, produce combined palsies of the ninth, tenth and eleventh nerves (Vernet's syndrome), and adding the twelfth gives Collet-Sicard syndrome. Bedside rules: with a vagal lesion the uvula deviates away from the weak side; with a hypoglossal lesion the tongue deviates toward it, wasted and fasciculating if the lesion is in the nerve or nucleus. Bilateral lower motor neuron damage, as in motor neuron disease, causes bulbar palsy, whereas bilateral corticobulbar damage causes pseudobulbar palsy with a spastic tongue, brisk jaw jerk and emotional lability. The recurrent laryngeal nerves are injured by thyroid surgery, the left one also by aortic aneurysms and apical lung tumours, and the accessory nerve by lymph-node biopsy in the posterior triangle, leaving a drooping shoulder.",
+"facts": [
+"The vagus, whose name means wandering, is the longest cranial nerve, reaching from the medulla to the colon, and about eighty percent of its fibres carry information toward the brain rather than away from it.",
+"The left recurrent laryngeal nerve hooks under the aortic arch, a relic of the embryonic sixth aortic arch; in the giraffe the same detour is several metres long, a textbook example of evolution being unable to reroute.",
+"The spinal accessory nerve is the only nerve that enters the skull through the foramen magnum only to leave again through the jugular foramen.",
+"Stimulating the left vagus with an implanted device is an established treatment for epilepsy and depression; the left side is chosen because the right vagus carries more fibres to the heart's pacemaker.",
+"The gag reflex is absent in a substantial minority of healthy people, so its absence alone proves little."
+],
+"missing": "The glossopharyngeal nerve, the nucleus ambiguus, dorsal motor nucleus of the vagus, solitary nucleus, hypoglossal nucleus, spinal accessory nucleus and the cervical spinal cord are not in the model.",
+"refs": [
+{
+"title": "Disorders of the lower cranial nerves",
+"authors": "Finsterer J et al.",
+"year": 2015,
+"pmid": "26167022"
+},
+{
+"title": "Functional and chemical anatomy of the afferent vagal system",
+"authors": "Berthoud HR et al.",
+"year": 2000,
+"pmid": "11189015"
+},
+{
+"title": "Pure lateral medullary infarction: clinical-radiological correlation of 130 acute, consecutive patients",
+"authors": "Kim JS",
+"year": 2003,
+"pmid": "12805095"
+}
+]
+},
+{
+"name": "Cerebrospinal fluid flow",
+"system": "CSF",
+"stations": [
+"Choroid plexus",
+"Lateral ventricle",
+"Third ventricle",
+"Aqueduct of midbrain",
+"Fourth ventricle"
+],
+"cross": [],
+"summary": "Cerebrospinal fluid is secreted mainly by the choroid plexus of the lateral, third and fourth ventricles and flows from the lateral ventricles through the interventricular foramina into the third ventricle, down the cerebral aqueduct into the fourth ventricle, and out through the median and two lateral apertures into the subarachnoid cisterns. From there it bathes the spinal cord and the cortical surface and returns to the blood chiefly through the arachnoid granulations that project into the superior sagittal sinus, with additional drainage along cranial nerve sheaths into lymphatics.",
+"function": "About 500 millilitres are made each day while only about 150 are present at any moment, so the whole volume turns over three or four times daily. The fluid floats the brain, reducing its effective weight from about 1400 grams to a few tens of grams so that the vessels and nerves at its base are not crushed; it cushions the brain against blows; it keeps the chemical environment of neurons constant, since the choroid epithelium is a true secretory barrier rather than a filter; and it carries away waste. Along penetrating arteries it exchanges with brain interstitial fluid, a process (the glymphatic system) that is most active during sleep and clears substances such as amyloid. Normal pressure lying down is about 7 to 15 millimetres of mercury, and because the skull is rigid, any extra fluid is at the expense of blood or brain.",
+"lesion": "Blockage anywhere along the route causes hydrocephalus: at the foramen of Monro a colloid cyst can cause positional headache and sudden death, aqueductal stenosis is the classic cause of congenital hydrocephalus, and posterior fossa tumours or Chiari malformation obstruct the fourth ventricle and its outlets. Impaired absorption after meningitis or subarachnoid haemorrhage causes communicating hydrocephalus. Normal pressure hydrocephalus in the elderly presents with the triad of gait apraxia, urinary incontinence and dementia and can improve with shunting. Idiopathic intracranial hypertension raises pressure without a mass and threatens vision through papilloedema, while leaks after lumbar puncture or spontaneous dural tears cause low-pressure headache that is worse when upright. Treatment of obstruction is a ventriculoperitoneal shunt or an endoscopic opening of the floor of the third ventricle into the cisterns below, and sampling the fluid by lumbar puncture remains the key test for meningitis, subarachnoid haemorrhage and multiple sclerosis.",
+"facts": [
+"The brain weighs about 1.4 kilograms in air but only about 25 to 50 grams when suspended in its fluid.",
+"Magendie described the median outlet of the fourth ventricle in 1842 and its existence was disputed for decades; the lateral outlets were described by Luschka in 1855.",
+"Walter Dandy demonstrated that the choroid plexus makes the fluid by tying off the outflow of a single ventricle in dogs and watching it distend, and went on to invent ventriculography in 1918.",
+"The glymphatic route, described in 2012, moves fluid along the outside of arteries into the brain and clears waste mostly during sleep, offering one explanation for why sleep deprivation is so harmful.",
+"The fluid was long regarded as a mere ultrafiltrate of plasma, but its ion composition is actively regulated and its protein content is about two hundred times lower than that of blood."
+],
+"missing": "The interventricular foramina, the apertures of the fourth ventricle, the subarachnoid cisterns and the arachnoid granulations that return the fluid to the superior sagittal sinus are not modelled.",
+"refs": [
+{
+"title": "Anatomy and physiology of cerebrospinal fluid",
+"authors": "Sakka L et al.",
+"year": 2011,
+"pmid": "22100360"
+},
+{
+"title": "A new look at cerebrospinal fluid circulation",
+"authors": "Brinker T et al.",
+"year": 2014,
+"pmid": "24817998"
+}
+]
+},
+{
+"name": "Anterior circulation",
+"system": "Arterial",
+"stations": [
+"Internal carotid artery",
+"Middle cerebral artery (M1-segment)",
+"Parietal branches of middle cerebral artery"
+],
+"cross": [],
+"summary": "The internal carotid artery enters the skull through the carotid canal, bends through the cavernous sinus as the siphon, gives off the ophthalmic, posterior communicating and anterior choroidal arteries and then divides into the middle and anterior cerebral arteries. The route follows the main stream into the middle cerebral artery and out to the convexity; the anterior cerebral limb is drawn with the Circle of Willis. Together the two carotids deliver roughly three-quarters of the brain's blood.",
+"function": "The middle cerebral artery supplies the lateral surface of the frontal, parietal and temporal lobes and the insula, which means the motor and sensory cortex for the face and arm, Broca's and Wernicke's areas on the left, the parietal attention areas on the right and the auditory cortex, and through its lenticulostriate perforators it feeds the putamen, globus pallidus, caudate and much of the internal capsule. The anterior cerebral artery runs forward and up over the corpus callosum as the pericallosal artery, giving the callosomarginal branch, and supplies the medial frontal and parietal cortex including the leg area on the paracentral lobule, the supplementary motor area and the cingulate gyrus, plus the head of the caudate through the recurrent artery of Heubner. The ophthalmic artery supplies the retina, and the anterior choroidal artery supplies the posterior limb of the internal capsule, optic tract and hippocampus.",
+"lesion": "Occlusion of the middle cerebral artery trunk produces the commonest severe stroke: contralateral weakness and numbness of the face and arm more than the leg, a homonymous hemianopia from the optic radiation, and the eyes deviated toward the lesion; on the left it adds aphasia (non-fluent with superior-division and fluent with inferior-division occlusion, global with trunk occlusion), on the right neglect and unawareness of the deficit. Large infarcts swell over days and can herniate, for which hemicraniectomy is life-saving, and mechanical thrombectomy of a trunk occlusion is now standard within the first hours. Lenticulostriate disease gives lacunar strokes such as pure motor hemiparesis and the hypertensive putaminal haemorrhage that led Charcot to call one of them the artery of cerebral haemorrhage. Anterior cerebral artery occlusion weakens the opposite leg, causes urinary incontinence, and when both sides are affected produces abulia or akinetic mutism; alien-hand behaviour can follow callosal infarction. Carotid stenosis announces itself with transient monocular blindness (amaurosis fugax) from emboli in the ophthalmic artery, and carotid dissection in young adults combines neck pain and Horner's syndrome with stroke. Complete carotid occlusion can be silent if the circle of Willis is complete or devastating if it is not, and hypotension in the presence of stenosis causes watershed infarcts along the border of the two territories, sparing the face and giving proximal arm and leg weakness.",
+"facts": [
+"Carotid comes from the Greek for stupefy: the ancients knew that pressing on these arteries produces unconsciousness.",
+"The middle cerebral artery is the direct continuation of the internal carotid and receives most of its flow, which is why emboli from the heart and carotid so often end up there.",
+"Egas Moniz introduced cerebral angiography in 1927 by injecting contrast into the carotid artery, decades before he received a Nobel Prize for a different and less fortunate idea, the leucotomy.",
+"The lenticulostriate arteries are end-arteries less than half a millimetre wide; chronic hypertension damages their walls, producing the microaneurysms described by Charcot and Bouchard in 1868.",
+"The trials of 2015 showing that pulling the clot out of an occluded middle cerebral artery restores function transformed stroke care as radically as thrombolysis had twenty years earlier."
+],
+"missing": "The common carotid, anterior choroidal and recurrent (Heubner) arteries are not in the model; the anterior cerebral, pericallosal, callosomarginal and ophthalmic arteries are in the model but are described here rather than drawn.",
+"refs": [
+{
+"title": "Arterial territories of the human brain: cerebral hemispheres",
+"authors": "Tatu L et al.",
+"year": 1998,
+"pmid": "9633714"
+},
+{
+"title": "Large infarcts in the middle cerebral artery territory. Etiology and outcome patterns",
+"authors": "Heinsius T et al.",
+"year": 1998,
+"pmid": "9484351"
+}
+]
+},
+{
+"name": "Posterior circulation",
+"system": "Arterial",
+"stations": [
+"Vertebral artery",
+"Basilar artery",
+"Posterior cerebral artery"
+],
+"cross": [],
+"summary": "The two vertebral arteries climb through the transverse foramina of the cervical vertebrae, pierce the dura at the foramen magnum and unite at the junction of medulla and pons to form the basilar artery, which runs up the clivus and divides at the top of the midbrain into the two posterior cerebral arteries. Along the way the vertebrals give off the posterior inferior cerebellar arteries and the anterior spinal artery, and the basilar gives off pontine perforators, the anterior inferior cerebellar and labyrinthine arteries and the superior cerebellar arteries; those branches are described here but not drawn.",
+"function": "This system supplies everything that keeps a person awake, upright and seeing: the medulla and pons with their cardiorespiratory and arousal centres, the cerebellum, the midbrain, the thalamus through perforators from the basilar tip and the first segment of the posterior cerebral artery, the medial temporal lobe with the hippocampus, and the occipital lobe with the primary visual cortex. Territories are layered by artery: the posterior inferior cerebellar artery takes the lateral medulla and the underside of the cerebellum, the anterior inferior cerebellar artery the lateral pons, inner ear and flocculus, the superior cerebellar artery the upper cerebellum and dentate nucleus, and the posterior cerebral artery the midbrain, thalamus, medial temporal and occipital lobes. About a fifth of cerebral blood flow passes through it.",
+"lesion": "The signature stroke is Wallenberg's lateral medullary syndrome, usually from vertebral artery occlusion: vertigo, nystagmus, hoarseness and dysphagia, ipsilateral Horner's syndrome and facial loss of pain and temperature, contralateral loss of pain and temperature on the body, ipsilateral limb ataxia and hiccups, with strength intact. Basilar occlusion is the most feared: infarction of the ventral pons produces the locked-in state, in which a fully conscious patient can move only the eyes vertically and blink, and involvement of the reticular formation produces coma; embolism to the basilar tip produces Caplan's top-of-the-basilar syndrome with vertical gaze palsy, pupillary abnormalities, somnolence, vivid hallucinations and amnesia but little weakness. Pontine perforator occlusion causes lacunar syndromes such as pure motor hemiparesis and dysarthria with a clumsy hand. Cerebellar infarcts, which can present as isolated vertigo, may swell and compress the fourth ventricle, an emergency requiring decompression; anterior inferior cerebellar artery strokes add deafness and facial palsy. Posterior cerebral artery occlusion causes a contralateral homonymous hemianopia that often spares the macula because the occipital pole has a second supply from the middle cerebral artery; on the left it can add alexia without agraphia, on the right prosopagnosia, and bilateral occlusion causes cortical blindness that the patient may deny (Anton's syndrome). Thalamic infarcts produce the sensory loss and later pain of Dejerine-Roussy syndrome, and midbrain infarcts combine a third-nerve palsy with contralateral hemiplegia (Weber's syndrome). Vertebral dissection after neck trauma or manipulation is a leading cause of posterior stroke in the young, and basilar thrombectomy has been shown to help since 2022.",
+"facts": [
+"The locked-in syndrome was named by Plum and Posner in 1966; Jean-Dominique Bauby dictated The Diving Bell and the Butterfly in that state by blinking his left eyelid.",
+"A three-part bedside eye examination (head impulse, nystagmus, test of skew) detects a cerebellar or brainstem stroke in a dizzy patient more reliably than an early MRI scan.",
+"In up to a quarter of people one posterior cerebral artery is still fed mainly by the carotid through a large posterior communicating artery, the fetal pattern, so carotid disease can then cause an occipital stroke.",
+"The basilar is the only artery in the body formed by the fusion of two others, and it can elongate and widen with age into a dolichoectatic vessel that compresses the cranial nerves.",
+"Macular sparing in occipital stroke puzzled neurologists for decades before the double blood supply of the occipital pole was recognised as the explanation."
+],
+"missing": "The anterior spinal, labyrinthine, thalamoperforating and pontine perforating arteries and the cervical course of the vertebral arteries are not modelled; the three cerebellar arteries are in the model but are left off the drawn route.",
+"refs": [
+{
+"title": "Vertebrobasilar disease",
+"authors": "Savitz SI et al.",
+"year": 2005,
+"pmid": "15972868"
+},
+{
+"title": "Pure lateral medullary infarction: clinical-radiological correlation of 130 acute, consecutive patients",
+"authors": "Kim JS",
+"year": 2003,
+"pmid": "12805095"
+},
+{
+"title": "Arterial territories of human brain: brainstem and cerebellum",
+"authors": "Tatu L et al.",
+"year": 1996,
+"pmid": "8909417"
+}
+]
+},
+{
+"name": "Circle of Willis",
+"system": "Arterial",
+"stations": [
+"Anterior cerebral artery|left",
+"Anterior communicating artery",
+"Anterior cerebral artery|right",
+"Posterior communicating artery|right",
+"Posterior cerebral artery|right",
+"Basilar artery",
+"Posterior cerebral artery|left",
+"Posterior communicating artery|left"
+],
+"cross": [
+"Anterior communicating artery",
+"Basilar artery"
+],
+"summary": "An arterial ring at the base of the brain around the optic chiasm and pituitary stalk, formed in front by the first segments of the two anterior cerebral arteries joined by the anterior communicating artery, at the sides by the internal carotid arteries and posterior communicating arteries, and behind by the first segments of the two posterior cerebral arteries meeting at the basilar tip. The route is drawn once around the ring; the internal carotid arteries feed it from below at each side.",
+"function": "In health each carotid and the basilar supply their own territories and little blood crosses the communicating arteries, which are often thinner than a millimetre. The ring's value is as a standby: if one carotid narrows slowly, flow from the other side crosses the anterior communicating artery and flow from the basilar comes forward through the posterior communicating artery, and the person may never notice. The ring also gives rise to the perforating arteries that supply the deepest and most vital structures: medial lenticulostriate and Heubner branches to the caudate and anterior capsule, thalamoperforators from the basilar tip and first posterior cerebral segments, tuberothalamic branches from the posterior communicating arteries, and small branches to the optic chiasm and hypothalamus.",
+"lesion": "The ring is where most brain aneurysms form, at the branch points where flow divides: about a third arise on the anterior communicating artery, a third at the origin of the posterior communicating artery and the rest at the middle cerebral bifurcation and basilar tip. Rupture causes subarachnoid haemorrhage, a sudden thunderclap headache followed days later by the risk of vasospasm and delayed infarction. An enlarging posterior communicating aneurysm presses on the third nerve and causes a painful oculomotor palsy with a dilated pupil, and rupture of an anterior communicating aneurysm can injure the basal forebrain and leave a lasting amnesia with confabulation. Because fewer than half of people have a complete, well-formed ring, tolerance of carotid occlusion varies enormously; a hypoplastic first segment or a missing communicating artery converts a silent occlusion into a large stroke and determines the pattern of border-zone infarction. In moyamoya disease the terminal carotids and the ring progressively close, and a haze of tiny collaterals appears on angiography. A fetal-type posterior cerebral artery makes the occipital lobe carotid-dependent, and occlusion of a single artery of Percheron from the first posterior cerebral segment infarcts both medial thalami.",
+"facts": [
+"Thomas Willis described the ring in 1664 in a book illustrated by Christopher Wren, and he understood its purpose from a patient whose blocked carotid had caused no stroke.",
+"Only about four in ten people have the textbook ring on angiography; a thin or absent communicating artery or a missing first segment is the norm rather than the exception.",
+"Roughly 85 percent of intracranial aneurysms arise on the ring or its immediate branches, and most of those in the front half.",
+"The pituitary stalk and optic chiasm sit inside the ring, so tumours of the pituitary and lesions of the chiasm are the ring's closest neighbours.",
+"The communicating arteries carry almost no net flow in a healthy person, which is why they are so often small and why the ring is better thought of as a safety net than a mixing chamber."
+],
+"missing": "The internal carotid arteries feed the ring but are not drawn on this route; the anterior choroidal, Heubner's and thalamoperforating branches are not modelled.",
+"refs": [
+{
+"title": "Circle of Willis: morphologic variation on three-dimensional time-of-flight MR angiograms",
+"authors": "Krabbe-Hartkamp MJ et al.",
+"year": 1998,
+"pmid": "9530305"
+},
+{
+"title": "Function of circle of Willis",
+"authors": "Vrselja Z et al.",
+"year": 2014,
+"pmid": "24473483"
+}
+]
+},
+{
+"name": "Venous drainage",
+"system": "Venous",
+"stations": [
+"Superior frontal gyrus",
+"Superior sagittal sinus",
+"Transverse sinus",
+"Sigmoid sinus"
+],
+"cross": [],
+"summary": "Superficial cerebral veins collect blood from the cortex and cross the subarachnoid space as bridging veins to enter the superior sagittal sinus, which runs backward along the top of the falx to the confluence of sinuses at the back of the skull, turns (usually mainly to the right) into the transverse sinus, curves down as the sigmoid sinus and leaves the jugular foramen as the internal jugular vein. A second, deep system drains the basal ganglia and thalamus through the internal cerebral veins and the great vein of Galen into the straight sinus, which the inferior sagittal sinus also joins, and meets the superficial system at the confluence; the cavernous sinuses drain the orbit and face and empty through the petrosal sinuses. The drawn route is the superficial one, starting from the cortex.",
+"function": "The sinuses are channels between the two layers of the dura, so they cannot collapse and have no valves; blood flows by pressure gradient and posture rather than by any pump. Venous outflow sets intracranial pressure: with the skull closed, anything that obstructs the sinuses raises pressure on the whole brain. The superior sagittal sinus is also where cerebrospinal fluid returns to the blood through the arachnoid granulations that bulge into it and its lateral lakes. Upright, the internal jugular veins collapse and most blood leaves instead through the vertebral venous plexus around the spine. Because the facial and ophthalmic veins connect to the cavernous sinus without valves, infection from the middle of the face can spread inward, the anatomical basis of the danger triangle. About four-fifths of the blood in the head is on the venous side at any moment.",
+"lesion": "Thrombosis of the sinuses and cerebral veins accounts for less than one percent of strokes but strikes the young, especially women taking oral contraceptives, in pregnancy and the weeks after delivery, and people with thrombophilia, infection or dehydration. It presents with headache in nine out of ten cases, often with papilloedema, seizures and focal deficits, and the infarcts it causes are haemorrhagic and ignore arterial territories: sagittal sinus thrombosis gives raised pressure and bilateral parasagittal lesions with leg weakness, thrombosis of the straight sinus and deep veins swells both thalami and causes coma, transverse and sigmoid thrombosis follows mastoid infection, and septic cavernous sinus thrombosis from a facial or sinus infection produces fever, a swollen protruding eye and painful paralysis of eye movement that can spread to the other side within days. Anticoagulation is the treatment even when there is haemorrhage. Bridging veins tear in the elderly and in shaken infants to produce subdural haematomas, dural arteriovenous fistulas of the transverse-sigmoid junction cause pulsatile tinnitus, meningiomas invade the sagittal sinus, and narrowing of the transverse sinus is found in most patients with idiopathic intracranial hypertension.",
+"facts": [
+"The confluence of sinuses is still called the torcular Herophili, the wine-press of Herophilus, after the Alexandrian anatomist of the third century BC who first described it.",
+"The superior sagittal sinus usually drains mostly into the right transverse sinus and the straight sinus into the left, so the superficial and deep systems stay partly separate even after they meet.",
+"Standing up shifts most of the brain's venous outflow from the jugular veins to the vertebral venous plexus, the route Batson showed could also carry cancer cells from the pelvis to the spine.",
+"Small randomised trials in the 1990s showed that heparin is safe in sinus thrombosis even in the presence of haemorrhage, overturning the intuition that anticoagulating a bleeding brain must be harmful.",
+"The sinuses are lined only by endothelium and dura, with no muscular wall, which is why a parasagittal meningioma can grow into them and why surgeons cannot sacrifice the posterior two-thirds of the sagittal sinus."
+],
+"missing": "The cortical bridging veins, the confluence of sinuses, the internal cerebral veins and great vein of Galen and the internal jugular veins are not in the model; the superior frontal gyrus stands in for the cortical veins, and the inferior sagittal and straight sinuses of the deep system are in the model but are described rather than drawn.",
+"refs": [
+{
+"title": "Thrombosis of the cerebral veins and sinuses",
+"authors": "Stam J",
+"year": 2005,
+"pmid": "15858188"
+},
+{
+"title": "Prognosis of cerebral vein and dural sinus thrombosis: results of the International Study on Cerebral Vein and Dural Sinus Thrombosis (ISCVT)",
+"authors": "Ferro JM et al.",
+"year": 2004,
+"pmid": "14976332"
+}
+]
+},
+{
 "name": "Vestibulo-ocular reflex",
 "system": "Vestibular",
 "stations": [
@@ -2385,115 +2735,6 @@
 "year": 1986,
 "pmid": "3950095"
 }
-]
-},
-{
-"name": "Hypothalamo-hypophyseal system",
-"system": "Endocrine",
-"note": "Hypothalamic neurons release hormones into the posterior pituitary directly and control the anterior pituitary via the portal system.",
-"stations": [
-"Preoptic hypothalamus",
-"Anterior hypothalamus",
-"Tuberal hypothalamus",
-"Neurohypophysis",
-"Adenohypophysis"
-]
-},
-{
-"name": "Facial nerve",
-"system": "Cranial nerve",
-"note": "Motor fibres from the facial motor nucleus and parasympathetic fibres from the superior salivatory nucleus leave the pons in the facial nerve.",
-"stations": [
-"Motor nucleus of facial nerve",
-"Superior salivatory nucleus",
-"Facial nerve (VII)"
-]
-},
-{
-"name": "Oculomotor nerves",
-"system": "Cranial nerve",
-"note": "III (oculomotor nucleus, midbrain), IV (trochlear, midbrain) and VI (abducens nucleus, pons) drive the extraocular muscles.",
-"stations": [
-"Nucleus of oculomotor nerve",
-"Oculomotor nerve (III)",
-"Trochlear nerve (IV)",
-"Nucleus of abducens nerve",
-"Abducens nerve (VI)"
-]
-},
-{
-"name": "Lower cranial nerves",
-"system": "Cranial nerve",
-"note": "IX–XII emerge from the medulla: vagus (X), accessory (XI), hypoglossal (XII).",
-"stations": [
-"Medulla oblongata",
-"Vagus nerve (X)",
-"Accessory nerve (XI)",
-"Hypoglossal nerve (XII)"
-]
-},
-{
-"name": "Cerebrospinal fluid flow",
-"system": "CSF",
-"note": "CSF is produced by the choroid plexus, flows from the lateral ventricles through the interventricular foramina to the third ventricle, through the cerebral aqueduct to the fourth ventricle, and exits to the subarachnoid space.",
-"stations": [
-"Choroid plexus",
-"Lateral ventricle",
-"Third ventricle",
-"Aqueduct of midbrain",
-"Fourth ventricle"
-]
-},
-{
-"name": "Anterior circulation",
-"system": "Arterial",
-"note": "Internal carotid → middle cerebral (lateral hemisphere) and anterior cerebral (medial hemisphere) arteries.",
-"stations": [
-"Internal carotid artery",
-"Ophthalmic artery",
-"Middle cerebral artery (M1-segment)",
-"Insular branches of middle cerebral artery (M2)",
-"Anterior cerebral artery",
-"Pericallosal artery",
-"Callosomarginal artery"
-]
-},
-{
-"name": "Posterior circulation",
-"system": "Arterial",
-"note": "Vertebral arteries join to form the basilar, which supplies the brainstem and cerebellum and ends as the posterior cerebral arteries.",
-"stations": [
-"Vertebral artery",
-"Posterior inferior cerebellar artery",
-"Basilar artery",
-"Anterior inferior cerebellar artery",
-"Superior cerebellar artery",
-"Posterior cerebral artery"
-]
-},
-{
-"name": "Circle of Willis",
-"system": "Arterial",
-"note": "Anastomotic ring joining anterior and posterior circulations at the base of the brain.",
-"stations": [
-"Internal carotid artery",
-"Anterior cerebral artery",
-"Anterior communicating artery",
-"Posterior communicating artery",
-"Posterior cerebral artery",
-"Basilar artery"
-]
-},
-{
-"name": "Venous drainage",
-"system": "Venous",
-"note": "Cortical veins → superior sagittal sinus → confluence → transverse → sigmoid sinus → internal jugular vein. Deep veins drain via the straight sinus.",
-"stations": [
-"Superior sagittal sinus",
-"Inferior sagittal sinus",
-"Straight sinus",
-"Transverse sinus",
-"Sigmoid sinus"
 ]
 }
 ]
