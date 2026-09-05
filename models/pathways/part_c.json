@@ -893,5 +893,272 @@
     "pmid": "27069376"
    }
   ]
+ },
+ {
+  "name": "Nigrotectal saccade pathway",
+  "system": "Basal ganglia",
+  "stations": [
+   "Caudate nucleus",
+   "Substantia nigra",
+   "Superior colliculus",
+   "Pons",
+   "Nucleus of abducens nerve",
+   "Abducens nerve (VI)"
+  ],
+  "cross": [
+   "Superior colliculus"
+  ],
+  "summary": "The substantia nigra pars reticulata holds the superior colliculus under constant GABAergic inhibition; when caudate neurons fire, they silence the nigra and release the colliculus, which commands a saccade through the paramedian pontine reticular formation and abducens nucleus on the opposite side. It is the basal ganglia's most direct route to a movement.",
+  "function": "Reticulata neurons fire tonically at 50-100 Hz and pause just before a voluntary saccade; the pause is produced by caudate projection neurons, themselves driven by the frontal eye fields and by dopamine-dependent reward expectation. Hikosaka and Wurtz worked this out in the 1980s and showed that injecting a GABA antagonist into the nigra, or a GABA agonist into the colliculus, produced or blocked saccades respectively. The circuit lets expected value shape eye movements: saccades toward a rewarded location are faster and earlier because caudate neurons are more active, a phenomenon that has become a model for how the basal ganglia bias action selection generally. The collicular output crosses to the contralateral pontine gaze centre, so each colliculus drives saccades toward the opposite side of space.",
+  "lesion": "Blocking the nigrotectal pathway pharmacologically makes monkeys produce irrepressible saccades toward the affected side. In Parkinson's disease, dopamine loss in the caudate weakens the pause in nigral firing and saccades become hypometric and slow, especially when internally generated; anti-saccade errors also rise. Huntington's disease, which destroys caudate neurons, produces slowed voluntary saccades and difficulty suppressing reflexive ones, one of its earliest signs. Progressive supranuclear palsy degenerates the colliculus and its surroundings and abolishes vertical saccades. Dorsal midbrain (Parinaud) lesions from pinealomas remove the collicular output for upward gaze. A lesion of the pontine gaze centre itself causes a horizontal gaze palsy toward the side of the lesion.",
+  "facts": [
+   "Hikosaka and Wurtz's 1983 series of papers on the substantia nigra pars reticulata provided the first cellular account of how the basal ganglia gate a movement by disinhibition.",
+   "Caudate neurons fire more strongly for a target that promises a larger reward, and the saccade to it is launched sooner and travels faster, a direct demonstration of value influencing movement.",
+   "The reticulata is one of the very few brain regions where the main output is GABAergic and tonically active, so that behaviour is released by inhibiting an inhibitor.",
+   "The pause in nigral firing precedes a saccade by about 100 ms, matching the time needed for the colliculus to build up its burst."
+  ],
+  "missing": "The paramedian pontine reticular formation, the frontal eye field input and the extraocular muscles are not modelled; Pons stands in for the gaze centre.",
+  "refs": [
+   {
+    "title": "Visual and oculomotor functions of monkey substantia nigra pars reticulata. IV. Relation of substantia nigra to superior colliculus",
+    "authors": "Hikosaka O et al.",
+    "year": 1983,
+    "pmid": "6306173"
+   },
+   {
+    "title": "Role of the basal ganglia in the control of purposive saccadic eye movements",
+    "authors": "Hikosaka O et al.",
+    "year": 2000,
+    "pmid": "10893428"
+   }
+  ]
+ },
+ {
+  "name": "Cerebello-vestibular output (flocculonodular lobe to vestibular nuclei)",
+  "system": "Vestibular",
+  "stations": [
+   "Flocculus",
+   "Nodule of vermis",
+   "Vestibular nuclei",
+   "Medulla oblongata"
+  ],
+  "cross": [],
+  "summary": "Purkinje cells of the flocculus, nodule and uvula send their axons straight to the vestibular nuclei, bypassing the deep cerebellar nuclei; the fastigial nucleus adds a second, partly crossed projection. Through the vestibular nuclei this output tunes the vestibulo-ocular reflex and the vestibulospinal control of balance.",
+  "function": "The vestibular nuclei function as an extra cerebellar nucleus for the vestibulocerebellum. Floccular Purkinje cells, which are GABAergic, inhibit the vestibular neurons that drive the vestibulo-ocular reflex and thereby adjust its gain, the mechanism by which the reflex adapts to new spectacles or to injury; the same cells hold the eyes steady in an eccentric position and support smooth pursuit. The nodule and uvula govern velocity storage, the process that prolongs vestibular signals so the brain can estimate sustained rotation and distinguish tilt from linear acceleration. Fastigial output to the lateral vestibular nucleus regulates the extensor tone of the trunk and legs through the vestibulospinal tract, keeping the body upright.",
+  "lesion": "Midline cerebellar lesions, classically a medulloblastoma in a child arising in the nodule and vermis, cause truncal ataxia: the patient cannot sit or stand unsupported although limb coordination on the couch is normal, and there is nystagmus. Floccular damage, as in Chiari malformation, cerebellar degeneration or lithium toxicity, produces downbeat nystagmus and impaired pursuit and gaze-holding. Alcohol intoxication and Wernicke's encephalopathy disturb the same circuits, producing gaze-evoked nystagmus. Because the fastigial output partly crosses, a unilateral fastigial lesion can produce a tendency to fall toward the opposite side, whereas floccular and hemispheric lesions produce signs on the same side. Lesions of the nodule and uvula in animals abolish motion sickness, evidence that the velocity-storage circuit generates it.",
+  "facts": [
+   "The flocculonodular lobe is the oldest part of the cerebellum, the archicerebellum, and in fish it is nearly the whole organ.",
+   "Purkinje cells of the vestibulocerebellum are the only cerebellar cortical neurons whose axons leave the cerebellum directly, treating the vestibular nuclei as their deep nucleus.",
+   "Dogs whose nodule and uvula had been removed became immune to motion sickness in experiments in the 1940s.",
+   "Ito's flocculus hypothesis (1972) proposed that climbing-fibre error signals modify floccular Purkinje cells to recalibrate the vestibulo-ocular reflex, and it remains the best supported example of cerebellar learning."
+  ],
+  "missing": "The uvula, fastigial nucleus and the vestibulospinal tracts are not modelled as separate stations; Medulla oblongata stands in for the descending vestibulospinal output.",
+  "refs": [
+   {
+    "title": "Cerebellar control of the vestibulo-ocular reflex--around the flocculus hypothesis",
+    "authors": "Ito M",
+    "year": 1982,
+    "pmid": "6803651"
+   },
+   {
+    "title": "Central vestibular system: vestibular nuclei and posterior cerebellum",
+    "authors": "Barmack NH",
+    "year": 2003,
+    "pmid": "12787870"
+   }
+  ]
+ },
+ {
+  "name": "Retinohypothalamic-pineal (circadian, melatonin) route",
+  "system": "Endocrine",
+  "stations": [
+   "Optic nerve (II)",
+   "Optic chiasm",
+   "Anterior hypothalamus",
+   "Pineal gland"
+  ],
+  "cross": [],
+  "summary": "A small set of intrinsically photosensitive retinal ganglion cells, using the pigment melanopsin, leave the optic chiasm to end in the suprachiasmatic nucleus of the anterior hypothalamus, the master circadian clock. The clock reaches the pineal gland by a long detour through the paraventricular nucleus, the upper thoracic spinal cord and the superior cervical ganglion, and the pineal converts night into melatonin.",
+  "function": "The suprachiasmatic nucleus keeps a self-sustaining 24-hour rhythm that the retinohypothalamic tract resets each day with dawn light; the transmitter of the tract is glutamate with the peptide PACAP. The nucleus imposes its rhythm on the body through the autonomic nervous system and through hormone release: at night it lifts its inhibition of the paraventricular nucleus, sympathetic fibres release noradrenaline onto the pineal, and pinealocytes synthesise melatonin from serotonin. Melatonin signals darkness to every tissue with melatonin receptors, helping to time sleep, temperature, cortisol and, in seasonal breeders, reproduction. Bright light at night suppresses the hormone within minutes, and blue light is the most potent because melanopsin peaks near 480 nm.",
+  "lesion": "Destruction of the suprachiasmatic nucleus in animals abolishes circadian rhythms of activity, sleep and hormones, and transplanting a new nucleus restores a rhythm with the donor's period. People with total blindness who lack the melanopsin cells drift on a non-24-hour cycle and can be helped by timed melatonin; those whose ganglion cells survive stay entrained despite seeing nothing. High cervical spinal cord injury or bilateral cervical sympathectomy severs the descending sympathetic limb and abolishes the melatonin rhythm. Pineal tumours (germinoma, pineoblastoma) compress the dorsal midbrain and aqueduct, producing Parinaud's syndrome and hydrocephalus. Shift work and jet lag are physiological mismatches between this clock and the outside world, and sustained misalignment is linked to metabolic and cardiovascular disease.",
+  "facts": [
+   "Melanopsin ganglion cells were characterised in 2002 by Hattar, Berson and colleagues; they respond to light on their own, without rods or cones, and make up under 1% of ganglion cells.",
+   "In lizards and some fish the pineal is a third eye with its own lens and retina under a translucent window in the skull.",
+   "The pineal calcifies from childhood, and the resulting midline 'brain sand' was used for decades to detect shift of the brain on skull X-rays.",
+   "Descartes called the pineal gland the seat of the soul because it appeared to be the one unpaired structure in the brain.",
+   "Melatonin is produced only in darkness, so in winter at high latitudes the nightly melatonin signal lengthens, the cue by which seasonal animals time breeding."
+  ],
+  "missing": "The suprachiasmatic and paraventricular nuclei are not separate from Anterior hypothalamus, and the spinal cord, superior cervical ganglion and sympathetic nerves that complete the route to the pineal are absent.",
+  "refs": [
+   {
+    "title": "Neural control of the pineal gland",
+    "authors": "Moore RY",
+    "year": 1996,
+    "pmid": "8788489"
+   },
+   {
+    "title": "Melanopsin-containing retinal ganglion cells: architecture, projections, and intrinsic photosensitivity",
+    "authors": "Hattar S et al.",
+    "year": 2002,
+    "pmid": "11834834"
+   },
+   {
+    "title": "Melatonin: both master clock output and internal time-giver in the circadian clocks network",
+    "authors": "Pevet P et al.",
+    "year": 2011,
+    "pmid": "21914478"
+   }
+  ]
+ },
+ {
+  "name": "Ophthalmic artery and central retinal artery",
+  "system": "Arterial",
+  "stations": [
+   "Internal carotid artery",
+   "Ophthalmic artery",
+   "Optic nerve (II)"
+  ],
+  "cross": [],
+  "summary": "The ophthalmic artery is the first major branch of the internal carotid after it leaves the cavernous sinus; it enters the orbit through the optic canal beneath the optic nerve and gives off the central retinal artery, which pierces the nerve and supplies the inner retina, and the posterior ciliary arteries, which supply the choroid and optic nerve head. It is the blood supply of vision itself.",
+  "function": "The central retinal artery is an end artery: the inner retinal layers depend on it alone, and its branches can be seen through the pupil, the only arterioles in the body open to direct inspection. The choroid, fed by the ciliary arteries, has one of the highest blood flows per gram of any tissue and nourishes the photoreceptors from behind. Other branches supply the extraocular muscles, lacrimal gland, eyelids, ethmoidal sinuses and forehead, where the supraorbital and dorsal nasal arteries meet branches of the external carotid; these anastomoses can reverse flow and feed the internal carotid when it is blocked. The retina tolerates complete ischaemia for only about 90 minutes before irreversible damage.",
+  "lesion": "Occlusion of the central retinal artery, usually by an embolus from the carotid bifurcation or heart, causes sudden painless loss of vision in one eye; the retina turns pale while the fovea, nourished by the choroid, stands out as a cherry-red spot. Transient monocular visual loss (amaurosis fugax), a curtain descending over one eye for minutes, is the retinal equivalent of a transient ischaemic attack and demands urgent carotid imaging because it warns of a hemispheric stroke. Giant cell arteritis occludes the posterior ciliary arteries and produces anterior ischaemic optic neuropathy, a medical emergency treated with high-dose steroids to protect the other eye. Severe internal carotid stenosis can lower ocular perfusion enough to cause ocular ischaemic syndrome, and Doppler ultrasound may show flow in the ophthalmic artery running backwards, a sign that the carotid is blocked.",
+  "facts": [
+   "Fundoscopy of the retinal arterioles is the only way to look directly at living arteries, which is why hypertension and diabetes are graded by what the ophthalmoscope shows.",
+   "The cherry-red spot, described in 1859, appears because the thin fovea lets the intact choroidal circulation show through a pale, swollen retina.",
+   "In a minority of people the ophthalmic artery arises from the middle meningeal artery, a relic of the embryonic stapedial artery.",
+   "Retrograde flow in the ophthalmic artery was one of the first non-invasive signs of internal carotid occlusion, detected by Doppler in the 1970s."
+  ],
+  "missing": "The central retinal artery, posterior ciliary arteries and the retina itself are not separate meshes; Optic nerve (II) marks where the central retinal artery enters.",
+  "refs": [
+   {
+    "title": "Orbital vascular anatomy",
+    "authors": "Hayreh SS",
+    "year": 2006,
+    "pmid": "17019411"
+   },
+   {
+    "title": "Transient monocular visual loss",
+    "authors": "Biousse V et al.",
+    "year": 2005,
+    "pmid": "16140247"
+   }
+  ]
+ },
+ {
+  "name": "Lenticulostriate arteries (deep middle cerebral supply)",
+  "system": "Arterial",
+  "stations": [
+   "Internal carotid artery",
+   "Middle cerebral artery (M1-segment)",
+   "Proximal lateral striate branches",
+   "Distal lateral striate branches",
+   "Putamen"
+  ],
+  "cross": [],
+  "summary": "From the first segment of the middle cerebral artery, between six and twenty small perforating arteries rise through the anterior perforated substance to supply the putamen, the outer pallidum, the head and body of the caudate and the genu and upper posterior limb of the internal capsule. They are end arteries without collaterals and are the commonest site of lacunar infarction and hypertensive haemorrhage.",
+  "function": "The medial (proximal) and lateral (distal) lenticulostriate groups deliver blood to the deep motor machinery: the striatum and pallidum of the basal ganglia and the corticospinal and corticobulbar fibres packed into the internal capsule. Their small calibre (roughly 0.1-1 mm) and their origin at right angles from a large, high-pressure trunk expose their walls to hypertensive damage, producing the lipohyalinosis and microaneurysms that Charcot and Bouchard described. Because each vessel supplies a discrete cylinder of tissue, occlusion produces a small, sharply defined infarct, a lacune, and the deficit depends entirely on which fibres ran through it.",
+  "lesion": "Occlusion of a single lenticulostriate artery in the posterior limb of the capsule causes pure motor hemiparesis of the opposite face, arm and leg without sensory, visual or language loss, the classic lacunar syndrome defined by C. Miller Fisher; other lacunar syndromes include ataxic hemiparesis and dysarthria-clumsy hand. An embolus at the origin of the middle cerebral artery blocks several perforators at once and produces a striatocapsular infarct with hemiparesis and, if on the left, aphasia from cortical deafferentation. Rupture gives a putaminal haemorrhage, the commonest site of hypertensive bleeding, with hemiparesis, gaze deviation toward the lesion and, if it extends, coma. In moyamoya disease these perforators dilate into a smoky collateral network that gives the disease its name. Bilateral lacunar disease accumulating over years produces vascular parkinsonism and a subcortical vascular dementia.",
+  "facts": [
+   "Charcot called the largest lateral lenticulostriate artery 'the artery of cerebral haemorrhage' in the 1860s because it was so often the source of fatal hypertensive bleeds.",
+   "Fisher's autopsy studies in the 1960s linked lacunes to lipohyalinosis of these vessels and to hypertension, transforming small-vessel stroke into a preventable disease.",
+   "Roughly a quarter of ischaemic strokes are lacunar, most in lenticulostriate territory, and they carry a far better early prognosis than cortical infarcts.",
+   "The vessels are easily seen on modern 7-tesla MR angiography, and their number and tortuosity change with hypertension and age."
+  ],
+  "missing": "The internal capsule and anterior perforated substance are not modelled as separate meshes; Putamen marks the deep target territory.",
+  "refs": [
+   {
+    "title": "Anatomic and clinical correlations of the lenticulostriate arteries",
+    "authors": "Marinkovic S et al.",
+    "year": 2001,
+    "pmid": "11301466"
+   },
+   {
+    "title": "Lacunar strokes and infarcts: a review",
+    "authors": "Fisher CM",
+    "year": 1982,
+    "pmid": "7048128"
+   }
+  ]
+ },
+ {
+  "name": "Posterior inferior cerebellar artery and the lateral medulla (Wallenberg)",
+  "system": "Arterial",
+  "stations": [
+   "Vertebral artery",
+   "Posterior inferior cerebellar artery",
+   "Medulla oblongata",
+   "Inferior cerebellar peduncle",
+   "Tonsil of cerebellum",
+   "Inferior semilunar lobule"
+  ],
+  "cross": [],
+  "summary": "The posterior inferior cerebellar artery, the largest branch of the vertebral artery, loops around the lateral medulla and the cerebellar tonsil before fanning over the inferior surface of the cerebellum. On its way it supplies the lateral medulla, the inferior cerebellar peduncle and the choroid plexus of the fourth ventricle, and its occlusion, or more often occlusion of the parent vertebral artery, produces the lateral medullary syndrome.",
+  "function": "The territory packs an extraordinary number of functions into a small volume: the spinal trigeminal tract and nucleus (pain and temperature from the face), the spinothalamic tract (pain and temperature from the opposite body), the nucleus ambiguus (palate, pharynx and larynx), the vestibular nuclei, the descending sympathetic fibres, the inferior cerebellar peduncle and the solitary nucleus. The artery's cerebellar branches feed the tonsil, the inferior vermis and the inferior semilunar and biventral lobules, and its choroidal branch supplies the fourth-ventricle plexus. Its origin, course and size vary greatly; in about a quarter of people one PICA is absent and the anterior inferior cerebellar artery takes over.",
+  "lesion": "Wallenberg's syndrome, described in 1895, is the most recognisable brainstem stroke: on the side of the lesion there is loss of pain and temperature on the face, Horner's syndrome, hoarseness and dysphagia with a drooping palate, limb ataxia and a tendency to fall toward that side; on the opposite side there is loss of pain and temperature on the body; and there is vertigo, nystagmus, hiccups and vomiting from the vestibular and reticular involvement. Strength is spared because the pyramid lies medially in the anterior spinal artery territory. Kim's series of 130 patients showed vertebral artery dissection or atherosclerosis, not PICA occlusion itself, to be the usual cause, and vertebral dissection after neck manipulation or trauma is the leading cause in the young. Large PICA cerebellar infarcts can swell within days and compress the fourth ventricle, causing hydrocephalus and tonsillar herniation that require decompressive surgery. Aneurysms of the PICA origin are a source of subarachnoid haemorrhage in the posterior fossa.",
+  "facts": [
+   "Adolf Wallenberg diagnosed the syndrome at the bedside in 1895, predicted the vessel responsible, and confirmed it at autopsy six years later.",
+   "Persistent hiccups are a distinctive feature of lateral medullary infarction, attributed to involvement of the medullary respiratory network.",
+   "The crossed sensory loss, face on one side and body on the other, is the single most localising sign in neurology for a lateral medullary lesion.",
+   "The artery's tortuous loop around the tonsil is why cerebellar tonsillar herniation and Chiari malformation can kink it, and why surgeons approach it through the foramen magnum."
+  ],
+  "missing": "The spinal trigeminal nucleus, nucleus ambiguus, spinothalamic tract and descending sympathetic fibres that define the syndrome are not separate meshes; Medulla oblongata stands in for the lateral medullary territory.",
+  "refs": [
+   {
+    "title": "Pure lateral medullary infarction: clinical-radiological correlation of 130 acute, consecutive patients",
+    "authors": "Kim JS",
+    "year": 2003,
+    "pmid": "12805095"
+   },
+   {
+    "title": "Wallenberg's lateral medullary syndrome. Clinical-magnetic resonance imaging correlations",
+    "authors": "Sacco RL et al.",
+    "year": 1993,
+    "pmid": "8503798"
+   }
+  ]
+ },
+ {
+  "name": "Gustatory pathway",
+  "system": "Gustatory",
+  "stations": [
+   "Lingual nerve",
+   "Facial nerve (VII)",
+   "Medulla oblongata",
+   "Pons",
+   "Thalamus",
+   "Insula",
+   "Lateral orbitofrontal cortex"
+  ],
+  "cross": [],
+  "summary": "Taste from the front two thirds of the tongue travels with the lingual nerve, leaves it in the chorda tympani to join the facial nerve, and ends in the rostral nucleus of the solitary tract in the medulla; the glossopharyngeal and vagus nerves bring taste from the back of the tongue and pharynx to the same nucleus. From there the central tegmental tract climbs to the ventral posteromedial thalamus and on to the primary gustatory cortex in the anterior insula and frontal operculum, and then to orbitofrontal cortex where taste becomes flavour. The route is largely uncrossed.",
+  "function": "Taste receptor cells detect sweet, salty, sour, bitter and umami and signal through the cranial nerves to the solitary nucleus, which also drives the reflexes of salivation, swallowing and, for bitter and spoiled food, gagging and vomiting. The insular cortex represents the identity and intensity of a taste independently of hunger, whereas orbitofrontal neurons combine taste with smell, texture and sight and reduce their response as a food is eaten to satiety, the basis of sensory-specific satiety. The pathway also routes through the hypothalamus and amygdala, which is why a taste paired once with nausea is avoided for life (conditioned taste aversion). Glutamate is the transmitter of the afferents and of the thalamocortical relay.",
+  "lesion": "Bell's palsy and other facial nerve lesions proximal to the chorda tympani cause loss of taste on the front of the tongue on that side, a useful localising sign; middle-ear surgery and the stretching of the chorda in tympanoplasty produce a metallic dysgeusia that usually recovers. Insular strokes and insular tumours cause contralateral or bilateral loss of taste and, more often, distorted taste. Lateral medullary infarction can affect the solitary nucleus and cause ipsilateral ageusia. Head injury that shears the olfactory nerves is often reported as loss of taste because flavour is mostly smell. Drugs, zinc deficiency, radiotherapy to the head and neck, and COVID-19 are the commonest causes of gustatory loss in practice, and taste distortion is an early symptom of some temporal-lobe seizures.",
+  "facts": [
+   "Flavour is chiefly smell: pinch the nose and an apple and an onion are hard to distinguish by taste alone.",
+   "The tongue map, which assigned each taste to a region of the tongue, is a century-old misreading of a German thesis; all qualities are detected across the tongue.",
+   "Umami was proposed by Kikunae Ikeda in 1908 from glutamate in seaweed broth and accepted as a fifth basic taste only after its receptor was found in 2000.",
+   "Because the chorda tympani crosses the eardrum, an ear surgeon can see the taste nerve, and its section is one of the few nerve injuries most patients barely notice."
+  ],
+  "missing": "The chorda tympani, the glossopharyngeal nerve, the nucleus of the solitary tract, the central tegmental tract and the ventral posteromedial nucleus are not separate meshes; Facial nerve (VII), Medulla oblongata, Pons and Thalamus stand in for them.",
+  "refs": [
+   {
+    "title": "Taste representation in the human insula",
+    "authors": "Small DM",
+    "year": 2010,
+    "pmid": "20512366"
+   },
+   {
+    "title": "Taste, olfactory, and food texture processing in the brain, and the control of food intake",
+    "authors": "Rolls ET",
+    "year": 2005,
+    "pmid": "15924905"
+   },
+   {
+    "title": "Projections of thalamic gustatory and lingual areas in the monkey, Macaca fascicularis",
+    "authors": "Pritchard TC et al.",
+    "year": 1986,
+    "pmid": "3950095"
+   }
+  ]
  }
 ]

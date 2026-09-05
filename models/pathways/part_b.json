@@ -166,5 +166,200 @@
     "pmid": "21926985"
    }
   ]
+ },
+ {
+  "name": "Frontal aslant tract",
+  "system": "Language",
+  "stations": [
+   "Superior frontal gyrus",
+   "Frontal aslant tract",
+   "Pars opercularis"
+  ],
+  "cross": [],
+  "summary": "A short bundle that runs obliquely (aslant) through the frontal white matter from the supplementary and pre-supplementary motor areas on the medial superior frontal gyrus down and outward to the pars opercularis and the adjacent ventral precentral gyrus. It couples the medial system that decides when to start an action with the lateral machinery that produces speech.",
+  "function": "Speaking requires a go signal as well as a motor programme, and this tract carries it. On the left it supports the initiation and fluent flow of speech: people with a healthier left tract produce more words on verbal fluency tests, and stimulating it makes speech falter or stop. The right tract contributes to stopping and inhibiting actions, and the posterior part of the bundle, which reaches the precentral gyrus, takes part in planning hand and bimanual movements. The tract is left-lateralised for speech in most people and, like other association bundles, is glutamatergic.",
+  "lesion": "Cutting or stimulating the left tract in awake surgery produces speech arrest, stuttering-like dysfluency and reduced verbal fluency, and it is one of the routes interrupted in the supplementary motor area syndrome, the transient mutism and contralateral akinesia that follow medial frontal resection and usually resolve over weeks. Degeneration of the left tract correlates with the loss of fluency in the non-fluent variant of primary progressive aphasia, and reduced integrity is found in persistent developmental stuttering. Damage to the posterior part causes acute motor deficits of the contralateral limbs. Comprehension and naming are typically spared, which distinguishes these deficits from Broca's aphasia.",
+  "facts": [
+   "It was named only in 2012, making it one of the newest additions to the human white-matter atlas; earlier tractography had seen the oblique fibres without recognising them as a tract.",
+   "Applying a small current to the left tract during awake surgery can induce stuttering on the spot, one of the few experimental demonstrations of a white-matter basis for dysfluency.",
+   "Its two ends are the two speech areas that were discovered a century apart: Broca's area (1861) and the supplementary motor area (Penfield, 1950s).",
+   "Its integrity predicts verbal fluency in progressive aphasia independently of cortical atrophy."
+  ],
+  "missing": "",
+  "refs": [
+   {
+    "title": "The frontal aslant tract (FAT) and its role in speech, language and executive function",
+    "authors": "Dick AS et al.",
+    "year": 2019,
+    "pmid": "30481666"
+   },
+   {
+    "title": "Short frontal lobe connections of the human brain",
+    "authors": "Catani M et al.",
+    "year": 2012,
+    "pmid": "22209688"
+   },
+   {
+    "title": "Role of fronto-striatal tract and frontal aslant tract in movement and speech: an axonal mapping study",
+    "authors": "Kinoshita M et al.",
+    "year": 2015,
+    "pmid": "25086832"
+   }
+  ]
+ },
+ {
+  "name": "Middle longitudinal fasciculus",
+  "system": "Association",
+  "stations": [
+   "Superior parietal lobule",
+   "Inferior parietal lobule",
+   "Middle longitudinal fasciculus",
+   "Temporal pole"
+  ],
+  "cross": [],
+  "summary": "A long bundle within the white matter of the superior temporal gyrus, running from the angular gyrus and superior parietal lobule forward to the temporal pole, medial to the arcuate fasciculus and lateral to the extreme capsule. It joins the auditory and multisensory cortex of the superior temporal region with the posterior parietal cortex in both directions.",
+  "function": "The tract connects the belt and parabelt auditory areas along the superior temporal gyrus with parietal regions that map space and direct attention, so it is well placed to carry sound location and to bind what is heard with where it comes from. It is also part of the language and semantic network in the left hemisphere, where it connects Wernicke's region with the angular gyrus; its degeneration tracks semantic impairment in progressive aphasia. In the right hemisphere it probably contributes to auditory attention. The details remain less settled than for the neighbouring arcuate: awake-surgery studies suggest the left tract can be stimulated or partly resected without lasting language loss, so its language role is likely to be supportive rather than essential. Its fibres are glutamatergic.",
+  "lesion": "No clean syndrome is attached to it, largely because lesions of the superior temporal white matter also cut the arcuate and the auditory radiation. Evidence from surgery indicates that resection of the left bundle is well tolerated for language, while diffusion studies link its degeneration to loss of word meaning in the semantic variant of primary progressive aphasia and to some of the auditory-verbal deficits seen after left temporo-parietal stroke. Involvement on the right is suspected in auditory neglect but has not been established.",
+  "facts": [
+   "It was traced in monkeys by Seltzer and Pandya in 1984 but was not identified in the living human brain until 2009.",
+   "It is the longest bundle contained within the superior temporal gyrus, and earlier dissections almost certainly folded it into the arcuate and superior longitudinal fasciculus.",
+   "Later tractography split it into a component ending in the angular gyrus and another ending in the superior parietal lobule, with additional fibres reaching the occipital lobe.",
+   "Its resistance to producing deficits when stimulated is one reason the language network is now viewed as having redundant parallel routes."
+  ],
+  "missing": "",
+  "refs": [
+   {
+    "title": "Delineation of the middle longitudinal fascicle in humans: a quantitative, in vivo, DT-MRI study",
+    "authors": "Makris N et al.",
+    "year": 2009,
+    "pmid": "18669591"
+   },
+   {
+    "title": "Mapping temporo-parietal and temporo-occipital cortico-cortical connections of the human middle longitudinal fascicle in subject-specific, probabilistic, and stereotaxic Talairach spaces",
+    "authors": "Makris N et al.",
+    "year": 2017,
+    "pmid": "27714552"
+   }
+  ]
+ },
+ {
+  "name": "Thalamic radiations",
+  "system": "Association",
+  "stations": [
+   "Thalamus",
+   "Anterior thalamic radiation",
+   "Superior frontal gyrus",
+   "Postcentral gyrus",
+   "Superior thalamic radiation",
+   "Pulvinar",
+   "Posterior thalamic radiation",
+   "Superior parietal lobule"
+  ],
+  "cross": [],
+  "summary": "The thalamic radiations are the fan of fibres that pass through the internal capsule and corona radiata to join every thalamic nucleus with its cortical partner, in both directions. The route is drawn as that fan: out along the anterior radiation to prefrontal cortex, back down the superior radiation from sensorimotor cortex, and out again along the posterior radiation from the pulvinar to parieto-occipital cortex.",
+  "function": "Almost everything the cortex knows about the outside world arrives through these fibres, and most of what the thalamus does is shaped by fibres coming the other way. The anterior radiation, in the anterior limb of the internal capsule, links the mediodorsal and anterior nuclei with prefrontal and cingulate cortex and carries the working-memory, executive and memory loops. The superior radiation, in the posterior limb, brings touch and proprioception from the ventral posterior nuclei to the postcentral gyrus and cerebellar and basal-ganglia output from the ventral lateral and ventral anterior nuclei to motor cortex. The posterior radiation, in the retrolenticular capsule, carries pulvinar attention signals to parietal and occipital cortex and includes the optic radiation, while the sublenticular inferior radiation carries hearing from the medial geniculate. Corticothalamic axons outnumber thalamocortical ones roughly ten to one, so the thalamus is better described as being interrogated by the cortex than as merely relaying to it. Both directions are glutamatergic, and the reciprocal loops generate sleep spindles and the alpha rhythm.",
+  "lesion": "Small deep strokes in the internal capsule interrupt the radiations together with the corticospinal tract, giving pure motor or pure sensory strokes. Thalamic infarcts map onto the radiations by nucleus: tuberothalamic (anterior) infarcts cause amnesia, apathy and personality change; inferolateral infarcts cause contralateral hemianaesthesia that may evolve into the intractable pain of the Dejerine-Roussy syndrome; paramedian infarcts, often bilateral when a single artery of Percheron supplies both sides, cause coma or somnolence, vertical gaze palsy and amnesia; posterior choroidal infarcts of the pulvinar and lateral geniculate cause visual field defects. The anterior radiation was the target of prefrontal leucotomy and is still cut in anterior capsulotomy for severe obsessive-compulsive disorder, and deep-brain stimulation of the anterior nucleus for epilepsy acts on the same loop.",
+  "facts": [
+   "Prefrontal leucotomy, for which Egas Moniz received the 1949 Nobel Prize, worked by severing the anterior thalamic radiation rather than by removing cortex.",
+   "Diffusion imaging can divide the thalamus into territories purely by which cortical area each part connects to, a map first drawn in 2003 that matches the histological nuclei.",
+   "The three-per-second spike-and-wave discharge of absence seizures is a thalamocortical loop rhythm gone wrong, and the same circuitry produces sleep spindles every night.",
+   "In roughly a third of people a single paramedian artery, the artery of Percheron, feeds both medial thalami, so one small occlusion can produce bilateral thalamic infarction and coma."
+  ],
+  "missing": "The internal capsule and corona radiata, through which all the radiations pass, are not separate structures in the model.",
+  "refs": [
+   {
+    "title": "Non-invasive mapping of connections between human thalamus and cortex using diffusion imaging",
+    "authors": "Behrens TE et al.",
+    "year": 2003,
+    "pmid": "12808459"
+   },
+   {
+    "title": "Vascular syndromes of the thalamus",
+    "authors": "Schmahmann JD",
+    "year": 2003,
+    "pmid": "12933968"
+   }
+  ]
+ },
+ {
+  "name": "Corpus callosum (interhemispheric)",
+  "system": "Commissural",
+  "stations": [
+   "Rostral middle frontal gyrus|left",
+   "Corpus callosum",
+   "Rostral middle frontal gyrus|right"
+  ],
+  "cross": [
+   "Corpus callosum"
+  ],
+  "summary": "The corpus callosum is the great bridge between the hemispheres, some two hundred million axons arranged from front to back so that each region connects mainly with its mirror-image partner: prefrontal cortex through the genu and rostrum, motor and somatosensory cortex through the body, temporo-parietal cortex through the isthmus and occipital and posterior parietal cortex through the splenium. The route shown is one such homotopic link, prefrontal to prefrontal.",
+  "function": "Each hemisphere sees half of visual space, feels half of the body and controls half of the limbs, and the callosum makes those halves one world. It joins the two halves of the visual midline, coordinates the two hands, lets the right hemisphere reach the language machinery of the left, and transfers learning so that a skill practised with one hand is available to the other. Its axons are glutamatergic but end on both excitatory and inhibitory neurons, so callosal input can excite or, through interhemispheric inhibition, suppress the opposite cortex, which is how the motor cortices keep one another in balance. Fibre diameters vary systematically: the thick, fast axons link sensorimotor areas through the posterior body and splenium, while thin, slow fibres join the prefrontal and temporal association areas.",
+  "lesion": "Sectioning it for epilepsy produces the split-brain state studied by Sperry and Gazzaniga: a patient cannot name an object felt by the left hand or a word flashed to the left visual field, because that information reaches only the right hemisphere, yet the left hand can pick the object out. Partial or anterior lesions produce alien-hand behaviour and intermanual conflict, left-hand apraxia and agraphia (the callosal apraxia described by Liepmann in 1907), and left-hand tactile anomia. Damage to the splenium together with the left occipital lobe causes alexia without agraphia. Agenesis of the callosum, present in about one in four thousand births, can be strikingly mild because of early reorganisation, though bimanual coordination and social inference suffer. It is also the site of Marchiafava-Bignami demyelination in alcoholism, of the periventricular lesions of multiple sclerosis and of butterfly glioblastomas, and it is infarcted in anterior cerebral artery stroke.",
+  "facts": [
+   "With roughly two hundred million axons it is the largest white-matter structure in the brain, yet most of its fibres are thin and a sizeable fraction are unmyelinated.",
+   "Roger Sperry received the 1981 Nobel Prize for the split-brain experiments that revealed what each isolated hemisphere can do.",
+   "Only placental mammals have a corpus callosum; marsupials and monotremes join their hemispheres through the anterior commissure instead.",
+   "Karl Lashley is said to have quipped that its only known function was to keep the hemispheres from sagging, a joke that lasted until the split-brain studies of the 1960s.",
+   "Kim Peek, the savant who inspired the film Rain Man, was born without a corpus callosum."
+  ],
+  "missing": "",
+  "refs": [
+   {
+    "title": "Cerebral specialization and interhemispheric communication: does the corpus callosum enable the human condition?",
+    "authors": "Gazzaniga MS",
+    "year": 2000,
+    "pmid": "10869045"
+   },
+   {
+    "title": "Topography of the human corpus callosum revisited: comprehensive fiber tractography using diffusion tensor magnetic resonance imaging",
+    "authors": "Hofer S et al.",
+    "year": 2006,
+    "pmid": "16854598"
+   },
+   {
+    "title": "Fiber composition of the human corpus callosum",
+    "authors": "Aboitiz F et al.",
+    "year": 1992,
+    "pmid": "1486477"
+   }
+  ]
+ },
+ {
+  "name": "Anterior commissure",
+  "system": "Commissural",
+  "stations": [
+   "Temporal pole|left",
+   "Amygdaloid body|left",
+   "Anterior commissure",
+   "Amygdaloid body|right",
+   "Temporal pole|right"
+  ],
+  "cross": [
+   "Anterior commissure"
+  ],
+  "summary": "A compact bundle that crosses the midline in the front wall of the third ventricle just below the columns of the fornix. A small anterior limb joins the two olfactory bulbs and anterior olfactory nuclei; the much larger posterior limb passes through the temporal stem on each side to the anterior temporal lobe, the amygdala and, in humans, on toward the fusiform and occipital cortex.",
+  "function": "It carries between the hemispheres the information handled by the anterior temporal lobes: smell, the identity of heard and seen objects, and the emotional signals of the amygdala. It thereby lets both temporal lobes share what each has learned about faces, voices and odours. In patients whose corpus callosum has been cut but whose anterior commissure is intact, some transfer of visual and olfactory information persists, although how much is disputed. In non-placental mammals it is the principal forebrain commissure and does the callosum's job.",
+  "lesion": "It is seldom damaged in isolation, so no distinct clinical syndrome is attached to it. It can be injured in surgery through the lamina terminalis, in anterior capsulotomy and in resections of the temporal stem, and it is sectioned in some complete commissurotomies for epilepsy, where its loss adds to the split-brain picture, particularly for olfaction. When the corpus callosum fails to form, the anterior commissure is often enlarged and may carry part of the interhemispheric traffic that would normally cross above it.",
+  "facts": [
+   "Together with the posterior commissure it defines the AC-PC line, the reference axis of Talairach space and of every stereotactic and MRI coordinate system in use today.",
+   "It contains on the order of three to four million fibres, against about two hundred million in the corpus callosum.",
+   "Tractography and fibre dissection show its posterior limb reaching much farther than the textbooks state, into the occipital lobe, along the same corridor as the inferior fronto-occipital fasciculus.",
+   "It crosses the midline within a few millimetres of the fornix, the optic chiasm and the hypothalamus, which is why it serves as a landmark for the front wall of the third ventricle."
+  ],
+  "missing": "",
+  "refs": [
+   {
+    "title": "Microsurgical anatomy of the anterior commissure: correlations with diffusion tensor imaging fiber tracking and clinical relevance",
+    "authors": "Peltier J et al.",
+    "year": 2011,
+    "pmid": "21499149"
+   },
+   {
+    "title": "Cortical regions contributing to the anterior commissure in man",
+    "authors": "Di Virgilio G et al.",
+    "year": 1999,
+    "pmid": "9928783"
+   }
+  ]
  }
 ]

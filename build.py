@@ -79,7 +79,7 @@ import glob
 parts = sorted(glob.glob('models/pathways/part*.json'))
 if parts:
     merged, seen = [], set()
-    for f in parts:
+    for f in parts + ['models/pathways_source.json']:      # parts first; the hand-written source fills any gap until every part lands
         for p in json.load(open(f)):
             if p['name'] not in seen: merged.append(p); seen.add(p['name'])
     json.dump(merged, open('models/pathways.json', 'w'), indent=0, ensure_ascii=False)

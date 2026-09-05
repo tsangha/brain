@@ -73,13 +73,13 @@
     "title": "Organization of the facial nucleus and corticofacial projection in the monkey: a reconsideration of the upper motor neuron facial palsy",
     "authors": "Jenny AB et al.",
     "year": 1987,
-    "pmid": "3574648"
+    "pmid": "3587643"
    },
    {
     "title": "Cortical innervation of the facial nucleus in the non-human primate: a new interpretation of the effects of stroke and related subtotal brain trauma on the muscles of facial expression",
     "authors": "Morecraft RJ et al.",
     "year": 2001,
-    "pmid": "11157558"
+    "pmid": "11133797"
    }
   ]
  },
@@ -117,7 +117,7 @@
     "title": "Medial medullary infarction: clinical, imaging, and outcome study in 86 consecutive patients",
     "authors": "Kim JS et al.",
     "year": 2009,
-    "pmid": "19696413"
+    "pmid": "19628797"
    }
   ]
  },
@@ -153,13 +153,13 @@
     "title": "Acute and chronic craniofacial pain: brainstem mechanisms of nociceptive transmission and neuroplasticity, and their clinical correlates",
     "authors": "Sessle BJ",
     "year": 2000,
-    "pmid": "10759411"
+    "pmid": "10682901"
    },
    {
     "title": "Pure lateral medullary infarction: clinical-radiological correlation of 130 acute, consecutive patients",
     "authors": "Kim JS",
     "year": 2003,
-    "pmid": "12805123"
+    "pmid": "12805095"
    },
    {
     "title": "Trigeminal neuralgia: New classification and diagnostic grading for practice and research",
@@ -196,7 +196,7 @@
   "missing": "The retina, the pretectal and collicular branches of the optic tract, and the separate Meyer's loop and parietal bundles of the optic radiation are not modelled.",
   "refs": [
    {
-    "title": "Visual field maps in human visual cortex",
+    "title": "Visual field maps in human cortex",
     "authors": "Wandell BA et al.",
     "year": 2007,
     "pmid": "17964252"
@@ -205,7 +205,7 @@
     "title": "Homonymous hemianopias: clinical-anatomic correlations in 904 cases",
     "authors": "Zhang X et al.",
     "year": 2006,
-    "pmid": "16682657"
+    "pmid": "16567710"
    },
    {
     "title": "Neurosurgical topography of the optic radiation in the temporal lobe",
@@ -242,13 +242,13 @@
     "title": "Human and macaque pupil responses driven by melanopsin-containing retinal ganglion cells",
     "authors": "Gamlin PD et al.",
     "year": 2007,
-    "pmid": "17240419"
+    "pmid": "17320141"
    },
    {
     "title": "The pretectum: connections and oculomotor-related roles",
     "authors": "Gamlin PD",
     "year": 2006,
-    "pmid": "16221594"
+    "pmid": "16221595"
    }
   ]
  },
@@ -289,7 +289,7 @@
     "title": "Human primary auditory cortex follows the shape of Heschl's gyrus",
     "authors": "Da Costa S et al.",
     "year": 2011,
-    "pmid": "21976500"
+    "pmid": "21976491"
    },
    {
     "title": "Mechanisms of sound localization in mammals",
@@ -325,7 +325,7 @@
     "title": "Central vestibular system: vestibular nuclei and posterior cerebellum",
     "authors": "Barmack NH",
     "year": 2003,
-    "pmid": "12787867"
+    "pmid": "12787870"
    },
    {
     "title": "Vestibular system: the many facets of a multimodal sense",
@@ -337,7 +337,7 @@
     "title": "Effects of ablation of flocculus and paraflocculus of eye movements in primate",
     "authors": "Zee DS et al.",
     "year": 1981,
-    "pmid": "7299432"
+    "pmid": "7288469"
    }
   ]
  },
@@ -380,7 +380,7 @@
     "title": "Olfactory dysfunction in Parkinson disease",
     "authors": "Doty RL",
     "year": 2012,
-    "pmid": "22588259"
+    "pmid": "22584158"
    }
   ]
  },
@@ -422,7 +422,7 @@
     "title": "The mammillary bodies: two memory systems in one?",
     "authors": "Vann SD et al.",
     "year": 2004,
-    "pmid": "14701008"
+    "pmid": "14708002"
    },
    {
     "title": "Loss of recent memory after bilateral hippocampal lesions",
@@ -629,7 +629,7 @@
     "title": "Ageing and Parkinson's disease: substantia nigra regional selectivity",
     "authors": "Fearnley JM et al.",
     "year": 1991,
-    "pmid": "2043945"
+    "pmid": "1933245"
    },
    {
     "title": "Uneven pattern of dopamine loss in the striatum of patients with idiopathic Parkinson's disease. Pathophysiologic and clinical implications",
@@ -773,7 +773,7 @@
     "title": "Changes in descending motor pathway connectivity after corticospinal tract lesion in macaque monkey",
     "authors": "Zaaimi B et al.",
     "year": 2012,
-    "pmid": "22734127"
+    "pmid": "22581799"
    }
   ]
  },
@@ -809,7 +809,7 @@
     "title": "The role of the arcuate fasciculus in conduction aphasia",
     "authors": "Bernal B et al.",
     "year": 2009,
-    "pmid": "19531531"
+    "pmid": "19690094"
    },
    {
     "title": "The evolution of the arcuate fasciculus revealed with comparative DTI",
@@ -846,7 +846,7 @@
     "title": "New insights into the anatomo-functional connectivity of the semantic system: a study using cortico-subcortical electrostimulations",
     "authors": "Duffau H et al.",
     "year": 2005,
-    "pmid": "15689365"
+    "pmid": "15705610"
    },
    {
     "title": "Anatomic dissection of the inferior fronto-occipital fasciculus revisited in the lights of brain stimulation data",
