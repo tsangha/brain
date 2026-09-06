@@ -1,0 +1,37 @@
+<p class="lead">Halfway to the cup, somebody nudges your forearm. Your hand starts moving off course. Sensory feedback can reveal the disturbance, but by the time the information is used, the hand has moved again. How can a controller steer using a report from the past?</p>
+
+<p>For illustration, suppose the hand travels at 0.5 metres per second. A position report delayed by 100 milliseconds describes a point 5 centimetres behind its present position. The exact delay varies across sensory routes, but even this simple arithmetic explains why prediction matters.</p>
+
+<figure style="margin: 1.1em 0;">
+  <svg viewBox="0 0 350 130" width="350" style="width:100%;max-width:350px;height:auto;" role="img" aria-labelledby="cup-delay-title cup-delay-desc">
+    <title id="cup-delay-title">A delayed position report lags behind a moving hand</title>
+    <desc id="cup-delay-desc">At a constant speed of half a metre per second, the hand travels five centimetres in one hundred milliseconds. A past sensory position and the present hand position are therefore different.</desc>
+    <defs><marker id="cup-delay-arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M1 1 L6 3.5 L1 6" fill="none" stroke="#8ab4f8"/></marker></defs>
+    <path d="M54 61 H296" fill="none" stroke="#8ab4f8" stroke-width="1.2" marker-end="url(#cup-delay-arrow)"/>
+    <circle cx="64" cy="61" r="6" fill="#0d0d0f" stroke="#c9c9cf" stroke-width="1.2"/>
+    <circle cx="286" cy="61" r="6" fill="#0d0d0f" stroke="#8ab4f8" stroke-width="1.2"/>
+    <g fill="#c9c9cf" font-family="system-ui, sans-serif" font-size="12.5" text-anchor="middle">
+      <text x="64" y="22">Sensed position</text>
+      <text x="64" y="40">100 ms ago</text>
+      <text x="286" y="22">Actual hand</text>
+      <text x="286" y="40">now</text>
+      <text x="175" y="86" fill="#8ab4f8">5 cm travelled</text>
+      <text x="175" y="112">Illustration at a constant 0.5 m/s</text>
+    </g>
+  </svg>
+</figure>
+
+<h3>Estimate where the hand is now</h3>
+<p>An influential account of cerebellar function is the <strong>forward model</strong>: a learned prediction of how the body will respond to a motor command. A copy of the outgoing command, called an <strong>efference copy</strong>, helps predict the arm's changing state. Combining that prediction with arriving sensory evidence gives a better estimate of the present than simply treating the latest sensory sample as “now.” When the forearm is nudged, the mismatch between prediction and feedback changes the estimate and the corrective output (Miall et al., 2007).</p>
+
+<p>Cortical information reaches pontine nuclei in the <a data-node="Pons" data-side="left">pons</a>, then crosses into the right cerebellum through the <a data-node="Middle cerebellar peduncle">middle cerebellar peduncle</a>. Arm-related territories include the lit <a data-node="Anterior quadrangular lobule" data-side="right">anterior</a> and <a data-node="Posterior quadrangular lobule" data-side="right">posterior quadrangular lobules</a>. The cerebellum also receives information about the limb through ascending sensory routes. Purkinje cells, the output neurons of cerebellar cortex, inhibit deep cerebellar nuclei. These nuclei send signals through the <a data-node="Superior cerebellar peduncle" data-side="right">superior cerebellar peduncle</a>, crossing back towards left motor <a data-node="Thalamus">thalamus</a> and <a data-node="Primary Motor Cortex" data-side="left">motor cortex</a>. These crossings help explain why the right cerebellum is important for the right hand despite left cortical control.</p>
+
+<h3>Two clocks, not two consecutive waiting periods</h3>
+<p>The <strong>roughly 100 ms cerebellum-assisted correction loop</strong> is a useful whole-system timescale, not a fixed transit time through the cerebellum. It includes obtaining sensory evidence, updating control and affecting muscles. Proprioceptive corrections can begin earlier than visually guided ones; latency depends on the disturbance and what is measured. Cortical and brainstem feedback circuits participate too (Scott, 2016).</p>
+
+<p>The earlier <strong>roughly 200 ms reaction</strong> ran from a go cue to movement onset. The correction clock starts when something changes <em>during</em> the reach. Prediction and correction continue together, rather than the arm pausing every 100 ms. Cerebellar disruption can make reaches poorly scaled or less accurate without abolishing the strength to move.</p>
+
+<details>
+  <summary>What the long cerebellar tube can and cannot show</summary>
+  <p>The <a data-path="Cortico-ponto-cerebello-thalamo-cortical loop">cortico-ponto-cerebello-thalamo-cortical loop</a> is a route summary, not a hand-specific wiring diagram. Pontine and deep cerebellar nuclei, including the dentate and interposed nuclei, are not separately modelled. The surface lobule used by the tube is a landmark, not the only cerebellar processing site. Its passage by the red nucleus does not imply that every thalamus-bound fibre must synapse there. Prediction is a supported computational account, not a claim that every cerebellar neuron implements the same algorithm.</p>
+</details>

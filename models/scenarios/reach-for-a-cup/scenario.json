@@ -1,0 +1,50 @@
+{
+  "id": "reach-for-a-cup",
+  "title": "Reach for a cup",
+  "group": "Moving",
+  "premise": "See a cup, guide your right hand to its handle, and lift it with enough force to hold it but not enough to crush it.",
+  "steps": [
+    {
+      "title": "Light becomes a place to reach",
+      "html": "01.html",
+      "structures": ["Lateral geniculate body", "Pericalcarine cortex", "Lateral occipital cortex", "Superior parietal lobule", "Medial IntraParietal Area"],
+      "pathways": ["Visual pathway", "Dorsal visual stream (vision for action)"]
+    },
+    {
+      "title": "Choose the handle, shape the hand",
+      "html": "02.html",
+      "structures": ["Anterior IntraParietal Area|left", "Medial IntraParietal Area|left", "Dorsal area 6|left", "Ventral Area 6|left"],
+      "pathways": []
+    },
+    {
+      "title": "Let one action win",
+      "html": "03.html",
+      "structures": ["Putamen|left", "Globus pallidus internal|left", "Globus pallidus external|left", "Subthalamic nucleus|left", "Substantia nigra|left", "Ventral anterior nucleus|left"],
+      "pathways": ["Basal ganglia – direct pathway|left", "Basal ganglia – indirect pathway|left"]
+    },
+    {
+      "title": "Send a command all the way to muscle",
+      "html": "04.html",
+      "structures": ["Primary Motor Cortex|left", "Corticospinal tract|left", "Pons|left", "Pyramid of medulla oblongata|left"],
+      "pathways": ["Corticospinal (pyramidal) tract|left"]
+    },
+    {
+      "title": "Correct before the hand arrives",
+      "html": "05.html",
+      "structures": ["Anterior quadrangular lobule|right", "Posterior quadrangular lobule|right", "Pons|left", "Superior cerebellar peduncle|right", "Thalamus", "Primary Motor Cortex|left"],
+      "pathways": ["Cortico-ponto-cerebello-thalamo-cortical loop|left"]
+    },
+    {
+      "title": "Touch changes the plan",
+      "html": "06.html",
+      "structures": ["Medulla oblongata", "Medial lemniscus|left", "Thalamus", "Postcentral gyrus|left", "Area 2|left", "Primary Motor Cortex|left"],
+      "pathways": ["Dorsal column – medial lemniscus"]
+    },
+    {
+      "title": "Lift without slipping",
+      "html": "07.html",
+      "structures": ["Primary Motor Cortex|left", "Postcentral gyrus|left", "Ventral Area 6|left", "Anterior quadrangular lobule|right", "Posterior quadrangular lobule|right"],
+      "pathways": ["Corticospinal (pyramidal) tract|left"]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "turn-your-head",
+  "title": "Turn your head",
+  "group": "Sensing",
+  "premise": "Keep a word still while you turn your head, then follow the same motion signal into balance, vertigo and motion sickness.",
+  "steps": [
+    {
+      "title": "Your head moves; the word stays still",
+      "html": "01.html",
+      "structures": ["Vestibular nerve", "Vestibular nuclei"],
+      "pathways": []
+    },
+    {
+      "title": "Two eyes turn the other way",
+      "html": "02.html",
+      "structures": ["Vestibular nerve|left", "Vestibular nuclei|left", "Nucleus of abducens nerve|right", "Abducens nerve (VI)|right", "Nucleus of oculomotor nerve|left", "Oculomotor nerve (III)|left"],
+      "pathways": ["Vestibulo-ocular reflex|left", "Medial longitudinal fasciculus (internuclear pathway)|right"]
+    },
+    {
+      "title": "Keep the reflex calibrated",
+      "html": "03.html",
+      "structures": ["Flocculus", "Vestibular nuclei", "Olive", "Inferior cerebellar peduncle"],
+      "pathways": ["Vestibulo-cerebellar pathway", "Cerebello-vestibular output (flocculonodular lobe to vestibular nuclei)"]
+    },
+    {
+      "title": "Your feet need the same message",
+      "html": "04.html",
+      "structures": ["Vestibular nuclei", "Nodule of vermis", "Uvula of vermis", "Reticulospinal tract"],
+      "pathways": []
+    },
+    {
+      "title": "When stillness feels like spinning",
+      "html": "05.html",
+      "structures": ["Vestibular nuclei", "Nucleus of abducens nerve|right", "Nucleus of oculomotor nerve|left", "Thalamus", "Insula"],
+      "pathways": ["Vestibulo-ocular reflex|left"]
+    },
+    {
+      "title": "Why a moving car can turn your stomach",
+      "html": "06.html",
+      "structures": ["Vestibular nuclei", "Medulla oblongata", "Insula", "Vagus nerve (X)"],
+      "pathways": []
+    }
+  ]
+}
