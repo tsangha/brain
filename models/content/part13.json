@@ -1,0 +1,965 @@
+{
+ "Crus cerebri": {
+  "summary": "The crus cerebri (also called the basis pedunculi) is the thick rope of descending fibres that forms the ventral part of each cerebral peduncle. The two crura emerge from the top of the pons and diverge like a pair of legs, separated by the interpeduncular fossa, before disappearing beneath the optic tracts into the hemispheres. Each is capped dorsally by the substantia nigra, and the oculomotor nerve leaves the brainstem along its medial edge.",
+  "why": "Everything the cerebral cortex sends down to the brainstem and spinal cord travels through the crus cerebri, so a lesion smaller than a fingertip here can paralyse the whole opposite side of the body. Because the oculomotor nerve passes right beside it, midbrain strokes produce a textbook 'crossed' picture of a drooping eye on one side and weakness on the other, and because the crus lies against the edge of the tentorium, it is the structure crushed when a swollen hemisphere pushes the brain downward.",
+  "function": "The crus is a pure conduit: it contains no cell bodies, only myelinated axons descending from the internal capsule. Classical anatomy divides it into fifths. The medial fifth carries frontopontine fibres from prefrontal and premotor cortex; the middle three-fifths carry the corticospinal and corticobulbar tracts, with fibres for the face most medial, then the arm, then the leg laterally; the lateral fifth carries fibres from parietal, temporal and occipital cortex bound for the pontine nuclei. Diffusion tractography in living people broadly supports this layout, with hand fibres lying medial to leg fibres, although the boundaries are less crisp than the drawings suggest. Surprisingly, the corticospinal tract is a minority of the bundle: most of the estimated twenty million or so fibres in each crus are corticopontine axons that will end in the basilar pons and be relayed to the opposite cerebellar hemisphere. A few hundred thousand corticobulbar fibres peel off in the midbrain and pons to reach the motor nuclei of the cranial nerves, and the remainder pass through the basilar pons in scattered bundles, regroup as the medullary pyramid and cross at the pyramidal decussation. The crus is supplied by paramedian and short circumferential branches from the posterior cerebral and posterior communicating arteries, with the anterior choroidal artery reaching its lateral part.",
+  "lesion": "A stroke confined to one crus produces weakness of the opposite face, arm and leg with an extensor plantar response and, because corticobulbar fibres are involved, dysarthria. When the lesion extends medially to catch the fascicles of the oculomotor nerve as they pass through, the result is Weber syndrome: a complete third-nerve palsy on the side of the lesion (ptosis, a dilated pupil and an eye turned down and out) with hemiparesis on the other side. Series of pure midbrain infarcts show that these classical eponymous syndromes are less common than expected; the commonest pictures are gait ataxia and hemiparesis with varying degrees of ataxia, reflecting damage to corticopontine fibres and the neighbouring cerebellar outflow, and most lesions are paramedian and arise from small branches of the posterior cerebral artery. Weeks after a large capsular or hemispheric stroke, the crus on the same side shrinks and shows signal change on MRI as the severed axons degenerate; this Wallerian degeneration is a useful marker of a poor prognosis for hand recovery. The crus is also where the brain is injured when a mass in one hemisphere forces the uncus over the tentorial edge: the crus on the opposite side is pressed against the free edge, producing Kernohan's notch and a hemiparesis on the same side as the mass, a classic false localising sign. Tumours and infarcts that destroy the crus in childhood lead to atrophy of the entire descending pathway below it.",
+  "connections": {
+   "inputs": [
+    "Internal capsule",
+    "Posterior limb of internal capsule",
+    "Precentral gyrus",
+    "Postcentral gyrus",
+    "Frontal lobe",
+    "Parietal lobe",
+    "Temporal lobe",
+    "Occipital lobe"
+   ],
+   "outputs": [
+    "Basilar pons",
+    "Corticospinal tract",
+    "Corticobulbar tract",
+    "Corticopontine tract (frontal)",
+    "Corticopontine tract (parietal)",
+    "Corticopontine tract (occipital)",
+    "Pyramid of medulla oblongata"
+   ]
+  },
+  "facts": [
+   "Crus is Latin for leg; the two crura cerebri were named for the way they seem to stride out of the pons on either side of the interpeduncular fossa.",
+   "Hermann Weber described the syndrome that carries his name in 1863 in a patient with a haemorrhage into the midbrain, decades before the pathways involved were understood.",
+   "The corticospinal tract makes up only a small fraction of the crus; the great majority of its fibres are on their way to the pontine nuclei and thence to the cerebellum, which is one reason cerebellar-type clumsiness is common after midbrain strokes.",
+   "James Kernohan and Henry Woltman reported in 1929 that a hemispheric tumour could produce weakness on the same side by pushing the opposite crus against the tentorium, which had baffled surgeons who then operated on the wrong side.",
+   "The substantia nigra sits on the crus like a dark saddle, so a slice through the midbrain shows the pale crus below, the black nigra in the middle and the tegmentum above."
+  ],
+  "related": [
+   "Cerebral peduncle",
+   "Base of peduncle",
+   "Substantia nigra",
+   "Substantia nigra pars reticulata",
+   "Midbrain",
+   "Oculomotor nerve (III)",
+   "Interpeduncular fossa",
+   "Basilar pons",
+   "Corticospinal tract",
+   "Posterior cerebral artery"
+  ],
+  "refs": [
+   {
+    "title": "Pure midbrain infarction: clinical, radiologic, and pathophysiologic findings.",
+    "authors": "Kim JS, Kim J",
+    "year": 2005,
+    "pmid": "15824351"
+   },
+   {
+    "title": "Anatomic location and somatotopic arrangement of the corticospinal tract at the cerebral peduncle in the human brain.",
+    "authors": "Kwon HG et al.",
+    "year": 2011,
+    "pmid": "21903908"
+   },
+   {
+    "title": "Pure midbrain infarction: clinical syndromes, MRI, and etiologic patterns.",
+    "authors": "Bogousslavsky J et al.",
+    "year": 1994,
+    "pmid": "7969955"
+   },
+   {
+    "title": "The corticopontine projection in the rhesus monkey. Origin and principles of organization.",
+    "authors": "Brodal P",
+    "year": 1978,
+    "pmid": "96910"
+   }
+  ]
+ },
+ "Substantia nigra pars compacta": {
+  "summary": "The pars compacta is the dorsal, densely packed layer of the substantia nigra, a band of large dopamine-making neurons stuffed with the dark pigment neuromelanin that gives the whole nucleus its name. It lies between the pars reticulata below and the midbrain tegmentum above, continuous medially with the ventral tegmental area, and each side holds a few hundred thousand pigmented cells in a healthy young adult.",
+  "why": "These few hundred thousand neurons supply the striatum with the dopamine that sets the brain's readiness to move and teaches it which actions pay off. When roughly half of them have died, Parkinson's disease appears: the tremor, stiffness and slowness of one of the commonest neurodegenerative diseases are the direct consequence of losing this small cluster of cells, and levodopa works by replacing the transmitter they no longer make.",
+  "function": "Pars compacta neurons send their axons forward through the hypothalamus and internal capsule to the caudate nucleus and putamen, where each cell branches so extravagantly that a single neuron is estimated to make hundreds of thousands to over a million synapses. The projection is ordered: the ventral tier of the compacta targets the motor putamen, the dorsal tier reaches the caudate and more associative striatum, and the ventral tegmental area next door serves the nucleus accumbens and prefrontal cortex. Dopamine released in the striatum acts on two families of receptor with opposite effects, exciting the D1-bearing neurons of the direct pathway that release movement and quietening the D2-bearing neurons of the indirect pathway that suppress it, so that dopamine tilts the basal ganglia towards action. It also gates plasticity at corticostriatal synapses. The neurons fire steadily at a few spikes per second, which keeps a background tone of dopamine in the striatum, and Schultz and colleagues showed that they burst when a reward is better than predicted and fall silent when an expected reward fails to arrive: a reward prediction error that the striatum uses to learn the value of actions. Their metabolic lifestyle is unusually costly, with autonomous pacemaking driven partly by calcium channels, enormous unmyelinated axonal arbours and a cytoplasm full of oxidisable dopamine, which is now thought to explain why they are selectively vulnerable. The pars compacta receives inhibitory input from the striatum and pallidum, excitatory input from the subthalamic nucleus, pedunculopontine nucleus and cortex, and modulatory input from the raphe and the lateral habenula.",
+  "lesion": "Parkinson's disease is the disease of the pars compacta. At the time motor symptoms appear roughly half of its pigmented neurons have gone, but the loss is not uniform: the ventrolateral tier that supplies the posterior putamen is hit first and hardest, with up to nine-tenths of its cells lost, whereas normal ageing removes cells slowly and mainly from the dorsal tier. Dopamine terminals in the putamen disappear even earlier and more completely than the cell bodies, so the disease behaves as a dying-back of axons, and post-mortem studies suggest the putamen is almost devoid of dopamine fibres within a few years of diagnosis. Surviving neurons contain Lewy bodies of aggregated alpha-synuclein; in Braak's staging the compacta is involved only at stage three, after the olfactory bulb and lower brainstem, which is why loss of smell and disturbed dream sleep can precede the tremor by years. Loss of pigment is visible to the naked eye at autopsy and, in life, as loss of the neuromelanin signal and of the 'swallow-tail' sign on high-field MRI; dopamine transporter scans show the emptying of the putamen. The same cells are destroyed by MPTP, a contaminant of a synthetic opioid that produced sudden severe parkinsonism in young drug users in California in 1982 and gave research its first faithful animal model. Multiple system atrophy, progressive supranuclear palsy and corticobasal degeneration also destroy the compacta, and a unilateral lesion produces parkinsonism confined to the opposite side of the body. The treatments of Parkinson's disease bypass the nucleus rather than repair it: levodopa restores the transmitter, dopamine agonists mimic it, and deep brain stimulation of the subthalamic nucleus or internal pallidum corrects the downstream circuit; trials of transplanting dopamine neurons into the putamen continue.",
+  "connections": {
+   "inputs": [
+    "Putamen",
+    "Caudate nucleus",
+    "Nucleus accumbens",
+    "Globus pallidus external",
+    "Subthalamic nucleus",
+    "Pedunculopontine nucleus",
+    "Dorsal raphe nucleus",
+    "Habenula",
+    "Amygdaloid body",
+    "Frontal lobe"
+   ],
+   "outputs": [
+    "Putamen",
+    "Caudate nucleus",
+    "Nucleus accumbens",
+    "Globus pallidus external",
+    "Globus pallidus internal",
+    "Subthalamic nucleus",
+    "Substantia nigra pars reticulata",
+    "Amygdaloid body"
+   ]
+  },
+  "facts": [
+   "The 'black substance' is black because its neurons accumulate neuromelanin, a by-product of dopamine metabolism that builds up over a lifetime; the nucleus is pale in newborns and darkens through childhood.",
+   "Konstantin Tretiakoff linked the pallor of the substantia nigra to Parkinson's disease in his 1919 Paris thesis, forty years before Arvid Carlsson showed that dopamine was a transmitter and Oleh Hornykiewicz found it missing from parkinsonian striatum.",
+   "A single nigral dopamine neuron in the rat has an axon whose branches add up to nearly half a metre and blanket several per cent of the striatum; scaled to the human brain, each cell may be responsible for more than a million synapses, an enormous burden that may help explain its fragility.",
+   "The 'frozen addicts' of 1982 developed full-blown parkinsonism within days of injecting a home-made opioid contaminated with MPTP, which is converted in the brain to a toxin taken up selectively by dopamine neurons.",
+   "Dopamine neurons fire a brief burst when something is better than expected and pause when it is worse, a signal that turned out to match the error term in reinforcement-learning algorithms almost exactly."
+  ],
+  "related": [
+   "Substantia nigra",
+   "Substantia nigra pars reticulata",
+   "Ventral tegmental area",
+   "Putamen",
+   "Caudate nucleus",
+   "Dorsal striatum",
+   "Subthalamic nucleus",
+   "Globus pallidus internal",
+   "Crus cerebri",
+   "Midbrain tegmentum"
+  ],
+  "refs": [
+   {
+    "title": "Ageing and Parkinson's disease: substantia nigra regional selectivity.",
+    "authors": "Fearnley JM, Lees AJ",
+    "year": 1991,
+    "pmid": "1933245"
+   },
+   {
+    "title": "The substantia nigra of the human brain. II. Patterns of loss of dopamine-containing neurons in Parkinson's disease.",
+    "authors": "Damier P et al.",
+    "year": 1999,
+    "pmid": "10430830"
+   },
+   {
+    "title": "A neural substrate of prediction and reward.",
+    "authors": "Schultz W et al.",
+    "year": 1997,
+    "pmid": "9054347"
+   },
+   {
+    "title": "Disease duration and the integrity of the nigrostriatal system in Parkinson's disease.",
+    "authors": "Kordower JH et al.",
+    "year": 2013,
+    "pmid": "23884810"
+   },
+   {
+    "title": "Selective neuronal vulnerability in Parkinson disease.",
+    "authors": "Surmeier DJ et al.",
+    "year": 2017,
+    "pmid": "28104909"
+   },
+   {
+    "title": "Chronic Parkinsonism in humans due to a product of meperidine-analog synthesis.",
+    "authors": "Langston JW et al.",
+    "year": 1983,
+    "pmid": "6823561"
+   }
+  ]
+ },
+ "Basilar pons": {
+  "summary": "The basilar pons (basis pontis) is the bulging ventral half of the pons, the part visible from below with the basilar artery lying in a groove along its midline. It is a mass of pontine nuclei, some twenty million neurons by most estimates, threaded through by descending corticospinal bundles and wrapped in the transverse fibres that sweep out on each side into the middle cerebellar peduncles.",
+  "why": "The basilar pons is the bridge between the cerebral cortex and the cerebellum: it receives the largest single projection the cortex sends anywhere below the thalamus and relays it, crossed, to the cerebellar cortex, which is how the cerebellum learns what the cortex intends. It is also the site of a family of small strokes that cause pure weakness or clumsiness, and of the catastrophe of locked-in syndrome, in which a person is fully conscious but can move nothing except the eyes.",
+  "function": "Corticopontine fibres from almost the entire cerebral cortex descend through the crus cerebri and end on the pontine nuclei, whose axons cross the midline as the transverse pontine fibres, gather into the opposite middle cerebellar peduncle and become the mossy fibres of the cerebellar cortex. The projection is orderly rather than diffuse: in the monkey, motor and premotor areas terminate in the caudal and central pons, parietal and visual association areas in the lateral and rostral pons, and prefrontal areas in the medial pons, each cortical field ending in several discrete patches. Sensorimotor cortex is the heaviest contributor, but the prefrontal, posterior parietal, cingulate and parahippocampal projections described by Schmahmann and Pandya are the anatomical basis for the cerebellum's role in thought as well as movement. Pontine nuclei also receive input from the superior colliculus and from the deep cerebellar nuclei, closing a loop. The corticospinal and corticobulbar tracts do not stop but pass through the basilar pons in scattered fascicles, broken up by the nuclei and transverse fibres, before reassembling as the medullary pyramids; corticobulbar fibres to the facial and hypoglossal nuclei peel off here. The medial part of the basilar pons is fed by paramedian perforating branches of the basilar artery, the lateral part by short circumferential branches, and the surface by the long circumferential anterior inferior cerebellar and superior cerebellar arteries.",
+  "lesion": "Small infarcts in the paramedian basilar pons are the second commonest site, after the internal capsule, of the classical lacunar syndromes: pure motor hemiparesis, ataxic hemiparesis (weakness with a disproportionate cerebellar-type clumsiness of the same limbs) and the dysarthria-clumsy hand syndrome. Schmahmann's group mapped these syndromes to the basis pontis and argued that the ataxia comes from interrupting corticopontine fibres and pontine nuclei alongside the corticospinal tract. Unlike capsular lacunes, pontine infarcts often evolve over hours to days and can produce bilateral signs because the paramedian perforators from the basilar artery supply both sides. A ventral lesion that also catches the emerging fascicles of the facial nerve gives Millard-Gubler syndrome, with facial weakness on the side of the lesion and hemiparesis on the other. Occlusion of the basilar artery itself infarcts the basilar pons on both sides and produces locked-in syndrome: quadriplegia, loss of speech and of horizontal gaze and facial movement, with consciousness and vertical eye movements and blinking preserved because the tegmentum and midbrain are spared. Hypertensive haemorrhage from the paramedian perforators into the pons causes sudden coma, pinpoint reactive pupils, quadriplegia and hyperthermia, and carries a high mortality. Rapid correction of severe hyponatraemia strips myelin from the centre of the basilar pons (osmotic demyelination, formerly called central pontine myelinolysis), producing a delayed quadriparesis and pseudobulbar palsy. In children, diffuse midline glioma expands the basilar pons until it engulfs the basilar artery; in adults, multiple system atrophy destroys the pontine nuclei and transverse fibres, leaving the cross-shaped 'hot cross bun' sign on MRI.",
+  "connections": {
+   "inputs": [
+    "Crus cerebri",
+    "Corticopontine tract (frontal)",
+    "Corticopontine tract (parietal)",
+    "Corticopontine tract (occipital)",
+    "Precentral gyrus",
+    "Superior colliculus",
+    "Deep cerebellar nuclei"
+   ],
+   "outputs": [
+    "Middle cerebellar peduncle",
+    "Cerebellum",
+    "Cerebellar lobules",
+    "Corticospinal tract",
+    "Pyramid of medulla oblongata",
+    "Motor nucleus of facial nerve"
+   ]
+  },
+  "facts": [
+   "Pons is Latin for bridge; Costanzo Varolio named it in 1573 because the transverse fibres seemed to link the two cerebellar hemispheres, though in fact they carry signals from one side of the cerebral cortex to the opposite cerebellum.",
+   "Corticopontine fibres outnumber corticospinal fibres roughly twenty to one, so most of what the cortex sends down its 'motor' pathway is actually addressed to the cerebellum.",
+   "Jean-Dominique Bauby, locked in by a basilar pontine stroke in 1995, dictated the memoir The Diving Bell and the Butterfly by blinking his left eyelid as an assistant recited the alphabet.",
+   "The paramedian branches of the basilar artery are among the shortest arteries in the brain but among the most often occluded, which is why small pontine strokes are so common.",
+   "Osmotic demyelination was described in 1959 by Adams, Victor and Mancall in malnourished alcoholics, years before its cause, over-rapid correction of low sodium, was recognised."
+  ],
+  "related": [
+   "Pons",
+   "Pontine tegmentum",
+   "Middle cerebellar peduncle",
+   "Crus cerebri",
+   "Corticospinal tract",
+   "Corticopontine tract (frontal)",
+   "Cerebellum",
+   "Basilar artery",
+   "Medial pontine branches of basilar artery",
+   "Lateral pontine branches of basilar artery",
+   "Pyramid of medulla oblongata"
+  ],
+  "refs": [
+   {
+    "title": "The human basis pontis: motor syndromes and topographic organization.",
+    "authors": "Schmahmann JD et al.",
+    "year": 2004,
+    "pmid": "15128614"
+   },
+   {
+    "title": "Anatomic organization of the basilar pontine projections from prefrontal cortices in rhesus monkey.",
+    "authors": "Schmahmann JD, Pandya DN",
+    "year": 1997,
+    "pmid": "8987769"
+   },
+   {
+    "title": "The corticopontine projection in the rhesus monkey. Origin and principles of organization.",
+    "authors": "Brodal P",
+    "year": 1978,
+    "pmid": "96910"
+   },
+   {
+    "title": "Isolated infarcts of the pons.",
+    "authors": "Bassetti C et al.",
+    "year": 1996,
+    "pmid": "8559368"
+   },
+   {
+    "title": "Locked-in syndrome.",
+    "authors": "Smith E, Delargy M",
+    "year": 2005,
+    "pmid": "15718541"
+   },
+   {
+    "title": "Lacunar strokes and infarcts: a review.",
+    "authors": "Fisher CM",
+    "year": 1982,
+    "pmid": "7048128"
+   }
+  ]
+ },
+ "Cerebellar lobules": {
+  "summary": "This group gathers the ten lobular divisions of the cerebellar hemispheres as drawn in the SUIT probabilistic atlas: lobules I–IV (combined), V, VI, Crus I, Crus II, VIIb, VIIIa, VIIIb, IX and X, each present on the left and right. They are the folded cortex of the cerebellum sliced by its transverse fissures, numbered from front to back in Larsell's Roman-numeral scheme; the midline strips of the same lobules are collected separately under 'Cerebellar vermis'.",
+  "why": "The cerebellar cortex looks the same everywhere under the microscope, so the only way to say which part does what is by lobule. Motor control, eye movements, language, working memory and emotion each map to different lobules, and stroke, tumour and degeneration pick them off selectively: an anterior-lobe lesion makes a limb clumsy, a Crus I/II lesion muddles planning and mood, and a lobule X lesion sets the eyes drifting. The lobular map is the coordinate system for every modern cerebellar imaging study.",
+  "function": "Two deep fissures divide the cortex into three lobes. Lobules I–V lie above the primary fissure and form the anterior lobe; lobules VI–IX form the posterior lobe; lobule X (the flocculus in the hemisphere and the nodulus in the vermis) forms the flocculonodular lobe below the posterolateral fissure. In humans the hemispheric part of lobule VII has expanded enormously and is split into Crus I, Crus II and VIIb, and lobule VIII into VIIIa and VIIIb. Functionally the lobules sort into three systems. The anterior lobe (I–V, spilling into VI) and lobule VIII are sensorimotor: each holds a map of the body, an inverted one in the anterior lobe with the hand near the V/VI border and an upright second map in VIII, fed by spinocerebellar and pontine mossy fibres and returning output through the interposed and dentate nuclei to the red nucleus, thalamus and motor cortex. Lobules VI, VII (Crus I, Crus II, VIIb) and part of IX are cognitive and limbic: resting-state and task imaging show that Crus I and II link with the prefrontal, parietal and temporal cortex of the frontoparietal control and default-mode networks and are active in working memory, language and social reasoning, while lobule VI and VIIb carry attention and eye-movement functions. Lobule X, with the adjoining lobule IX, is vestibular: it receives primary and secondary vestibular fibres and projects straight to the vestibular nuclei to stabilise gaze and posture and to calibrate the vestibulo-ocular reflex. Task-based mapping shows that functional boundaries only loosely respect the fissures, so the lobules are landmarks rather than modules. The superior cerebellar artery supplies the anterior lobe and the upper face of the posterior lobe (VI and the upper part of Crus I), the posterior inferior cerebellar artery supplies the inferior face (Crus II, VIIb, VIII, IX and the tonsils), and the anterior inferior cerebellar artery supplies the flocculus and the region round the middle cerebellar peduncle.",
+  "lesion": "Lesions are localised by lobule. Damage to the anterior lobe and lobule VIII causes the cerebellar motor syndrome on the same side: limb ataxia with dysmetria, intention tremor, dysdiadochokinesia and hypotonia, and, when the anterior vermis is included, a wide-based gait; alcohol-related degeneration selectively destroys the anterior superior lobules. Damage restricted to the posterior lobe, particularly Crus I, Crus II and VIIb, spares coordination but produces the cerebellar cognitive affective syndrome: impaired executive function and planning, visuospatial disorganisation, difficulty with word finding and grammar, and blunted or disinhibited emotion. Flocculus and paraflocculus (lobule X) lesions impair smooth pursuit, cause gaze-evoked and downbeat nystagmus and prevent adaptation of the vestibulo-ocular reflex. Infarction in the posterior inferior cerebellar artery territory presents with vertigo, vomiting, ipsilateral limb ataxia and a tendency to fall towards the lesion, and swelling of the inferior lobules can crush the medulla or plug the fourth ventricle within a day; superior cerebellar artery infarcts more often give limb ataxia and dysarthria. The hemispheric part of lobule IX forms the tonsils, which herniate through the foramen magnum in raised intracranial pressure and in Chiari malformation. Pilocytic astrocytoma in children and metastases in adults favour the hemispheric lobules, and the spinocerebellar ataxias and multiple system atrophy shrink them diffusely.",
+  "connections": {
+   "inputs": [
+    "Middle cerebellar peduncle",
+    "Inferior cerebellar peduncle",
+    "Basilar pons",
+    "Inferior olivary nucleus",
+    "Vestibular nuclei",
+    "Vestibular nerve",
+    "Spinal cord"
+   ],
+   "outputs": [
+    "Deep cerebellar nuclei",
+    "Dentate nucleus",
+    "Interposed nucleus",
+    "Fastigial nucleus",
+    "Vestibular nuclei"
+   ]
+  },
+  "facts": [
+   "Olof Larsell introduced the Roman numerals I to X in the 1950s to replace a thicket of Latin names (lingula, culmen, declive, folium, tuber, pyramis, uvula, nodulus) that had been applied inconsistently across species.",
+   "Lobule VII is so enlarged in humans that Crus I and Crus II are the largest lobules of the hemisphere and together account for a large share of the cerebellar cortex, mirroring the expansion of the prefrontal and parietal cortex they talk to.",
+   "The cerebellum contains two complete maps of the body, one in the anterior lobe and one in lobule VIII, a fact first shown by Snider and Stowell in 1944 and reconfirmed with functional MRI.",
+   "The flocculus is one of the few places where a single form of learning, adaptation of the vestibulo-ocular reflex, can be traced from a lesion to a synapse: without it, the eyes never relearn to counter-rotate correctly after a change of spectacles.",
+   "The lobule meshes here come from the SUIT atlas, built by averaging manually traced cerebellums; lobules I to IV are merged because they are thin and hard to separate on MRI."
+  ],
+  "related": [
+   "Cerebellar lobules I–IV",
+   "Cerebellar lobule V",
+   "Cerebellar lobule VI",
+   "Cerebellar Crus I",
+   "Cerebellar Crus II",
+   "Cerebellar lobule VIIb",
+   "Cerebellar lobule VIIIa",
+   "Cerebellar lobule VIIIb",
+   "Cerebellar lobule IX",
+   "Cerebellar lobule X",
+   "Cerebellar vermis",
+   "Deep cerebellar nuclei",
+   "Cerebellum",
+   "Cerebellar peduncles"
+  ],
+  "refs": [
+   {
+    "title": "A probabilistic MR atlas of the human cerebellum.",
+    "authors": "Diedrichsen J et al.",
+    "year": 2009,
+    "pmid": "19457380"
+   },
+   {
+    "title": "Three-dimensional MRI atlas of the human cerebellum in proportional stereotaxic space.",
+    "authors": "Schmahmann JD et al.",
+    "year": 1999,
+    "pmid": "10458940"
+   },
+   {
+    "title": "Functional topography in the human cerebellum: a meta-analysis of neuroimaging studies.",
+    "authors": "Stoodley CJ, Schmahmann JD",
+    "year": 2009,
+    "pmid": "18835452"
+   },
+   {
+    "title": "The organization of the human cerebellum estimated by intrinsic functional connectivity.",
+    "authors": "Buckner RL et al.",
+    "year": 2011,
+    "pmid": "21795627"
+   },
+   {
+    "title": "Functional boundaries in the human cerebellum revealed by a multi-domain task battery.",
+    "authors": "King M et al.",
+    "year": 2019,
+    "pmid": "31285616"
+   },
+   {
+    "title": "The spectrum of cerebellar infarctions.",
+    "authors": "Amarenco P",
+    "year": 1991,
+    "pmid": "2067660"
+   }
+  ]
+ },
+ "Cerebellar vermis": {
+  "summary": "The vermis is the narrow midline ridge of cerebellar cortex, the 'worm' that joins the two hemispheres and is continuous with them across each lobule. This group holds its posterior segments as separated in the SUIT atlas: vermis VI, Crus I, Crus II, VIIb, VIIIa, VIIIb, IX and X. The anterior vermis (lobules I–V) is not a separate mesh in this model; it is contained within the hemispheric lobule I–IV and V meshes, following the atlas.",
+  "why": "The vermis is the cerebellum's centre for the body's midline: standing, walking, sitting upright and keeping the eyes on target. It is the part most often damaged by alcohol and by the childhood tumour medulloblastoma, and the posterior vermis is the part of the cerebellum most closely tied to emotion, so vermis damage in a child can leave gait, speech and behaviour all disturbed.",
+  "function": "The vermis and the fastigial nucleus beneath it form the medial zone of the cerebellum, and together with the flocculonodular lobe they run the medial motor systems that control posture, locomotion and gaze. Its mossy-fibre inputs come from the spinocerebellar tracts carrying limb and trunk proprioception, from the vestibular nerve and nuclei, from the reticular formation and, less heavily than in the hemispheres, from the pontine nuclei; its climbing fibres come from the medial accessory olive. Purkinje cells of the vermis inhibit the fastigial nucleus, which projects to the vestibular nuclei and reticular formation on both sides and, via the thalamus, to the motor cortex, so that the vermis adjusts the vestibulospinal and reticulospinal drive to the axial and proximal muscles. Individual segments have their own jobs. Vermis VI and VII, the 'oculomotor vermis', calibrate saccade amplitude and smooth pursuit through the fastigial oculomotor region; lesions leave saccades over- or under-shooting and unable to adapt. Vermis VIII shares the second body map with the hemispheric lobule VIII. Vermis IX (the uvula) and X (the nodulus) belong with the flocculus to the vestibulocerebellum, processing head motion and gravity and setting the time constant of the velocity-storage mechanism that prolongs vestibular responses. The posterior vermis is also densely connected with limbic and paralimbic structures and has been called the 'limbic cerebellum'. The superior vermis is supplied by the superior cerebellar artery and the inferior vermis by the medial branch of the posterior inferior cerebellar artery.",
+  "lesion": "Midline cerebellar damage produces truncal and gait ataxia with relatively spared limbs: patients stand and walk with a wide base, sway and fall while sitting unsupported, and may show titubation, a rhythmic nodding of the head and trunk; tests of arm coordination can be almost normal. Chronic alcohol misuse produces exactly this picture by destroying the Purkinje cells of the anterior superior vermis, a form of degeneration common at autopsy in heavy drinkers and probably compounded by thiamine deficiency; the gait ataxia is often the only sign and the arms are spared. Studies of patients with focal cerebellar lesions show that gait and its adaptation depend particularly on the vermis and intermediate zone. Oculomotor vermis lesions cause saccadic dysmetria, and nodulus and uvula lesions cause periodic alternating nystagmus and abnormally prolonged vestibular responses. Medulloblastoma, the commonest malignant brain tumour of childhood, typically arises in the vermis and roof of the fourth ventricle, and roughly a quarter of children develop cerebellar mutism syndrome after its removal: a day or two after surgery they stop speaking, become irritable and hypotonic, and recover speech only slowly, often with lasting ataxia and cognitive difficulty. The syndrome is attributed to injury of the vermis and of the dentate nuclei and their outflow on both sides. Posterior vermis damage in adults contributes the affective component of the cerebellar cognitive affective syndrome. Congenital hypoplasia or absence of the vermis defines Dandy-Walker malformation and Joubert syndrome, the latter producing the 'molar tooth' sign on MRI and a mixture of ataxia, breathing abnormalities and eye-movement disorder.",
+  "connections": {
+   "inputs": [
+    "Inferior cerebellar peduncle",
+    "Middle cerebellar peduncle",
+    "Vestibular nuclei",
+    "Vestibular nerve",
+    "Inferior olivary nucleus",
+    "Spinal cord",
+    "Basilar pons"
+   ],
+   "outputs": [
+    "Fastigial nucleus",
+    "Vestibular nuclei",
+    "Reticulospinal tract",
+    "Cerebellar vermis fibres"
+   ]
+  },
+  "facts": [
+   "Vermis is Latin for worm; the name describes the segmented ridge seen when the cerebellum is viewed from above, and its parts were once named for their shapes: the pyramid, the uvula (little grape) and the nodulus.",
+   "The vermis is phylogenetically the oldest part of the cerebellum: fish and amphibians have little else, and the hemispheres appear only as the forelimbs and then the cortex expand.",
+   "Alcoholic cerebellar degeneration was described in detail by Victor, Adams and Mancall in 1959 and has been found in a substantial minority of heavy drinkers examined at autopsy, many of whom had no recognised symptoms in life.",
+   "The 'oculomotor vermis' adjusts saccades so precisely that after a lesion a monkey's eyes keep missing a target by a fixed proportion and never learn to correct, a demonstration that the cerebellum stores the calibration rather than the command.",
+   "Cerebellar mutism after tumour surgery was described only in 1985, though it must have occurred for as long as children have had posterior fossa operations."
+  ],
+  "related": [
+   "Cerebellar vermis VI",
+   "Cerebellar vermis Crus I",
+   "Cerebellar vermis Crus II",
+   "Cerebellar vermis VIIb",
+   "Cerebellar vermis VIIIa",
+   "Cerebellar vermis VIIIb",
+   "Cerebellar vermis IX",
+   "Cerebellar vermis X",
+   "Cerebellar vermis fibres",
+   "Cerebellar lobules",
+   "Fastigial nucleus",
+   "Cerebellum",
+   "Vestibular nuclei"
+  ],
+  "refs": [
+   {
+    "title": "The prevalence of alcoholic cerebellar atrophy. A morphometric and histological study of an autopsy material.",
+    "authors": "Torvik A, Torp S",
+    "year": 1986,
+    "pmid": "3746340"
+   },
+   {
+    "title": "The influence of focal cerebellar lesions on the control and adaptation of gait.",
+    "authors": "Ilg W et al.",
+    "year": 2008,
+    "pmid": "18835866"
+   },
+   {
+    "title": "Effects of lesions of the oculomotor vermis on eye movements in primate: saccades.",
+    "authors": "Takagi M et al.",
+    "year": 1998,
+    "pmid": "9772249"
+   },
+   {
+    "title": "Incidence and severity of postoperative cerebellar mutism syndrome in children with medulloblastoma: a prospective study by the Children's Oncology Group.",
+    "authors": "Robertson PL et al.",
+    "year": 2006,
+    "pmid": "17184075"
+   },
+   {
+    "title": "The neuropsychiatry of the cerebellum - insights from the clinic.",
+    "authors": "Schmahmann JD et al.",
+    "year": 2007,
+    "pmid": "17786822"
+   },
+   {
+    "title": "A probabilistic MR atlas of the human cerebellum.",
+    "authors": "Diedrichsen J et al.",
+    "year": 2009,
+    "pmid": "19457380"
+   }
+  ]
+ },
+ "Deep cerebellar nuclei": {
+  "summary": "The deep cerebellar nuclei are the clusters of grey matter buried in the white matter core of the cerebellum above the roof of the fourth ventricle. From the midline outward each side has the fastigial nucleus, the interposed nucleus (the globose and emboliform nuclei of older texts) and the large, crinkled dentate nucleus; the three appear here as separate meshes drawn from the Julich-Brain cytoarchitectonic maps.",
+  "why": "Almost every signal that leaves the cerebellum passes through these nuclei. The cerebellar cortex has no direct line to the rest of the brain: its Purkinje cells simply inhibit the deep nuclei, and it is the nuclei that speak to the thalamus, red nucleus, vestibular nuclei and brainstem. A lesion of a nucleus therefore does what a lesion of a whole region of cortex would do, and the dentate in particular is the origin of the pathway whose interruption causes the disabling tremor and mutism seen after cerebellar strokes and surgery.",
+  "function": "The nuclei are organised in three parallel channels that match the cortex above them. The fastigial nucleus receives the vermis and vestibulocerebellum and projects, largely crossed through the uncinate fasciculus and uncrossed through the inferior cerebellar peduncle, to the vestibular nuclei and reticular formation, with a smaller ascending projection to the thalamus; it governs posture, balance, gait, saccades (from its caudal oculomotor region) and, from its rostral part, cardiovascular and other autonomic adjustments. The interposed nucleus receives the paravermal cortex and projects through the superior cerebellar peduncle to the magnocellular red nucleus and the ventral lateral thalamus, correcting limb movements as they unfold. The dentate nucleus, a folded sheet of large neurons, receives the lateral hemispheres and projects through the superior cerebellar peduncle, which crosses in the midbrain, to the parvocellular red nucleus and the ventral lateral and intralaminar thalamus and thence to the motor, premotor, prefrontal and posterior parietal cortex. Strick's tracing studies in the monkey showed that the dentate has a dorsal motor part connected with motor and premotor cortex and a ventral non-motor part connected with prefrontal and parietal cortex, an arrangement since reproduced with high-resolution diffusion imaging in humans. All three nuclei receive excitatory collaterals from the same mossy and climbing fibres that reach the cortex, so their output reflects a balance between direct excitation and Purkinje inhibition, and all send GABAergic feedback to the inferior olive that regulates the climbing-fibre teaching signal. The nuclei are supplied mainly by branches of the superior cerebellar artery, with the posterior inferior cerebellar artery contributing to the fastigial region.",
+  "lesion": "Damage to the dentate nucleus or its outflow in the superior cerebellar peduncle produces the full hemispheric cerebellar syndrome on the same side, with intention tremor, dysmetria and dysarthria; when the lesion also involves the red nucleus or the decussation in the midbrain, a coarse, slow tremor present at rest and wild on action (Holmes tremor) appears. Bilateral injury to the dentate nuclei and the proximal dentatothalamocortical tract during removal of a midline tumour is the best-supported cause of cerebellar mutism syndrome in children. Fastigial lesions produce severe truncal ataxia and inaccurate saccades, and experimental fastigial damage disturbs blood pressure control. The dentate has a large clinical footprint on MRI because its neurons accumulate metals: iron deposition in Friedreich's ataxia, where the dentate is the most severely affected nucleus in the brain and its atrophy tracks disability; calcification in Fahr's disease; and retained gadolinium after repeated doses of linear contrast agents, which is why the dentate glows on unenhanced scans of some heavily imaged patients. Symmetrical dentate signal change is characteristic of metronidazole toxicity, cerebrotendinous xanthomatosis and some mitochondrial diseases. Because the dentate drives the motor cortex, stimulating it is being trialled to promote recovery after stroke.",
+  "connections": {
+   "inputs": [
+    "Cerebellar lobules",
+    "Cerebellar vermis",
+    "Inferior olivary nucleus",
+    "Basilar pons",
+    "Vestibular nuclei",
+    "Inferior cerebellar peduncle",
+    "Middle cerebellar peduncle"
+   ],
+   "outputs": [
+    "Superior cerebellar peduncle",
+    "Dentatorubrothalamic tract",
+    "Red nucleus",
+    "Ventral lateral thalamic nucleus",
+    "Vestibular nuclei",
+    "Inferior olivary nucleus",
+    "Reticulospinal tract"
+   ]
+  },
+  "facts": [
+   "Dentate means toothed: cut across, the nucleus is a thin ribbon of grey matter folded so elaborately that it looks like a serrated purse, an arrangement that gives it a large surface for the Purkinje axons that end on it.",
+   "The dentate is proportionally far larger in humans than in monkeys, and most of that growth is in the ventral, non-motor part that talks to the prefrontal cortex.",
+   "Fastigium is Latin for the ridge of a roof; the fastigial nucleus sits at the peak of the fourth ventricle's tent-shaped roof.",
+   "Because the superior cerebellar peduncle crosses in the midbrain and the corticospinal tract crosses again in the medulla, a dentate lesion produces clumsiness on the same side of the body as the lesion.",
+   "Gadolinium retained in the dentate nucleus after repeated MRI contrast injections was discovered in 2014 and led regulators to restrict the linear contrast agents responsible."
+  ],
+  "related": [
+   "Dentate nucleus",
+   "Interposed nucleus",
+   "Fastigial nucleus",
+   "Superior cerebellar peduncle",
+   "Dentatorubrothalamic tract",
+   "Red nucleus",
+   "Ventral lateral thalamic nucleus",
+   "Cerebellar lobules",
+   "Cerebellar vermis",
+   "Cerebellum",
+   "Inferior olivary nucleus"
+  ],
+  "refs": [
+   {
+    "title": "An unfolded map of the cerebellar dentate nucleus and its projections to the cerebral cortex.",
+    "authors": "Dum RP, Strick PL",
+    "year": 2003,
+    "pmid": "12522208"
+   },
+   {
+    "title": "Human cerebellar sub-millimeter diffusion imaging reveals the motor and non-motor topography of the dentate nucleus.",
+    "authors": "Steele CJ et al.",
+    "year": 2017,
+    "pmid": "27600851"
+   },
+   {
+    "title": "Cerebellar fastigial nucleus: from anatomic construction to physiological functions.",
+    "authors": "Zhang XY et al.",
+    "year": 2016,
+    "pmid": "27144010"
+   },
+   {
+    "title": "Cytoarchitectonic mapping of the human brain cerebellar nuclei in stereotaxic space and delineation of their co-activation patterns.",
+    "authors": "Tellmann S et al.",
+    "year": 2015,
+    "pmid": "26029057"
+   },
+   {
+    "title": "Proximal dentatothalamocortical tract involvement in posterior fossa syndrome.",
+    "authors": "Morris EB et al.",
+    "year": 2009,
+    "pmid": "19805491"
+   },
+   {
+    "title": "Cerebellar deep brain stimulation for chronic post-stroke motor rehabilitation: a phase I trial.",
+    "authors": "Baker KB et al.",
+    "year": 2023,
+    "pmid": "37580534"
+   }
+  ]
+ },
+ "Olfactory structures": {
+  "summary": "This group collects the first stages of the smell pathway on the underside of the frontal lobe: the olfactory bulb, where the nerve fibres from the nose make their first synapse; the olfactory tract, which runs backward from the bulb along the olfactory sulcus; and the anterior olfactory nucleus, the scattered cells within the bulb and tract that form the pathway's first processing station. All are outgrowths of the forebrain rather than peripheral nerve, and all three are present on each side.",
+  "why": "Smell is the one sense that reaches the cortex without passing through the thalamus, and these structures are the whole of its entry route. They are also unusually exposed to injury and disease: the bulb is sheared in head injuries, crushed by frontal tumours, invaded by viruses through the nose, and it is one of the first places in the brain where the pathology of Parkinson's and Alzheimer's disease appears, which is why loss of smell can precede those diseases by years.",
+  "function": "Some six million olfactory receptor neurons in the roof of the nose each express one of about four hundred odorant-receptor genes, and their unmyelinated axons pass through the cribriform plate to the olfactory bulb, where those sharing a receptor converge on one or a few glomeruli. There they excite the mitral and tufted cells, whose activity is sharpened by periglomerular and granule interneurons and modulated by centrifugal fibres from the anterior olfactory nucleus, the basal forebrain and the brainstem. Mitral and tufted axons form the olfactory tract, which runs back beneath the gyrus rectus and splits at the olfactory trigone into the lateral olfactory stria to the piriform cortex, olfactory tubercle, cortical amygdala and entorhinal cortex, and a smaller medial stria to the septal region. The anterior olfactory nucleus receives collaterals along the way, sends fibres through the anterior commissure to the opposite bulb, and feeds back to the bulb to shape its output; it is the bulb's first relay and its principal source of feedback. Primary olfactory cortex is three-layered paleocortex, and its links to the amygdala, hippocampus and orbitofrontal cortex explain the peculiar immediacy of odour-evoked emotion and memory. Odour quality is thought to be encoded not in single bulb outputs but in patterns across the piriform cortex, which learns to treat a mixture as a single 'odour object'. Retronasal smell from food in the mouth supplies most of what we call flavour. The bulb and tract are supplied by small branches of the anterior cerebral artery and by the anterior ethmoidal branch of the ophthalmic artery.",
+  "lesion": "Damage anywhere along the pathway causes loss of smell (anosmia) or reduction (hyposmia) on that side, but because the two sides are rarely compared, patients usually notice a loss only when both are affected, and they often report it as loss of taste. Head injury is a classic cause: a blow to the back of the head shears the olfactory nerve filaments where they pass through the cribriform plate and may bruise the bulbs against the anterior fossa floor. Olfactory groove meningiomas grow slowly beneath the frontal lobes, producing unilateral then bilateral anosmia, personality change and, in the classic Foster Kennedy syndrome, optic atrophy on the side of the tumour with papilloedema on the other. Viral infections damage the olfactory epithelium and bulb; in COVID-19 the virus infects the supporting cells of the epithelium rather than the neurons themselves, which explains the abrupt anosmia and its usual recovery, though a minority are left with persistent loss or distorted smell. In Parkinson's disease hyposmia affects the great majority of patients and often precedes motor symptoms by years; Braak's staging places the first alpha-synuclein deposits in the olfactory bulb and anterior olfactory nucleus, and tau pathology appears early in the same region in Alzheimer's disease. In Kallmann syndrome the bulbs fail to form and the hormone-releasing neurons that normally migrate along the olfactory axons never reach the hypothalamus, so anosmia is paired with absent puberty. Olfactory hallucinations, typically of burning or something unpleasant, arise from seizures in the medial temporal lobe rather than from the bulb.",
+  "connections": {
+   "inputs": [
+    "Olfactory nerve (I)",
+    "Anterior commissure",
+    "Basal forebrain",
+    "Locus coeruleus",
+    "Dorsal raphe nucleus"
+   ],
+   "outputs": [
+    "Piriform Cortex",
+    "Olfactory tubercle",
+    "Entorhinal cortex",
+    "Amygdaloid body",
+    "Septal nuclei",
+    "Anterior commissure",
+    "Orbital gyri"
+   ]
+  },
+  "facts": [
+   "The olfactory bulb and tract are part of the brain, not a nerve: the true olfactory nerves are the tiny bundles of receptor axons threading the cribriform plate, which is why the 'first cranial nerve' is invisible on a dissected brain.",
+   "Olfactory receptor neurons are replaced throughout life from stem cells in the nose, one of the few places in the adult nervous system where neurons are routinely born, but carbon-dating of human olfactory bulb neurons shows that the bulb itself adds almost none.",
+   "Humans have around four hundred working odorant-receptor genes, a large family even after losing hundreds to mutation during primate evolution, and can discriminate a vast number of odours despite the modest size of the bulb.",
+   "The olfactory tract lies in the olfactory sulcus on the underside of the frontal lobe and is easily torn during dissection, which is why so many museum brains lack it.",
+   "Loss of smell in older adults predicts mortality and later dementia better than several conventional risk factors, probably because it reflects early degenerative change in the bulb and its targets."
+  ],
+  "related": [
+   "Olfactory bulb",
+   "Olfactory tract",
+   "Anterior olfactory nucleus",
+   "Olfactory nerve (I)",
+   "Olfactory tubercle",
+   "Piriform Cortex",
+   "Medial orbital sulcus (olfactory sulcus)",
+   "Gyrus rectus (straight gyrus)",
+   "Entorhinal cortex",
+   "Anterior commissure",
+   "Amygdaloid body"
+  ],
+  "refs": [
+   {
+    "title": "Central mechanisms of odour object perception.",
+    "authors": "Gottfried JA",
+    "year": 2010,
+    "pmid": "20700142"
+   },
+   {
+    "title": "Humans as an animal model for systems-level organization of olfaction.",
+    "authors": "Zelano C, Sobel N",
+    "year": 2005,
+    "pmid": "16269361"
+   },
+   {
+    "title": "Olfactory dysfunction in Parkinson disease.",
+    "authors": "Doty RL",
+    "year": 2012,
+    "pmid": "22584158"
+   },
+   {
+    "title": "Staging of brain pathology related to sporadic Parkinson's disease.",
+    "authors": "Braak H et al.",
+    "year": 2003,
+    "pmid": "12498954"
+   },
+   {
+    "title": "Non-neuronal expression of SARS-CoV-2 entry genes in the olfactory system suggests mechanisms underlying COVID-19-associated anosmia.",
+    "authors": "Brann DH et al.",
+    "year": 2020,
+    "pmid": "32937591"
+   },
+   {
+    "title": "The age of olfactory bulb neurons in humans.",
+    "authors": "Bergmann O et al.",
+    "year": 2012,
+    "pmid": "22632721"
+   },
+   {
+    "title": "Olfactory groove meningiomas: clinical outcome and recurrence rates after tumor removal through the frontolateral and bifrontal approach.",
+    "authors": "Nakamura M et al.",
+    "year": 2007,
+    "pmid": "17460519"
+   }
+  ]
+ },
+ "Corona radiata": {
+  "summary": "The corona radiata, the 'radiating crown', is the fan of white matter that spreads from the top of the internal capsule to every part of the cerebral cortex. This group holds the three segments of the JHU white-matter atlas on each side: the anterior corona radiata beneath the frontal lobe, the superior corona radiata under the motor and sensory cortex above the body of the lateral ventricle, and the posterior corona radiata beneath the parietal and occipital lobes.",
+  "why": "Every projection fibre between cortex and the rest of the nervous system passes through this fan, so it is where the descending motor fibres from a whole hemisphere are gathered close enough together for a small lesion to cause a large deficit. It is also the brain's most vulnerable white matter to the small-vessel disease of ageing, high blood pressure and diabetes: the bright spots and patches seen on the scans of most people over seventy live here.",
+  "function": "The corona radiata is a passage rather than a processor. Descending through it are the corticospinal, corticobulbar, corticopontine, corticostriatal and corticothalamic fibres from the entire cortex; ascending through it are the thalamic radiations that carry sensation, cerebellar and basal ganglia output, and the anterior thalamic projection to the prefrontal cortex. The fibres remain roughly organised by their cortical origin: the anterior segment carries the frontal connections with the mediodorsal and anterior thalamic nuclei and the frontopontine fibres, the superior segment carries the motor and sensory projections of the pre- and postcentral gyri, with fibres for the face lateral and the leg medial as they descend from the paracentral lobule, and the posterior segment carries parietal and occipital projections and the upper part of the thalamic radiation to those lobes. The fan is not pure: fibres of the corpus callosum cross it at right angles on their way to the opposite hemisphere, and the association bundles of the superior longitudinal fasciculus run through its lateral part, which is why diffusion imaging in this region is dominated by crossing fibres and why atlas labels here mark territories rather than single tracts. Blood arrives from two directions and meets in the middle: long medullary arteries penetrate from the cortical branches of the middle and anterior cerebral arteries above, and the lenticulostriate arteries reach its lowest part from below. The zone where they meet, the internal border zone, has the poorest reserve of any white matter in the hemisphere.",
+  "lesion": "Small infarcts of the corona radiata are among the classic lacunar strokes: a pure motor hemiparesis of face, arm and leg without sensory or cortical signs, or a purely motor weakness of the hand, and the outcome depends on how much of the corticospinal tract passing through is spared, which diffusion tractography can now estimate. A row of small infarcts strung along the corona radiata like beads is the signature of internal border-zone ischaemia from a tight carotid stenosis with a drop in blood pressure. Large hypertensive haemorrhages in the putamen spread upward into the corona radiata and account for the dense hemiplegia those bleeds produce. The diffuse white-matter changes of cerebral small vessel disease, seen on MRI as confluent hyperintensities in the corona radiata and around the ventricles, are associated with slowed thinking, gait disturbance, urinary urgency and a stepwise course to vascular dementia. Multiple sclerosis plaques cluster in the periventricular corona radiata as ovoid lesions perpendicular to the ventricles, diffuse axonal injury shears its fibres in high-speed trauma, and after a cortical or capsular stroke the affected fibres in the corona radiata degenerate and shrink over months.",
+  "connections": {
+   "inputs": [
+    "Internal capsule",
+    "Anterior thalamic radiation",
+    "Superior thalamic radiation",
+    "Posterior thalamic radiation",
+    "Thalamus",
+    "Frontal lobe",
+    "Parietal lobe",
+    "Precentral gyrus",
+    "Postcentral gyrus"
+   ],
+   "outputs": [
+    "Internal capsule",
+    "Corticospinal tract",
+    "Corticobulbar tract",
+    "Corticopontine tract (frontal)",
+    "Corticopontine tract (parietal)",
+    "Precentral gyrus",
+    "Postcentral gyrus",
+    "Frontal lobe",
+    "Parietal lobe",
+    "Occipital lobe"
+   ]
+  },
+  "facts": [
+   "Johann Christian Reil, the physician who coined the word psychiatry, described the fibre fan in 1809 and called it the Stabkranz, 'wreath of rods'; corona radiata is its Latin rendering.",
+   "The region where the corona radiata merges with the association and callosal fibres above the ventricles is the centrum semiovale, the 'half-oval centre', the largest continuous mass of white matter in the brain.",
+   "In the Framingham and Rotterdam ageing studies, some degree of white-matter change in the corona radiata and adjacent white matter was found in the great majority of people in their seventies and eighties, most of whom had no symptoms.",
+   "The three segments in this model are territories from the JHU diffusion atlas of Mori and colleagues, defined by hand on averaged tensor images; they are labels of where fibres are rather than of which tract they belong to.",
+   "Because callosal, projection and association fibres cross here, the corona radiata was for years the classic example used to show why simple diffusion tensor imaging fails and why crossing-fibre methods were needed."
+  ],
+  "related": [
+   "Anterior corona radiata",
+   "Superior corona radiata",
+   "Posterior corona radiata",
+   "Internal capsule",
+   "Corticospinal tract",
+   "Corticobulbar tract",
+   "Anterior thalamic radiation",
+   "Superior thalamic radiation",
+   "Posterior thalamic radiation",
+   "Corpus callosum",
+   "Middle cerebral artery (M1-segment)"
+  ],
+  "refs": [
+   {
+    "title": "Stereotaxic white matter atlas based on diffusion tensor imaging in an ICBM template.",
+    "authors": "Mori S et al.",
+    "year": 2008,
+    "pmid": "18255316"
+   },
+   {
+    "title": "Tract probability maps in stereotaxic spaces: analyses of white matter anatomy and tract-specific quantification.",
+    "authors": "Hua K et al.",
+    "year": 2008,
+    "pmid": "17931890"
+   },
+   {
+    "title": "A diffusion tensor imaging tractography atlas for virtual in vivo dissections.",
+    "authors": "Catani M, Thiebaut de Schotten M",
+    "year": 2008,
+    "pmid": "18619589"
+   },
+   {
+    "title": "Lacunar strokes and infarcts: a review.",
+    "authors": "Fisher CM",
+    "year": 1982,
+    "pmid": "7048128"
+   },
+   {
+    "title": "Cerebral small vessel disease: from pathogenesis and clinical characteristics to therapeutic challenges.",
+    "authors": "Pantoni L",
+    "year": 2010,
+    "pmid": "20610345"
+   },
+   {
+    "title": "The corticospinal tract from the viewpoint of brain rehabilitation.",
+    "authors": "Jang SH",
+    "year": 2014,
+    "pmid": "24531325"
+   },
+   {
+    "title": "Striatocapsular haemorrhage.",
+    "authors": "Chung CS et al.",
+    "year": 2000,
+    "pmid": "10960049"
+   }
+  ]
+ },
+ "Internal capsule": {
+  "summary": "The internal capsule is the dense sheet of white matter, bent like a boomerang on horizontal section, that runs between the caudate nucleus and thalamus on its inner side and the lentiform nucleus on its outer side. It is the neck of the funnel through which the corona radiata narrows on its way to the cerebral peduncle. This group holds the three parts labelled in the JHU atlas on each side: the anterior limb, the posterior limb and the retrolenticular part; the genu at the bend is absorbed into the two limb meshes, and the sublenticular part beneath the lentiform nucleus is not delineated.",
+  "why": "The internal capsule is the place where a stroke the size of a pea can paralyse half the body. Nearly all the cortex's descending motor fibres and all its ascending sensory fibres pass through a few square centimetres here, fed by small perforating arteries that are the classic victims of high blood pressure, so lacunar infarcts and hypertensive haemorrhages of the capsule are among the commonest causes of hemiplegia.",
+  "function": "Each part carries a different set of connections. The anterior limb, between the head of the caudate and the lentiform nucleus, carries the anterior thalamic radiation linking the mediodorsal and anterior thalamic nuclei with the prefrontal and cingulate cortex, plus frontopontine fibres and prefrontal fibres to the striatum; its fibres are stacked so that ventral parts connect orbitofrontal and ventromedial cortex and dorsal parts connect the dorsolateral prefrontal cortex, which is why lesions and stimulation at different heights have different psychiatric effects. The genu carries corticobulbar fibres for the face and tongue. The posterior limb, between the thalamus and the lentiform nucleus, carries the corticospinal tract, corticorubral and corticopontine fibres, and the superior thalamic radiation bringing touch, position and pain from the ventral posterior nuclei to the postcentral gyrus. Textbooks long placed the corticospinal fibres in the front of the posterior limb, but dissection and diffusion tractography have moved them to its posterior half, arranged face, arm, then leg from front to back. The retrolenticular part, behind the lentiform nucleus, carries the optic radiation from the lateral geniculate body to the calcarine cortex and parieto-occipito-pontine fibres; the sublenticular part carries the auditory radiation and temporopontine fibres. Blood supply is shared among several small arteries: the recurrent artery of Heubner and medial lenticulostriate branches of the anterior cerebral artery feed the anterior limb; direct branches of the internal carotid and lateral lenticulostriate branches of the middle cerebral artery feed the genu and the upper posterior limb; and the anterior choroidal artery feeds the lower posterior limb and the retrolenticular part.",
+  "lesion": "Fisher's lacunar syndromes are the clinical anatomy of the capsule. A small infarct in the posterior limb from occlusion of one lenticulostriate artery produces pure motor hemiparesis of face, arm and leg with no sensory, visual or cognitive deficit; a lesion at the genu or in the anterior part of the posterior limb can give dysarthria with a clumsy hand, and one extending into the thalamus gives a sensorimotor stroke. Some patients suffer a 'capsular warning syndrome' of repeated stereotyped episodes of weakness over hours before the infarct becomes fixed. Anterior choroidal artery occlusion produces the triad of hemiparesis, hemisensory loss and hemianopia by damaging the posterior limb, the thalamic radiation and the retrolenticular part or optic tract together. Hypertensive haemorrhage into the putamen breaks through into the capsule and causes dense hemiplegia with gaze deviation toward the lesion and, when large, coma and death. Recovery of hand function after any of these depends chiefly on how much corticospinal fibre survives in the posterior limb, which tractography and motor evoked potentials can estimate within days. Anterior limb lesions do not weaken the limbs but cause slowing of thought, apathy and, when bilateral, abulia or akinetic mutism; the same fibres are the target of anterior capsulotomy and of deep brain stimulation for severe obsessive-compulsive disorder and depression, in which the dorsal and ventral fibre bundles respectively carry the connections thought to matter. Retrolenticular lesions cause a homonymous visual field defect. In the cerebral palsy of premature infants, periventricular white-matter injury damages the leg fibres passing through the upper capsule and corona radiata before the arm fibres, producing spastic diplegia.",
+  "connections": {
+   "inputs": [
+    "Corona radiata",
+    "Frontal lobe",
+    "Precentral gyrus",
+    "Postcentral gyrus",
+    "Parietal lobe",
+    "Thalamus",
+    "Mediodorsal nucleus",
+    "Anterior nuclei of thalamus",
+    "Ventral posterolateral thalamic nucleus",
+    "Ventral posteromedial thalamic nucleus",
+    "Lateral geniculate body"
+   ],
+   "outputs": [
+    "Crus cerebri",
+    "Corticospinal tract",
+    "Corticobulbar tract",
+    "Corticopontine tract (frontal)",
+    "Anterior thalamic radiation",
+    "Superior thalamic radiation",
+    "Optic radiation",
+    "Corona radiata",
+    "Frontal lobe",
+    "Occipital lobe"
+   ]
+  },
+  "facts": [
+   "Karl Friedrich Burdach named the internal capsule in the 1820s, along with the claustrum, the cuneus and the cingulum, in his three-volume work on the structure and life of the brain.",
+   "The capsule's boomerang shape on horizontal section, with the genu (knee) pointing medially, is one of the first landmarks students learn on a CT scan, because the anterior and posterior limbs are so consistently placed relative to the ventricles.",
+   "Charles Miller Fisher described pure motor hemiplegia from a capsular lacune in 1965, after examining hundreds of serially sectioned brains by hand, reviving the old French term lacune for the small cavities he found.",
+   "For most of the twentieth century diagrams placed the corticospinal fibres at the front of the posterior limb; Edward Ross's whole-brain dissections in 1980 and later tractography showed they lie in its posterior half, which explains why small posterior-limb strokes so often spare the face.",
+   "The lenticulostriate arteries that feed the capsule branch at right angles from the middle cerebral artery, which exposes them to the full force of the pulse; Charcot called one of them the 'artery of cerebral haemorrhage'."
+  ],
+  "related": [
+   "Anterior limb of internal capsule",
+   "Posterior limb of internal capsule",
+   "Retrolenticular part of internal capsule",
+   "Corona radiata",
+   "Crus cerebri",
+   "Corticospinal tract",
+   "Corticobulbar tract",
+   "Anterior thalamic radiation",
+   "Superior thalamic radiation",
+   "Optic radiation",
+   "External capsule",
+   "Putamen",
+   "Caudate nucleus",
+   "Thalamus",
+   "Middle cerebral artery (M1-segment)"
+  ],
+  "refs": [
+   {
+    "title": "Pure motor hemiplegia of vascular origin.",
+    "authors": "Fisher CM, Curry HB",
+    "year": 1965,
+    "pmid": "14314272"
+   },
+   {
+    "title": "Lacunar strokes and infarcts: a review.",
+    "authors": "Fisher CM",
+    "year": 1982,
+    "pmid": "7048128"
+   },
+   {
+    "title": "Localization of the pyramidal tract in the internal capsule by whole brain dissection.",
+    "authors": "Ross ED",
+    "year": 1980,
+    "pmid": "7188635"
+   },
+   {
+    "title": "Diffusion-tensor MR tractography of somatotopic organization of corticospinal tracts in the internal capsule: initial anatomic results in contradistinction to prior reports.",
+    "authors": "Holodny AI et al.",
+    "year": 2005,
+    "pmid": "15665224"
+   },
+   {
+    "title": "Evaluation of the somatotopic organization of corticospinal tracts in the internal capsule and cerebral peduncle: results of diffusion-tensor MR tractography.",
+    "authors": "Park JK et al.",
+    "year": 2008,
+    "pmid": "18525220"
+   },
+   {
+    "title": "The vascular supply of the functional compartments of the human striatum.",
+    "authors": "Feekes JA, Cassell MD",
+    "year": 2006,
+    "pmid": "16815876"
+   },
+   {
+    "title": "Functional segmentation of the anterior limb of the internal capsule: linking white matter abnormalities to specific connections.",
+    "authors": "Safadi Z et al.",
+    "year": 2018,
+    "pmid": "29358360"
+   }
+  ]
+ },
+ "Cingulum bundle": {
+  "summary": "The cingulum is the long association bundle that runs in the white matter core of the cingulate gyrus, arching from the area beneath the genu of the corpus callosum, over the callosal body, round the splenium and forward into the parahippocampal gyrus toward the temporal pole. This group holds five subdivisions from the Yeh HCP1065 tractography template, named by their end points: parolfactory (subgenual), frontal–parietal, frontal–parahippocampal, parahippocampal–parietal and parahippocampal. Each is present on both sides.",
+  "why": "The cingulum is the wiring of the brain's medial surface: it ties the prefrontal and cingulate cortex to the precuneus and retrosplenial cortex and to the hippocampal region, and so carries the traffic of memory, emotion, attention and the default-mode network. It is damaged early in Alzheimer's disease, altered in depression and schizophrenia, cut deliberately in cingulotomy for intractable obsessive-compulsive disorder and pain, and infarcted in anterior cerebral artery strokes.",
+  "function": "Anatomical tracing shows that the cingulum is not one cable but a chain of overlapping segments, most fibres entering and leaving over a few centimetres, with only a minority running from frontal to temporal lobe. The dorsal part above the corpus callosum carries fibres between anterior and posterior cingulate, prefrontal cortex, the supplementary motor area and the precuneus, and also the anterior thalamic projection to the cingulate cortex and cingulate projections to the striatum; it supports executive attention, error monitoring and the control of effort, and its microstructure correlates with executive performance. The parolfactory or subgenual part beneath the genu links the subgenual cingulate with the orbitofrontal cortex, nucleus accumbens and amygdala, a circuit central to mood. Behind the splenium the bundle narrows and dives into the parahippocampal gyrus, where the parahippocampal cingulum carries fibres between the retrosplenial and posterior cingulate cortex, the precuneus and the entorhinal and parahippocampal cortex, feeding the hippocampal formation with the cortical input it needs for episodic and spatial memory and returning hippocampal output through the posterior cingulate to the default-mode network. Together the cingulate cortex, cingulum and hippocampus complete the loop that Papez proposed in 1937 as the substrate of emotion and that turned out to be a memory circuit. The frontal and parietal segments are supplied by the pericallosal and callosomarginal branches of the anterior cerebral artery; the retrosplenial and parahippocampal segments are supplied by the posterior cerebral artery.",
+  "lesion": "Anterior cerebral artery infarction damages the anterior cingulum together with the cingulate gyrus and medial frontal cortex, and the picture is one of apathy, reduced speech and, when bilateral, akinetic mutism, sometimes with weakness of the opposite leg. Damage to the posterior cingulum and retrosplenial region, most often from a posterior cerebral artery stroke or a splenial tumour, produces amnesia and a striking loss of the sense of direction in familiar places. In Alzheimer's disease the parahippocampal and posterior cingulum show reduced integrity on diffusion imaging from the earliest stages, in step with hippocampal atrophy and memory loss, whereas frontotemporal dementia affects the anterior cingulum and uncinate fasciculus instead, a pattern that helps separate the two at the scanner. Diffusion abnormalities of the cingulum are among the most consistent white-matter findings in schizophrenia, depression and bipolar disorder, though their meaning is still debated. Stereotactic cingulotomy, which lesions the dorsal anterior cingulum on both sides, brings meaningful relief to a substantial proportion of patients with obsessive-compulsive disorder who have failed all other treatment, and has been used for cancer pain and depression; its side effects are mostly transient apathy and executive difficulty, which themselves demonstrate what the bundle does. Surgical approaches to the ventricles through the cingulate gyrus and callosal tumours can interrupt it, and the parahippocampal cingulum is regularly resected in temporal lobectomy for epilepsy.",
+  "connections": {
+   "inputs": [
+    "Anterior cingulate gyrus and sulcus",
+    "Posterior cingulate cortex",
+    "Precuneus",
+    "Subcallosal area (subcallosal gyrus)",
+    "Frontal lobe",
+    "Parahippocampal gyrus",
+    "Entorhinal cortex",
+    "Anterior nuclei of thalamus"
+   ],
+   "outputs": [
+    "Anterior cingulate gyrus and sulcus",
+    "Posterior cingulate cortex",
+    "Isthmus of cingulate gyrus",
+    "Precuneus",
+    "Parahippocampal gyrus",
+    "Entorhinal cortex",
+    "Hippocampus",
+    "Nucleus accumbens",
+    "Amygdaloid body"
+   ]
+  },
+  "facts": [
+   "Cingulum is Latin for a belt or girdle, and the bundle does girdle the corpus callosum; the cingulate gyrus takes its name from the same word.",
+   "James Papez proposed his circuit in 1937 on anatomical grounds alone; the amnesia he did not predict, rather than the emotion he did, turned out to be its main clinical consequence.",
+   "Cingulotomy grew out of the 1940s observation that cutting into the cingulate region relieved distress without the devastation of frontal lobotomy, and it remains one of the very few psychiatric operations still performed.",
+   "Population tractography such as the template used here splits the cingulum by where its fibres end because there is no natural break along its length; the five pieces overlap and should be read as views of one bundle.",
+   "Diffusion measures of the parahippocampal cingulum predict memory performance in healthy ageing independently of hippocampal volume, which suggests that the wiring degrades before the cells do."
+  ],
+  "related": [
+   "Cingulum (parolfactory)",
+   "Cingulum (frontal–parietal)",
+   "Cingulum (frontal–parahippocampal)",
+   "Cingulum (parahippocampal–parietal)",
+   "Cingulum (parahippocampal)",
+   "Anterior cingulate gyrus and sulcus",
+   "Posterior cingulate cortex",
+   "Isthmus of cingulate gyrus",
+   "Parahippocampal gyrus",
+   "Hippocampus",
+   "Fornix",
+   "Corpus callosum",
+   "Pericallosal artery",
+   "Callosomarginal artery"
+  ],
+  "refs": [
+   {
+    "title": "The cingulum bundle: Anatomy, function, and dysfunction.",
+    "authors": "Bubb EJ et al.",
+    "year": 2018,
+    "pmid": "29753752"
+   },
+   {
+    "title": "Frontal cortical and subcortical projections provide a basis for segmenting the cingulum bundle: implications for neuroimaging and psychiatric disorders.",
+    "authors": "Heilbronner SR, Haber SN",
+    "year": 2014,
+    "pmid": "25057206"
+   },
+   {
+    "title": "Distinct subdivisions of the cingulum bundle revealed by diffusion MRI fibre tracking: implications for neuropsychological investigations.",
+    "authors": "Jones DK et al.",
+    "year": 2013,
+    "pmid": "23178227"
+   },
+   {
+    "title": "Segmentation of the cingulum bundle in the human brain: a new perspective based on DSI tractography and fiber dissection study.",
+    "authors": "Wu Y et al.",
+    "year": 2016,
+    "pmid": "27656132"
+   },
+   {
+    "title": "Limbic system surgery for treatment-refractory obsessive-compulsive disorder: a prospective long-term follow-up of 64 patients.",
+    "authors": "Sheth SA et al.",
+    "year": 2013,
+    "pmid": "23240700"
+   },
+   {
+    "title": "White matter damage in frontotemporal dementia and Alzheimer's disease measured by diffusion MRI.",
+    "authors": "Zhang Y et al.",
+    "year": 2009,
+    "pmid": "19439421"
+   },
+   {
+    "title": "Spectrum of anterior cerebral artery territory infarction: clinical and MRI findings.",
+    "authors": "Kumral E et al.",
+    "year": 2002,
+    "pmid": "12453077"
+   }
+  ]
+ },
+ "Spinal cord": {
+  "summary": "The spinal cord is the long cylinder of central nervous tissue that continues from the medulla through the foramen magnum and down the vertebral canal, ending in adults as the conus medullaris at about the first or second lumbar vertebra, some 42 to 45 centimetres below its start. This model contains only a schematic stub of the upper cervical cord, drawn to show where the brainstem continues and roughly how thick the cord is; it is not an atlas segmentation, and the thoracic, lumbar and sacral cord, the enlargements, the roots and the cauda equina are not represented.",
+  "why": "The cord is the brain's connection to everything below the neck: every voluntary movement of the limbs, every sensation from the body and much of the control of bladder, bowel, blood pressure and breathing passes through it, and its own circuits generate reflexes and the basic rhythm of walking. Because its tracts are packed in a cylinder little wider than a finger, injury at a single level can remove all function beneath it, and the pattern of loss tells the examiner precisely where and how the cord is damaged.",
+  "function": "The cord is built in 31 segments (8 cervical, 12 thoracic, 5 lumbar, 5 sacral, 1 coccygeal), each giving off a pair of spinal nerves from dorsal sensory and ventral motor roots; it swells at the cervical and lumbosacral enlargements where the limbs are served. On cross-section a butterfly of grey matter surrounds the central canal: the dorsal horn receives and processes sensory input, the ventral horn holds the motor neurons, and a small lateral horn between T1 and L2 holds the sympathetic preganglionic neurons, with their parasympathetic counterparts at S2 to S4. Rexed divided this grey matter into ten laminae: pain and temperature fibres end in the superficial laminae I and II, touch and proprioception deeper, motor neurons in lamina IX. The surrounding white matter is arranged in three funiculi. The dorsal columns carry fine touch, vibration and position sense upward on the same side, the fasciculus gracilis medially from the legs and the fasciculus cuneatus laterally from the arms, to cross only in the medulla. The lateral funiculus carries the lateral corticospinal tract, which crossed in the medullary pyramids and descends with arm fibres medial to leg fibres, and the spinothalamic tract, whose fibres crossed within a segment or two of entering through the anterior white commissure and lie with the sacral fibres outermost; the spinocerebellar tracts run at its edge. The anterior funiculus carries the uncrossed anterior corticospinal tract and the reticulospinal, vestibulospinal and tectospinal tracts that govern posture and axial muscles. Within the grey matter, interneuron networks produce the stretch and withdrawal reflexes and the central pattern generators for stepping. A single anterior spinal artery, formed from the vertebral arteries and reinforced along its length by segmental radicular arteries, the largest of them the artery of Adamkiewicz in the lower thoracic region, supplies the anterior two-thirds of the cord; paired posterior spinal arteries supply the dorsal columns and horns. The mid-thoracic cord, far from any large feeder, is the watershed.",
+  "lesion": "Cord lesions are read by level and by pattern. A complete lesion abolishes all movement and sensation below the level, with retention of urine and, at first, flaccid areflexic 'spinal shock' that gives way over weeks to spasticity, brisk reflexes and extensor plantar responses; the neurological level and completeness are graded by the international standards of the American Spinal Injury Association, and injuries above C5 threaten the diaphragm while those above T6 risk autonomic dysreflexia. Hemisection (Brown-Séquard syndrome) produces weakness and loss of position sense on the side of the lesion but loss of pain and temperature on the opposite side, beginning a segment or two lower, because the corticospinal and dorsal column pathways have already crossed and the spinothalamic pathway crosses within the cord. Central cord syndrome, typically from a hyperextension injury of an already narrowed cervical canal in an older adult, weakens the arms more than the legs and spares sacral sensation. Anterior spinal artery occlusion, most often during aortic surgery or from aortic disease, causes sudden paralysis and loss of pain and temperature sensation with preserved touch and position sense, since the dorsal columns keep their separate supply. Syringomyelia, a fluid cavity expanding from the central canal, cuts the crossing spinothalamic fibres first and produces a cape-like loss of pain and temperature over the shoulders with preserved touch. Vitamin B12 deficiency degenerates the dorsal columns and lateral corticospinal tracts together (subacute combined degeneration), tabes dorsalis attacks the dorsal roots and columns, poliomyelitis and spinal muscular atrophy destroy the ventral horn cells, and motor neuron disease removes both upper and lower motor neurons. Compression by tumour, abscess, disc or cervical spondylosis, and inflammation in multiple sclerosis, neuromyelitis optica and transverse myelitis, are the commonest causes of a treatable cord syndrome, and the rule that the cord must be imaged the same day is one of the few genuine emergencies in neurology.",
+  "connections": {
+   "inputs": [
+    "Corticospinal tract",
+    "Pyramid of medulla oblongata",
+    "Reticulospinal tract",
+    "Vestibular nuclei",
+    "Red nucleus",
+    "Spinal nerves",
+    "Medulla oblongata"
+   ],
+   "outputs": [
+    "Spinal nerves",
+    "Medial lemniscus",
+    "Medulla oblongata",
+    "Thalamus",
+    "Ventral posterolateral thalamic nucleus",
+    "Cerebellum",
+    "Inferior cerebellar peduncle"
+   ]
+  },
+  "facts": [
+   "In the fetus the cord fills the whole vertebral canal, but the spine outgrows it, so by adulthood the cord ends at L1 to L2 and the lumbar and sacral roots trail below it as the cauda equina, which is why a lumbar puncture needle below L3 meets only floating roots.",
+   "The cervical cord is about 13 millimetres wide and 8 millimetres deep, the thickest part of a structure that narrows to roughly 8 millimetres across in the thoracic region before widening again at the lumbar enlargement.",
+   "Charles-Édouard Brown-Séquard worked out the crossing of the pain pathway in the 1840s and 1850s from experiments on animals and from patients with stab wounds, decades before the tracts could be stained.",
+   "Bror Rexed's ten laminae, described in the cat in 1952, remain the standard map of spinal grey matter and are used unchanged in human pain research.",
+   "Segment does not match vertebra: the cord's sacral segments lie at the level of the first lumbar vertebra, so a fracture at T12 can injure the sacral cord and the bladder."
+  ],
+  "related": [
+   "Spinal cord (cervical, schematic)",
+   "Medulla oblongata",
+   "Pyramid of medulla oblongata",
+   "Corticospinal tract",
+   "Medial lemniscus",
+   "Reticulospinal tract",
+   "Spinal nerves",
+   "Anterior spinal artery",
+   "Vertebral artery",
+   "Meninges"
+  ],
+  "refs": [
+   {
+    "title": "The cytoarchitectonic organization of the spinal cord in the cat.",
+    "authors": "Rexed B",
+    "year": 1952,
+    "pmid": "14946260"
+   },
+   {
+    "title": "International standards for neurological classification of spinal cord injury (revised 2011).",
+    "authors": "Kirshblum SC et al.",
+    "year": 2011,
+    "pmid": "22330108"
+   },
+   {
+    "title": "Gross quantitative measurements of spinal cord segments in human.",
+    "authors": "Ko HY et al.",
+    "year": 2004,
+    "pmid": "14713942"
+   },
+   {
+    "title": "A review of the segmental diameter of the healthy human spinal cord.",
+    "authors": "Frostell A et al.",
+    "year": 2016,
+    "pmid": "28066322"
+   },
+   {
+    "title": "Brown-Séquard and his syndrome.",
+    "authors": "Tattersall R, Turner B",
+    "year": 2000,
+    "pmid": "10892778"
+   },
+   {
+    "title": "Spinal cord infarction: etiology and outcome.",
+    "authors": "Cheshire WP et al.",
+    "year": 1996,
+    "pmid": "8757000"
+   },
+   {
+    "title": "Traumatic spinal cord injury.",
+    "authors": "Ahuja CS et al.",
+    "year": 2017,
+    "pmid": "28447605"
+   }
+  ]
+ }
+}
