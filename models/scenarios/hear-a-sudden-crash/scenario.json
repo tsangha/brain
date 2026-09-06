@@ -1,0 +1,44 @@
+{
+  "id": "hear-a-sudden-crash",
+  "title": "Hear a sudden crash",
+  "group": "Feeling",
+  "premise": "A tray crashes behind you: separate the first flinch, the search for danger, and the evidence that lets your body settle.",
+  "steps": [
+    {
+      "title": "You flinch before you name the sound",
+      "html": "01.html",
+      "structures": ["Vestibulocochlear nerve (VIII)", "Pons", "Motor nucleus of facial nerve", "Reticulospinal tract"],
+      "pathways": ["Reticulospinal tract"]
+    },
+    {
+      "title": "A warning can take a shortcut",
+      "html": "02.html",
+      "structures": ["Inferior colliculus", "Medial geniculate body", "Lateral nucleus", "Transverse temporal gyrus", "Superior temporal gyrus"],
+      "pathways": ["Auditory pathway"]
+    },
+    {
+      "title": "Your heartbeat joins the alarm",
+      "html": "03.html",
+      "structures": ["Central nucleus", "Hypothalamus", "Pons", "Medulla oblongata"],
+      "pathways": []
+    },
+    {
+      "title": "Turn toward the source",
+      "html": "04.html",
+      "structures": ["Inferior colliculus", "Superior colliculus", "Pons", "Nucleus of oculomotor nerve", "Nucleus of abducens nerve"],
+      "pathways": []
+    },
+    {
+      "title": "It is just a dropped tray",
+      "html": "05.html",
+      "structures": ["Superior temporal gyrus", "Rostral middle frontal gyrus", "Medial orbitofrontal cortex", "Basolateral complex"],
+      "pathways": ["Auditory ventral ('what') stream", "Amygdala-prefrontal pathway (uncinate fasciculus)"]
+    },
+    {
+      "title": "The body settles on its own timescale",
+      "html": "06.html",
+      "structures": ["Medulla oblongata", "Vagus nerve (X)", "Insula", "Hypothalamus", "Hippocampus"],
+      "pathways": []
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "touch-a-hot-pan",
+  "title": "Touch a hot pan",
+  "group": "Feeling",
+  "premise": "Your hand pulls away before the hurt arrives; follow the warning into pain, protection, and the memory that changes your next reach.",
+  "steps": [
+    {
+      "title": "Heat becomes an electrical warning",
+      "html": "01.html",
+      "structures": [],
+      "pathways": []
+    },
+    {
+      "title": "The hand moves before the hurt arrives",
+      "html": "02.html",
+      "structures": [],
+      "pathways": []
+    },
+    {
+      "title": "One touch, two waves of pain",
+      "html": "03.html",
+      "structures": ["Thalamus|left", "Postcentral gyrus|left"],
+      "pathways": []
+    },
+    {
+      "title": "Where it hurts, and why it matters",
+      "html": "04.html",
+      "structures": ["Postcentral gyrus|left", "Area OP1/SII", "Insula", "Caudal anterior cingulate cortex"],
+      "pathways": []
+    },
+    {
+      "title": "The brain changes the incoming warning",
+      "html": "05.html",
+      "structures": ["Midbrain", "Medulla oblongata", "Pons", "Rostral anterior cingulate cortex"],
+      "pathways": []
+    },
+    {
+      "title": "The burn changes the next reach",
+      "html": "06.html",
+      "structures": ["Basolateral complex", "Central nucleus", "Rostral middle frontal gyrus", "Medial orbitofrontal cortex", "Hippocampus"],
+      "pathways": ["Amygdala-prefrontal pathway (uncinate fasciculus)"]
+    }
+  ]
+}
