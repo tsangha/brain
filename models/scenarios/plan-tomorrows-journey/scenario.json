@@ -1,0 +1,50 @@
+{
+  "id": "plan-tomorrows-journey",
+  "title": "Plan tomorrow's journey",
+  "group": "Thinking",
+  "premise": "Choose how to reach tomorrow's interview: hold a goal, borrow from memory, imagine alternatives, and turn their value into a plan.",
+  "steps": [
+    {
+      "title": "Keep tomorrow's goal in mind",
+      "html": "01.html",
+      "structures": ["Rostral middle frontal gyrus", "Caudal middle frontal gyrus", "Inferior parietal lobule"],
+      "pathways": ["Superior longitudinal fasciculus II"]
+    },
+    {
+      "title": "Retrieve the city, not a list of turns",
+      "html": "02.html",
+      "structures": ["Hippocampus", "Entorhinal cortex", "Parahippocampal gyrus", "RetroSplenial Complex"],
+      "pathways": []
+    },
+    {
+      "title": "Try a journey you have never taken",
+      "html": "03.html",
+      "structures": ["Hippocampus", "Parahippocampal gyrus", "Posterior cingulate cortex", "Precuneus", "Medial orbitofrontal cortex", "Rostral middle frontal gyrus"],
+      "pathways": ["Default mode network"]
+    },
+    {
+      "title": "What is a few minutes worth?",
+      "html": "04.html",
+      "structures": ["Medial orbitofrontal cortex", "Lateral orbitofrontal cortex", "Nucleus accumbens", "Basolateral complex"],
+      "pathways": []
+    },
+    {
+      "title": "Let one option guide the next move",
+      "html": "05.html",
+      "structures": ["Rostral middle frontal gyrus", "Caudate nucleus", "Globus pallidus internal", "Mediodorsal nucleus"],
+      "pathways": ["Corticostriatal associative loop (prefrontal-caudate)"]
+    },
+    {
+      "title": "Give tomorrow a usable instruction",
+      "html": "06.html",
+      "structures": ["Rostral middle frontal gyrus", "Frontal pole", "Hippocampus"],
+      "pathways": []
+    },
+    {
+      "title": "When reasoning no longer guides a life",
+      "html": "07.html",
+      "structures": ["Medial orbitofrontal cortex", "Lateral orbitofrontal cortex", "Rostral anterior cingulate cortex"],
+      "pathways": []
+    }
+  ]
+}

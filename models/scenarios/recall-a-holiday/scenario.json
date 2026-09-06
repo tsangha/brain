@@ -1,0 +1,56 @@
+{
+  "id": "recall-a-holiday",
+  "title": "Recall a holiday",
+  "group": "Thinking",
+  "premise": "A ferry ticket brings back last summer: discover how a cue rebuilds an experience, why you call it a memory, and why its details can change.",
+  "steps": [
+    {
+      "title": "A small cue finds a whole event",
+      "html": "01.html",
+      "structures": ["Hippocampus", "Entorhinal cortex", "Parahippocampal gyrus"],
+      "pathways": ["Perforant path (entorhinal cortex to hippocampus)"]
+    },
+    {
+      "title": "Hear the gulls in a quiet room",
+      "html": "02.html",
+      "structures": ["Hippocampus", "Lateral occipital cortex", "Fusiform gyrus", "Superior temporal gyrus", "Parahippocampal gyrus"],
+      "pathways": []
+    },
+    {
+      "title": "Follow the memory beyond the hippocampus",
+      "html": "03.html",
+      "structures": ["Hippocampus", "Fornix", "Mamillary body", "Anterior nuclei of thalamus", "RetroSplenial Complex", "Entorhinal cortex"],
+      "pathways": ["Papez circuit"]
+    },
+    {
+      "title": "How do you know it happened to you?",
+      "html": "04.html",
+      "structures": ["Frontal pole", "Superior frontal gyrus", "Medial orbitofrontal cortex", "Rostral middle frontal gyrus", "Posterior cingulate cortex", "Hippocampus"],
+      "pathways": []
+    },
+    {
+      "title": "Why the boat can change colour",
+      "html": "05.html",
+      "structures": ["Hippocampus", "Medial orbitofrontal cortex", "Rostral middle frontal gyrus"],
+      "pathways": []
+    },
+    {
+      "title": "What sleep does between then and now",
+      "html": "06.html",
+      "structures": ["Hippocampus", "Entorhinal cortex", "Thalamus", "Superior frontal gyrus"],
+      "pathways": []
+    },
+    {
+      "title": "H.M.: learning without remembering learning",
+      "html": "07.html",
+      "structures": ["Hippocampus", "Entorhinal cortex", "Parahippocampal gyrus"],
+      "pathways": []
+    },
+    {
+      "title": "Korsakoff: damage elsewhere in the network",
+      "html": "08.html",
+      "structures": ["Mamillary body", "Anterior nuclei of thalamus", "Mediodorsal nucleus", "Fornix"],
+      "pathways": ["Mammillothalamic tract and anterior thalamic projection to cingulate cortex"]
+    }
+  ]
+}
