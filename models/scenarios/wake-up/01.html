@@ -1,0 +1,31 @@
+<p class="lead">Your alarm sounds. A moment later your eyes open, but for a few seconds you cannot remember which room you are in. The alarm has changed your brain’s state before it has restored your full grasp of the morning.</p>
+
+<p>For this example, suppose the alarm catches you in <em>N2</em>, a stage of non-rapid-eye-movement sleep. Not every awakening starts there: waking from deep NREM sleep or dream-rich REM sleep begins with different physiology. We choose N2 so we can follow a concrete transition, including the disappearance of its characteristic sleep spindles.</p>
+
+<h3>Hearing a sound is not yet being awake</h3>
+<p>The cochlea and auditory brainstem relays begin processing the alarm even while you sleep. These early sensory structures are not separately modelled here; the atlas’s <a data-path="Auditory pathway">auditory pathway</a> is a simplified route toward auditory cortex. Some sound processing during sleep need not produce either an awakening or a later memory of the sound.</p>
+
+<p>To wake, sensory input must engage systems that change the operating state of much of the brain. The <a data-path="Ascending reticular activating system">ascending arousal system</a> is a collection of interacting populations, not one long nerve. <em>Arousal</em> here means the wakefulness and responsiveness that support engagement with the world, rather than the particular things you are aware of.</p>
+
+<p>The <em>reticular formation</em> is a distributed network within the brainstem. The <a data-node="Pons">pons</a> and <a data-node="Midbrain">midbrain</a> also contain chemically distinct populations that influence waking. The <em>locus coeruleus</em>, in the dorsal upper pons, supplies noradrenaline. Rostral <em>raphe nuclei</em>, near the brainstem midline, supply serotonin. Many of these neurons are more active in waking than in NREM sleep and are quietest during REM sleep. Their chemicals alter how target circuits respond; they do not encode “that sound is my alarm.”</p>
+
+<figure>
+<svg xmlns="http://www.w3.org/2000/svg" width="340" viewBox="0 0 340 207" style="max-width:100%;height:auto" role="img" aria-label="Simplified ascending arousal influences reach cortex through a thalamic branch and through hypothalamic and basal forebrain systems. These are parallel influences rather than one serial chain.">
+  <rect x="48" y="8" width="244" height="34" rx="4" fill="none" stroke="#8ab4f8"/>
+  <text x="170" y="30" text-anchor="middle" fill="#e4e4e6" font-size="13">Brainstem arousal populations</text>
+  <path d="M102 42 L80 76 M238 42 L260 76 M80 76 L80 67 M80 76 L89 73 M260 76 L251 73 M260 76 L260 67" fill="none" stroke="#c9c9cf" stroke-width="1.3"/>
+  <rect x="8" y="82" width="144" height="45" rx="4" fill="none" stroke="#c9c9cf"/>
+  <text x="80" y="109" text-anchor="middle" fill="#c9c9cf" font-size="13">Thalamus</text>
+  <rect x="183" y="82" width="149" height="45" rx="4" fill="none" stroke="#c9c9cf"/>
+  <text x="257" y="100" text-anchor="middle" fill="#c9c9cf" font-size="12">Hypothalamus /</text>
+  <text x="257" y="117" text-anchor="middle" fill="#c9c9cf" font-size="12">basal forebrain</text>
+  <path d="M80 127 L120 159 M257 127 L220 159 M120 159 L111 157 M120 159 L117 150 M220 159 L223 150 M220 159 L229 157" fill="none" stroke="#c9c9cf" stroke-width="1.3"/>
+  <rect x="48" y="166" width="244" height="33" rx="4" fill="none" stroke="#8ab4f8"/>
+  <text x="170" y="188" text-anchor="middle" fill="#e4e4e6" font-size="13">Altered cortical responsiveness</text>
+</svg>
+<figcaption>Two broad routes of influence. Diffuse direct projections and feedback connections are omitted; this is not a tract reconstruction.</figcaption>
+</figure>
+
+<p>Some ascending influences engage the thalamus, including the <a data-node="Intralaminar and lateral posterior nuclei">intralaminar nuclei</a>. Others involve the <a data-node="Lateral hypothalamus">hypothalamus</a> and basal forebrain or reach cortex without a thalamic relay. Together they help make sustained cortical responsiveness possible (Edlow et al., 2012; Brown et al., 2012).</p>
+
+<p><strong>The model has no separate meshes for the reticular formation, locus coeruleus, or raphe nuclei.</strong> Brainstem highlights locate their broad neighbourhoods, not their cell populations. The drawn arousal pathway shows only part of a branching system; it is not the alarm travelling through one pipe toward consciousness.</p>

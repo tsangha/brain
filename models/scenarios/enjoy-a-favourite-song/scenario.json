@@ -1,0 +1,44 @@
+{
+  "id": "enjoy-a-favourite-song",
+  "title": "Enjoy a favourite song",
+  "group": "Feeling",
+  "premise": "A familiar song draws you toward its next phrase, gives you pleasure, brings back a memory and gets you tapping along.",
+  "steps": [
+    {
+      "title": "Two notes, and you know it",
+      "html": "01.html",
+      "structures": ["Inferior colliculus", "Medial geniculate body", "Transverse temporal gyrus", "Superior temporal gyrus", "Temporal pole"],
+      "pathways": ["Auditory pathway", "Auditory ventral ('what') stream"]
+    },
+    {
+      "title": "You are already expecting the next phrase",
+      "html": "02.html",
+      "structures": ["Superior temporal gyrus", "Pars opercularis", "Rostral middle frontal gyrus", "Nucleus accumbens"],
+      "pathways": []
+    },
+    {
+      "title": "Waiting for the peak is part of the reward",
+      "html": "03.html",
+      "structures": ["Caudate nucleus", "Nucleus accumbens", "Insula"],
+      "pathways": ["Mesolimbic pathway"]
+    },
+    {
+      "title": "Wanting the chorus is not the same as liking it",
+      "html": "04.html",
+      "structures": ["Nucleus accumbens", "Medial orbitofrontal cortex", "Insula"],
+      "pathways": []
+    },
+    {
+      "title": "The song brings a whole scene back",
+      "html": "05.html",
+      "structures": ["Superior temporal gyrus", "Entorhinal cortex", "Hippocampus", "Superior frontal gyrus", "Posterior cingulate cortex"],
+      "pathways": ["Perforant path (entorhinal cortex to hippocampus)"]
+    },
+    {
+      "title": "You are tapping before you notice",
+      "html": "06.html",
+      "structures": ["Superior temporal gyrus", "Superior frontal gyrus", "Putamen", "Cerebellum", "Precentral gyrus"],
+      "pathways": ["Auditory dorsal ('where/how') stream", "Corticospinal (pyramidal) tract"]
+    }
+  ]
+}

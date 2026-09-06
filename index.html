@@ -16,6 +16,9 @@
   #hover { position: fixed; pointer-events: none; padding: 2px 8px; background: #111c; border-radius: 3px; font-size: 12px; color: #ccc; display: none; z-index: 5; }
   #loading { position: absolute; inset: 0; display: grid; place-items: center; color: var(--dim); }
   #hint { position: absolute; left: 14px; bottom: 10px; font: 11px var(--mono); color: var(--dim); letter-spacing: .02em; }
+  #schema { position: absolute; right: 14px; bottom: 34px; background: #0d0d0fcc; border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px 6px; display: none; }
+  #schema svg { display: block; } #schema text { font: 9.5px var(--mono); fill: #9a9aa2; } #schema text.on { fill: #dfe9ff; } #schema text.t { fill: var(--dim); letter-spacing: .1em; }
+  #schema .n { cursor: pointer; } #schema .n:hover circle { stroke: #fff; }
   #hint b { color: var(--mute); font-weight: 500; }
   #modes { position: absolute; right: 12px; top: 10px; display: flex; gap: 6px; }
   #modes button { background: #141417; border: 1px solid #222; color: #9a9aa2; font: 11.5px system-ui; padding: 4px 9px; border-radius: 5px; cursor: pointer; }
@@ -101,6 +104,7 @@
   <canvas id="c"></canvas>
   <div id="loading">loading</div>
   <div id="modes"><button data-mode="interior">interior</button><button data-mode="inflate">inflate</button><button data-mode="scheme">parcellation</button><button data-mode="reset" title="reset view (r)">⟲</button></div>
+  <div id="schema"></div>
   <div id="hint"><b>drag</b> rotate · <b>scroll</b> zoom · <b>click</b> select · <b>p</b> parcellation · <b>space</b> inflate · <b>c</b> interior · <b>i</b> isolate · <b>f</b> focus · <b>←→</b> step · <b>r</b> reset view · <b>esc</b> back</div>
 </main>
 <aside id="right"><div id="info"></div></aside>
@@ -152,7 +156,7 @@ const ancestors = n => n.parent ? [...ancestors(n.parent), n.parent] : [];
 const idsOnSide = (n, side) => leaves(n).flatMap(l => l.sides[side] != null ? [l.sides[side]] : l.sides.median != null ? [l.sides.median] : l.ids);
 const flip = side => side === 'left' ? 'right' : side === 'right' ? 'left' : side;
 const stationSides = (p, side) => { let cur = side; return p.stations.map(st => { const r = cur; if ((p.cross ?? []).includes(st.split('|')[0])) cur = flip(cur); return r; }); };
-const station = (s, side) => { const [name, forced] = s.split('|'); return { name, ids: idsOnSide(byName.get(name), forced || side) }; };
+const station = (s, side) => { const [name, forced] = s.split('|'); return { name, side: forced || side, ids: idsOnSide(byName.get(name), forced || side) }; };
 const stationsOf = (p, side) => stationSides(p, side).map((sd, i) => station(p.stations[i], sd));
 const pathwaysThrough = n => pathways.filter(p => p.stations.some(s => { const sn = byName.get(s.split('|')[0]); return sn === n || ancestors(sn).includes(n); }));
 
@@ -168,7 +172,11 @@ function anchors(ids, prev) {
   if (isCortexId(ids[0])) { // cortex: mean of the parcel's surface vertices, pushed slightly outward so the tube sits on the surface
     const sum = new T.Vector3(), v = new T.Vector3(); let n = 0;
     for (const id of ids) { const c = cortexIds[id], H = hemis[c.hemi], lab = H.labels[c.scheme], p = H.g.attributes.position.array; for (let i = 0; i < H.n; i++) if (lab[i] === c.label) { sum.add(v.set(p[i * 3], p[i * 3 + 1], p[i * 3 + 2])); n++; } }
-    return n ? [sum.divideScalar(n)] : [];
+    if (!n) return [];
+    sum.divideScalar(n);
+    let best = null, bd = Infinity;
+    for (const id of ids) { const c = cortexIds[id], H = hemis[c.hemi], lab = H.labels[c.scheme], p = H.g.attributes.position.array, nn = H.g.attributes.normal.array; for (let i = 0; i < H.n; i++) if (lab[i] === c.label) { const d = sum.distanceToSquared(v.set(p[i * 3], p[i * 3 + 1], p[i * 3 + 2])); if (d < bd) { bd = d; best = v.clone().addScaledVector(new T.Vector3(nn[i * 3], nn[i * 3 + 1], nn[i * 3 + 2]), 1.5); } } }
+    return [best];
   }
   return box.isEmpty() ? [] : [box.getCenter(new T.Vector3())];
 }
@@ -284,17 +292,21 @@ function paint() {
   let all = path ? new Set(sts.flatMap(st => st.ids)) : null;
   if (!path && !scn && pathGroup.children.length) pathGroup.clear();
   let focusIds = cur ?? s;
-  if (scn && !path) { const stepIds = new Set(scnStepIds()); if (scn.view === 'structure' && sel) { all = stepIds; } else { focusIds = stepIds; all = null; } }
+  if (scn && !path) {
+    const stepIds = new Set(scnStepIds()), routeIds = new Set(scnRouteIds());
+    if (scn.view === 'structure' && sel) { all = new Set([...stepIds, ...routeIds]); }
+    else { focusIds = stepIds; all = routeIds; }
+  }
   const active = focusIds.size > 0;
   const restAlpha = isolate && active ? 0 : (active || cortexFaded) ? 0.07 : 1;   // whatever is in focus is solid; the rest of the sheet turns to glass so medial and buried parcels stay visible
   const restMeshOp = isolate && active ? 0 : path ? 0.06 : active ? 0.08 : 1;
   for (const m of meshes) {
     const u = m.userData, id = u.id;
     const isCur = focusIds.has(id), inPath = all?.has(id);
-    const op = isCur ? 1 : inPath ? 0.75 : restMeshOp * u.opacity;
+    const op = isCur ? 1 : inPath ? 0.6 : restMeshOp * u.opacity;
     m.material.opacity = op; m.visible = op > 0.01;
     m.material.depthWrite = op > 0.5;
-    m.material.emissive.set(isCur ? 0x3a6fd8 : inPath ? 0x1e3a70 : hoverSet.has(id) ? 0x2a3f66 : 0);
+    m.material.emissive.set(isCur ? 0x5a8fe8 : inPath ? 0x14264a : hoverSet.has(id) ? 0x3a5a90 : 0);
     m.material.color.copy(u.base ??= m.material.color.clone()); if (!isCur && !inPath && active) m.material.color.multiplyScalar(0.7);
     m.renderOrder = isCur ? 2 : inPath ? 1 : 0;
   }
@@ -315,14 +327,15 @@ function paint() {
       let tag = 0;
       for (const [m, t] of masks) { for (const [lab, set] of m) if (set.has(lab[v])) { tag = t; break; } if (tag) break; }
       let a = 1;
-      if (tag === 1) { r = r * 0.35 + ACC[0] * 0.65; g = g * 0.35 + ACC[1] * 0.65; b = b * 0.35 + ACC[2] * 0.65; }
-      else if (tag === 2) { r = r * 0.6 + ACC[0] * 0.4; g = g * 0.6 + ACC[1] * 0.4; b = b * 0.6 + ACC[2] * 0.4; a = 0.9; }
-      else if (tag === 3) { r += 0.14; g += 0.14; b += 0.14; }
+      if (tag === 1) { r = r * 0.25 + 0.55 * 0.75; g = g * 0.25 + 0.78 * 0.75; b = b * 0.25 + 1.0 * 0.75; }
+      else if (tag === 2) { r = r * 0.75 + ACC[0] * 0.25; g = g * 0.75 + ACC[1] * 0.25; b = b * 0.75 + ACC[2] * 0.25; a = 0.85; }
+      else if (tag === 3) { r = r * 0.5 + 0.5 * 0.5; g = r * 0.5 + 0.62 * 0.5; b = b * 0.5 + 0.85 * 0.5; }
       else if (active || cortexFaded) { r *= 0.42; g *= 0.42; b *= 0.42; a = restAlpha; }
       col[v * 4] = r; col[v * 4 + 1] = g; col[v * 4 + 2] = b; col[v * 4 + 3] = a;
     }
     H.g.attributes.color.needsUpdate = true;
   }
+  schematic();
   const mb = document.querySelectorAll('#modes button');
   mb[0].classList.toggle('on', cortexFaded); mb[1].classList.toggle('on', inflated); mb[2].classList.toggle('on', !!colorScheme); mb[2].textContent = colorScheme ? SCHEME_NAME[colorScheme] : 'parcellation';
 }
@@ -506,6 +519,39 @@ let scn = null;                    // { s, i, view: 'scenario' | 'structure' }
 const scnCache = new Map();
 const scnIds = list => (list ?? []).flatMap(x => { const [name, side] = x.split('|'); const n = byName.get(name); return n ? (side ? idsOnSide(n, side) : n.ids) : []; });
 const scnStepIds = () => scn ? scnIds(scn.s.steps[scn.i].structures) : [];
+const scnRoutes = () => scn ? (scn.s.steps[scn.i].pathways ?? []).map(x => { const [name, side] = x.split('|'); const pw = pathways.find(p => p.name === name); return pw ? { pw, side: side || 'left', sts: stationsOf(pw, side || 'left') } : null; }).filter(Boolean) : [];
+const scnRouteIds = () => scnRoutes().flatMap(r => r.sts.flatMap(st => st.ids));
+/* schematic: each route as a chain of stations; lit structures filled; current station ringed; structures not on any route as a loose row */
+const shortName = n => { const t = n.replace(/\s*\(.*?\)\s*/g, ' ').replace(/ cortex$| gyrus$/i, m => m).trim(); return t.length > 17 ? t.slice(0, 16) + '…' : t; };
+function schematic() {
+  const el = document.getElementById('schema');
+  let rows = [], lit = new Set(), curIds = new Set(), title = '';
+  if (path) { rows = [{ name: path.p.name, color: pathColor(path.p), sts: stationsOf(path.p, path.side), cross: path.p.cross ?? [] }]; curIds = new Set(rows[0].sts[path.i].ids); lit = curIds; }
+  else if (scn) { rows = scnRoutes().map(r => ({ name: r.pw.name, color: pathColor(r.pw), sts: r.sts, cross: r.pw.cross ?? [] })); lit = new Set(scnStepIds()); if (sel) curIds = new Set(sel.ids); title = scn.s.steps[scn.i].title; }
+  if (!path && !scn) { el.style.display = 'none'; return; }
+  const covered = new Set(rows.flatMap(r => r.sts.map(st => st.name)));
+  const loose = scn ? (scn.s.steps[scn.i].structures ?? []).map(x => x.split('|')).filter(([n]) => !covered.has(n)).map(([n, side]) => ({ name: n, ids: scnIds([side ? `${n}|${side}` : n]) })) : [];
+  if (loose.length) rows.push({ name: '', color: '#6b6b72', sts: loose, loose: true });
+  const W = 360, PAD = 56, rowH = 60, H = rows.length * rowH + 4;
+  const node = (st, x, y, i, row, n) => {
+    const isLit = st.ids.some(id => lit.has(id)), isCur = st.ids.some(id => curIds.has(id));
+    const anchor = n > 1 && i === 0 ? 'start' : n > 1 && i === n - 1 ? 'end' : 'middle', tx = anchor === 'start' ? x - 8 : anchor === 'end' ? x + 8 : x;
+    return `<g class="n" data-node="${esc(st.name)}" data-side="${st.side ?? ''}"><circle cx="${x}" cy="${y}" r="${isCur ? 5 : 3.5}" fill="${isLit || isCur ? row.color : '#0d0d0f'}" stroke="${row.color}" stroke-width="${isCur ? 2 : 1.2}"/><text x="${tx}" y="${y + (i % 2 ? 26 : 14)}" text-anchor="${anchor}" class="${isLit || isCur ? 'on' : ''}"><title>${esc(st.name)}</title>${esc(shortName(st.name))}</text></g>`;
+  };
+  let svg = '';
+  rows.forEach((row, r) => {
+    const y = 22 + r * rowH, n = row.sts.length, step = n > 1 ? (W - 2 * PAD) / (n - 1) : 0, x0 = n > 1 ? PAD : W / 2;
+    if (row.name) svg += `<text x="0" y="${y - 10}" class="t">${esc(row.name.toUpperCase().slice(0, 48))}</text>`;
+    if (!row.loose && n > 1) svg += `<path d="M${x0} ${y} L${x0 + step * (n - 1)} ${y}" stroke="${row.color}" stroke-opacity=".5" stroke-width="1.2" fill="none"/>`;
+    row.sts.forEach((st, i) => {
+      const x = x0 + step * i;
+      if (!row.loose && row.cross.includes(st.name) && i < n - 1) svg += `<text x="${x + step / 2}" y="${y + 3}" text-anchor="middle" style="fill:${row.color}">⤭</text>`;
+      svg += node(st, x, y, i, row, n);
+    });
+  });
+  el.innerHTML = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${svg}</svg>`;
+  el.style.display = 'block';
+}
 function viewToggle() { return scn ? `<div class="vt"><a data-view="scenario" class="${scn.view === 'scenario' ? 'on' : ''}">Scenario</a><a data-view="structure" class="${scn.view === 'structure' ? 'on' : ''}">Anatomy</a></div>` : ''; }
 function showTab(t) { document.querySelectorAll('.tabs a').forEach(a => a.classList.toggle('on', a.dataset.tab === t)); document.getElementById('paths').hidden = t !== 'paths'; document.getElementById('scn').hidden = t !== 'scn'; }
 function renderScenarioList() {
@@ -611,7 +657,7 @@ document.addEventListener('click', e => {
   if (a.dataset.sc != null) { if (a.dataset.sc === '') exitScenario(); else { const sc = scenarios.find(x => x.id === a.dataset.sc); if (sc) enterScenario(sc, 0); } return; }
   if (a.dataset.scstep != null) { if (scn) { scn.i = +a.dataset.scstep; scn.view = 'scenario'; sel = null; showStep(); } return; }
   if (a.dataset.view) { if (!scn) return; scn.view = a.dataset.view; if (scn.view === 'scenario') { sel = null; path = null; showStep(false); } else if (path) { followPath(path.p, path.i, path.side); } else { const ids = scnStepIds(); const n = sel?.node ?? (ids.length ? leafOfId.get(ids[0]) : null); if (n) select(n, sel?.ids ?? (n.sides ? [ids[0]] : n.ids), undefined, false); } return; }
-  if (a.dataset.node && a.dataset.side) { path = null; const n = byName.get(a.dataset.node); if (n) { const ids = idsOnSide(n, a.dataset.side); select(n, ids.length ? ids : n.ids, a.dataset.side); return; } }
+  if (a.dataset.node && a.dataset.side) { if (!scn && !path) path = null; const n = byName.get(a.dataset.node); if (n) { const ids = idsOnSide(n, a.dataset.side); select(n, ids.length ? ids : n.ids, a.dataset.side); return; } }
   if (a.dataset.nav === 'tree') { path = null; select(tree); }
   else if (a.dataset.nav === 'paths') showPathways();
   else if (a.dataset.path) { const pw = pathways.find(p => p.name === a.dataset.path); if (!pw) return; const stepSide = scn ? (scn.s.steps[scn.i].pathways ?? []).map(x => x.split('|')).find(([n]) => n === pw.name)?.[1] : null; followPath(pw, 0, a.dataset.side || stepSide || undefined); }

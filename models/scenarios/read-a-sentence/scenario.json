@@ -1,0 +1,44 @@
+{
+  "id": "read-a-sentence",
+  "title": "Read a sentence",
+  "group": "Thinking",
+  "premise": "Follow a line of print from brief eye fixations to a meaning you can question, revise, and explain.",
+  "steps": [
+    {
+      "title": "Your eyes take samples",
+      "html": "01.html",
+      "structures": ["Pericalcarine cortex", "Lateral geniculate body", "Frontal Eye Fields", "Superior colliculus"],
+      "pathways": ["Visual pathway"]
+    },
+    {
+      "title": "Different shapes, the same word",
+      "html": "02.html",
+      "structures": ["Pericalcarine cortex", "Lateral occipital cortex", "Fusiform gyrus|left"],
+      "pathways": ["Ventral visual stream (vision for recognition)|left"]
+    },
+    {
+      "title": "Sound it out—or recognise it",
+      "html": "03.html",
+      "structures": ["Fusiform gyrus|left", "Supramarginal gyrus|left", "Pars opercularis|left", "Middle temporal gyrus|left", "Inferior temporal gyrus|left", "Pars triangularis|left"],
+      "pathways": ["Arcuate fasciculus (dorsal language stream)|left", "Inferior fronto-occipital fasciculus (ventral language stream)|left"]
+    },
+    {
+      "title": "Words become a scene",
+      "html": "04.html",
+      "structures": ["Temporal pole|left", "Middle temporal gyrus|left", "Pars triangularis|left", "Pars opercularis|left"],
+      "pathways": []
+    },
+    {
+      "title": "The next word changes the meaning",
+      "html": "05.html",
+      "structures": ["Middle temporal gyrus", "Inferior temporal gyrus", "Temporal pole", "Pars triangularis|left"],
+      "pathways": []
+    },
+    {
+      "title": "When reading comes apart",
+      "html": "06.html",
+      "structures": ["Fusiform gyrus|left", "Pericalcarine cortex|left", "Corpus callosum", "Supramarginal gyrus|left", "Pars opercularis|left"],
+      "pathways": ["Arcuate fasciculus (dorsal language stream)|left"]
+    }
+  ]
+}

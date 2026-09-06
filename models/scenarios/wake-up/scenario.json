@@ -1,0 +1,44 @@
+{
+  "id": "wake-up",
+  "title": "Wake up",
+  "group": "States of mind",
+  "premise": "An alarm wakes you, but being awake, knowing where you are, and thinking clearly return on different schedules.",
+  "steps": [
+    {
+      "title": "The alarm reaches a sleeping brain",
+      "html": "01.html",
+      "structures": ["Pons", "Midbrain", "Intralaminar and lateral posterior nuclei", "Lateral hypothalamus"],
+      "pathways": ["Ascending reticular activating system"]
+    },
+    {
+      "title": "Make waking last",
+      "html": "02.html",
+      "structures": ["Lateral hypothalamus", "Preoptic hypothalamus", "Septal nuclei", "Hippocampus"],
+      "pathways": ["Septo-hippocampal cholinergic pathway"]
+    },
+    {
+      "title": "The rhythm changes",
+      "html": "03.html",
+      "structures": ["Thalamus", "Pericalcarine cortex", "Superior frontal gyrus"],
+      "pathways": ["Thalamic radiations"]
+    },
+    {
+      "title": "Eyes open, judgment still catching up",
+      "html": "04.html",
+      "structures": ["Rostral middle frontal gyrus", "Caudal anterior cingulate cortex", "Mediodorsal nucleus", "Inferior parietal lobule"],
+      "pathways": ["Mediodorsal thalamus to prefrontal cortex"]
+    },
+    {
+      "title": "Where am I—and which morning is it?",
+      "html": "05.html",
+      "structures": ["Parahippocampal gyrus", "Hippocampus", "RetroSplenial Complex", "Precuneus", "Inferior parietal lobule", "Rostral middle frontal gyrus"],
+      "pathways": []
+    },
+    {
+      "title": "Awake is not the same as aware",
+      "html": "06.html",
+      "structures": ["Lateral hypothalamus", "Pons", "Midbrain", "Intralaminar and lateral posterior nuclei", "Rostral middle frontal gyrus", "Inferior parietal lobule"],
+      "pathways": ["Ascending reticular activating system"]
+    }
+  ]
+}
