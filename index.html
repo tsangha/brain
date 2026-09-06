@@ -59,6 +59,7 @@
   .lesson table { border-collapse: collapse; font-size: 12.5px; margin: 8px 0 12px; } .lesson td, .lesson th { border-bottom: 1px solid #1b1b1f; padding: 4px 8px 4px 0; text-align: left; vertical-align: top; }
   .lesson details { margin: 8px 0; } .lesson summary { cursor: pointer; color: #9a9aa2; } .lesson blockquote { margin: 8px 0; padding-left: 12px; border-left: 2px solid #2f4a7a; color: #b8b8be; }
   .lesson a[data-node], .lesson a[data-path] { border-bottom: 1px dotted #3a4a70; }
+  a.auto { color: inherit; border-bottom: 1px dotted #3a4a70; } a.auto:hover { color: var(--acc); }
   .stepnav { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin: 26px 0 0; padding-top: 12px; border-top: 1px solid var(--line); font-size: 13px; }
   .stepnav a:last-child { text-align: right; }
   #paths a { display: flex; align-items: center; gap: 8px; padding: 3px 8px; border-radius: 5px; color: #c9c9cf; font-size: 13px; }
@@ -106,7 +107,7 @@
   <div id="loading">loading</div>
   <div id="modes"><button data-mode="interior">interior</button><button data-mode="inflate">inflate</button><button data-mode="scheme">parcellation</button><button data-mode="reset" title="reset view (r)">⟲</button></div>
   <div id="schema"></div>
-  <div id="hint"><b>drag</b> rotate · <b>scroll</b> zoom · <b>click</b> select · <b>p</b> parcellation · <b>space</b> inflate · <b>c</b> interior · <b>i</b> isolate · <b>f</b> focus · <b>←→</b> step · <b>g</b> graph · <b>r</b> reset view · <b>esc</b> back</div>
+  <div id="hint"><b>drag</b> rotate · <b>scroll</b> zoom · <b>click</b> select · <b>p</b> parcellation · <b>space</b> inflate · <b>c</b> interior · <b>i</b> isolate · <b>f</b> focus · <b>↑↓←→</b> hierarchy / step · <b>l r b</b> side · <b>g</b> graph · <b>r</b> reset view · <b>esc</b> back</div>
 </main>
 <aside id="right"><div id="info"></div></aside>
 <div id="hover"></div>
@@ -130,13 +131,13 @@ const RAS = new T.Matrix4().set(1, 0, 0, 0, 0, 0, 1, 0, 0, -1, 0, 0, 0, 0, 0, 1)
 /* ---------- scene ---------- */
 const canvas = document.getElementById('c');
 const renderer = new T.WebGLRenderer({ canvas, antialias: true });
-renderer.setPixelRatio(devicePixelRatio);
+renderer.setPixelRatio(Math.min(devicePixelRatio, 1.5));
 renderer.setClearColor(0x0a0a0b);
 const scene = new T.Scene();
 const camera = new T.PerspectiveCamera(35, 1, 1, 5000);
 camera.position.set(-470, 90, 60);
 const controls = new OrbitControls(camera, canvas);
-controls.enableDamping = true; controls.zoomSpeed = 0.6; controls.target.set(0, 10, 0);
+controls.enableDamping = true; controls.dampingFactor = 0.12; controls.zoomSpeed = 1.1; controls.zoomToCursor = true; controls.target.set(0, 10, 0);
 scene.add(new T.HemisphereLight(0xdde4ff, 0x141418, 0.7));
 const key = new T.DirectionalLight(0xffffff, 1.1); key.position.set(-400, 600, 700); scene.add(key);
 const rim = new T.DirectionalLight(0x9ad0ff, 0.5); rim.position.set(400, 200, -800); scene.add(rim);
@@ -248,10 +249,14 @@ await Promise.all(['lh', 'rh'].map(async (h, hi) => {
   const mesh = new T.Mesh(g, new T.MeshStandardMaterial({ vertexColors: true, roughness: 0.9, metalness: 0, alphaTest: 0.5 }));   // solid pass
   mesh.userData = { cortex: hi };
   const glassMat = new T.MeshStandardMaterial({ vertexColors: true, roughness: 0.9, metalness: 0, transparent: true, depthWrite: false });
-  glassMat.onBeforeCompile = sh => { sh.fragmentShader = sh.fragmentShader.replace('#include <color_fragment>', '#include <color_fragment>\nif (diffuseColor.a >= 0.5) discard;'); };
+  glassMat.onBeforeCompile = sh => {
+    sh.fragmentShader = sh.fragmentShader
+      .replace('#include <color_fragment>', '#include <color_fragment>\nif (diffuseColor.a >= 0.5) discard;')
+      .replace('#include <normal_fragment_maps>', '#include <normal_fragment_maps>\nfloat fres = 1.0 - abs(dot(normalize(normal), normalize(vViewPosition)));\ndiffuseColor.a = min(1.0, diffuseColor.a * (0.25 + 6.0 * fres * fres));\ndiffuseColor.rgb += fres * fres * 0.35;');   // glass is a silhouette: clear face-on, visible at grazing angles
+  };
   const glass = new T.Mesh(g, glassMat); glass.renderOrder = 5;                                                                  // glass pass
   scene.add(mesh, glass);
-  hemis[hi] = { mesh, g, n, pial, infl, sulc: arr.sulc, labels: Object.fromEntries(SCHEMES.map(s => [s, arr[s]])), normalsPial: null, normalsInfl: null };
+  hemis[hi] = { mesh, glass, g, n, pial, infl, sulc: arr.sulc, labels: Object.fromEntries(SCHEMES.map(s => [s, arr[s]])) };
 }));
 const cid = (scheme, hemi, label) => 100000 + SCHEMES.indexOf(scheme) * 10000 + hemi * 5000 + label;
 const isCortexId = id => id >= 100000;
@@ -302,6 +307,28 @@ const selIds = () => new Set(sel?.ids ?? []);
    rest       = everything else                                    -> darkened; translucent when the focus is inside the brain
    The cortex uses per-vertex alpha, so a selected gyrus stays solid while the rest of the sheet turns to glass. */
 const ACC = [0.42, 0.68, 1.0];
+const HUES = [[0.42, 0.68, 1.0], [0.98, 0.66, 0.33], [0.37, 0.86, 0.78], [0.96, 0.55, 0.72], [0.77, 0.9, 0.62], [0.72, 0.62, 0.9], [1.0, 0.84, 0.3], [0.55, 0.82, 0.8]];
+const hueCss = h => `rgb(${h.map(x => Math.round(x * 255)).join(',')})`;
+let focusColor = new Map();          // id -> [r,g,b] when several structures are lit at once (scenario steps); otherwise the accent blue
+function assignColors() {
+  focusColor = new Map();
+  if (!scn || path || scn.view !== 'scenario') return;
+  (scn.s.steps[scn.i].structures ?? []).forEach((x, i) => { for (const id of scnIds([x])) if (!focusColor.has(id)) focusColor.set(id, HUES[i % HUES.length]); });
+}
+const baseCache = { key: null, arr: [] };
+function baseColors(hi) {
+  const key = colorScheme ?? 'neutral';
+  if (baseCache.key !== key) { baseCache.key = key; baseCache.arr = []; }
+  if (baseCache.arr[hi]) return baseCache.arr[hi];
+  const H = hemis[hi], N = H.n, out = new Float32Array(N * 3), cs = colorScheme ? H.labels[colorScheme] : null;
+  for (let v = 0; v < N; v++) {
+    let r = 0.62, g = 0.6, b = 0.58;
+    if (cs) { const info = cortexIds[cid(colorScheme, hi, cs[v])]; if (info) { r = info.color[0] / 255 * 0.8 + 0.12; g = info.color[1] / 255 * 0.8 + 0.12; b = info.color[2] / 255 * 0.8 + 0.12; } }
+    const shade = 1 - 0.45 * H.sulc[v] / 255;
+    out[v * 3] = r * shade; out[v * 3 + 1] = g * shade; out[v * 3 + 2] = b * shade;
+  }
+  return baseCache.arr[hi] = out;
+}
 function paint() {
   const s = selIds();
   const sts = path ? stationsOf(path.p, path.side) : null;
@@ -314,43 +341,44 @@ function paint() {
     if (scn.view === 'structure' && sel) { all = new Set([...stepIds, ...routeIds]); }
     else { focusIds = stepIds; all = routeIds; }
   }
+  assignColors();
   const active = focusIds.size > 0;
   const restAlpha = isolate && active ? 0 : (active || cortexFaded) ? 0.07 : 1;   // whatever is in focus is solid; the rest of the sheet turns to glass so medial and buried parcels stay visible
   const restMeshOp = isolate && active ? 0 : path ? 0.06 : active ? 0.08 : 1;
+  const tmp = new T.Color();
   for (const m of meshes) {
     const u = m.userData, id = u.id;
     const isCur = focusIds.has(id), inPath = all?.has(id);
     const op = isCur ? 1 : inPath ? 0.6 : restMeshOp * u.opacity;
     m.material.opacity = op; m.visible = op > 0.01;
     m.material.depthWrite = op > 0.5;
-    m.material.emissive.set(isCur ? 0x5a8fe8 : inPath ? 0x14264a : hoverSet.has(id) ? 0x3a5a90 : 0);
-    m.material.color.copy(u.base ??= m.material.color.clone()); if (!isCur && !inPath && active) m.material.color.multiplyScalar(0.7);
+    const fc = focusColor.get(id);
+    if (isCur && fc) m.material.emissive.setRGB(fc[0] * 0.55, fc[1] * 0.55, fc[2] * 0.55); else m.material.emissive.set(isCur ? 0x5a8fe8 : inPath ? 0x14264a : hoverSet.has(id) ? 0x3a5a90 : 0);
+    m.material.color.copy(u.base ??= m.material.color.clone()); if (isCur && fc) m.material.color.lerp(tmp.setRGB(...fc), 0.5); else if (!isCur && !inPath && active) m.material.color.multiplyScalar(0.7);
     m.renderOrder = isCur ? 2 : inPath ? 1 : 0;
   }
   const marks = [[focusIds, 1], [all ?? new Set(), 2], [hoverSet, 3]];
   for (let hi = 0; hi < 2; hi++) {
-    const H = hemis[hi], col = H.g.attributes.color.array, N = H.n;
+    const H = hemis[hi], col = H.g.attributes.color.array, N = H.n, base = baseColors(hi);
     const masks = marks.map(([set, tag]) => {
       const bySch = {};
-      for (const id of set) if (isCortexId(id) && cortexIds[id].hemi === hi) (bySch[cortexIds[id].scheme] ??= new Set()).add(cortexIds[id].label);
+      for (const id of set) if (isCortexId(id) && cortexIds[id].hemi === hi) (bySch[cortexIds[id].scheme] ??= new Map()).set(cortexIds[id].label, focusColor.get(id) ?? null);
       return [Object.entries(bySch).map(([k, v]) => [H.labels[k], v]), tag];
     }).filter(([m]) => m.length);
-    const cs = colorScheme ? H.labels[colorScheme] : null, csName = colorScheme;
+    const dim = active || cortexFaded;
+    let anyGlass = false;
     for (let v = 0; v < N; v++) {
-      let r = 0.62, g = 0.6, b = 0.58;
-      if (cs) { const info = cortexIds[cid(csName, hi, cs[v])]; if (info) { r = info.color[0] / 255 * 0.8 + 0.12; g = info.color[1] / 255 * 0.8 + 0.12; b = info.color[2] / 255 * 0.8 + 0.12; } }
-      const shade = 1 - 0.45 * H.sulc[v] / 255;
-      r *= shade; g *= shade; b *= shade;
-      let tag = 0;
-      for (const [m, t] of masks) { for (const [lab, set] of m) if (set.has(lab[v])) { tag = t; break; } if (tag) break; }
-      let a = 1;
-      if (tag === 1) { r = r * 0.25 + 0.55 * 0.75; g = g * 0.25 + 0.78 * 0.75; b = b * 0.25 + 1.0 * 0.75; }
+      let r = base[v * 3], g = base[v * 3 + 1], b = base[v * 3 + 2], a = 1, tag = 0, fc = null;
+      for (const [m, t] of masks) { for (const [lab, map] of m) if (map.has(lab[v])) { tag = t; fc = map.get(lab[v]); break; } if (tag) break; }
+      if (tag === 1) { const c = fc ?? [0.55, 0.78, 1.0]; r = r * 0.25 + c[0] * 0.75; g = g * 0.25 + c[1] * 0.75; b = b * 0.25 + c[2] * 0.75; }
       else if (tag === 2) { r = r * 0.75 + ACC[0] * 0.25; g = g * 0.75 + ACC[1] * 0.25; b = b * 0.75 + ACC[2] * 0.25; a = 0.85; }
-      else if (tag === 3) { r = r * 0.5 + 0.5 * 0.5; g = r * 0.5 + 0.62 * 0.5; b = b * 0.5 + 0.85 * 0.5; }
-      else if (active || cortexFaded) { r *= 0.42; g *= 0.42; b *= 0.42; a = restAlpha; }
+      else if (tag === 3) { r = r * 0.5 + 0.25; g = g * 0.5 + 0.31; b = b * 0.5 + 0.425; }
+      else if (dim) { r *= 0.42; g *= 0.42; b *= 0.42; a = restAlpha; }
+      if (a < 0.5) anyGlass = true;
       col[v * 4] = r; col[v * 4 + 1] = g; col[v * 4 + 2] = b; col[v * 4 + 3] = a;
     }
     H.g.attributes.color.needsUpdate = true;
+    H.glass.visible = anyGlass;
   }
   schematic();
   const mb = document.querySelectorAll('#modes button');
@@ -414,6 +442,8 @@ function focus(ids) {
   const clipped = box.clone().intersect(HEAD); if (!clipped.isEmpty()) box.copy(clipped);
   hoverEl.style.display = 'none';
   const sph = box.getBoundingSphere(new T.Sphere());
+  const ndc = sph.center.clone().project(camera), d = camera.position.distanceTo(sph.center), screenR = sph.radius / (d * Math.tan(camera.fov * Math.PI / 360));
+  if (!fly && Math.abs(ndc.x) < 0.55 && Math.abs(ndc.y) < 0.55 && ndc.z < 1 && screenR > 0.12 && screenR < 0.6) return;   // already well framed: leave the camera alone
   const dist = Math.max(sph.radius, 60) / Math.sin(camera.fov * Math.PI / 360) * 1.8;
   // look at a cortical patch along its mean surface normal, so medial and buried parcels are approached from the side that shows them
   const dir = camera.position.clone().sub(controls.target).normalize();
@@ -452,6 +482,7 @@ function select(node, ids = node.ids, side, fly = true) {
   const para = t => t ? `<p>${esc(t)}</p>` : '';
   const kids = (node.children ?? []).concat((node.refs ?? []).map(r => byName.get(r)).filter(Boolean));
   const paths = pathwaysThrough(node);
+  const inScn = scenarios.filter(sc => sc.steps.some(st => (st.structures ?? []).some(x => { const n = byName.get(x.split('|')[0]); return n === node || (n && ancestors(n).includes(node)); })));
   const conn = c?.connections;
   info.innerHTML = viewToggle() + `<p class="crumb">${crumb}</p><h1>${esc(node.name)}</h1>${meta}`
     + (c ? `<p class="lead">${esc(c.summary)}</p>` : hcp ? `<p class="lead">${esc(hcp.desc)}</p>` : '')
@@ -462,12 +493,13 @@ function select(node, ids = node.ids, side, fly = true) {
     + (c?.lesion ? `<div class="sec">When damaged</div>${para(c.lesion)}` : '')
     + (conn && (conn.inputs?.length || conn.outputs?.length) ? `<div class="sec">Connects with</div>${conn.inputs?.length ? `<p class="dim" style="font-size:11px;margin:0 0 4px">inputs from</p><div class="chips">${conn.inputs.map(nameChip).join('')}</div>` : ''}${conn.outputs?.length ? `<p class="dim" style="font-size:11px;margin:10px 0 4px">outputs to</p><div class="chips">${conn.outputs.map(nameChip).join('')}</div>` : ''}` : '')
     + (paths.length ? `<div class="sec">Pathways</div><div class="chips">${paths.map(p => `<span class="chip" data-path="${esc(p.name)}"><span class="sw" style="border-radius:50%;background:${pathColor(p)}"></span>${esc(p.name)}</span>`).join('')}</div>` : '')
+    + (inScn.length ? `<div class="sec">Appears in</div><div class="chips">${inScn.map(sc => `<span class="chip" data-sc="${esc(sc.id)}">${esc(sc.title)}</span>`).join('')}</div>` : '')
     + (c?.facts?.length ? `<div class="sec">Worth knowing</div><ul class="b">${c.facts.map(f => `<li>${esc(f)}</li>`).join('')}</ul>` : '')
     + (c?.related?.length ? `<div class="sec">Explore next</div><div class="chips">${c.related.filter(n => byName.has(n)).map(n => chip(byName.get(n))).join('')}</div>` : '')
     + (c?.refs?.length ? `<div class="sec">Key references</div>${c.refs.map(refItem).join('')}` : '')
     + bookHtml(node.name)
     + `<div class="sec">${c ? 'Encyclopedia' : 'About'}</div><div id="wiki" class="dim">…</div><div class="sec">Research</div><div id="research" class="dim">…</div>`;
-  document.getElementById('right').scrollTop = 0;
+  autolink(info); document.getElementById('right').scrollTop = 0;
   const q = node.name.replace(/\s*\(.*?\)\s*/g, ' ').trim();
   const mine = sel;
   wiki(q).then(w => { if (sel !== mine) return; document.getElementById('wiki').innerHTML = w ? `${w.thumbnail ? `<img src="${w.thumbnail.source}">` : ''}<p>${esc(w.extract)}</p><p class="links"><a href="${w.content_urls.desktop.page}" target="_blank">Wikipedia ↗</a></p>` : '<p class="dim">No article found.</p>'; });
@@ -531,6 +563,37 @@ function applyHash() {
 }
 addEventListener('hashchange', applyHash);
 
+/* ---------- auto-link every mention of a known structure; hovering any link previews it in 3D ---------- */
+const SYN = { 'V1': 'Primary Visual Cortex', 'primary visual cortex': 'Primary Visual Cortex', "Broca's area": 'Pars opercularis', "Wernicke's area": 'Superior temporal gyrus', 'LGN': 'Lateral geniculate body', 'MGN': 'Medial geniculate body', 'amygdala': 'Amygdaloid body', 'striatum': 'Corpus striatum', 'medulla': 'Medulla oblongata', 'caudate': 'Caudate nucleus', 'STN': 'Subthalamic nucleus', 'M1': 'Precentral gyrus', 'primary motor cortex': 'Precentral gyrus', 'S1': 'Postcentral gyrus', 'primary somatosensory cortex': 'Postcentral gyrus', 'SMA': 'Superior frontal gyrus', 'FEF': 'Frontal Eye Fields', 'Heschl\u2019s gyrus': 'Transverse temporal gyrus', "Heschl's gyrus": 'Transverse temporal gyrus', 'mammillary body': 'Mamillary body', 'mammillary bodies': 'Mamillary body', 'nucleus accumbens': 'Nucleus accumbens', 'anterior cingulate': 'Caudal anterior cingulate cortex', 'dorsolateral prefrontal cortex': 'Rostral middle frontal gyrus', 'orbitofrontal cortex': 'Lateral orbitofrontal cortex', 'inferior colliculus': 'Inferior colliculus', 'superior colliculus': 'Superior colliculus' };
+let linkRe = null, linkMap = null;
+function buildLinker() {
+  linkMap = new Map();
+  for (const n of byName.keys()) if (n.length > 3 && n !== 'All' && n !== 'Brain') linkMap.set(n.toLowerCase(), n);
+  for (const [k, v] of Object.entries(SYN)) if (byName.has(v)) linkMap.set(k.toLowerCase(), v);
+  const alts = [...linkMap.keys()].sort((a, b) => b.length - a.length).map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+  linkRe = new RegExp(`(?<![\\w-])(${alts.join('|')})(s|es)?(?![\\w-])`, 'gi');
+}
+function autolink(root) {   // link the first mention of each structure inside every block; never inside existing links, headings or code
+  if (!linkRe) buildLinker();
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: t => t.parentElement.closest('a, code, h1, h2, h3, .meta, .crumb, .sec, svg, .chips') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
+  const texts = []; while (walker.nextNode()) texts.push(walker.currentNode);
+  const seenIn = new WeakMap();
+  for (const t of texts) {
+    const block = t.parentElement.closest('p, li, td, blockquote, div') ?? root; const seen = seenIn.get(block) ?? seenIn.set(block, new Set()).get(block);
+    const src = t.nodeValue; if (!src || src.length < 4) continue;
+    let last = 0, m, frag = null; linkRe.lastIndex = 0;
+    while ((m = linkRe.exec(src))) {
+      const name = linkMap.get(m[1].toLowerCase()); if (!name || seen.has(name)) continue; seen.add(name);
+      frag ??= document.createDocumentFragment();
+      frag.appendChild(document.createTextNode(src.slice(last, m.index)));
+      const a = document.createElement('a'); a.dataset.node = name; a.className = 'auto'; a.textContent = m[0]; frag.appendChild(a); last = m.index + m[0].length;
+    }
+    if (frag) { frag.appendChild(document.createTextNode(src.slice(last))); t.parentNode.replaceChild(frag, t); }
+  }
+}
+document.getElementById('right').addEventListener('mouseover', e => { const a = e.target.closest('[data-node]'); const n = a && byName.get(a.dataset.node); if (!n) return; hoverSet = new Set(a.dataset.side ? idsOnSide(n, a.dataset.side) : n.ids.slice(0, 400)); hovered = null; paint(); });
+document.getElementById('right').addEventListener('mouseout', e => { if (e.target.closest('[data-node]')) { hoverSet = new Set(); paint(); } });
+
 /* ---------- scenarios: a lesson that steps through a moment; each step lights its structures and draws its pathways ---------- */
 let scn = null;                    // { s, i, view: 'scenario' | 'structure' }
 const scnCache = new Map();
@@ -559,7 +622,8 @@ function schematic() {
     if (!col.loose && n > 1) svg += `<path d="M${x + 4} ${TOP + LH / 2} L${x + 4} ${TOP + LH / 2 + LH * (n - 1)}" stroke="${col.color}" stroke-opacity=".5" stroke-width="1.2" fill="none"/>`;
     col.sts.forEach((st, i) => {
       const y = TOP + LH / 2 + LH * i, isLit = st.ids.some(id => lit.has(id)), isCur = st.ids.some(id => curIds.has(id));
-      svg += `<g class="n" data-node="${esc(st.name)}" data-side="${st.side ?? ''}"><circle cx="${x + 4}" cy="${y}" r="${isCur ? 4.5 : 3}" fill="${isLit || isCur ? col.color : '#0d0d0f'}" stroke="${col.color}" stroke-width="${isCur ? 2 : 1.2}"/><text x="${x + 14}" y="${y + 3.5}" class="${isLit || isCur ? 'on' : ''}"><title>${esc(st.name)}</title>${esc(shortName(st.name, Math.floor((CW - 22) / 6.4)))}</text>${!col.loose && col.cross.includes(st.name) && i < n - 1 ? `<text x="${x + 14}" y="${y + LH / 2 + 3}" style="fill:${col.color};font-size:8px">⤭ crosses</text>` : ''}</g>`;
+      const fc = st.ids.map(id => focusColor.get(id)).find(Boolean), dot = fc ? hueCss(fc) : col.color;
+      svg += `<g class="n" data-node="${esc(st.name)}" data-side="${st.side ?? ''}"><circle cx="${x + 4}" cy="${y}" r="${isCur ? 4.5 : 3}" fill="${isLit || isCur ? dot : '#0d0d0f'}" stroke="${dot}" stroke-width="${isCur ? 2 : 1.2}"/><text x="${x + 14}" y="${y + 3.5}" class="${isLit || isCur ? 'on' : ''}"><title>${esc(st.name)}</title>${esc(shortName(st.name, Math.floor((CW - 22) / 6.4)))}</text>${!col.loose && col.cross.includes(st.name) && i < n - 1 ? `<text x="${x + 14}" y="${y + LH / 2 + 3}" style="fill:${col.color};font-size:8px">⤭ crosses</text>` : ''}</g>`;
     });
   });
   el.innerHTML = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${svg}</svg>`;
@@ -596,7 +660,7 @@ async function showStep(fly = true) {
   if (srcKey && !scnCache.has(srcKey)) scnCache.set(srcKey, fetch(`./models/scenarios/${srcKey}`).then(r => r.ok ? r.text() : ''));
   const [html, sources] = await Promise.all([scnCache.get(key), srcKey ? scnCache.get(srcKey) : '']);
   if (scn?.s !== sc || scn.i !== i || scn.view !== 'scenario') return;
-  const lit = (st.structures ?? []).map(x => { const [name, side] = x.split('|'); const n = byName.get(name); return n ? `<span class="chip" data-node="${esc(name)}" ${side ? `data-side="${side}"` : ''}>${esc(name)}${side ? ` <span class="dim">${side}</span>` : ''}</span>` : ''; }).join('');
+  const lit = (st.structures ?? []).map((x, k) => { const [name, side] = x.split('|'); const n = byName.get(name); return n ? `<span class="chip" data-node="${esc(name)}" ${side ? `data-side="${side}"` : ''}><span class="sw" style="background:${hueCss(HUES[k % HUES.length])}"></span>${esc(name)}${side ? ` <span class="dim">${side}</span>` : ''}</span>` : ''; }).join('');
   const drawn = (st.pathways ?? []).map(x => { const [name, side] = x.split('|'); const pw = pathways.find(p => p.name === name); return pw ? `<span class="chip" data-path="${esc(name)}" ${side ? `data-side="${side}"` : ''}><span class="sw" style="border-radius:50%;background:${pathColor(pw)}"></span>${esc(name)}${side ? ` <span class="dim">${side}</span>` : ''}</span>` : ''; }).join('');
   info.innerHTML = viewToggle()
     + `<p class="crumb"><a data-sc="">Scenarios</a> <span class="dim">/</span> ${esc(sc.group)} <span class="dim">/</span> ${esc(sc.title)}</p>`
@@ -606,7 +670,7 @@ async function showStep(fly = true) {
     + ((lit || drawn) ? `<div class="sec">In view</div><div class="chips">${lit}${drawn}</div>` : '')
     + (sources ? `<details class="lesson" style="margin-top:18px"><summary>Sources</summary>${sources}</details>` : '')
     + `<div class="stepnav">${i > 0 ? `<a data-scstep="${i - 1}">← ${esc(sc.steps[i - 1].title)}</a>` : '<span></span>'}${i < sc.steps.length - 1 ? `<a data-scstep="${i + 1}">${esc(sc.steps[i + 1].title)} →</a>` : `<a data-sc="">Done · all scenarios</a>`}</div>`;
-  document.getElementById('right').scrollTop = 0;
+  autolink(info.querySelector('.lesson')); document.getElementById('right').scrollTop = 0;
 }
 
 /* ---------- left pane: hierarchy tree + pathway list ---------- */
@@ -687,6 +751,13 @@ addEventListener('keydown', e => {
   if (e.key === ' ') { e.preventDefault(); inflated = !inflated; paint(); }
   if (e.key === '/') { e.preventDefault(); document.getElementById('search').focus(); }
   if (e.key === 'r') resetView();
+  if (!path && !scn && sel && ['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight'].includes(e.key)) {
+    e.preventDefault(); const n = sel.node;
+    if (e.key === 'ArrowUp' && n.parent && n.parent !== tree) select(n.parent);
+    if (e.key === 'ArrowDown' && n.children?.length) select(n.children[0]);
+    if ((e.key === 'ArrowLeft' || e.key === 'ArrowRight') && n.parent) { const sib = n.parent.children, k = sib.indexOf(n) + (e.key === 'ArrowRight' ? 1 : -1); if (sib[k]) select(sib[k]); }
+  }
+  if (sel?.node.sides && ['l', 'r', 'b'].includes(e.key)) { const n = sel.node, side = { l: 'left', r: 'right' }[e.key]; if (!side) select(n, n.ids); else if (n.sides[side] != null) select(n, [n.sides[side]], side); }
   if (e.key === 'g') { schemaOn = !schemaOn; schematic(); }
   if (scn && e.key === 'ArrowRight' && scn.i < scn.s.steps.length - 1) { scn.i++; scn.view = 'scenario'; sel = null; showStep(); }
   else if (scn && e.key === 'ArrowLeft' && scn.i > 0) { scn.i--; scn.view = 'scenario'; sel = null; showStep(); }
