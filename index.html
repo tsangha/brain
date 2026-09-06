@@ -37,7 +37,7 @@
   #tree details[open] > summary::before { content: "–"; }
   #tree .leaf::before { content: ""; }
   #tree summary:hover, #tree .leaf:hover { background: #151519; }
-  #tree .sel > summary, #tree .leaf.sel { background: #1a2036; color: #fff; font-weight: 600; }
+  #tree .sel > summary, #tree .leaf.sel { background: #2a2416; color: #ffd27a; font-weight: 600; }
   #tree .leaf { display: flex; align-items: center; padding: 3px 6px 3px 0; border-radius: 5px; color: #c9c9cf; cursor: pointer; line-height: 1.3; }
   #tree summary::before, #tree .leaf::before { align-self: flex-start; }
   #tree details > div { padding-left: 11px; }
@@ -119,6 +119,10 @@ import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
 import { computeBoundsTree, disposeBoundsTree, acceleratedRaycast } from 'three-mesh-bvh';
+import { Line2 } from 'three/addons/lines/Line2.js';
+import { LineSegments2 } from 'three/addons/lines/LineSegments2.js';
+import { LineSegmentsGeometry } from 'three/addons/lines/LineSegmentsGeometry.js';
+import { LineMaterial } from 'three/addons/lines/LineMaterial.js';
 T.BufferGeometry.prototype.computeBoundsTree = computeBoundsTree;
 T.BufferGeometry.prototype.disposeBoundsTree = disposeBoundsTree;
 T.Mesh.prototype.raycast = acceleratedRaycast;
@@ -138,9 +142,10 @@ const camera = new T.PerspectiveCamera(35, 1, 1, 5000);
 camera.position.set(-470, 90, 60);
 const controls = new OrbitControls(camera, canvas);
 controls.enableDamping = true; controls.dampingFactor = 0.12; controls.zoomSpeed = 1.1; controls.zoomToCursor = true; controls.target.set(0, 10, 0);
-scene.add(new T.HemisphereLight(0xdde4ff, 0x141418, 0.7));
-const key = new T.DirectionalLight(0xffffff, 1.1); key.position.set(-400, 600, 700); scene.add(key);
-const rim = new T.DirectionalLight(0x9ad0ff, 0.5); rim.position.set(400, 200, -800); scene.add(rim);
+scene.add(new T.HemisphereLight(0xdde4ff, 0x141418, 0.6));
+const key = new T.DirectionalLight(0xffffff, 0.6); key.position.set(-400, 600, 700); scene.add(key);
+const rim = new T.DirectionalLight(0x9ad0ff, 0.4); rim.position.set(400, 200, -800); scene.add(rim);
+const head = new T.DirectionalLight(0xffffff, 0.75); head.position.set(0.35, 0.5, 1); camera.add(head); scene.add(camera);   // headlight: whatever you look at is lit, from any angle
 
 /* ---------- data ---------- */
 const jget = u => fetch(u).then(r => r.ok ? r.json() : null).catch(() => null);
@@ -307,7 +312,8 @@ const selIds = () => new Set(sel?.ids ?? []);
    rest       = everything else                                    -> darkened; translucent when the focus is inside the brain
    The cortex uses per-vertex alpha, so a selected gyrus stays solid while the rest of the sheet turns to glass. */
 const ACC = [0.42, 0.68, 1.0];
-const HUES = [[0.42, 0.68, 1.0], [0.98, 0.66, 0.33], [0.37, 0.86, 0.78], [0.96, 0.55, 0.72], [0.77, 0.9, 0.62], [0.72, 0.62, 0.9], [1.0, 0.84, 0.3], [0.55, 0.82, 0.8]];
+const SEL = [1.0, 0.82, 0.3];        // the user's own selection: one reserved, unmistakable amber; nothing else uses it
+const HUES = [[0.42, 0.68, 1.0], [0.98, 0.5, 0.42], [0.37, 0.86, 0.78], [0.96, 0.55, 0.72], [0.77, 0.9, 0.62], [0.72, 0.62, 0.9], [0.5, 0.9, 1.0], [0.55, 0.82, 0.8]];
 const hueCss = h => `rgb(${h.map(x => Math.round(x * 255)).join(',')})`;
 let focusColor = new Map();          // id -> [r,g,b] when several structures are lit at once (scenario steps); otherwise the accent blue
 function assignColors() {
@@ -342,6 +348,7 @@ function paint() {
     else { focusIds = stepIds; all = routeIds; }
   }
   assignColors();
+  const userSel = !path && !!sel;          // amber = the thing you clicked; blue = a pathway's current station; hues = a scenario step's cast
   const active = focusIds.size > 0;
   const restAlpha = isolate && active ? 0 : (active || cortexFaded) ? 0.07 : 1;   // whatever is in focus is solid; the rest of the sheet turns to glass so medial and buried parcels stay visible
   const restMeshOp = isolate && active ? 0 : path ? 0.06 : active ? 0.08 : 1;
@@ -352,9 +359,9 @@ function paint() {
     const op = isCur ? 1 : inPath ? 0.6 : restMeshOp * u.opacity;
     m.material.opacity = op; m.visible = op > 0.01;
     m.material.depthWrite = op > 0.5;
-    const fc = focusColor.get(id);
+    const fc = focusColor.get(id) ?? (isCur && userSel ? SEL : null);
     if (isCur && fc) m.material.emissive.setRGB(fc[0] * 0.55, fc[1] * 0.55, fc[2] * 0.55); else m.material.emissive.set(isCur ? 0x5a8fe8 : inPath ? 0x14264a : hoverSet.has(id) ? 0x3a5a90 : 0);
-    m.material.color.copy(u.base ??= m.material.color.clone()); if (isCur && fc) m.material.color.lerp(tmp.setRGB(...fc), 0.5); else if (!isCur && !inPath && active) m.material.color.multiplyScalar(0.7);
+    m.material.color.copy(u.base ??= m.material.color.clone()); if (isCur && fc) m.material.color.lerp(tmp.setRGB(...fc), 0.6); else if (!isCur && !inPath && active) m.material.color.multiplyScalar(0.7);
     m.renderOrder = isCur ? 2 : inPath ? 1 : 0;
   }
   const marks = [[focusIds, 1], [all ?? new Set(), 2], [hoverSet, 3]];
@@ -370,8 +377,8 @@ function paint() {
     for (let v = 0; v < N; v++) {
       let r = base[v * 3], g = base[v * 3 + 1], b = base[v * 3 + 2], a = 1, tag = 0, fc = null;
       for (const [m, t] of masks) { for (const [lab, map] of m) if (map.has(lab[v])) { tag = t; fc = map.get(lab[v]); break; } if (tag) break; }
-      if (tag === 1) { const c = fc ?? [0.55, 0.78, 1.0]; r = r * 0.25 + c[0] * 0.75; g = g * 0.25 + c[1] * 0.75; b = b * 0.25 + c[2] * 0.75; }
-      else if (tag === 2) { r = r * 0.75 + ACC[0] * 0.25; g = g * 0.75 + ACC[1] * 0.25; b = b * 0.75 + ACC[2] * 0.25; a = 0.85; }
+      if (tag === 1) { const c = fc ?? (userSel ? SEL : [0.55, 0.78, 1.0]); r = r * 0.2 + c[0] * 0.8; g = g * 0.2 + c[1] * 0.8; b = b * 0.2 + c[2] * 0.8; }
+      else if (tag === 2) { r = r * 0.85 + ACC[0] * 0.15; g = g * 0.85 + ACC[1] * 0.15; b = b * 0.85 + ACC[2] * 0.15; a = 0.85; }
       else if (tag === 3) { r = r * 0.5 + 0.25; g = g * 0.5 + 0.31; b = b * 0.5 + 0.425; }
       else if (dim) { r *= 0.42; g *= 0.42; b *= 0.42; a = restAlpha; }
       if (a < 0.5) anyGlass = true;
@@ -380,9 +387,40 @@ function paint() {
     H.g.attributes.color.needsUpdate = true;
     H.glass.visible = anyGlass;
   }
+  updateOutline(userSel ? sel.ids : []);
   schematic();
   const mb = document.querySelectorAll('#modes button');
   mb[0].classList.toggle('on', cortexFaded); mb[1].classList.toggle('on', inflated); mb[2].classList.toggle('on', !!colorScheme); mb[2].textContent = colorScheme ? SCHEME_NAME[colorScheme] : 'parcellation';
+}
+
+/* ---------- selection outline: contour of the parcel on the surface, rim around a mesh ---------- */
+const outlineGroup = new T.Group(); scene.add(outlineGroup);
+let outlineKey = '';
+const lineMat = new LineMaterial({ color: new T.Color(...SEL).getHex(), linewidth: 2.5, transparent: true, opacity: 0.95, depthTest: true });
+const hullMat = new T.MeshBasicMaterial({ color: new T.Color(...SEL), side: T.BackSide, transparent: true, opacity: 0.9 });
+hullMat.onBeforeCompile = sh => { sh.vertexShader = sh.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\ntransformed += normal * 1.3;'); };
+function updateOutline(ids) {
+  const key = ids.join(',') + (inflated ? 'i' : 'p');
+  if (key === outlineKey) return; outlineKey = key;
+  outlineGroup.clear();
+  const segs = [];
+  for (const id of ids) {
+    if (isCortexId(id)) {
+      const c = cortexIds[id], H = hemis[c.hemi], lab = H.labels[c.scheme], idx = H.g.index.array, P = H.g.attributes.position.array, Nn = H.g.attributes.normal.array;
+      const mid = (a, b, out) => { for (let k = 0; k < 3; k++) out[k] = (P[a * 3 + k] + P[b * 3 + k]) / 2 + (Nn[a * 3 + k] + Nn[b * 3 + k]) * 0.35; };
+      const p = [0, 0, 0], q = [0, 0, 0];
+      for (let f = 0; f < idx.length; f += 3) {
+        const a = idx[f], b = idx[f + 1], d = idx[f + 2], ia = lab[a] === c.label, ib = lab[b] === c.label, id_ = lab[d] === c.label;
+        if (ia === ib && ib === id_) continue;
+        const e = []; if (ia !== ib) e.push([a, b]); if (ib !== id_) e.push([b, d]); if (id_ !== ia) e.push([d, a]);
+        mid(e[0][0], e[0][1], p); mid(e[1][0], e[1][1], q); segs.push(p[0], p[1], p[2], q[0], q[1], q[2]);
+      }
+    } else {
+      const m = byId.get(id); if (!m || !m.visible) continue;
+      const hull = new T.Mesh(m.geometry, hullMat); hull.matrixAutoUpdate = false; hull.matrix.copy(m.matrixWorld); hull.renderOrder = 1; outlineGroup.add(hull);
+    }
+  }
+  if (segs.length) { const g = new LineSegmentsGeometry().setPositions(segs); const l = new LineSegments2(g, lineMat); l.renderOrder = 6; outlineGroup.add(l); }
 }
 
 /* ---------- picking ---------- */
@@ -789,7 +827,7 @@ async function research(q) {
 
 /* ---------- loop ---------- */
 const stage = document.getElementById('stage');
-function resize() { const w = stage.clientWidth, h = stage.clientHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); }
+function resize() { const w = stage.clientWidth, h = stage.clientHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); lineMat.resolution.set(w * renderer.getPixelRatio(), h * renderer.getPixelRatio()); }
 addEventListener('resize', resize); resize();
 renderTree(); home(); paint(); applyHash();
 renderer.setAnimationLoop(now => {
@@ -807,7 +845,7 @@ renderer.setAnimationLoop(now => {
       const p = H.g.attributes.position.array;
       for (let i = 0; i < p.length; i++) p[i] = H.pial[i] + (H.infl[i] - H.pial[i]) * t;
       H.g.attributes.position.needsUpdate = true; H.g.computeVertexNormals();
-      if (inflT === goal) { H.g.boundsTree = null; H.g.computeBoundsTree(); }
+      if (inflT === goal) { H.g.boundsTree = null; H.g.computeBoundsTree(); outlineKey = ''; }
     }
     if (inflT > 0) for (const m of meshes) m.visible = false; else paint();
   }
