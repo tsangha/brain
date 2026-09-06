@@ -1,0 +1,44 @@
+{
+  "id": "find-your-hand-eyes-shut",
+  "title": "Find your hand, eyes shut",
+  "group": "Sensing",
+  "premise": "Close your eyes and locate your hand: discover how the brain estimates limb position, predicts movement, and decides what belongs to you.",
+  "steps": [
+    {
+      "title": "Your muscles are reporting",
+      "html": "01.html",
+      "structures": [],
+      "pathways": []
+    },
+    {
+      "title": "Bring the hidden arm into cortex",
+      "html": "02.html",
+      "structures": ["Medulla oblongata", "Medial lemniscus|left", "Thalamus", "Area 3a|left", "Area 2|left"],
+      "pathways": ["Dorsal column – medial lemniscus|right"]
+    },
+    {
+      "title": "Where is the hand relative to you?",
+      "html": "03.html",
+      "structures": ["Area 2|left", "Superior parietal lobule", "Medial IntraParietal Area"],
+      "pathways": []
+    },
+    {
+      "title": "Predict where the hand will go",
+      "html": "04.html",
+      "structures": ["Primary Motor Cortex|left", "Pons", "Cerebellum", "Inferior cerebellar peduncle|right", "Superior parietal lobule"],
+      "pathways": ["Cortico-ponto-cerebello-thalamo-cortical loop|left", "Spinocerebellar tracts (cerebellar entry)|right"]
+    },
+    {
+      "title": "A hand can feel like yours without being yours",
+      "html": "05.html",
+      "structures": ["Ventral Area 6", "Superior parietal lobule", "Inferior parietal lobule"],
+      "pathways": []
+    },
+    {
+      "title": "When the body's reports fall silent",
+      "html": "06.html",
+      "structures": ["Area 3a", "Area 2", "Superior parietal lobule", "Cerebellum"],
+      "pathways": []
+    }
+  ]
+}

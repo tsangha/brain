@@ -1,0 +1,38 @@
+{
+  "id": "feel-a-warm-mug",
+  "title": "Feel a warm mug",
+  "group": "Sensing",
+  "premise": "A mug feels solid, smooth, and warm at once. Follow the separate signals that make that single experience possible.",
+  "steps": [
+    {
+      "title": "One contact, several measurements",
+      "html": "01.html",
+      "structures": [],
+      "pathways": []
+    },
+    {
+      "title": "Touch changes sides in the medulla",
+      "html": "02.html",
+      "structures": ["Medulla oblongata", "Medial lemniscus|left", "Thalamus", "Superior thalamic radiation|left"],
+      "pathways": ["Dorsal column – medial lemniscus|right"]
+    },
+    {
+      "title": "Why the cortical hand is so large",
+      "html": "03.html",
+      "structures": ["Postcentral gyrus|left", "Primary Sensory Cortex|left", "Area 1|left", "Area 2|left"],
+      "pathways": []
+    },
+    {
+      "title": "Rub the surface to read it",
+      "html": "04.html",
+      "structures": ["Area 1|left", "Area 2|left", "Area OP1/SII", "Superior parietal lobule|left"],
+      "pathways": []
+    },
+    {
+      "title": "Warmth took a different route",
+      "html": "05.html",
+      "structures": ["Thalamus", "Insula"],
+      "pathways": []
+    }
+  ]
+}

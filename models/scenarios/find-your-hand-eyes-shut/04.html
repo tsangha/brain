@@ -1,0 +1,37 @@
+<p class="lead">Move your hidden right hand upward a few centimetres. The sensory report takes time to arrive. If the brain relied only on the latest incoming report, its estimate would always describe a slightly earlier hand.</p>
+
+<p>One solution is prediction. A motor command specifies an intended action through activity in motor circuits, including <a data-node="Primary Motor Cortex" data-side="left">left primary motor cortex</a> for the right arm. An <strong>efference copy</strong> is an internal signal about that outgoing command. It lets other circuits estimate the sensory consequences of the movement before the resulting feedback arrives.</p>
+
+<p>Suppose the command should lift the hand. Given the estimated starting posture and what the system has learned about the arm's mechanics, a <strong>forward model</strong> predicts how the arm will move. “Forward” means from a command toward its expected consequences. This is a computational explanation, not a claim that neurons solve a written equation or that one small brain region contains a perfect arm simulator (Wolpert et al., 1995, 1998).</p>
+
+<figure>
+  <svg viewBox="0 0 330 216" width="330" style="max-width:100%;height:auto" role="img" aria-labelledby="hand-predict-title hand-predict-desc">
+    <title id="hand-predict-title">Prediction and incoming sensation constrain a position estimate</title>
+    <desc id="hand-predict-desc">A copy of the motor command generates a predicted outcome. Peripheral receptors supply delayed sensory evidence. Their comparison helps update the estimated position of the hand.</desc>
+    <g fill="currentColor" font-family="system-ui, sans-serif" font-size="12" text-anchor="middle">
+      <text x="80" y="23">Motor command</text>
+      <text x="80" y="42" fill="#8ab4f8">Copy available inside</text>
+      <text x="249" y="23">Muscle and skin</text>
+      <text x="249" y="42">receptors</text>
+      <text x="80" y="104">Predicted outcome</text>
+      <text x="249" y="104">Sensory evidence</text>
+      <text x="249" y="123">arrives with delay</text>
+      <text x="165" y="183">Compare and update</text>
+      <text x="165" y="205" fill="#8ab4f8">Where is my hand now?</text>
+    </g>
+    <g fill="none" stroke="#8ab4f8" stroke-width="1.5">
+      <path d="M80 50 V83 M76 77 L80 84 L84 77 M249 50 V83 M245 77 L249 84 L253 77"/>
+      <path d="M80 117 L151 163 M143 153 L152 164 L140 161 M249 137 L179 163 M186 154 L178 164 L189 163"/>
+    </g>
+  </svg>
+  <figcaption>A computation supported by interacting circuits, not a literal three-neuron wiring plan.</figcaption>
+</figure>
+
+<h3>Why involve the cerebellum?</h3>
+<p>The <a data-node="Cerebellum">cerebellum</a> is well placed to contribute to this comparison. Cortical information reaches it through the <a data-node="Pons">pons</a>, while ascending pathways provide information about the actual limb and spinal activity. For the arm, an important sensory route is <strong>cuneocerebellar</strong>: upper-limb afferents reach the accessory cuneate nucleus, then the ipsilateral cerebellum through the <a data-node="Inferior cerebellar peduncle" data-side="right">inferior cerebellar peduncle</a>. This is separate from the main cuneate relay whose crossed output enters the medial lemniscus.</p>
+
+<p>Explore the <a data-path="Cortico-ponto-cerebello-thalamo-cortical loop" data-side="left">cortical–cerebellar loop</a> and the schematic <a data-path="Spinocerebellar tracts (cerebellar entry)" data-side="right">ascending cerebellar entry</a>. Cerebellar output can influence cortical processing through thalamic relays. Predictions and sensory evidence together can refine the position estimate used by motor and <a data-node="Superior parietal lobule">parietal networks</a>. If an unexpected resistance stops the arm early, the discrepancy can drive a correction and help adjust future predictions.</p>
+
+<p>There is experimental support beyond a plausible circuit diagram. Bhanpuri and colleagues (2013) compared 11 people with cerebellar disease with 11 matched controls. Patients were impaired in judging limb position during active movements, but not during the tested passive movements. Making the movement's forces unpredictable removed the usual active-movement advantage in controls too. This supports a cerebellar contribution to prediction; it does not establish a single universal comparator or prove that every proprioceptive judgment requires cerebellar prediction.</p>
+
+<p class="dim">Spindles, spinal relays, and the accessory cuneate nucleus are absent from the atlas. The displayed entry pathway is a regional sketch, not a complete upper-limb cuneocerebellar tract. An efference copy is information carried through connections, not a separately modelled anatomical structure.</p>
