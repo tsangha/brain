@@ -1,0 +1,44 @@
+{
+  "id": "find-your-keys",
+  "title": "Find your keys",
+  "group": "Thinking",
+  "premise": "Search a cluttered table for your keys, from deciding what to look for to the instant a promising shape becomes the answer.",
+  "steps": [
+    {
+      "title": "Decide what would count as your keys",
+      "html": "01.html",
+      "structures": ["Rostral middle frontal gyrus", "Inferior temporal gyrus"],
+      "pathways": []
+    },
+    {
+      "title": "Let the goal change what stands out",
+      "html": "02.html",
+      "structures": ["Frontal Eye Fields", "Intraparietal sulcus and transverse parietal sulci", "Superior colliculus", "Pericalcarine cortex"],
+      "pathways": ["Superior longitudinal fasciculus II"]
+    },
+    {
+      "title": "Move the eyes to the best bet",
+      "html": "03.html",
+      "structures": ["Superior colliculus", "Caudate nucleus", "Substantia nigra", "Nucleus of abducens nerve", "Nucleus of oculomotor nerve"],
+      "pathways": ["Nigrotectal saccade pathway"]
+    },
+    {
+      "title": "A silver glint is only a candidate",
+      "html": "04.html",
+      "structures": ["Lateral occipital cortex", "Fusiform gyrus", "Inferior temporal gyrus", "Rostral middle frontal gyrus"],
+      "pathways": ["Ventral visual stream (vision for recognition)"]
+    },
+    {
+      "title": "There they are",
+      "html": "05.html",
+      "structures": ["Inferior temporal gyrus", "Rostral middle frontal gyrus", "Intraparietal sulcus and transverse parietal sulci"],
+      "pathways": []
+    },
+    {
+      "title": "When looking and seeing come apart",
+      "html": "06.html",
+      "structures": ["Inferior parietal lobule|right", "Supramarginal gyrus|right", "Superior parietal lobule", "Frontal Eye Fields"],
+      "pathways": ["Superior longitudinal fasciculus II|right"]
+    }
+  ]
+}

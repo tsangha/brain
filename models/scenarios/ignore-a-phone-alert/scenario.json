@@ -1,0 +1,38 @@
+{
+  "id": "ignore-a-phone-alert",
+  "title": "Ignore a phone alert",
+  "group": "Thinking",
+  "premise": "A notification sounds while you study; follow how you notice it, stop a reach, and recover the thought you meant to finish.",
+  "steps": [
+    {
+      "title": "Keep the paragraph in mind",
+      "html": "01.html",
+      "structures": ["Rostral middle frontal gyrus", "Mediodorsal nucleus", "Inferior parietal lobule"],
+      "pathways": ["Mediodorsal thalamus to prefrontal cortex"]
+    },
+    {
+      "title": "The chime gets through",
+      "html": "02.html",
+      "structures": ["Transverse temporal gyrus", "Superior temporal gyrus", "Supramarginal gyrus|right", "Short insular gyri|right", "Caudal anterior cingulate cortex"],
+      "pathways": ["Auditory pathway"]
+    },
+    {
+      "title": "Two possible next moves",
+      "html": "03.html",
+      "structures": ["Caudal anterior cingulate cortex", "Rostral middle frontal gyrus", "Primary Motor Cortex|left"],
+      "pathways": []
+    },
+    {
+      "title": "Stop the hand, not the whole brain",
+      "html": "04.html",
+      "structures": ["Pars opercularis|right", "Area 6m anterior", "Subthalamic nucleus", "Globus pallidus internal", "Ventral anterior nucleus", "Primary Motor Cortex|left"],
+      "pathways": []
+    },
+    {
+      "title": "Find your place again",
+      "html": "05.html",
+      "structures": ["Rostral middle frontal gyrus", "Mediodorsal nucleus", "Frontal Eye Fields", "Intraparietal sulcus and transverse parietal sulci"],
+      "pathways": ["Mediodorsal thalamus to prefrontal cortex", "Superior longitudinal fasciculus II"]
+    }
+  ]
+}
