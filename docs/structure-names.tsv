@@ -1,0 +1,601 @@
+name	sides	hierarchy
+Cardiovascular system	group	
+Arteries	group	Cardiovascular system
+Aorta	group	Cardiovascular system > Arteries
+Anterior cerebral artery	left,right	Cardiovascular system > Arteries > Aorta
+Callosomarginal artery	left,right	Cardiovascular system > Arteries > Aorta
+Distal lateral striate branches	left,right	Cardiovascular system > Arteries > Aorta
+Frontal branches of callosomarginal artery	left,right	Cardiovascular system > Arteries > Aorta
+Insular branches of middle cerebral artery (M2)	right	Cardiovascular system > Arteries > Aorta
+Insular branches of middle cerebral artery (M2-segment)	left	Cardiovascular system > Arteries > Aorta
+Internal carotid artery	left,right	Cardiovascular system > Arteries > Aorta
+Middle cerebral artery (M1-segment)	left,right	Cardiovascular system > Arteries > Aorta
+Middle cerebral artery (M3 segment)	left	Cardiovascular system > Arteries > Aorta
+Middle cerebral artery (M3-segment)	right	Cardiovascular system > Arteries > Aorta
+Ophthalmic artery	left,right	Cardiovascular system > Arteries > Aorta
+Orbitofrontal branches of anterior cerebral artery	left,right	Cardiovascular system > Arteries > Aorta
+Parietal branches of middle cerebral artery	left,right	Cardiovascular system > Arteries > Aorta
+Pericallosal artery	left,right	Cardiovascular system > Arteries > Aorta
+Proximal lateral striate branches	left,right	Cardiovascular system > Arteries > Aorta
+Temporal branches of middle cerebral artery	left,right	Cardiovascular system > Arteries > Aorta
+Subclavian artery	group	Cardiovascular system > Arteries
+Anterior inferior cerebellar artery	left,right	Cardiovascular system > Arteries > Subclavian artery
+Basilar artery	median	Cardiovascular system > Arteries > Subclavian artery
+Lateral pontine branches of basilar artery	left,right	Cardiovascular system > Arteries > Subclavian artery
+Medial pontine branches of basilar artery	left,right	Cardiovascular system > Arteries > Subclavian artery
+Posterior cerebral artery	left,right	Cardiovascular system > Arteries > Subclavian artery
+Posterior inferior cerebellar artery	left,right	Cardiovascular system > Arteries > Subclavian artery
+Superior cerebellar artery	left,right	Cardiovascular system > Arteries > Subclavian artery
+Vertebral artery	left,right	Cardiovascular system > Arteries > Subclavian artery
+Anterior communicating artery	median	Cardiovascular system > Arteries
+Anterior spinal artery	left,right	Cardiovascular system > Arteries
+Posterior communicating artery	left,right	Cardiovascular system > Arteries
+Systemic veins	group	Cardiovascular system
+Anterior intercavernous sinus	median	Cardiovascular system > Systemic veins
+Basilar venous plexus	median	Cardiovascular system > Systemic veins
+Cavernous sinus	left,right	Cardiovascular system > Systemic veins
+Inferior petrosal sinus	left,right	Cardiovascular system > Systemic veins
+Inferior sagittal sinus	median	Cardiovascular system > Systemic veins
+Occipital sinus	median	Cardiovascular system > Systemic veins
+Posterior intercavernous sinus	median	Cardiovascular system > Systemic veins
+Sigmoid sinus	left,right	Cardiovascular system > Systemic veins
+Straight sinus	median	Cardiovascular system > Systemic veins
+Superior petrosal sinus	left,right	Cardiovascular system > Systemic veins
+Superior sagittal sinus	median	Cardiovascular system > Systemic veins
+Transverse sinus	left,right	Cardiovascular system > Systemic veins
+Nervous system	group	
+Central nervous system	group	Nervous system
+Brain	group	Nervous system > Central nervous system
+Brainstem	group	Nervous system > Central nervous system > Brain
+Medulla oblongata	left	Nervous system > Central nervous system > Brain > Brainstem
+Olive	left,right	Nervous system > Central nervous system > Brain > Brainstem > Medulla oblongata
+Pyramid of medulla oblongata	left,right	Nervous system > Central nervous system > Brain > Brainstem > Medulla oblongata
+Midbrain	left,right	Nervous system > Central nervous system > Brain > Brainstem
+Central mesencephalic structures	group	Nervous system > Central nervous system > Brain > Brainstem > Midbrain
+Aqueduct of midbrain	median	Nervous system > Central nervous system > Brain > Brainstem > Midbrain > Central mesencephalic structures
+Cerebral peduncle	group	Nervous system > Central nervous system > Brain > Brainstem > Midbrain
+Oculomotor complex	group	Nervous system > Central nervous system > Brain > Brainstem > Midbrain > Cerebral peduncle
+Accessory nucleus of oculomotor nerve	left,right	Nervous system > Central nervous system > Brain > Brainstem > Midbrain > Cerebral peduncle > Oculomotor complex
+Nucleus of oculomotor nerve	left,right	Nervous system > Central nervous system > Brain > Brainstem > Midbrain > Cerebral peduncle > Oculomotor complex
+Red nucleus	left,right	Nervous system > Central nervous system > Brain > Brainstem > Midbrain > Cerebral peduncle
+Tectum of midbrain	group	Nervous system > Central nervous system > Brain > Brainstem > Midbrain
+Inferior colliculus	left,right	Nervous system > Central nervous system > Brain > Brainstem > Midbrain > Tectum of midbrain
+Superior colliculus	left,right	Nervous system > Central nervous system > Brain > Brainstem > Midbrain > Tectum of midbrain
+Interpeduncular fossa	left,right	Nervous system > Central nervous system > Brain > Brainstem > Midbrain
+Pons	left,right	Nervous system > Central nervous system > Brain > Brainstem
+Motor nucleus of facial nerve	left,right	Nervous system > Central nervous system > Brain > Brainstem > Pons
+Nucleus of abducens nerve	left,right	Nervous system > Central nervous system > Brain > Brainstem > Pons
+Superior salivatory nucleus	left,right	Nervous system > Central nervous system > Brain > Brainstem > Pons
+Vestibular nuclei	left,right	Nervous system > Central nervous system > Brain > Brainstem > Pons
+Cerebellum	group	Nervous system > Central nervous system > Brain
+Cerebellar peduncles	group	Nervous system > Central nervous system > Brain > Cerebellum
+Base of peduncle	left,right	Nervous system > Central nervous system > Brain > Cerebellum > Cerebellar peduncles
+Anterior quadrangular lobule	left,right	Nervous system > Central nervous system > Brain > Cerebellum
+Biventral lobule	left,right	Nervous system > Central nervous system > Brain > Cerebellum
+Central lobule	median	Nervous system > Central nervous system > Brain > Cerebellum
+Culmen	median	Nervous system > Central nervous system > Brain > Cerebellum
+Declive	median	Nervous system > Central nervous system > Brain > Cerebellum
+Flocculus	left,right	Nervous system > Central nervous system > Brain > Cerebellum
+Folium of vermis	median	Nervous system > Central nervous system > Brain > Cerebellum
+Gracile lobule	left,right	Nervous system > Central nervous system > Brain > Cerebellum
+Inferior semilunar lobule	left,right	Nervous system > Central nervous system > Brain > Cerebellum
+Lingula of cerebellum	median	Nervous system > Central nervous system > Brain > Cerebellum
+Nodule of vermis	median	Nervous system > Central nervous system > Brain > Cerebellum
+Peduncle of flocculus	left,right	Nervous system > Central nervous system > Brain > Cerebellum
+Posterior quadrangular lobule	left,right	Nervous system > Central nervous system > Brain > Cerebellum
+Pyramis of vermis	median	Nervous system > Central nervous system > Brain > Cerebellum
+Superior semilunar lobule	left,right	Nervous system > Central nervous system > Brain > Cerebellum
+Tonsil of cerebellum	left,right	Nervous system > Central nervous system > Brain > Cerebellum
+Tuber of vermis	median	Nervous system > Central nervous system > Brain > Cerebellum
+Uvula of vermis	median	Nervous system > Central nervous system > Brain > Cerebellum
+Wing of central lobule	left,right	Nervous system > Central nervous system > Brain > Cerebellum
+Cerebrum	group	Nervous system > Central nervous system > Brain
+Diencephalon	group	Nervous system > Central nervous system > Brain > Cerebrum
+Endocrine glands	group	Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon
+Pituitary gland	group	Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > Endocrine glands
+Adenohypophysis	median	Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > Endocrine glands > Pituitary gland
+Neurohypophysis	median	Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > Endocrine glands > Pituitary gland
+Pineal gland	median	Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > Endocrine glands
+Hypothalamus	group	Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon
+Anterior hypothalamus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > Hypothalamus
+Lateral hypothalamus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > Hypothalamus
+Posterior hypothalamus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > Hypothalamus
+Preoptic hypothalamus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > Hypothalamus
+Tuberal hypothalamus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > Hypothalamus
+Thalamus	group	Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon
+Anterior nuclei of thalamus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > Thalamus
+Intralaminar and lateral posterior nuclei	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > Thalamus
+Mediodorsal nucleus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > Thalamus
+Pulvinar	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > Thalamus
+Ventral anterior nucleus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > Thalamus
+Ventral laterodorsal nucleus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > Thalamus
+Ventral lateroventral nucleus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > Thalamus
+White matter of diencephalon	group	Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon
+Posterior commissure	median	Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > White matter of diencephalon
+Stria medullaris thalami	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon > White matter of diencephalon
+Habenula	median	Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon
+Lateral geniculate body	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon
+Mamillary body	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon
+Medial geniculate body	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon
+Optic chiasm	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon
+Optic tract	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Diencephalon
+Telencephalon	group	Nervous system > Central nervous system > Brain > Cerebrum
+Basal forebrain	group	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon
+Amygdaloid body	group	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Basal forebrain
+Basolateral complex	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Basal forebrain > Amygdaloid body
+Central nucleus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Basal forebrain > Amygdaloid body
+Corticomedial group	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Basal forebrain > Amygdaloid body
+Lateral nucleus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Basal forebrain > Amygdaloid body
+Septal nuclei	median	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Basal forebrain
+Corpus striatum	group	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon
+Dorsal striatum	group	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Corpus striatum
+Caudate nucleus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Corpus striatum > Dorsal striatum
+Putamen	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Corpus striatum > Dorsal striatum
+Globus pallidus	group	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Corpus striatum
+Globus pallidus external	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Corpus striatum > Globus pallidus
+Globus pallidus internal	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Corpus striatum > Globus pallidus
+Nucleus accumbens	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Corpus striatum > Globus pallidus
+Substantia nigra	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Corpus striatum > Globus pallidus
+Subthalamic nucleus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Corpus striatum > Globus pallidus
+Frontal lobe	group	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon
+Caudal middle frontal gyrus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe
+Frontal pole	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe
+Lateral orbitofrontal cortex	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe
+Orbital gyri	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Lateral orbitofrontal cortex
+Polar 10p	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Lateral orbitofrontal cortex > Orbital gyri
+Area 47m	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Lateral orbitofrontal cortex > Orbital gyri
+Area 47s	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Lateral orbitofrontal cortex > Orbital gyri
+Area anterior 47r	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Lateral orbitofrontal cortex > Orbital gyri
+Circular sulcus of the insula, anterior segment	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Lateral orbitofrontal cortex
+Anterior Ventral Insular Area	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Lateral orbitofrontal cortex > Circular sulcus of the insula, anterior segment
+Orbital sulci (H-shaped sulci)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Lateral orbitofrontal cortex
+Area 11l	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Lateral orbitofrontal cortex > Orbital sulci (H-shaped sulci)
+Area 13l	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Lateral orbitofrontal cortex > Orbital sulci (H-shaped sulci)
+Medial orbital sulcus (olfactory sulcus)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Lateral orbitofrontal cortex
+Orbital Frontal Complex	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Lateral orbitofrontal cortex > Medial orbital sulcus (olfactory sulcus)
+Posterior OFC Complex	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Lateral orbitofrontal cortex > Medial orbital sulcus (olfactory sulcus)
+Medial orbitofrontal cortex	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe
+Gyrus rectus (straight gyrus)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Medial orbitofrontal cortex
+Area 10v	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Medial orbitofrontal cortex > Gyrus rectus (straight gyrus)
+Subcallosal area (subcallosal gyrus)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Medial orbitofrontal cortex
+Suborbital sulcus (supraorbital or rostral sulcus)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Medial orbitofrontal cortex
+Area 10r	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Medial orbitofrontal cortex > Suborbital sulcus (supraorbital or rostral sulcus)
+Area 25	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Medial orbitofrontal cortex > Suborbital sulcus (supraorbital or rostral sulcus)
+Paracentral lobule	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe
+Paracentral lobule and sulcus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Paracentral lobule
+Area 5L	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Paracentral lobule > Paracentral lobule and sulcus
+Area 5m	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Paracentral lobule > Paracentral lobule and sulcus
+Marginal branch of the cingulate sulcus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Paracentral lobule
+Area 23c	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Paracentral lobule > Marginal branch of the cingulate sulcus
+Area 5m ventral	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Paracentral lobule > Marginal branch of the cingulate sulcus
+Pars opercularis	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe
+Inferior frontal gyrus, opercular part (pars opercularis)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Pars opercularis
+Area 44	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Pars opercularis > Inferior frontal gyrus, opercular part (pars opercularis)
+Frontal OPercular Area 1	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Pars opercularis > Inferior frontal gyrus, opercular part (pars opercularis)
+Lateral fissure, anterior vertical ramus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Pars opercularis
+Pars orbitalis	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe
+Inferior frontal gyrus, orbital part (pars orbitalis)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Pars orbitalis
+Area 47l (47 lateral)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Pars orbitalis > Inferior frontal gyrus, orbital part (pars orbitalis)
+Pars triangularis	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe
+Inferior frontal gyrus, triangular part (pars triangularis)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Pars triangularis
+Area 45	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Pars triangularis > Inferior frontal gyrus, triangular part (pars triangularis)
+Lateral fissure, anterior horizontal ramus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Pars triangularis
+Precentral gyrus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe
+Precentral gyrus (Destrieux)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Precentral gyrus
+Area 55b	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Precentral gyrus > Precentral gyrus (Destrieux)
+Dorsal area 6	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Precentral gyrus > Precentral gyrus (Destrieux)
+Ventral Area 6	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Precentral gyrus > Precentral gyrus (Destrieux)
+Central sulcus (fissure of Rolando)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Precentral gyrus
+Area 3a	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Precentral gyrus > Central sulcus (fissure of Rolando)
+Primary Sensory Cortex	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Precentral gyrus > Central sulcus (fissure of Rolando)
+Primary Motor Cortex	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Precentral gyrus > Central sulcus (fissure of Rolando)
+Precentral sulcus, inferior part	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Precentral gyrus
+Rostral Area 6	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Precentral gyrus > Precentral sulcus, inferior part
+Area IFJp	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Precentral gyrus > Precentral sulcus, inferior part
+Premotor Eye Field	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Precentral gyrus > Precentral sulcus, inferior part
+Precentral sulcus, superior part	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Precentral gyrus
+Area 6 anterior	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Precentral gyrus > Precentral sulcus, superior part
+Frontal Eye Fields	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Precentral gyrus > Precentral sulcus, superior part
+Rostral middle frontal gyrus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe
+Frontomarginal gyrus and sulcus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Rostral middle frontal gyrus
+Area anterior 10p	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Rostral middle frontal gyrus > Frontomarginal gyrus and sulcus
+Transverse frontopolar gyri and sulci	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Rostral middle frontal gyrus
+Area posterior 10p	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Rostral middle frontal gyrus > Transverse frontopolar gyri and sulci
+Middle frontal gyrus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Rostral middle frontal gyrus
+Area 46	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Rostral middle frontal gyrus > Middle frontal gyrus
+Area 8Av	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Rostral middle frontal gyrus > Middle frontal gyrus
+Area anterior 9-46v	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Rostral middle frontal gyrus > Middle frontal gyrus
+Inferior 6-8 Transitional Area	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Rostral middle frontal gyrus > Middle frontal gyrus
+Area posterior 9-46v	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Rostral middle frontal gyrus > Middle frontal gyrus
+Inferior frontal sulcus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Rostral middle frontal gyrus
+Area 8C	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Rostral middle frontal gyrus > Inferior frontal sulcus
+Area IFJa	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Rostral middle frontal gyrus > Inferior frontal sulcus
+Area IFSa	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Rostral middle frontal gyrus > Inferior frontal sulcus
+Area IFSp	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Rostral middle frontal gyrus > Inferior frontal sulcus
+Middle frontal sulcus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Rostral middle frontal gyrus
+Area 9-46d	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Rostral middle frontal gyrus > Middle frontal sulcus
+Lateral orbital sulcus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Rostral middle frontal gyrus
+Area posterior 47r	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Rostral middle frontal gyrus > Lateral orbital sulcus
+Superior frontal gyrus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe
+Anterior cingulate gyrus and sulcus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Superior frontal gyrus
+Area a24	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Superior frontal gyrus > Anterior cingulate gyrus and sulcus
+Area anterior 32 prime	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Superior frontal gyrus > Anterior cingulate gyrus and sulcus
+Area dorsal 32	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Superior frontal gyrus > Anterior cingulate gyrus and sulcus
+Area posterior 24	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Superior frontal gyrus > Anterior cingulate gyrus and sulcus
+Area p32	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Superior frontal gyrus > Anterior cingulate gyrus and sulcus
+Area s32	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Superior frontal gyrus > Anterior cingulate gyrus and sulcus
+Middle-anterior cingulate gyrus and sulcus (anterior midcingulate)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Superior frontal gyrus
+Anterior 24 prime	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Superior frontal gyrus > Middle-anterior cingulate gyrus and sulcus (anterior midcingulate)
+Area p32 prime	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Superior frontal gyrus > Middle-anterior cingulate gyrus and sulcus (anterior midcingulate)
+Superior frontal gyrus (Destrieux)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Superior frontal gyrus
+Area 10d	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Superior frontal gyrus > Superior frontal gyrus (Destrieux)
+Area 6m anterior	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Superior frontal gyrus > Superior frontal gyrus (Destrieux)
+Area 6mp	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Superior frontal gyrus > Superior frontal gyrus (Destrieux)
+Area 8B Lateral	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Superior frontal gyrus > Superior frontal gyrus (Destrieux)
+Area 8BM	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Superior frontal gyrus > Superior frontal gyrus (Destrieux)
+Area 9 anterior	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Superior frontal gyrus > Superior frontal gyrus (Destrieux)
+Area 9 Middle	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Superior frontal gyrus > Superior frontal gyrus (Destrieux)
+Area 9 Posterior	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Superior frontal gyrus > Superior frontal gyrus (Destrieux)
+Supplementary and Cingulate Eye Field	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Superior frontal gyrus > Superior frontal gyrus (Destrieux)
+Superior Frontal Language Area	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Superior frontal gyrus > Superior frontal gyrus (Destrieux)
+Superior 6-8 Transitional Area	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Superior frontal gyrus > Superior frontal gyrus (Destrieux)
+Superior frontal sulcus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Superior frontal gyrus
+Area 8Ad	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Frontal lobe > Superior frontal gyrus > Superior frontal sulcus
+Insula	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon
+Long insular gyrus and central sulcus of the insula	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Insula
+Posterior Insular Area 2	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Insula > Long insular gyrus and central sulcus of the insula
+Short insular gyri	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Insula
+Anterior Agranular Insula Complex	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Insula > Short insular gyri
+Circular sulcus of the insula, superior segment	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Insula
+Frontal OPercular Area 2	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Insula > Circular sulcus of the insula, superior segment
+Frontal OPercular Area 3	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Insula > Circular sulcus of the insula, superior segment
+Frontal OPercular Area 4	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Insula > Circular sulcus of the insula, superior segment
+Area Frontal Opercular 5	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Insula > Circular sulcus of the insula, superior segment
+Insular Granular Complex	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Insula > Circular sulcus of the insula, superior segment
+Middle Insular Area	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Insula > Circular sulcus of the insula, superior segment
+Limbic lobe	group	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon
+Caudal anterior cingulate cortex	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Limbic lobe
+Entorhinal cortex	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Limbic lobe
+Isthmus of cingulate gyrus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Limbic lobe
+Posterior cingulate gyrus, dorsal part	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Limbic lobe > Isthmus of cingulate gyrus
+Area dorsal 23 a+b	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Limbic lobe > Isthmus of cingulate gyrus > Posterior cingulate gyrus, dorsal part
+Posterior cingulate gyrus, ventral part (isthmus)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Limbic lobe > Isthmus of cingulate gyrus
+Parahippocampal gyrus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Limbic lobe
+Parahippocampal gyrus (medial occipitotemporal gyrus, parahippocampal part)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Limbic lobe > Parahippocampal gyrus
+Entorhinal Cortex	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Limbic lobe > Parahippocampal gyrus > Parahippocampal gyrus (medial occipitotemporal gyrus, parahippocampal part)
+Hippocampus (HCP area)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Limbic lobe > Parahippocampal gyrus > Parahippocampal gyrus (medial occipitotemporal gyrus, parahippocampal part)
+ParaHippocampal Area 1	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Limbic lobe > Parahippocampal gyrus > Parahippocampal gyrus (medial occipitotemporal gyrus, parahippocampal part)
+Perirhinal Ectorhinal Cortex	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Limbic lobe > Parahippocampal gyrus > Parahippocampal gyrus (medial occipitotemporal gyrus, parahippocampal part)
+PreSubiculum	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Limbic lobe > Parahippocampal gyrus > Parahippocampal gyrus (medial occipitotemporal gyrus, parahippocampal part)
+Posterior cingulate cortex	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Limbic lobe
+Middle-posterior cingulate gyrus and sulcus (posterior midcingulate)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Limbic lobe > Posterior cingulate cortex
+Area 23d	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Limbic lobe > Posterior cingulate cortex > Middle-posterior cingulate gyrus and sulcus (posterior midcingulate)
+Dorsal Area 24d	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Limbic lobe > Posterior cingulate cortex > Middle-posterior cingulate gyrus and sulcus (posterior midcingulate)
+Ventral Area 24d	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Limbic lobe > Posterior cingulate cortex > Middle-posterior cingulate gyrus and sulcus (posterior midcingulate)
+Area Posterior 24 prime	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Limbic lobe > Posterior cingulate cortex > Middle-posterior cingulate gyrus and sulcus (posterior midcingulate)
+Pericallosal sulcus (sulcus of the corpus callosum)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Limbic lobe > Posterior cingulate cortex
+Area 33 prime	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Limbic lobe > Posterior cingulate cortex > Pericallosal sulcus (sulcus of the corpus callosum)
+RetroSplenial Complex	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Limbic lobe > Posterior cingulate cortex > Pericallosal sulcus (sulcus of the corpus callosum)
+Rostral anterior cingulate cortex	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Limbic lobe
+Hippocampus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Limbic lobe
+Occipital lobe	group	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon
+Cuneus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Occipital lobe
+Cuneus (Destrieux)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Occipital lobe > Cuneus
+Lateral occipital cortex	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Occipital lobe
+Inferior occipital gyrus and sulcus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Occipital lobe > Lateral occipital cortex
+Area Lateral Occipital 2	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Occipital lobe > Lateral occipital cortex > Inferior occipital gyrus and sulcus
+Posterior InferoTemporal complex	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Occipital lobe > Lateral occipital cortex > Inferior occipital gyrus and sulcus
+Fourth Visual Area	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Occipital lobe > Lateral occipital cortex > Inferior occipital gyrus and sulcus
+Middle occipital gyrus (lateral occipital gyrus)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Occipital lobe > Lateral occipital cortex
+Area Lateral Occipital 3	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Occipital lobe > Lateral occipital cortex > Middle occipital gyrus (lateral occipital gyrus)
+Area PGp	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Occipital lobe > Lateral occipital cortex > Middle occipital gyrus (lateral occipital gyrus)
+Area V3CD	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Occipital lobe > Lateral occipital cortex > Middle occipital gyrus (lateral occipital gyrus)
+Area V4t	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Occipital lobe > Lateral occipital cortex > Middle occipital gyrus (lateral occipital gyrus)
+Occipital pole	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Occipital lobe > Lateral occipital cortex
+Third Visual Area	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Occipital lobe > Lateral occipital cortex > Occipital pole
+Middle occipital sulcus and lunate sulcus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Occipital lobe > Lateral occipital cortex
+Area Lateral Occipital 1	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Occipital lobe > Lateral occipital cortex > Middle occipital sulcus and lunate sulcus
+Anterior occipital sulcus and preoccipital notch	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Occipital lobe > Lateral occipital cortex
+Area FST	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Occipital lobe > Lateral occipital cortex > Anterior occipital sulcus and preoccipital notch
+Medial Superior Temporal Area	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Occipital lobe > Lateral occipital cortex > Anterior occipital sulcus and preoccipital notch
+Middle Temporal Area	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Occipital lobe > Lateral occipital cortex > Anterior occipital sulcus and preoccipital notch
+Lingual gyrus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Occipital lobe
+Lingual gyrus (medial occipitotemporal gyrus, lingual part)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Occipital lobe > Lingual gyrus
+Second Visual Area	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Occipital lobe > Lingual gyrus > Lingual gyrus (medial occipitotemporal gyrus, lingual part)
+VentroMedial Visual Area 1	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Occipital lobe > Lingual gyrus > Lingual gyrus (medial occipitotemporal gyrus, lingual part)
+Pericalcarine cortex	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Occipital lobe
+Calcarine sulcus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Occipital lobe > Pericalcarine cortex
+ProStriate Area	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Occipital lobe > Pericalcarine cortex > Calcarine sulcus
+Primary Visual Cortex	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Occipital lobe > Pericalcarine cortex > Calcarine sulcus
+Parietal lobe	group	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon
+Inferior parietal lobule	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe
+Angular gyrus (inferior parietal lobule)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Inferior parietal lobule
+Area PFm Complex	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Inferior parietal lobule > Angular gyrus (inferior parietal lobule)
+Area PGs	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Inferior parietal lobule > Angular gyrus (inferior parietal lobule)
+Superior temporal sulcus (parallel sulcus)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Inferior parietal lobule
+Area PGi	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Inferior parietal lobule > Superior temporal sulcus (parallel sulcus)
+Area STSd anterior	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Inferior parietal lobule > Superior temporal sulcus (parallel sulcus)
+Area STSd posterior	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Inferior parietal lobule > Superior temporal sulcus (parallel sulcus)
+Area STSv anterior	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Inferior parietal lobule > Superior temporal sulcus (parallel sulcus)
+Area STSv posterior	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Inferior parietal lobule > Superior temporal sulcus (parallel sulcus)
+Superior Temporal Visual Area	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Inferior parietal lobule > Superior temporal sulcus (parallel sulcus)
+Area TemporoParietoOccipital Junction 1	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Inferior parietal lobule > Superior temporal sulcus (parallel sulcus)
+Area TemporoParietoOccipital Junction 2	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Inferior parietal lobule > Superior temporal sulcus (parallel sulcus)
+Area TemporoParietoOccipital Junction 3	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Inferior parietal lobule > Superior temporal sulcus (parallel sulcus)
+Postcentral gyrus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe
+Subcentral gyrus (central operculum) and sulci	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Postcentral gyrus
+Area 43	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Postcentral gyrus > Subcentral gyrus (central operculum) and sulci
+Area OP1/SII	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Postcentral gyrus > Subcentral gyrus (central operculum) and sulci
+Area OP4/PV	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Postcentral gyrus > Subcentral gyrus (central operculum) and sulci
+Postcentral gyrus (Destrieux)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Postcentral gyrus
+Area 1	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Postcentral gyrus > Postcentral gyrus (Destrieux)
+Postcentral sulcus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Postcentral gyrus
+Area 2	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Postcentral gyrus > Postcentral sulcus
+Anterior IntraParietal Area	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Postcentral gyrus > Postcentral sulcus
+Area PFt	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Postcentral gyrus > Postcentral sulcus
+Precuneus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe
+Precuneus (Destrieux)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Precuneus
+Medial Area 7A	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Precuneus > Precuneus (Destrieux)
+Medial Area 7P	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Precuneus > Precuneus (Destrieux)
+Area 7m	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Precuneus > Precuneus (Destrieux)
+PreCuneus Visual Area	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Precuneus > Precuneus (Destrieux)
+Area ventral 23 a+b	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Precuneus > Precuneus (Destrieux)
+Parieto-occipital sulcus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Precuneus
+Dorsal Transitional Visual Area	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Precuneus > Parieto-occipital sulcus
+Parieto-Occipital Sulcus Area 1	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Precuneus > Parieto-occipital sulcus
+Parieto-Occipital Sulcus Area 2	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Precuneus > Parieto-occipital sulcus
+Sixth Visual Area	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Precuneus > Parieto-occipital sulcus
+Subparietal sulcus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Precuneus
+Area 31a	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Precuneus > Subparietal sulcus
+Area 31pd	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Precuneus > Subparietal sulcus
+Area 31p ventral	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Precuneus > Subparietal sulcus
+Superior parietal lobule	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe
+Superior occipital gyrus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Superior parietal lobule
+Area V3A	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Superior parietal lobule > Superior occipital gyrus
+Area V6A	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Superior parietal lobule > Superior occipital gyrus
+Seventh Visual Area	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Superior parietal lobule > Superior occipital gyrus
+Superior parietal lobule (Destrieux)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Superior parietal lobule
+Lateral Area 7A	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Superior parietal lobule > Superior parietal lobule (Destrieux)
+Area 7PC	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Superior parietal lobule > Superior parietal lobule (Destrieux)
+Lateral Area 7P	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Superior parietal lobule > Superior parietal lobule (Destrieux)
+Ventral IntraParietal Complex	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Superior parietal lobule > Superior parietal lobule (Destrieux)
+Intraparietal sulcus and transverse parietal sulci	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Superior parietal lobule
+Area IntraParietal 1	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Superior parietal lobule > Intraparietal sulcus and transverse parietal sulci
+Area IntraParietal 2	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Superior parietal lobule > Intraparietal sulcus and transverse parietal sulci
+IntraParietal Sulcus Area 1	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Superior parietal lobule > Intraparietal sulcus and transverse parietal sulci
+Area Lateral IntraParietal dorsal	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Superior parietal lobule > Intraparietal sulcus and transverse parietal sulci
+Area Lateral IntraParietal ventral	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Superior parietal lobule > Intraparietal sulcus and transverse parietal sulci
+Medial IntraParietal Area	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Superior parietal lobule > Intraparietal sulcus and transverse parietal sulci
+Superior occipital sulcus and transverse occipital sulcus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Superior parietal lobule
+Area IntraParietal 0	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Superior parietal lobule > Superior occipital sulcus and transverse occipital sulcus
+Area V3B	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Superior parietal lobule > Superior occipital sulcus and transverse occipital sulcus
+Supramarginal gyrus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe
+Supramarginal gyrus (inferior parietal lobule)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Supramarginal gyrus
+Area PF Complex	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Supramarginal gyrus > Supramarginal gyrus (inferior parietal lobule)
+Area PFcm	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Supramarginal gyrus > Supramarginal gyrus (inferior parietal lobule)
+Area PF opercular	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Supramarginal gyrus > Supramarginal gyrus (inferior parietal lobule)
+Lateral fissure, posterior ramus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Supramarginal gyrus
+Area OP2-3/VS	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Supramarginal gyrus > Lateral fissure, posterior ramus
+RetroInsular Cortex	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Supramarginal gyrus > Lateral fissure, posterior ramus
+Sulcus intermedius primus (of Jensen)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Parietal lobe > Supramarginal gyrus
+Temporal lobe	group	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon
+Banks of superior temporal sulcus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe
+Fusiform gyrus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe
+Lateral occipitotemporal gyrus (fusiform gyrus)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Fusiform gyrus
+Fusiform Face Complex	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Fusiform gyrus > Lateral occipitotemporal gyrus (fusiform gyrus)
+Eighth Visual Area	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Fusiform gyrus > Lateral occipitotemporal gyrus (fusiform gyrus)
+Ventral Visual Complex	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Fusiform gyrus > Lateral occipitotemporal gyrus (fusiform gyrus)
+Anterior transverse collateral sulcus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Fusiform gyrus
+Area TF	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Fusiform gyrus > Anterior transverse collateral sulcus
+Posterior transverse collateral sulcus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Fusiform gyrus
+Lateral occipitotemporal sulcus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Fusiform gyrus
+Area PH	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Fusiform gyrus > Lateral occipitotemporal sulcus
+Area TE2 posterior	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Fusiform gyrus > Lateral occipitotemporal sulcus
+Medial occipitotemporal sulcus (collateral sulcus) and lingual sulcus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Fusiform gyrus
+ParaHippocampal Area 2	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Fusiform gyrus > Medial occipitotemporal sulcus (collateral sulcus) and lingual sulcus
+ParaHippocampal Area 3	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Fusiform gyrus > Medial occipitotemporal sulcus (collateral sulcus) and lingual sulcus
+VentroMedial Visual Area 2	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Fusiform gyrus > Medial occipitotemporal sulcus (collateral sulcus) and lingual sulcus
+VentroMedial Visual Area 3	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Fusiform gyrus > Medial occipitotemporal sulcus (collateral sulcus) and lingual sulcus
+Inferior temporal gyrus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe
+Inferior temporal gyrus (Destrieux)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Inferior temporal gyrus
+Area TE2 anterior	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Inferior temporal gyrus > Inferior temporal gyrus (Destrieux)
+Inferior temporal sulcus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Inferior temporal gyrus
+Middle temporal gyrus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe
+Middle temporal gyrus (Destrieux)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Middle temporal gyrus
+Area PHT	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Middle temporal gyrus > Middle temporal gyrus (Destrieux)
+Area TE1 anterior	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Middle temporal gyrus > Middle temporal gyrus (Destrieux)
+Area TE1 Middle	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Middle temporal gyrus > Middle temporal gyrus (Destrieux)
+Area TE1 posterior	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Middle temporal gyrus > Middle temporal gyrus (Destrieux)
+Superior temporal gyrus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe
+Superior temporal gyrus, lateral aspect	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Superior temporal gyrus
+Auditory 4 Complex	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Superior temporal gyrus > Superior temporal gyrus, lateral aspect
+Auditory 5 Complex	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Superior temporal gyrus > Superior temporal gyrus, lateral aspect
+Area STGa	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Superior temporal gyrus > Superior temporal gyrus, lateral aspect
+Planum polare (superior temporal gyrus)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Superior temporal gyrus
+Piriform Cortex	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Superior temporal gyrus > Planum polare (superior temporal gyrus)
+Planum temporale (superior temporal gyrus)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Superior temporal gyrus
+ParaBelt Complex	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Superior temporal gyrus > Planum temporale (superior temporal gyrus)
+PeriSylvian Language Area	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Superior temporal gyrus > Planum temporale (superior temporal gyrus)
+Circular sulcus of the insula, inferior segment	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Superior temporal gyrus
+Area 52	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Superior temporal gyrus > Circular sulcus of the insula, inferior segment
+Medial Belt Complex	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Superior temporal gyrus > Circular sulcus of the insula, inferior segment
+Para-Insular Area	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Superior temporal gyrus > Circular sulcus of the insula, inferior segment
+Area Posterior Insular 1	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Superior temporal gyrus > Circular sulcus of the insula, inferior segment
+Area TA2	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Superior temporal gyrus > Circular sulcus of the insula, inferior segment
+Transverse temporal sulcus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Superior temporal gyrus
+Lateral Belt Complex	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Superior temporal gyrus > Transverse temporal sulcus
+Temporal pole	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe
+Temporal pole (Destrieux)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Temporal pole
+Area TG dorsal	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Temporal pole > Temporal pole (Destrieux)
+Area TG Ventral	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Temporal pole > Temporal pole (Destrieux)
+Transverse temporal gyrus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe
+Transverse temporal gyri (Heschl)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Transverse temporal gyrus
+Primary Auditory Cortex	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > Temporal lobe > Transverse temporal gyrus > Transverse temporal gyri (Heschl)
+White matter of telencephalon	group	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon
+Commissural fibres of telencephalon	group	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White matter of telencephalon
+Anterior commissure	median	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White matter of telencephalon > Commissural fibres of telencephalon
+Corpus callosum	median	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White matter of telencephalon > Commissural fibres of telencephalon
+Hippocampal commissure	median	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White matter of telencephalon > Commissural fibres of telencephalon
+Projection fibers of telencephalon	group	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White matter of telencephalon
+Fornix	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White matter of telencephalon > Projection fibers of telencephalon
+Stria terminalis	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White matter of telencephalon
+White-matter tracts	group	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon
+Acoustic radiation	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts
+Anterior thalamic radiation	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts
+Arcuate fasciculus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts
+Corticobulbar tract	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts
+Corticopontine tract (frontal)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts
+Corticopontine tract (occipital)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts
+Corticopontine tract (parietal)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts
+Corticospinal tract	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts
+Corticostriatal tract (anterior)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts
+Corticostriatal tract (posterior)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts
+Corticostriatal tract (superior)	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts
+Dentatorubrothalamic tract	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts
+Frontal aslant tract	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts
+Inferior cerebellar peduncle	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts
+Inferior fronto-occipital fasciculus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts
+Inferior longitudinal fasciculus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts
+Medial lemniscus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts
+Middle cerebellar peduncle	median	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts
+Middle longitudinal fasciculus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts
+Optic radiation	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts
+Posterior thalamic radiation	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts
+Reticulospinal tract	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts
+Superior longitudinal fasciculus I	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts
+Superior longitudinal fasciculus II	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts
+Superior longitudinal fasciculus III	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts
+Superior thalamic radiation	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts
+Uncinate fasciculus	left,right	Nervous system > Central nervous system > Brain > Cerebrum > Telencephalon > White-matter tracts
+Superior cerebellar peduncle	median,left,right	Nervous system > Central nervous system > Brain
+Meninges	group	Nervous system > Central nervous system
+Dura	group	Nervous system > Central nervous system > Meninges
+Falx cerebri	median	Nervous system > Central nervous system > Meninges > Dura
+Tentorium cerebelli	left,right	Nervous system > Central nervous system > Meninges > Dura
+Pia	group	Nervous system > Central nervous system > Meninges
+Choroid plexus	left,right	Nervous system > Central nervous system > Meninges > Pia
+Ventricular system	group	Nervous system > Central nervous system
+Walls of lateral ventricle	group	Nervous system > Central nervous system > Ventricular system
+Septum pellucidum	median	Nervous system > Central nervous system > Ventricular system > Walls of lateral ventricle
+Fourth ventricle	median	Nervous system > Central nervous system > Ventricular system
+Lateral ventricle	left,right	Nervous system > Central nervous system > Ventricular system
+Third ventricle	median	Nervous system > Central nervous system > Ventricular system
+Cranial nerves	group	Nervous system
+Nerves	group	Nervous system > Cranial nerves
+Spinal nerves	group	Nervous system > Cranial nerves > Nerves
+Accessory nerve (XI)	left,right	Nervous system > Cranial nerves > Nerves > Spinal nerves
+Vestibulocochlear nerve (VIII)	group	Nervous system > Cranial nerves > Nerves
+Vestibular nerve	left,right	Nervous system > Cranial nerves > Nerves > Vestibulocochlear nerve (VIII)
+Abducens nerve (VI)	left,right	Nervous system > Cranial nerves > Nerves
+Facial nerve (VII)	left,right	Nervous system > Cranial nerves > Nerves
+Hypoglossal nerve (XII)	left,right	Nervous system > Cranial nerves > Nerves
+Oculomotor nerve (III)	left,right	Nervous system > Cranial nerves > Nerves
+Olfactory nerve (I)	left,right	Nervous system > Cranial nerves > Nerves
+Optic nerve (II)	left,right	Nervous system > Cranial nerves > Nerves
+Trochlear nerve (IV)	left,right	Nervous system > Cranial nerves > Nerves
+Vagus nerve (X)	left,right	Nervous system > Cranial nerves > Nerves
+Trigeminal nerve (V)	left,right	Nervous system > Cranial nerves
+Anterior division of mandibular nerve	left,right	Nervous system > Cranial nerves > Trigeminal nerve (V)
+Buccal nerve	left,right	Nervous system > Cranial nerves > Trigeminal nerve (V)
+Inferior alveolar nerve	left,right	Nervous system > Cranial nerves > Trigeminal nerve (V)
+Lingual nerve	left,right	Nervous system > Cranial nerves > Trigeminal nerve (V)
+Maxillary nerve	left,right	Nervous system > Cranial nerves > Trigeminal nerve (V)
+Meningeal branch of maxillary nerve	left,right	Nervous system > Cranial nerves > Trigeminal nerve (V)
+Mental nerve	left,right	Nervous system > Cranial nerves > Trigeminal nerve (V)
+Motor root of trigeminal nerve	left,right	Nervous system > Cranial nerves > Trigeminal nerve (V)
+Ophthalmic nerve	left,right	Nervous system > Cranial nerves > Trigeminal nerve (V)
+Posterior division of mandibular nerve	left,right	Nervous system > Cranial nerves > Trigeminal nerve (V)
+Sensory root of trigeminal nerve	left,right	Nervous system > Cranial nerves > Trigeminal nerve (V)
+Cortical maps	group	
+Brodmann areas	group	Cortical maps
+GYRUS	right	Cortical maps > Brodmann areas
+Brodmann area 1	left,right	Cortical maps > Brodmann areas
+Brodmann area 2	left,right	Cortical maps > Brodmann areas
+Brodmann area 3	left,right	Cortical maps > Brodmann areas
+Brodmann area 4	left,right	Cortical maps > Brodmann areas
+Brodmann area 5	left,right	Cortical maps > Brodmann areas
+Brodmann area 6	left,right	Cortical maps > Brodmann areas
+Brodmann area 7	left,right	Cortical maps > Brodmann areas
+Brodmann area 8	left,right	Cortical maps > Brodmann areas
+Brodmann area 9	left,right	Cortical maps > Brodmann areas
+Brodmann area 10	left,right	Cortical maps > Brodmann areas
+Brodmann area 11	left,right	Cortical maps > Brodmann areas
+Brodmann area 17	left,right	Cortical maps > Brodmann areas
+Brodmann area 18	left,right	Cortical maps > Brodmann areas
+Brodmann area 19	left,right	Cortical maps > Brodmann areas
+Brodmann area 20	left,right	Cortical maps > Brodmann areas
+Brodmann area 21	left,right	Cortical maps > Brodmann areas
+Brodmann area 22	left,right	Cortical maps > Brodmann areas
+Brodmann area 23	left,right	Cortical maps > Brodmann areas
+Brodmann area 24	left,right	Cortical maps > Brodmann areas
+Brodmann area 25	left,right	Cortical maps > Brodmann areas
+Brodmann area 26	left,right	Cortical maps > Brodmann areas
+Brodmann area 27	left,right	Cortical maps > Brodmann areas
+Brodmann area 28	left,right	Cortical maps > Brodmann areas
+Brodmann area 29	left,right	Cortical maps > Brodmann areas
+Brodmann area 30	left,right	Cortical maps > Brodmann areas
+Brodmann area 31	left,right	Cortical maps > Brodmann areas
+Brodmann area 32	left,right	Cortical maps > Brodmann areas
+Brodmann area 35	left,right	Cortical maps > Brodmann areas
+Brodmann area 36	left,right	Cortical maps > Brodmann areas
+Brodmann area 37	left,right	Cortical maps > Brodmann areas
+Brodmann area 38	left,right	Cortical maps > Brodmann areas
+Brodmann area 39	left,right	Cortical maps > Brodmann areas
+Brodmann area 40	left,right	Cortical maps > Brodmann areas
+Brodmann area 41	left,right	Cortical maps > Brodmann areas
+Brodmann area 42	left,right	Cortical maps > Brodmann areas
+Brodmann area 43	left,right	Cortical maps > Brodmann areas
+Brodmann area 44	left,right	Cortical maps > Brodmann areas
+Brodmann area 45	left,right	Cortical maps > Brodmann areas
+Brodmann area 46	left,right	Cortical maps > Brodmann areas
+Brodmann area 47	left,right	Cortical maps > Brodmann areas
+MEDIAL.WALL	left,right	Cortical maps > Brodmann areas
+WS_deeper_t_3_MedOrbG_Left	left	Cortical maps > Brodmann areas
+Functional networks (Yeo)	group	Cortical maps
+Visual	left,right	Cortical maps > Functional networks (Yeo)
+Visual A (central)	left,right	Cortical maps > Functional networks (Yeo) > Visual
+Visual B (peripheral)	left,right	Cortical maps > Functional networks (Yeo) > Visual
+Somatomotor	left,right	Cortical maps > Functional networks (Yeo)
+Somatomotor A	left,right	Cortical maps > Functional networks (Yeo) > Somatomotor
+Somatomotor B	left,right	Cortical maps > Functional networks (Yeo) > Somatomotor
+Dorsal attention	left,right	Cortical maps > Functional networks (Yeo)
+Dorsal attention A	left,right	Cortical maps > Functional networks (Yeo) > Dorsal attention
+Dorsal attention B	left,right	Cortical maps > Functional networks (Yeo) > Dorsal attention
+Ventral attention	left,right	Cortical maps > Functional networks (Yeo)
+Salience / ventral attention A	left,right	Cortical maps > Functional networks (Yeo) > Ventral attention
+Salience / ventral attention B	left,right	Cortical maps > Functional networks (Yeo) > Ventral attention
+Limbic	left,right	Cortical maps > Functional networks (Yeo)
+Limbic B (orbitofrontal)	left,right	Cortical maps > Functional networks (Yeo) > Limbic
+Limbic A (temporal pole)	left,right	Cortical maps > Functional networks (Yeo) > Limbic
+Frontoparietal control	left,right	Cortical maps > Functional networks (Yeo)
+Control C	left,right	Cortical maps > Functional networks (Yeo) > Frontoparietal control
+Control A	left,right	Cortical maps > Functional networks (Yeo) > Frontoparietal control
+Control B	left,right	Cortical maps > Functional networks (Yeo) > Frontoparietal control
+Default mode	left,right	Cortical maps > Functional networks (Yeo)
+Temporal-parietal	left,right	Cortical maps > Functional networks (Yeo) > Default mode
+Default C	left,right	Cortical maps > Functional networks (Yeo) > Default mode
+Default A	left,right	Cortical maps > Functional networks (Yeo) > Default mode
+Default B	left,right	Cortical maps > Functional networks (Yeo) > Default mode
+Glasser multimodal parcellation	group	Cortical maps
+Anterior Cingulate and Medial Prefrontal Cortex	left,right	Cortical maps > Glasser multimodal parcellation
+Auditory Association Cortex	left,right	Cortical maps > Glasser multimodal parcellation
+Dorsal Stream Visual Cortex	left,right	Cortical maps > Glasser multimodal parcellation
+DorsoLateral Prefrontal Cortex	left,right	Cortical maps > Glasser multimodal parcellation
+Early Auditory Cortex	left,right	Cortical maps > Glasser multimodal parcellation
+Early Visual Cortex	left,right	Cortical maps > Glasser multimodal parcellation
+Inferior Frontal Cortex	left,right	Cortical maps > Glasser multimodal parcellation
+Inferior Parietal Cortex	left,right	Cortical maps > Glasser multimodal parcellation
+Insular and Frontal Opercular Cortex	left,right	Cortical maps > Glasser multimodal parcellation
+Lateral Temporal Cortex	left,right	Cortical maps > Glasser multimodal parcellation
+MT+ Complex and Neighboring Visual Areas	left,right	Cortical maps > Glasser multimodal parcellation
+Medial Temporal Cortex	left,right	Cortical maps > Glasser multimodal parcellation
+Orbital and Polar Frontal Cortex	left,right	Cortical maps > Glasser multimodal parcellation
+Paracentral Lobular and Mid Cingulate Cortex	left,right	Cortical maps > Glasser multimodal parcellation
+Posterior Cingulate Cortex	left,right	Cortical maps > Glasser multimodal parcellation
+Posterior Opercular Cortex	left,right	Cortical maps > Glasser multimodal parcellation
+Premotor Cortex	left,right	Cortical maps > Glasser multimodal parcellation
+Primary Visual Cortex (V1)	left,right	Cortical maps > Glasser multimodal parcellation
+Somatosensory and Motor Cortex	left,right	Cortical maps > Glasser multimodal parcellation
+Superior Parietal Cortex	left,right	Cortical maps > Glasser multimodal parcellation
+Temporo-Parieto-Occipital Junction	left,right	Cortical maps > Glasser multimodal parcellation
+Ventral Stream Visual Cortex	left,right	Cortical maps > Glasser multimodal parcellation

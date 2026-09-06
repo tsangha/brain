@@ -127,3 +127,40 @@ for new, base in aliases.items():
 os.makedirs('models/content', exist_ok=True)
 json.dump(content, open('models/content/index.json', 'w'))
 print('content entries', len(content))
+
+# scenarios: models/scenarios/<id>/scenario.json + step HTML fragments -> models/scenarios/index.json (validated)
+tree_nodes = {}
+def _walk(n):
+    tree_nodes[n['name']] = n
+    for c in n.get('children', []): _walk(c)
+_walk(tree)
+pathway_names = {p['name'] for p in json.load(open('models/pathways.json'))}
+GROUPS = ['Sensing', 'Moving', 'Feeling', 'Thinking', 'States of mind']
+errors, scenarios = [], []
+for f in sorted(glob.glob('models/scenarios/*/scenario.json')):
+    folder = os.path.dirname(f); sid = os.path.basename(folder); n_err = len(errors)
+    try: sc = json.load(open(f))
+    except Exception as e: errors.append(f'{f}: invalid JSON ({e})'); continue
+    if sc.get('id') != sid: errors.append(f'{f}: id {sc.get("id")!r} must equal folder name {sid!r}')
+    if sc.get('group') not in GROUPS: errors.append(f'{f}: group must be one of {GROUPS}')
+    for k in ('title', 'premise'):
+        if not sc.get(k): errors.append(f'{f}: missing {k}')
+    if not sc.get('steps'): errors.append(f'{f}: no steps')
+    for i, st in enumerate(sc.get('steps', []), 1):
+        if not st.get('title'): errors.append(f'{f}: step {i} missing title')
+        if not st.get('html') or not os.path.exists(os.path.join(folder, st.get('html', ''))): errors.append(f'{f}: step {i} html file missing ({st.get("html")})')
+        for s in st.get('structures', []):
+            name, _, side = s.partition('|')
+            n = tree_nodes.get(name)
+            if not n: errors.append(f'{f}: step {i} unknown structure {name!r}')
+            elif side and side not in ('left', 'right') and side not in (n.get('sides') or {}): errors.append(f'{f}: step {i} bad side {side!r} for {name!r}')
+        for p in st.get('pathways', []):
+            if p.partition('|')[0] not in pathway_names: errors.append(f'{f}: step {i} unknown pathway {p.partition("|")[0]!r}')
+    if sc.get('sources') and not os.path.exists(os.path.join(folder, sc['sources'])): errors.append(f'{f}: sources file missing')
+    elif not sc.get('sources') and os.path.exists(os.path.join(folder, 'sources.html')): sc['sources'] = 'sources.html'
+    if len(errors) == n_err: scenarios.append(sc)          # only complete, valid scenarios are published
+scenarios.sort(key=lambda s: (GROUPS.index(s['group']) if s.get('group') in GROUPS else 9, s.get('title', '')))
+json.dump(scenarios, open('models/scenarios/index.json', 'w'), ensure_ascii=False)
+print('scenarios', len(scenarios))
+if errors:
+    print('SCENARIO ERRORS:'); [print(' ', e) for e in errors]; sys.exit(1)

@@ -347,6 +347,7 @@
 "stations": [
 "Olfactory nerve (I)",
 "Medial orbitofrontal cortex",
+"Piriform Cortex",
 "Corticomedial group",
 "Entorhinal cortex",
 "Lateral orbitofrontal cortex"
@@ -362,7 +363,7 @@
 "Anosmia in older adults predicts five-year mortality more strongly than heart failure or cancer in large cohort studies, presumably as a marker of general neural health.",
 "A single receptor neuron expresses one of the roughly 400 receptor genes and silences the rest, a choice the cell makes at random and then keeps for life."
 ],
-"missing": "The olfactory epithelium, olfactory bulb, olfactory tract and striae and piriform cortex are not modelled; the medial orbitofrontal cortex stands for the tract's course along the olfactory sulcus and the corticomedial amygdala for primary olfactory cortex.",
+"missing": "The olfactory epithelium, olfactory bulb, olfactory tract and striae are not modelled; piriform cortex is the Glasser area of that name on the surface; the medial orbitofrontal cortex stands for the tract's course along the olfactory sulcus and the corticomedial amygdala completes the primary olfactory targets.",
 "refs": [
 {
 "title": "Central mechanisms of odour object perception",
@@ -2063,6 +2064,7 @@
 "stations": [
 "Olfactory nerve (I)",
 "Medial orbitofrontal cortex",
+"Piriform Cortex",
 "Corticomedial group",
 "Entorhinal cortex"
 ],
@@ -2076,7 +2078,7 @@
 "Humans have about 400 functional odorant receptor genes, discovered by Buck and Axel in 1991 (Nobel Prize 2004), and can discriminate far more odours than once thought.",
 "Braak's staging of Parkinson's disease places the earliest synuclein deposits in the olfactory bulb and dorsal motor nucleus of the vagus, supporting the idea that the disease may enter through the nose or gut."
 ],
-"missing": "The olfactory bulb, olfactory tract and piriform cortex are not separate meshes at this level; Medial orbitofrontal cortex stands in for the tract's course along the orbital surface.",
+"missing": "The olfactory bulb, olfactory tract are not modelled; piriform cortex is the Glasser area of that name; Medial orbitofrontal cortex stands in for the tract's course along the orbital surface.",
 "refs": [
 {
 "title": "Central mechanisms of odour object perception",

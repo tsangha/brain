@@ -1,0 +1,72 @@
+name	system	stations
+Corticospinal (pyramidal) tract	Motor	Precentral gyrus → Corticospinal tract → Cerebral peduncle → Pons → Pyramid of medulla oblongata
+Corticobulbar tract	Motor	Precentral gyrus → Corticobulbar tract → Cerebral peduncle → Pons → Motor nucleus of facial nerve → Facial nerve (VII)
+Dorsal column – medial lemniscus	Somatosensory	Medulla oblongata → Medial lemniscus → Thalamus → Superior thalamic radiation → Postcentral gyrus
+Trigeminal sensory pathway	Somatosensory	Ophthalmic nerve → Maxillary nerve → Posterior division of mandibular nerve → Trigeminal nerve (V) → Sensory root of trigeminal nerve → Pons → Thalamus → Superior thalamic radiation → Postcentral gyrus
+Visual pathway	Visual	Optic nerve (II) → Optic chiasm → Optic tract → Lateral geniculate body → Optic radiation → Pericalcarine cortex → Cuneus → Lingual gyrus
+Pupillary light reflex	Reflex	Optic nerve (II) → Optic chiasm → Optic tract → Superior colliculus → Accessory nucleus of oculomotor nerve → Oculomotor nerve (III)
+Auditory pathway	Auditory	Vestibulocochlear nerve (VIII) → Pons → Inferior colliculus → Medial geniculate body → Acoustic radiation → Transverse temporal gyrus → Superior temporal gyrus
+Vestibulo-cerebellar pathway	Vestibular	Vestibular nerve → Vestibular nuclei → Inferior cerebellar peduncle → Flocculus → Nodule of vermis
+Olfactory pathway	Olfactory	Olfactory nerve (I) → Medial orbitofrontal cortex → Corticomedial group → Entorhinal cortex → Lateral orbitofrontal cortex
+Papez circuit	Memory	Hippocampus → Fornix → Mamillary body → Anterior nuclei of thalamus → Caudal anterior cingulate cortex → Posterior cingulate cortex → Isthmus of cingulate gyrus → Parahippocampal gyrus → Entorhinal cortex → Hippocampus
+Amygdala – stria terminalis	Limbic	Amygdaloid body → Stria terminalis → Septal nuclei → Preoptic hypothalamus → Anterior hypothalamus
+Habenular pathway	Limbic	Septal nuclei → Stria medullaris thalami → Habenula → Interpeduncular fossa
+Basal ganglia – direct pathway	Basal ganglia	Precentral gyrus → Corticostriatal tract (superior) → Putamen → Globus pallidus internal → Ventral anterior nucleus → Superior frontal gyrus
+Basal ganglia – indirect pathway	Basal ganglia	Precentral gyrus → Corticostriatal tract (superior) → Putamen → Globus pallidus external → Subthalamic nucleus → Globus pallidus internal → Ventral anterior nucleus → Superior frontal gyrus
+Nigrostriatal pathway	Basal ganglia	Substantia nigra → Putamen → Caudate nucleus
+Mesolimbic pathway	Reward	Substantia nigra → Lateral hypothalamus → Nucleus accumbens
+Cortico-ponto-cerebello-thalamo-cortical loop	Cerebellar	Precentral gyrus → Corticopontine tract (frontal) → Cerebral peduncle → Pons → Middle cerebellar peduncle → Superior semilunar lobule → Superior cerebellar peduncle → Dentatorubrothalamic tract → Red nucleus → Ventral laterodorsal nucleus → Precentral gyrus
+Reticulospinal tract	Motor	Pons → Medulla oblongata → Reticulospinal tract
+Arcuate fasciculus (dorsal language stream)	Language	Superior temporal gyrus → Supramarginal gyrus → Arcuate fasciculus → Pars opercularis → Pars triangularis
+Inferior fronto-occipital fasciculus (ventral language stream)	Language	Lateral occipital cortex → Middle temporal gyrus → Inferior fronto-occipital fasciculus → Pars triangularis → Pars orbitalis → Lateral orbitofrontal cortex
+Uncinate fasciculus	Limbic	Temporal pole → Amygdaloid body → Uncinate fasciculus → Lateral orbitofrontal cortex
+Inferior longitudinal fasciculus	Visual	Lateral occipital cortex → Inferior longitudinal fasciculus → Temporal pole
+Superior longitudinal fasciculus I	Association	Superior parietal lobule → Superior longitudinal fasciculus I → Superior frontal gyrus
+Superior longitudinal fasciculus II	Association	Inferior parietal lobule → Superior longitudinal fasciculus II → Caudal middle frontal gyrus → Rostral middle frontal gyrus
+Superior longitudinal fasciculus III	Association	Supramarginal gyrus → Superior longitudinal fasciculus III → Pars opercularis
+Frontal aslant tract	Language	Superior frontal gyrus → Frontal aslant tract → Pars opercularis
+Middle longitudinal fasciculus	Association	Superior parietal lobule → Inferior parietal lobule → Middle longitudinal fasciculus → Temporal pole
+Thalamic radiations	Association	Thalamus → Anterior thalamic radiation → Superior frontal gyrus → Postcentral gyrus → Superior thalamic radiation → Pulvinar → Posterior thalamic radiation → Superior parietal lobule
+Corpus callosum (interhemispheric)	Commissural	Rostral middle frontal gyrus|left → Corpus callosum → Rostral middle frontal gyrus|right
+Anterior commissure	Commissural	Temporal pole|left → Amygdaloid body|left → Anterior commissure → Amygdaloid body|right → Temporal pole|right
+Hypothalamo-hypophyseal system	Endocrine	Preoptic hypothalamus → Anterior hypothalamus → Tuberal hypothalamus → Neurohypophysis → Adenohypophysis
+Facial nerve	Cranial nerve	Precentral gyrus → Corticobulbar tract → Motor nucleus of facial nerve → Superior salivatory nucleus → Facial nerve (VII)
+Oculomotor nerves	Cranial nerve	Accessory nucleus of oculomotor nerve → Nucleus of oculomotor nerve → Oculomotor nerve (III) → Midbrain → Trochlear nerve (IV) → Nucleus of abducens nerve → Abducens nerve (VI)
+Lower cranial nerves	Cranial nerve	Medulla oblongata → Vagus nerve (X) → Accessory nerve (XI) → Olive → Hypoglossal nerve (XII)
+Cerebrospinal fluid flow	CSF	Choroid plexus → Lateral ventricle → Third ventricle → Aqueduct of midbrain → Fourth ventricle
+Anterior circulation	Arterial	Internal carotid artery → Middle cerebral artery (M1-segment) → Parietal branches of middle cerebral artery
+Posterior circulation	Arterial	Vertebral artery → Basilar artery → Posterior cerebral artery
+Circle of Willis	Arterial	Anterior cerebral artery|left → Anterior communicating artery → Anterior cerebral artery|right → Posterior communicating artery|right → Posterior cerebral artery|right → Basilar artery → Posterior cerebral artery|left → Posterior communicating artery|left
+Venous drainage	Venous	Superior frontal gyrus → Superior sagittal sinus → Transverse sinus → Sigmoid sinus
+Vestibulo-ocular reflex	Vestibular	Vestibular nerve → Vestibular nuclei → Nucleus of abducens nerve → Abducens nerve (VI)
+Medial longitudinal fasciculus (internuclear pathway)	Motor	Nucleus of abducens nerve → Pons → Midbrain → Nucleus of oculomotor nerve → Oculomotor nerve (III)
+Corneal (blink) reflex	Reflex	Ophthalmic nerve → Trigeminal nerve (V) → Sensory root of trigeminal nerve → Pons → Medulla oblongata → Motor nucleus of facial nerve → Facial nerve (VII)
+Jaw-jerk (masseter stretch) reflex	Reflex	Anterior division of mandibular nerve → Trigeminal nerve (V) → Midbrain → Pons → Motor root of trigeminal nerve
+Gag and vagal reflex arcs	Reflex	Vagus nerve (X)|left → Medulla oblongata → Vagus nerve (X)|right
+Mesocortical dopamine pathway	Reward	Substantia nigra → Lateral hypothalamus → Rostral anterior cingulate cortex → Rostral middle frontal gyrus
+Tuberoinfundibular dopamine pathway	Endocrine	Tuberal hypothalamus → Adenohypophysis
+Septo-hippocampal cholinergic pathway	Memory	Septal nuclei → Fornix → Hippocampus
+Precommissural fornix (hippocampus to septum, accumbens and hypothalamus)	Limbic	Hippocampus → Fornix → Septal nuclei → Nucleus accumbens → Lateral hypothalamus
+Default mode network	Association	Medial orbitofrontal cortex → Rostral anterior cingulate cortex → Posterior cingulate cortex → Precuneus → Inferior parietal lobule → Parahippocampal gyrus
+Dorsal visual stream (vision for action)	Visual	Pericalcarine cortex → Cuneus → Lateral occipital cortex → Superior parietal lobule
+Ventral visual stream (vision for recognition)	Visual	Pericalcarine cortex → Lingual gyrus → Fusiform gyrus → Inferior temporal gyrus
+Auditory ventral ('what') stream	Auditory	Transverse temporal gyrus → Superior temporal gyrus → Middle temporal gyrus → Temporal pole → Pars orbitalis
+Auditory dorsal ('where/how') stream	Auditory	Transverse temporal gyrus → Superior temporal gyrus → Supramarginal gyrus → Pars opercularis → Precentral gyrus
+Olfactory-amygdala-entorhinal route	Olfactory	Olfactory nerve (I) → Medial orbitofrontal cortex → Corticomedial group → Entorhinal cortex
+Perforant path (entorhinal cortex to hippocampus)	Memory	Parahippocampal gyrus → Entorhinal cortex → Hippocampus → Fornix
+Amygdala-prefrontal pathway (uncinate fasciculus)	Limbic	Basolateral complex → Uncinate fasciculus → Medial orbitofrontal cortex → Rostral anterior cingulate cortex
+Pallido-habenulo-nigral (anti-reward) pathway	Reward	Globus pallidus internal → Stria medullaris thalami → Habenula → Substantia nigra
+Ascending reticular activating system	Association	Medulla oblongata → Pons → Midbrain → Intralaminar and lateral posterior nuclei → Caudal anterior cingulate cortex → Superior frontal gyrus
+Olivocerebellar climbing fibres	Cerebellar	Olive → Inferior cerebellar peduncle → Cerebellum
+Spinocerebellar tracts (cerebellar entry)	Cerebellar	Medulla oblongata → Inferior cerebellar peduncle → Culmen → Central lobule
+Retino-tecto-pulvinar route (blindsight)	Visual	Optic nerve (II) → Optic chiasm → Optic tract → Superior colliculus → Pulvinar → Lateral occipital cortex → Inferior parietal lobule
+Mammillothalamic tract and anterior thalamic projection to cingulate cortex	Memory	Mamillary body → Anterior nuclei of thalamus → Caudal anterior cingulate cortex → Posterior cingulate cortex → Isthmus of cingulate gyrus
+Mediodorsal thalamus to prefrontal cortex	Association	Mediodorsal nucleus → Anterior thalamic radiation → Rostral middle frontal gyrus
+Corticostriatal associative loop (prefrontal-caudate)	Basal ganglia	Rostral middle frontal gyrus → Corticostriatal tract (anterior) → Caudate nucleus → Globus pallidus internal → Mediodorsal nucleus → Rostral middle frontal gyrus
+Nigrotectal saccade pathway	Basal ganglia	Caudate nucleus → Substantia nigra → Superior colliculus → Pons → Nucleus of abducens nerve → Abducens nerve (VI)
+Cerebello-vestibular output (flocculonodular lobe to vestibular nuclei)	Vestibular	Flocculus → Nodule of vermis → Vestibular nuclei → Medulla oblongata
+Retinohypothalamic-pineal (circadian, melatonin) route	Endocrine	Optic nerve (II) → Optic chiasm → Anterior hypothalamus → Pineal gland
+Ophthalmic artery and central retinal artery	Arterial	Internal carotid artery → Ophthalmic artery → Optic nerve (II)
+Lenticulostriate arteries (deep middle cerebral supply)	Arterial	Internal carotid artery → Middle cerebral artery (M1-segment) → Proximal lateral striate branches → Distal lateral striate branches → Putamen
+Posterior inferior cerebellar artery and the lateral medulla (Wallenberg)	Arterial	Vertebral artery → Posterior inferior cerebellar artery → Medulla oblongata → Inferior cerebellar peduncle → Tonsil of cerebellum → Inferior semilunar lobule
+Gustatory pathway	Gustatory	Lingual nerve → Facial nerve (VII) → Medulla oblongata → Pons → Thalamus → Insula → Lateral orbitofrontal cortex
