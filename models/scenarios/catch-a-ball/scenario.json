@@ -1,0 +1,44 @@
+{
+  "id": "catch-a-ball",
+  "title": "Catch a ball",
+  "group": "Moving",
+  "premise": "A ball is coming toward your right hand: learn why a successful catch must be prepared before the senses can confirm it.",
+  "steps": [
+    {
+      "title": "A photograph cannot tell you where to reach",
+      "html": "01.html",
+      "structures": ["Lateral geniculate body", "Pericalcarine cortex", "Middle Temporal Area", "Medial Superior Temporal Area"],
+      "pathways": ["Visual pathway", "Dorsal visual stream (vision for action)"]
+    },
+    {
+      "title": "Keep your eyes with the ball",
+      "html": "02.html",
+      "structures": ["Middle Temporal Area", "Medial Superior Temporal Area", "Frontal Eye Fields", "Flocculus", "Vestibular nuclei", "Nucleus of abducens nerve"],
+      "pathways": ["Cerebello-vestibular output (flocculonodular lobe to vestibular nuclei)", "Medial longitudinal fasciculus (internuclear pathway)"]
+    },
+    {
+      "title": "Choose a meeting place and a deadline",
+      "html": "03.html",
+      "structures": ["Superior parietal lobule", "Medial IntraParietal Area", "Anterior IntraParietal Area", "Dorsal area 6|left"],
+      "pathways": ["Dorsal visual stream (vision for action)", "Superior longitudinal fasciculus I"]
+    },
+    {
+      "title": "Move using a prediction, not an old report",
+      "html": "04.html",
+      "structures": ["Dorsal area 6|left", "Primary Motor Cortex|left", "Pons", "Cerebellum"],
+      "pathways": ["Cortico-ponto-cerebello-thalamo-cortical loop"]
+    },
+    {
+      "title": "Close around the ball, then give with it",
+      "html": "05.html",
+      "structures": ["Anterior IntraParietal Area|left", "Ventral Area 6|left", "Primary Motor Cortex|left", "Postcentral gyrus|left", "Cerebellum"],
+      "pathways": ["Corticospinal (pyramidal) tract|left", "Dorsal column – medial lemniscus|left"]
+    },
+    {
+      "title": "Let this catch improve the next one",
+      "html": "06.html",
+      "structures": ["Cerebellum", "Olive", "Postcentral gyrus|left", "Primary Motor Cortex|left"],
+      "pathways": ["Olivocerebellar climbing fibres", "Spinocerebellar tracts (cerebellar entry)"]
+    }
+  ]
+}
