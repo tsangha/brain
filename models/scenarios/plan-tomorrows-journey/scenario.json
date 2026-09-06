@@ -13,7 +13,7 @@
     {
       "title": "Retrieve the city, not a list of turns",
       "html": "02.html",
-      "structures": ["Hippocampus", "Entorhinal cortex", "Parahippocampal gyrus", "RetroSplenial Complex"],
+      "structures": ["Hippocampal CA1", "Hippocampal CA2", "Hippocampal CA3", "Dentate gyrus", "Subiculum", "Entorhinal cortex", "Parahippocampal gyrus", "RetroSplenial Complex"],
       "pathways": []
     },
     {
@@ -25,7 +25,7 @@
     {
       "title": "What is a few minutes worth?",
       "html": "04.html",
-      "structures": ["Medial orbitofrontal cortex", "Lateral orbitofrontal cortex", "Nucleus accumbens", "Basolateral complex"],
+      "structures": ["Medial orbitofrontal cortex", "Lateral orbitofrontal cortex", "Nucleus accumbens", "Lateral nucleus", "Basal amygdalar nucleus"],
       "pathways": []
     },
     {

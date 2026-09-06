@@ -7,43 +7,43 @@
     {
       "title": "Lunch is late",
       "html": "01.html",
-      "structures": ["Tuberal hypothalamus", "Vagus nerve (X)", "Medulla oblongata"],
+      "structures": ["Arcuate hypothalamic nucleus", "Vagus nerve (X)", "Medulla oblongata"],
       "pathways": []
     },
     {
       "title": "Turn shortage into a drive to eat",
       "html": "02.html",
-      "structures": ["Tuberal hypothalamus", "Anterior hypothalamus"],
+      "structures": ["Arcuate hypothalamic nucleus", "Paraventricular hypothalamic nucleus"],
       "pathways": []
     },
     {
       "title": "What does hunger feel like?",
       "html": "03.html",
-      "structures": ["Insula", "Rostral anterior cingulate cortex"],
+      "structures": ["Parabrachial complex", "Ventral posteromedial thalamic nucleus", "Insula", "Rostral anterior cingulate cortex"],
       "pathways": []
     },
     {
       "title": "Stay awake and look for food",
       "html": "04.html",
-      "structures": ["Lateral hypothalamus"],
+      "structures": ["Lateral hypothalamic area", "Ventral tegmental area", "Nucleus accumbens"],
       "pathways": []
     },
     {
       "title": "The same sandwich is worth more",
       "html": "05.html",
-      "structures": ["Medial orbitofrontal cortex", "Lateral orbitofrontal cortex", "Nucleus accumbens"],
+      "structures": ["Medial orbitofrontal cortex", "Lateral orbitofrontal cortex", "Ventral tegmental area", "Nucleus accumbens"],
       "pathways": ["Mesolimbic pathway|left"]
     },
     {
       "title": "Make lunch the next goal",
       "html": "06.html",
-      "structures": ["Rostral middle frontal gyrus", "Caudate nucleus", "Nucleus accumbens", "Precentral gyrus", "Tuberal hypothalamus"],
+      "structures": ["Rostral middle frontal gyrus", "Caudate nucleus", "Nucleus accumbens", "Precentral gyrus", "Spinal cord (cervical, schematic)", "Arcuate hypothalamic nucleus"],
       "pathways": ["Corticostriatal associative loop (prefrontal-caudate)|left", "Corticospinal (pyramidal) tract|left"]
     },
     {
       "title": "When the hunger system breaks",
       "html": "07.html",
-      "structures": ["Tuberal hypothalamus", "Anterior hypothalamus", "Lateral hypothalamus"],
+      "structures": ["Ventromedial hypothalamic nucleus", "Paraventricular hypothalamic nucleus", "Lateral hypothalamic area"],
       "pathways": []
     }
   ]

@@ -19,13 +19,13 @@
     {
       "title": "Waiting for the peak is part of the reward",
       "html": "03.html",
-      "structures": ["Caudate nucleus", "Nucleus accumbens", "Insula"],
+      "structures": ["Ventral tegmental area", "Caudate nucleus", "Nucleus accumbens", "Insula"],
       "pathways": ["Mesolimbic pathway"]
     },
     {
       "title": "Wanting the chorus is not the same as liking it",
       "html": "04.html",
-      "structures": ["Nucleus accumbens", "Medial orbitofrontal cortex", "Insula"],
+      "structures": ["Nucleus accumbens", "Ventral pallidum", "Medial orbitofrontal cortex", "Insula"],
       "pathways": []
     },
     {
@@ -37,7 +37,7 @@
     {
       "title": "You are tapping before you notice",
       "html": "06.html",
-      "structures": ["Superior temporal gyrus", "Superior frontal gyrus", "Putamen", "Cerebellum", "Precentral gyrus"],
+      "structures": ["Superior temporal gyrus", "Superior frontal gyrus", "Putamen", "Cerebellum", "Precentral gyrus", "Spinal cord (cervical, schematic)"],
       "pathways": ["Auditory dorsal ('where/how') stream", "Corticospinal (pyramidal) tract"]
     }
   ]

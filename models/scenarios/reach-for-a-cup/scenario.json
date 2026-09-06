@@ -19,31 +19,31 @@
     {
       "title": "Let one action win",
       "html": "03.html",
-      "structures": ["Putamen|left", "Globus pallidus internal|left", "Globus pallidus external|left", "Subthalamic nucleus|left", "Substantia nigra|left", "Ventral anterior nucleus|left"],
+      "structures": ["Putamen|left", "Globus pallidus internal|left", "Globus pallidus external|left", "Subthalamic nucleus|left", "Substantia nigra pars compacta|left", "Ventral anterior nucleus|left"],
       "pathways": ["Basal ganglia – direct pathway|left", "Basal ganglia – indirect pathway|left"]
     },
     {
       "title": "Send a command all the way to muscle",
       "html": "04.html",
-      "structures": ["Primary Motor Cortex|left", "Corticospinal tract|left", "Pons|left", "Pyramid of medulla oblongata|left"],
+      "structures": ["Primary Motor Cortex|left", "Corticospinal tract|left", "Posterior limb of internal capsule|left", "Crus cerebri|left", "Basilar pons|left", "Pyramid of medulla oblongata|left", "Spinal cord (cervical, schematic)"],
       "pathways": ["Corticospinal (pyramidal) tract|left"]
     },
     {
       "title": "Correct before the hand arrives",
       "html": "05.html",
-      "structures": ["Anterior quadrangular lobule|right", "Posterior quadrangular lobule|right", "Pons|left", "Superior cerebellar peduncle|right", "Thalamus", "Primary Motor Cortex|left"],
+      "structures": ["Cerebellar lobule V|right", "Cerebellar lobule VI|right", "Basilar pons|left", "Dentate nucleus|right", "Interposed nucleus|right", "Superior cerebellar peduncle|right", "Ventral lateral thalamic nucleus|left", "Primary Motor Cortex|left"],
       "pathways": ["Cortico-ponto-cerebello-thalamo-cortical loop|left"]
     },
     {
       "title": "Touch changes the plan",
       "html": "06.html",
-      "structures": ["Medulla oblongata", "Medial lemniscus|left", "Thalamus", "Postcentral gyrus|left", "Area 2|left", "Primary Motor Cortex|left"],
-      "pathways": ["Dorsal column – medial lemniscus"]
+      "structures": ["Spinal cord (cervical, schematic)", "Medullary tegmentum|right", "Medial lemniscus|left", "Ventral posterolateral thalamic nucleus|left", "Postcentral gyrus|left", "Area 2|left", "Primary Motor Cortex|left"],
+      "pathways": ["Dorsal column – medial lemniscus|right"]
     },
     {
       "title": "Lift without slipping",
       "html": "07.html",
-      "structures": ["Primary Motor Cortex|left", "Postcentral gyrus|left", "Ventral Area 6|left", "Anterior quadrangular lobule|right", "Posterior quadrangular lobule|right"],
+      "structures": ["Primary Motor Cortex|left", "Postcentral gyrus|left", "Ventral Area 6|left", "Cerebellar lobule V|right", "Cerebellar lobule VI|right"],
       "pathways": ["Corticospinal (pyramidal) tract|left"]
     }
   ]

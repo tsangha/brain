@@ -19,13 +19,13 @@
     {
       "title": "An edge is a pattern of differences",
       "html": "03.html",
-      "structures": ["Primary Visual Cortex|left", "Second Visual Area|left"],
+      "structures": ["Lateral geniculate body|left", "Primary Visual Cortex|left", "Second Visual Area|left"],
       "pathways": []
     },
     {
       "title": "The red belongs to a surface",
       "html": "04.html",
-      "structures": ["Second Visual Area", "Fourth Visual Area", "Fusiform gyrus"],
+      "structures": ["Lateral geniculate body", "Second Visual Area", "Fourth Visual Area", "Fusiform gyrus"],
       "pathways": ["Ventral visual stream (vision for recognition)"]
     },
     {
