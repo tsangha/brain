@@ -397,8 +397,11 @@ function paint() {
 const outlineGroup = new T.Group(); scene.add(outlineGroup);
 let outlineKey = '';
 const lineMat = new LineMaterial({ color: new T.Color(...SEL).getHex(), linewidth: 2.5, transparent: true, opacity: 0.95, depthTest: true });
-const hullMat = new T.MeshBasicMaterial({ color: new T.Color(...SEL), side: T.BackSide, transparent: true, opacity: 0.9 });
-hullMat.onBeforeCompile = sh => { sh.vertexShader = sh.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\ntransformed += normal * 1.3;'); };
+function hullMaterial(scale) {   // rim = back faces pushed out ~1.3 mm in world units (legacy meshes carry a ~1000× registration scale, so divide it out)
+  const m = new T.MeshBasicMaterial({ color: new T.Color(...SEL), side: T.BackSide, transparent: true, opacity: 0.9 });
+  m.onBeforeCompile = sh => { sh.uniforms.uOff = { value: 1.3 / scale }; sh.vertexShader = 'uniform float uOff;\n' + sh.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\ntransformed += normal * uOff;'); };
+  return m;
+}
 function updateOutline(ids) {
   const key = ids.join(',') + (inflated ? 'i' : 'p');
   if (key === outlineKey) return; outlineKey = key;
@@ -417,7 +420,7 @@ function updateOutline(ids) {
       }
     } else {
       const m = byId.get(id); if (!m || !m.visible) continue;
-      const hull = new T.Mesh(m.geometry, hullMat); hull.matrixAutoUpdate = false; hull.matrix.copy(m.matrixWorld); hull.renderOrder = 1; outlineGroup.add(hull);
+      const hull = new T.Mesh(m.geometry, hullMaterial(m.matrixWorld.getMaxScaleOnAxis())); hull.matrixAutoUpdate = false; hull.matrix.copy(m.matrixWorld); hull.renderOrder = 1; outlineGroup.add(hull);
     }
   }
   if (segs.length) { const g = new LineSegmentsGeometry().setPositions(segs); const l = new LineSegments2(g, lineMat); l.renderOrder = 6; outlineGroup.add(l); }
@@ -507,7 +510,7 @@ const kind = node => node.scheme ? ({ dk: 'gyrus-level region', destrieux: /^S_|
 const refItem = r => `<div class="ref"><span class="y">${esc(r.year ?? '')}</span><div><b>${esc((r.authors ?? '').replace(/ et al\.?/, ''))}</b>${r.authors?.includes('et al') ? ' <span class="m">et al.</span>' : ''}<div><a href="https://pubmed.ncbi.nlm.nih.gov/${esc(r.pmid ?? '')}" target="_blank">${esc(r.title)}</a></div></div></div>`;
 
 function select(node, ids = node.ids, side, fly = true) {
-  sel = { node, ids, side: side ?? sideOf(ids[0]) };
+  sel = { node, ids, side: side ?? sideOf(ids[0]) ?? (node.sides ? Object.entries(node.sides).find(([, id]) => id === ids[0])?.[0] : undefined) };
   if (scn) scn.view = 'structure';
   if (node.scheme && node.scheme !== pickScheme && ['dk', 'destrieux', 'hcp'].includes(node.scheme)) pickScheme = node.scheme;
   paint(); if (fly) focus(ids); markTree(); if (!scn) setHash('s', node.name, ids.length === 1 && node.sides && Object.keys(node.sides).length > 1 ? sel.side : '');
