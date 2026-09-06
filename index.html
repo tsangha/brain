@@ -122,7 +122,8 @@ T.BufferGeometry.prototype.computeBoundsTree = computeBoundsTree;
 T.BufferGeometry.prototype.disposeBoundsTree = disposeBoundsTree;
 T.Mesh.prototype.raycast = acceleratedRaycast;
 
-const PAL = { cortex: '#9a8f86', white_matter: '#d8d2c8', deep_grey: '#b8875a', diencephalon: '#c9a24a', brainstem: '#8f9a7a', cerebellum: '#7a8f9a', ventricles: '#4aa3c9', tracts: '#c9c9c9', arteries: '#c94a4a', veins_sinuses: '#4a5ac9', cranial_nerves: '#d9c94a', meninges_dura: '#6a6a70' };
+const PAL = { cortex: '#9a8f86', white_matter: '#d8d2c8', deep_grey: '#b8875a', diencephalon: '#c9a24a', brainstem: '#8f9a7a', cerebellum: '#7a8f9a', ventricles: '#4aa3c9', tracts: '#c9c9c9', arteries: '#c94a4a', veins_sinuses: '#4a5ac9', cranial_nerves: '#d9c94a', meninges_dura: '#6a6a70',
+  hippocampus: '#c98a5a', amygdala: '#c96a6a', hypothalamus: '#d9b24a', thalamus: '#c9a24a', basal_forebrain: '#b89a6a', spinal: '#8f9a7a' };
 const OPACITY = { meninges_dura: 0.25, ventricles: 0.85, arteries: 0.55, veins_sinuses: 0.55, cranial_nerves: 0.45 };
 const RAS = new T.Matrix4().set(1, 0, 0, 0, 0, 0, 1, 0, 0, -1, 0, 0, 0, 0, 0, 1);   // MNI RAS (x right, y anterior, z up) -> three (x right, y up, z toward viewer = posterior)
 
@@ -273,6 +274,21 @@ new GLTFLoader().setDRACOLoader(new DRACOLoader().setDecoderPath('./vendor/draco
   scene.add(gltf.scene); gltf.scene.updateMatrixWorld(true);
   paint();
 });
+/* MNI-native atlas meshes (build_meshes.py): already in MNI mm, so only the RAS→three axis swap applies */
+new GLTFLoader().setDRACOLoader(new DRACOLoader().setDecoderPath('./vendor/draco/')).load('./models/atlas.glb', gltf => {
+  gltf.scene.traverse(o => {
+    if (!o.isMesh) return;
+    const e = o.userData.id != null ? o.userData : (o.parent?.userData ?? {});
+    if (e.id == null || !leafOfId.has(e.id)) { o.visible = false; return; }
+    const cat = e.cat || 'other';
+    o.material = new T.MeshStandardMaterial({ color: new T.Color(PAL[cat] || '#999'), roughness: 0.85, transparent: true, opacity: OPACITY[cat] ?? 1 });
+    o.userData = { id: e.id, cat, label: e.name, side: e.side, opacity: OPACITY[cat] ?? 1 };
+    meshes.push(o); byId.set(e.id, o);
+  });
+  gltf.scene.matrixAutoUpdate = false; gltf.scene.matrix.copy(RAS);
+  scene.add(gltf.scene); gltf.scene.updateMatrixWorld(true);
+  paint();
+}, undefined, () => {});
 
 /* ---------- state ---------- */
 let sel = null;            // { node, ids, side }
@@ -419,7 +435,7 @@ const pathColor = p => SYS_COLOR[p.system] ?? '#8ab4f8';
 const chip = (n, extra = '') => `<span class="chip${extra}" data-node="${esc(n.name)}">${n.color ? `<span class="sw" style="background:rgb(${n.color})"></span>` : ''}${esc(n.name)}</span>`;
 const nameChip = name => byName.has(name) ? chip(byName.get(name)) : `<span class="chip st">${esc(name)}</span>`;
 const kind = node => node.scheme ? ({ dk: 'gyrus-level region', destrieux: /^S_|sulcus|fissure/i.test(node.code || node.name) ? 'sulcus' : 'gyrus', hcp: 'cortical area', hcpsec: 'cortical section', ba: 'cytoarchitectonic area', yeo7: 'functional network', yeo17: 'functional sub-network' })[node.scheme]
-  : node.cat ? ({ deep_grey: 'nucleus', diencephalon: 'diencephalic structure', brainstem: 'brainstem structure', cerebellum: 'cerebellar structure', ventricles: 'CSF space', tracts: 'white-matter tract', white_matter: 'white matter', arteries: 'artery', veins_sinuses: 'venous sinus', cranial_nerves: 'nerve', meninges_dura: 'dura', cortex: 'structure' })[node.cat] ?? 'structure' : 'group';
+  : node.cat ? ({ deep_grey: 'nucleus', diencephalon: 'diencephalic structure', brainstem: 'brainstem structure', cerebellum: 'cerebellar structure', ventricles: 'CSF space', tracts: 'white-matter tract', white_matter: 'white matter', arteries: 'artery', veins_sinuses: 'venous sinus', cranial_nerves: 'nerve', meninges_dura: 'dura', cortex: 'structure', hippocampus: 'hippocampal subfield', amygdala: 'amygdala nucleus', hypothalamus: 'hypothalamic nucleus', thalamus: 'thalamic nucleus', basal_forebrain: 'basal forebrain nucleus', spinal: 'spinal cord (schematic)' })[node.cat] ?? 'structure' : 'group';
 const refItem = r => `<div class="ref"><span class="y">${esc(r.year ?? '')}</span><div><b>${esc((r.authors ?? '').replace(/ et al\.?/, ''))}</b>${r.authors?.includes('et al') ? ' <span class="m">et al.</span>' : ''}<div><a href="https://pubmed.ncbi.nlm.nih.gov/${esc(r.pmid ?? '')}" target="_blank">${esc(r.title)}</a></div></div></div>`;
 
 function select(node, ids = node.ids, side, fly = true) {

@@ -4,6 +4,9 @@ from collections import defaultdict
 
 nodes = json.load(open('models/manifest.json'))['nodes']
 nodes = [n for n in nodes if n['category'] not in ('cortex', 'white_matter') or n['label'] in ('Hippocampus', 'Corpus callosum', 'Fornix', 'Anterior commissure', 'Hippocampal commissure', 'Stria terminalis')]  # legacy cortex/WM shell replaced by the fsaverage cortex
+atlas = json.load(open('models/atlas/manifest.json')) if os.path.exists('models/atlas/manifest.json') else []   # build_meshes.py output: MNI-native meshes
+replaced = {r for a in atlas for r in a.get('replaces', [])} | ({a['name'] for a in atlas} & {n['label'] for n in nodes})
+nodes = [n for n in nodes if n['label'] not in replaced]
 DROP = {'Bonus collection', 'Scene Collection', 'Regions of human body', 'Main divisions', 'Head', 'Neck', 'Trunk',
         'Left cerebral hemisphere', 'Right cerebal hemisphere', 'Right cerebral hemisphere'}
 CAT_ROOT = {'tracts': 'White-matter tracts', 'arteries': 'Arteries', 'veins_sinuses': 'Dural venous sinuses',
@@ -72,6 +75,35 @@ def collect(n):
     for c in n.get('children', []): yield from collect(c)
     if 'sides' in n: yield n['name']
 cortex_names = set(collect(cx['cortex'])) | set(collect(cx['views']))
+# graft atlas meshes (build_meshes.py) under their declared parent chains, creating group nodes as needed
+def find_child(n, name):
+    for c in n.get('children', []):
+        if c['name'] == name: return c
+def ensure_path(chain):
+    n = tree
+    for name in chain:
+        if name == 'All': continue
+        c = find_child(n, name) or find(n, name) or find(tree, name)
+        if c is None: c = {'name': name, 'children': []}; n.setdefault('children', []).append(c)
+        n = c
+    return n
+by_key = defaultdict(list)
+for a in atlas: by_key[(a['name'], tuple(a['parents']))].append(a)
+for (name, chain), entries in by_key.items():
+    parent_node = ensure_path(chain)
+    existing = find_child(parent_node, name)
+    leaf = existing if existing and existing.get('sides') is None else None
+    node = leaf or {'name': name, 'children': []}
+    node['ids'] = sorted(e['id'] for e in entries); node['cat'] = entries[0]['cat']
+    node['sides'] = {e['side']: e['id'] for e in entries}
+    if entries[0].get('schematic'): node['schematic'] = True
+    if node is not leaf and not existing: parent_node.setdefault('children', []).append(node)
+    elif existing and existing is not node: existing.update(node)
+for n in [tree]: pass
+def resort(n):
+    if n.get('children'): n['children'].sort(key=lambda k: ('ids' in k and not k.get('children'), k['name'])); [resort(c) for c in n['children']]
+resort(tree)
+
 # names must be unique: they are the keys for links, content and deep links.
 #  - a group that contains a same-named mesh absorbs it (selecting 'Pons' = the pons mesh plus everything inside it)
 #  - the same parcel name in two parcellations keeps the coarser one and qualifies the finer one
