@@ -521,6 +521,7 @@ const kind = node => node.scheme ? ({ dk: 'gyrus-level region', destrieux: /^S_|
 const refItem = r => `<div class="ref"><span class="y">${esc(r.year ?? '')}</span><div><b>${esc((r.authors ?? '').replace(/ et al\.?/, ''))}</b>${r.authors?.includes('et al') ? ' <span class="m">et al.</span>' : ''}<div><a href="https://pubmed.ncbi.nlm.nih.gov/${esc(r.pmid ?? '')}" target="_blank">${esc(r.title)}</a></div></div></div>`;
 
 function select(node, ids = node.ids, side, fly = true) {
+  hoverSet = new Set(); hovered = null;
   sel = { node, ids, side: side ?? sideOf(ids[0]) ?? (node.sides ? Object.entries(node.sides).find(([, id]) => id === ids[0])?.[0] : undefined) };
   if (scn) scn.view = 'structure';
   if (node.scheme && node.scheme !== pickScheme && ['dk', 'destrieux', 'hcp'].includes(node.scheme)) pickScheme = node.scheme;
@@ -560,6 +561,7 @@ function select(node, ids = node.ids, side, fly = true) {
 
 function followPath(p, i = 0, side = sel?.side && sel.side !== 'median' ? sel.side : 'left') {
   path = { p, i, side };
+  hoverSet = new Set(); hovered = null;
   if (scn) scn.view = 'structure';
   const sts = stationsOf(p, side), st = sts[i];
   pathGroup.clear(); drawPath(sts, i, p);
@@ -645,6 +647,7 @@ function autolink(root) {   // link the first mention of each structure inside e
 }
 document.getElementById('right').addEventListener('mouseover', e => { const a = e.target.closest('[data-node]'); const n = a && byName.get(a.dataset.node); if (!n) return; hoverSet = new Set(a.dataset.side ? idsOnSide(n, a.dataset.side) : n.ids.slice(0, 400)); hovered = null; paint(); });
 document.getElementById('right').addEventListener('mouseout', e => { if (e.target.closest('[data-node]')) { hoverSet = new Set(); paint(); } });
+document.getElementById('right').addEventListener('mouseleave', () => { if (hoverSet.size) { hoverSet = new Set(); paint(); } });
 
 /* ---------- scenarios: a lesson that steps through a moment; each step lights its structures and draws its pathways ---------- */
 let scn = null;                    // { s, i, view: 'scenario' | 'structure' }
@@ -698,6 +701,7 @@ async function enterScenario(sc, i = 0) {
 }
 function exitScenario() { scn = null; sel = null; pathGroup.clear(); paint(); renderScenarioList(); markTree(); home(); if (!applyingHash) history.replaceState(null, '', location.pathname); }
 async function showStep(fly = true) {
+  hoverSet = new Set(); hovered = null;
   const sc = scn.s, i = scn.i, st = sc.steps[i];
   renderScenarioList();
   pathGroup.clear();
