@@ -1,0 +1,38 @@
+{
+  "id": "run-for-a-bus",
+  "title": "Run for a bus",
+  "group": "Moving",
+  "premise": "The bus is about to leave: urgency changes your stride, recruits automatic movement circuits, and brings breathing and circulation along.",
+  "steps": [
+    {
+      "title": "The bus makes time expensive",
+      "html": "01.html",
+      "structures": ["Rostral middle frontal gyrus", "Caudal anterior cingulate cortex", "Caudate nucleus", "Putamen", "Substantia nigra"],
+      "pathways": ["Corticostriatal associative loop (prefrontal-caudate)", "Nigrostriatal pathway"]
+    },
+    {
+      "title": "Change the gait, not just the speed",
+      "html": "02.html",
+      "structures": ["Paracentral lobule", "Pons", "Medulla oblongata", "Cerebellum"],
+      "pathways": ["Corticospinal (pyramidal) tract", "Reticulospinal tract"]
+    },
+    {
+      "title": "Let the rhythm run; keep watch",
+      "html": "03.html",
+      "structures": ["Midbrain", "Pons", "Medulla oblongata", "Paracentral lobule", "Putamen"],
+      "pathways": ["Reticulospinal tract"]
+    },
+    {
+      "title": "Bring the lungs and heart with you",
+      "html": "04.html",
+      "structures": ["Medulla oblongata", "Pons", "Hypothalamus", "Insula", "Vagus nerve (X)"],
+      "pathways": []
+    },
+    {
+      "title": "Land correctly, then change the next stride",
+      "html": "05.html",
+      "structures": ["Cerebellum", "Olive", "Vestibular nuclei", "Superior parietal lobule", "Paracentral lobule"],
+      "pathways": ["Spinocerebellar tracts (cerebellar entry)", "Cortico-ponto-cerebello-thalamo-cortical loop"]
+    }
+  ]
+}

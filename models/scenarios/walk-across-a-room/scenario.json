@@ -1,0 +1,44 @@
+{
+  "id": "walk-across-a-room",
+  "title": "Walk across a room",
+  "group": "Moving",
+  "premise": "You head for the door: turn a goal into balanced steps, steer past a chair, and see why Parkinson’s disease can interrupt the sequence.",
+  "steps": [
+    {
+      "title": "The door becomes a goal",
+      "html": "01.html",
+      "structures": ["Rostral middle frontal gyrus", "Superior frontal gyrus", "Caudate nucleus", "Putamen", "Paracentral lobule"],
+      "pathways": ["Corticostriatal associative loop (prefrontal-caudate)", "Basal ganglia – direct pathway"]
+    },
+    {
+      "title": "Move your weight before your foot",
+      "html": "02.html",
+      "structures": ["Superior frontal gyrus", "Paracentral lobule", "Pons", "Medulla oblongata", "Vestibular nuclei"],
+      "pathways": ["Reticulospinal tract", "Vestibulo-cerebellar pathway"]
+    },
+    {
+      "title": "Who keeps left and right alternating?",
+      "html": "03.html",
+      "structures": ["Midbrain", "Pons", "Medulla oblongata", "Reticulospinal tract"],
+      "pathways": ["Reticulospinal tract"]
+    },
+    {
+      "title": "Make the next step fit this floor",
+      "html": "04.html",
+      "structures": ["Cerebellum", "Olive", "Inferior cerebellar peduncle", "Vestibular nuclei"],
+      "pathways": ["Spinocerebellar tracts (cerebellar entry)", "Olivocerebellar climbing fibres"]
+    },
+    {
+      "title": "See the gap before you reach it",
+      "html": "05.html",
+      "structures": ["Pericalcarine cortex", "Lateral occipital cortex", "Superior parietal lobule", "Superior frontal gyrus", "Paracentral lobule"],
+      "pathways": ["Dorsal visual stream (vision for action)", "Superior longitudinal fasciculus I"]
+    },
+    {
+      "title": "When the feet will not start",
+      "html": "06.html",
+      "structures": ["Substantia nigra", "Putamen", "Globus pallidus internal", "Subthalamic nucleus", "Superior frontal gyrus", "Midbrain"],
+      "pathways": ["Nigrostriatal pathway", "Basal ganglia – indirect pathway"]
+    }
+  ]
+}
