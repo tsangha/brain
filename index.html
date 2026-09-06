@@ -220,9 +220,12 @@ await Promise.all(['lh', 'rh'].map(async (h, hi) => {
   g.setAttribute('color', new T.BufferAttribute(new Float32Array(n * 4), 4));
   g.setIndex(new T.BufferAttribute(arr.faces, 1));
   g.computeVertexNormals(); g.computeBoundsTree();
-  const mesh = new T.Mesh(g, new T.MeshStandardMaterial({ vertexColors: true, roughness: 0.9, metalness: 0, transparent: true, opacity: 1 }));
+  const mesh = new T.Mesh(g, new T.MeshStandardMaterial({ vertexColors: true, roughness: 0.9, metalness: 0, alphaTest: 0.5 }));   // solid pass
   mesh.userData = { cortex: hi };
-  scene.add(mesh);
+  const glassMat = new T.MeshStandardMaterial({ vertexColors: true, roughness: 0.9, metalness: 0, transparent: true, depthWrite: false });
+  glassMat.onBeforeCompile = sh => { sh.fragmentShader = sh.fragmentShader.replace('#include <color_fragment>', '#include <color_fragment>\nif (diffuseColor.a >= 0.5) discard;'); };
+  const glass = new T.Mesh(g, glassMat); glass.renderOrder = 5;                                                                  // glass pass
+  scene.add(mesh, glass);
   hemis[hi] = { mesh, g, n, pial, infl, sulc: arr.sulc, labels: Object.fromEntries(SCHEMES.map(s => [s, arr[s]])), normalsPial: null, normalsInfl: null };
 }));
 const cid = (scheme, hemi, label) => 100000 + SCHEMES.indexOf(scheme) * 10000 + hemi * 5000 + label;
@@ -267,9 +270,8 @@ function paint() {
   if (!path && pathGroup.children.length) pathGroup.clear();
   const focusIds = cur ?? s;
   const active = focusIds.size > 0;
-  const interior = cortexFaded || (active && [...focusIds].some(id => !isCortexId(id)));   // something inside the brain is in focus: turn the cortex to glass
-  const restAlpha = isolate && active ? 0 : interior ? 0.1 : 1;
-  const restMeshOp = isolate && active ? 0 : path ? 0.06 : active ? 0.12 : 1;
+  const restAlpha = isolate && active ? 0 : (active || cortexFaded) ? 0.07 : 1;   // whatever is in focus is solid; the rest of the sheet turns to glass so medial and buried parcels stay visible
+  const restMeshOp = isolate && active ? 0 : path ? 0.06 : active ? 0.08 : 1;
   for (const m of meshes) {
     const u = m.userData, id = u.id;
     const isCur = focusIds.has(id), inPath = all?.has(id);
@@ -289,7 +291,6 @@ function paint() {
       return [Object.entries(bySch).map(([k, v]) => [H.labels[k], v]), tag];
     }).filter(([m]) => m.length);
     const cs = colorScheme ? H.labels[colorScheme] : null, csName = colorScheme;
-    let anyGlass = false;
     for (let v = 0; v < N; v++) {
       let r = 0.62, g = 0.6, b = 0.58;
       if (cs) { const info = cortexIds[cid(csName, hi, cs[v])]; if (info) { r = info.color[0] / 255 * 0.8 + 0.12; g = info.color[1] / 255 * 0.8 + 0.12; b = info.color[2] / 255 * 0.8 + 0.12; } }
@@ -302,12 +303,9 @@ function paint() {
       else if (tag === 2) { r = r * 0.6 + ACC[0] * 0.4; g = g * 0.6 + ACC[1] * 0.4; b = b * 0.6 + ACC[2] * 0.4; a = 0.9; }
       else if (tag === 3) { r += 0.14; g += 0.14; b += 0.14; }
       else if (active || cortexFaded) { r *= 0.42; g *= 0.42; b *= 0.42; a = restAlpha; }
-      if (a < 1) anyGlass = true;
       col[v * 4] = r; col[v * 4 + 1] = g; col[v * 4 + 2] = b; col[v * 4 + 3] = a;
     }
     H.g.attributes.color.needsUpdate = true;
-    H.mesh.material.depthWrite = !anyGlass;
-    H.mesh.renderOrder = anyGlass ? 5 : 0;
   }
   const mb = document.querySelectorAll('#modes button');
   mb[0].classList.toggle('on', cortexFaded); mb[1].classList.toggle('on', inflated); mb[2].classList.toggle('on', !!colorScheme); mb[2].textContent = colorScheme ? SCHEME_NAME[colorScheme] : 'parcellation';
@@ -321,7 +319,7 @@ function pick(e) {
   ptr.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
   ray.setFromCamera(ptr, camera);
   const targets = meshes.filter(m => m.visible && m.material.opacity > 0.1).concat(hemis.map(h => h.mesh));
-  const hit = ray.intersectObjects(targets, false).find(h => h.object.userData.cortex == null || hemis[h.object.userData.cortex].g.attributes.color.array[h.face.a * 4 + 3] > 0.3);
+  const hit = ray.intersectObjects(targets, false).find(h => h.object.userData.cortex == null || hemis[h.object.userData.cortex].g.attributes.color.array[h.face.a * 4 + 3] >= 0.5);
   if (!hit) return null;
   if (hit.object.userData.cortex != null) {
     const hi = hit.object.userData.cortex, H = hemis[hi];
@@ -369,7 +367,11 @@ function focus(ids) {
   hoverEl.style.display = 'none';
   const sph = box.getBoundingSphere(new T.Sphere());
   const dist = Math.max(sph.radius, 60) / Math.sin(camera.fov * Math.PI / 360) * 1.8;
+  // look at a cortical patch along its mean surface normal, so medial and buried parcels are approached from the side that shows them
   const dir = camera.position.clone().sub(controls.target).normalize();
+  const nrm = new T.Vector3(), tmp = new T.Vector3();
+  for (const id of ids) { if (!isCortexId(id)) continue; const c = cortexIds[id], H = hemis[c.hemi], lab = H.labels[c.scheme], nn = H.g.attributes.normal.array; for (let i = 0; i < H.n; i++) if (lab[i] === c.label) nrm.add(tmp.set(nn[i * 3], nn[i * 3 + 1], nn[i * 3 + 2])); }
+  if (nrm.length() > 0.05 * ids.length) { nrm.normalize(); if (Math.abs(nrm.y) > 0.9) nrm.z += 0.35; dir.copy(nrm).normalize(); }
   fly = { t0: performance.now(), from: [controls.target.clone(), camera.position.clone()], to: [sph.center, sph.center.clone().add(dir.multiplyScalar(dist))] };
 }
 
