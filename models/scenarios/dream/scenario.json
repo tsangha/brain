@@ -7,7 +7,7 @@
     {
       "title": "Still asleep, the brain changes state",
       "html": "01.html",
-      "structures": ["Pons", "Midbrain", "Thalamus"],
+      "structures": ["Pontine tegmentum", "Periaqueductal grey", "Thalamus", "Pedunculopontine nucleus", "Laterodorsal tegmental nucleus", "Locus coeruleus", "Dorsal raphe nucleus", "Median raphe nucleus"],
       "pathways": []
     },
     {
@@ -25,7 +25,7 @@
     {
       "title": "You run, but your legs stay still",
       "html": "04.html",
-      "structures": ["Pons", "Medulla oblongata", "Reticulospinal tract", "Precentral gyrus"],
+      "structures": ["Pontine tegmentum", "Medullary tegmentum", "Reticulospinal tract", "Precentral gyrus", "Spinal cord (cervical, schematic)"],
       "pathways": ["Reticulospinal tract"]
     },
     {

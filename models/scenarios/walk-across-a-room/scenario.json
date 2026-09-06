@@ -13,19 +13,19 @@
     {
       "title": "Move your weight before your foot",
       "html": "02.html",
-      "structures": ["Superior frontal gyrus", "Paracentral lobule", "Pons", "Medulla oblongata", "Vestibular nuclei"],
+      "structures": ["Superior frontal gyrus", "Paracentral lobule", "Pontine reticular formation (oral part)", "Medullary tegmentum", "Vestibular nuclei", "Spinal cord (cervical, schematic)"],
       "pathways": ["Reticulospinal tract", "Vestibulo-cerebellar pathway"]
     },
     {
       "title": "Who keeps left and right alternating?",
       "html": "03.html",
-      "structures": ["Midbrain", "Pons", "Medulla oblongata", "Reticulospinal tract"],
+      "structures": ["Pedunculopontine nucleus", "Pontine reticular formation (oral part)", "Medullary tegmentum", "Reticulospinal tract", "Spinal cord (cervical, schematic)"],
       "pathways": ["Reticulospinal tract"]
     },
     {
       "title": "Make the next step fit this floor",
       "html": "04.html",
-      "structures": ["Cerebellum", "Olive", "Inferior cerebellar peduncle", "Vestibular nuclei"],
+      "structures": ["Fastigial nucleus", "Interposed nucleus", "Dentate nucleus", "Inferior olivary nucleus", "Inferior cerebellar peduncle", "Vestibular nuclei"],
       "pathways": ["Spinocerebellar tracts (cerebellar entry)", "Olivocerebellar climbing fibres"]
     },
     {
@@ -37,7 +37,7 @@
     {
       "title": "When the feet will not start",
       "html": "06.html",
-      "structures": ["Substantia nigra", "Putamen", "Globus pallidus internal", "Subthalamic nucleus", "Superior frontal gyrus", "Midbrain"],
+      "structures": ["Substantia nigra pars compacta", "Putamen", "Globus pallidus internal", "Subthalamic nucleus", "Superior frontal gyrus", "Midbrain", "Substantia nigra pars reticulata"],
       "pathways": ["Nigrostriatal pathway", "Basal ganglia – indirect pathway"]
     }
   ]

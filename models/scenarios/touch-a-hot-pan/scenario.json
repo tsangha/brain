@@ -13,13 +13,13 @@
     {
       "title": "The hand moves before the hurt arrives",
       "html": "02.html",
-      "structures": [],
+      "structures": ["Spinal cord (cervical, schematic)"],
       "pathways": []
     },
     {
       "title": "One touch, two waves of pain",
       "html": "03.html",
-      "structures": ["Thalamus|left", "Postcentral gyrus|left"],
+      "structures": ["Spinal cord (cervical, schematic)", "Ventral posterolateral thalamic nucleus|left", "Postcentral gyrus|left"],
       "pathways": []
     },
     {
@@ -31,13 +31,13 @@
     {
       "title": "The brain changes the incoming warning",
       "html": "05.html",
-      "structures": ["Midbrain", "Medulla oblongata", "Pons", "Rostral anterior cingulate cortex"],
+      "structures": ["Periaqueductal grey", "Medulla oblongata", "Locus coeruleus", "Spinal cord (cervical, schematic)", "Rostral anterior cingulate cortex"],
       "pathways": []
     },
     {
       "title": "The burn changes the next reach",
       "html": "06.html",
-      "structures": ["Basolateral complex", "Central nucleus", "Rostral middle frontal gyrus", "Medial orbitofrontal cortex", "Hippocampus"],
+      "structures": ["Lateral nucleus", "Basal amygdalar nucleus", "Central nucleus", "Parabrachial complex", "Rostral middle frontal gyrus", "Medial orbitofrontal cortex", "Hippocampus"],
       "pathways": ["Amygdala-prefrontal pathway (uncinate fasciculus)"]
     }
   ]

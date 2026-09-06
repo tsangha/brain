@@ -13,7 +13,7 @@
     {
       "title": "Touch changes sides in the medulla",
       "html": "02.html",
-      "structures": ["Medulla oblongata", "Medial lemniscus|left", "Thalamus", "Superior thalamic radiation|left"],
+      "structures": ["Spinal cord (cervical, schematic)", "Medulla oblongata", "Medial lemniscus|left", "Ventral posterolateral thalamic nucleus|left", "Posterior limb of internal capsule|left", "Superior thalamic radiation|left"],
       "pathways": ["Dorsal column – medial lemniscus|right"]
     },
     {
@@ -31,7 +31,7 @@
     {
       "title": "Warmth took a different route",
       "html": "05.html",
-      "structures": ["Thalamus", "Insula"],
+      "structures": ["Spinal cord (cervical, schematic)", "Thalamus", "Insula"],
       "pathways": []
     }
   ]

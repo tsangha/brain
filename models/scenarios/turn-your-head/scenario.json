@@ -19,13 +19,13 @@
     {
       "title": "Keep the reflex calibrated",
       "html": "03.html",
-      "structures": ["Flocculus", "Vestibular nuclei", "Olive", "Inferior cerebellar peduncle"],
+      "structures": ["Cerebellar lobule X", "Vestibular nuclei", "Inferior olivary nucleus", "Inferior cerebellar peduncle"],
       "pathways": ["Vestibulo-cerebellar pathway", "Cerebello-vestibular output (flocculonodular lobe to vestibular nuclei)"]
     },
     {
       "title": "Your feet need the same message",
       "html": "04.html",
-      "structures": ["Vestibular nuclei", "Nodule of vermis", "Uvula of vermis", "Reticulospinal tract"],
+      "structures": ["Vestibular nuclei", "Cerebellar vermis X", "Cerebellar vermis IX", "Reticulospinal tract", "Spinal cord (cervical, schematic)"],
       "pathways": []
     },
     {
@@ -37,7 +37,7 @@
     {
       "title": "Why a moving car can turn your stomach",
       "html": "06.html",
-      "structures": ["Vestibular nuclei", "Medulla oblongata", "Insula", "Vagus nerve (X)"],
+      "structures": ["Vestibular nuclei", "Medullary tegmentum", "Insula", "Vagus nerve (X)", "Parabrachial complex"],
       "pathways": []
     }
   ]

@@ -13,13 +13,13 @@
     {
       "title": "Let the goal change what stands out",
       "html": "02.html",
-      "structures": ["Frontal Eye Fields", "Intraparietal sulcus and transverse parietal sulci", "Superior colliculus", "Pericalcarine cortex"],
+      "structures": ["Frontal Eye Fields", "Intraparietal sulcus and transverse parietal sulci", "Superior colliculus", "Pericalcarine cortex", "Lateral geniculate body"],
       "pathways": ["Superior longitudinal fasciculus II"]
     },
     {
       "title": "Move the eyes to the best bet",
       "html": "03.html",
-      "structures": ["Superior colliculus", "Caudate nucleus", "Substantia nigra", "Nucleus of abducens nerve", "Nucleus of oculomotor nerve"],
+      "structures": ["Superior colliculus", "Caudate nucleus", "Substantia nigra pars reticulata", "Nucleus of abducens nerve", "Nucleus of oculomotor nerve"],
       "pathways": ["Nigrotectal saccade pathway"]
     },
     {

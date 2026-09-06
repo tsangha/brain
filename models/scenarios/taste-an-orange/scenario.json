@@ -13,19 +13,19 @@
     {
       "title": "Three nerves carry the news",
       "html": "02.html",
-      "structures": ["Facial nerve (VII)", "Vagus nerve (X)", "Medulla oblongata", "Thalamus"],
+      "structures": ["Facial nerve (VII)", "Vagus nerve (X)", "Medulla oblongata", "Ventral posteromedial thalamic nucleus"],
       "pathways": ["Gustatory pathway"]
     },
     {
       "title": "The brain reads the bite",
       "html": "03.html",
-      "structures": ["Insula", "Postcentral gyrus", "Trigeminal nerve (V)"],
+      "structures": ["Insula", "Postcentral gyrus", "Trigeminal nerve (V)", "Ventral posteromedial thalamic nucleus"],
       "pathways": []
     },
     {
       "title": "Where orange flavour comes from",
       "html": "04.html",
-      "structures": ["Olfactory nerve (I)", "Piriform Cortex", "Insula", "Lateral orbitofrontal cortex", "Medial orbitofrontal cortex"],
+      "structures": ["Olfactory nerve (I)", "Olfactory bulb", "Olfactory tract", "Piriform Cortex", "Insula", "Lateral orbitofrontal cortex", "Medial orbitofrontal cortex"],
       "pathways": []
     },
     {

@@ -25,13 +25,13 @@
     {
       "title": "One word needs several motor exits",
       "html": "04.html",
-      "structures": ["Primary Motor Cortex", "Motor nucleus of facial nerve", "Facial nerve (VII)", "Medulla oblongata", "Hypoglossal nerve (XII)", "Vagus nerve (X)"],
+      "structures": ["Primary Motor Cortex", "Crus cerebri", "Motor nucleus of facial nerve", "Facial nerve (VII)", "Medulla oblongata", "Hypoglossal nerve (XII)", "Vagus nerve (X)"],
       "pathways": ["Corticobulbar tract"]
     },
     {
       "title": "Make the movements meet in time",
       "html": "05.html",
-      "structures": ["Cerebellum", "Pons", "Ventral Area 6", "Primary Motor Cortex", "Postcentral gyrus"],
+      "structures": ["Dentate nucleus", "Cerebellum", "Basilar pons", "Ventral Area 6", "Primary Motor Cortex", "Postcentral gyrus"],
       "pathways": ["Cortico-ponto-cerebello-thalamo-cortical loop"]
     },
     {
