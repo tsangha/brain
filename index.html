@@ -17,7 +17,7 @@
   #loading { position: absolute; inset: 0; display: grid; place-items: center; color: var(--dim); }
   #hint { position: absolute; left: 14px; bottom: 10px; font: 11px var(--mono); color: var(--dim); letter-spacing: .02em; }
   #schema { position: absolute; right: 14px; bottom: 34px; background: #0d0d0fcc; border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px 6px; display: none; }
-  #schema svg { display: block; } #schema text { font: 9.5px var(--mono); fill: #9a9aa2; } #schema text.on { fill: #dfe9ff; } #schema text.t { fill: var(--dim); letter-spacing: .1em; }
+  #schema svg { display: block; } #schema text { font: 10.5px var(--mono); fill: #9a9aa2; } #schema text.on { fill: #dfe9ff; } #schema text.t { fill: var(--dim); letter-spacing: .1em; }
   #schema .n { cursor: pointer; } #schema .n:hover circle { stroke: #fff; }
   #hint b { color: var(--mute); font-weight: 500; }
   #modes { position: absolute; right: 12px; top: 10px; display: flex; gap: 6px; }
@@ -106,7 +106,7 @@
   <div id="loading">loading</div>
   <div id="modes"><button data-mode="interior">interior</button><button data-mode="inflate">inflate</button><button data-mode="scheme">parcellation</button><button data-mode="reset" title="reset view (r)">⟲</button></div>
   <div id="schema"></div>
-  <div id="hint"><b>drag</b> rotate · <b>scroll</b> zoom · <b>click</b> select · <b>p</b> parcellation · <b>space</b> inflate · <b>c</b> interior · <b>i</b> isolate · <b>f</b> focus · <b>←→</b> step · <b>r</b> reset view · <b>esc</b> back</div>
+  <div id="hint"><b>drag</b> rotate · <b>scroll</b> zoom · <b>click</b> select · <b>p</b> parcellation · <b>space</b> inflate · <b>c</b> interior · <b>i</b> isolate · <b>f</b> focus · <b>←→</b> step · <b>g</b> graph · <b>r</b> reset view · <b>esc</b> back</div>
 </main>
 <aside id="right"><div id="info"></div></aside>
 <div id="hover"></div>
@@ -522,32 +522,28 @@ const scnIds = list => (list ?? []).flatMap(x => { const [name, side] = x.split(
 const scnStepIds = () => scn ? scnIds(scn.s.steps[scn.i].structures) : [];
 const scnRoutes = () => scn ? (scn.s.steps[scn.i].pathways ?? []).map(x => { const [name, side] = x.split('|'); const pw = pathways.find(p => p.name === name); return pw ? { pw, side: side || 'left', sts: stationsOf(pw, side || 'left') } : null; }).filter(Boolean) : [];
 const scnRouteIds = () => scnRoutes().flatMap(r => r.sts.flatMap(st => st.ids));
-/* schematic: each route as a chain of stations; lit structures filled; current station ringed; structures not on any route as a loose row */
-const shortName = n => { const t = n.replace(/\s*\(.*?\)\s*/g, ' ').replace(/ cortex$| gyrus$/i, m => m).trim(); return t.length > 17 ? t.slice(0, 16) + '…' : t; };
+/* schematic: each route as a vertical chain of stations (full names, read top to bottom); lit structures filled, current station ringed; a loose column for lit structures not on a route */
+let schemaOn = true;
+const shortName = n => { const t = n.replace(/\s*\(.*?\)\s*/g, ' ').trim(); return t.length > 26 ? t.slice(0, 25) + '…' : t; };
 function schematic() {
   const el = document.getElementById('schema');
-  let rows = [], lit = new Set(), curIds = new Set(), title = '';
-  if (path) { rows = [{ name: path.p.name, color: pathColor(path.p), sts: stationsOf(path.p, path.side), cross: path.p.cross ?? [] }]; curIds = new Set(rows[0].sts[path.i].ids); lit = curIds; }
-  else if (scn) { rows = scnRoutes().map(r => ({ name: r.pw.name, color: pathColor(r.pw), sts: r.sts, cross: r.pw.cross ?? [] })); lit = new Set(scnStepIds()); if (sel) curIds = new Set(sel.ids); title = scn.s.steps[scn.i].title; }
-  if (!path && !scn) { el.style.display = 'none'; return; }
-  const covered = new Set(rows.flatMap(r => r.sts.map(st => st.name)));
-  const loose = scn ? (scn.s.steps[scn.i].structures ?? []).map(x => x.split('|')).filter(([n]) => !covered.has(n)).map(([n, side]) => ({ name: n, ids: scnIds([side ? `${n}|${side}` : n]) })) : [];
-  if (loose.length) rows.push({ name: '', color: '#6b6b72', sts: loose, loose: true });
-  const W = 360, PAD = 56, rowH = 60, H = rows.length * rowH + 4;
-  const node = (st, x, y, i, row, n) => {
-    const isLit = st.ids.some(id => lit.has(id)), isCur = st.ids.some(id => curIds.has(id));
-    const anchor = n > 1 && i === 0 ? 'start' : n > 1 && i === n - 1 ? 'end' : 'middle', tx = anchor === 'start' ? x - 8 : anchor === 'end' ? x + 8 : x;
-    return `<g class="n" data-node="${esc(st.name)}" data-side="${st.side ?? ''}"><circle cx="${x}" cy="${y}" r="${isCur ? 5 : 3.5}" fill="${isLit || isCur ? row.color : '#0d0d0f'}" stroke="${row.color}" stroke-width="${isCur ? 2 : 1.2}"/><text x="${tx}" y="${y + (i % 2 ? 26 : 14)}" text-anchor="${anchor}" class="${isLit || isCur ? 'on' : ''}"><title>${esc(st.name)}</title>${esc(shortName(st.name))}</text></g>`;
-  };
+  let cols = [], lit = new Set(), curIds = new Set();
+  if (path) { cols = [{ name: path.p.name, color: pathColor(path.p), sts: stationsOf(path.p, path.side), cross: path.p.cross ?? [] }]; curIds = new Set(cols[0].sts[path.i].ids); lit = curIds; }
+  else if (scn) { cols = scnRoutes().map(r => ({ name: r.pw.name, color: pathColor(r.pw), sts: r.sts, cross: r.pw.cross ?? [] })); lit = new Set(scnStepIds()); if (sel) curIds = new Set(sel.ids); }
+  if (!schemaOn || (!path && !scn)) { el.style.display = 'none'; return; }
+  const covered = new Set(cols.flatMap(c => c.sts.map(st => st.name)));
+  const loose = scn ? (scn.s.steps[scn.i].structures ?? []).map(x => x.split('|')).filter(([n]) => !covered.has(n)).map(([n, side]) => ({ name: n, side, ids: scnIds([side ? `${n}|${side}` : n]) })) : [];
+  if (loose.length) cols.push({ name: 'also active', color: '#8a8a92', sts: loose, loose: true });
+  if (!cols.length) { el.style.display = 'none'; return; }
+  const CW = cols.length === 1 ? 250 : 190, LH = 17, TOP = 18, W = CW * cols.length, H = TOP + Math.max(...cols.map(c => c.sts.length)) * LH + 6;
   let svg = '';
-  rows.forEach((row, r) => {
-    const y = 22 + r * rowH, n = row.sts.length, step = n > 1 ? (W - 2 * PAD) / (n - 1) : 0, x0 = n > 1 ? PAD : W / 2;
-    if (row.name) svg += `<text x="0" y="${y - 10}" class="t">${esc(row.name.toUpperCase().slice(0, 48))}</text>`;
-    if (!row.loose && n > 1) svg += `<path d="M${x0} ${y} L${x0 + step * (n - 1)} ${y}" stroke="${row.color}" stroke-opacity=".5" stroke-width="1.2" fill="none"/>`;
-    row.sts.forEach((st, i) => {
-      const x = x0 + step * i;
-      if (!row.loose && row.cross.includes(st.name) && i < n - 1) svg += `<text x="${x + step / 2}" y="${y + 3}" text-anchor="middle" style="fill:${row.color}">⤭</text>`;
-      svg += node(st, x, y, i, row, n);
+  cols.forEach((col, ci) => {
+    const x = ci * CW + 8, n = col.sts.length;
+    svg += `<text x="${x}" y="10" class="t">${esc(col.name.toUpperCase().slice(0, 30))}</text>`;
+    if (!col.loose && n > 1) svg += `<path d="M${x + 4} ${TOP + LH / 2} L${x + 4} ${TOP + LH / 2 + LH * (n - 1)}" stroke="${col.color}" stroke-opacity=".5" stroke-width="1.2" fill="none"/>`;
+    col.sts.forEach((st, i) => {
+      const y = TOP + LH / 2 + LH * i, isLit = st.ids.some(id => lit.has(id)), isCur = st.ids.some(id => curIds.has(id));
+      svg += `<g class="n" data-node="${esc(st.name)}" data-side="${st.side ?? ''}"><circle cx="${x + 4}" cy="${y}" r="${isCur ? 4.5 : 3}" fill="${isLit || isCur ? col.color : '#0d0d0f'}" stroke="${col.color}" stroke-width="${isCur ? 2 : 1.2}"/><text x="${x + 14}" y="${y + 3.5}" class="${isLit || isCur ? 'on' : ''}"><title>${esc(st.name)}</title>${esc(shortName(st.name))}</text>${!col.loose && col.cross.includes(st.name) && i < n - 1 ? `<text x="${x + 14}" y="${y + LH / 2 + 3}" style="fill:${col.color};font-size:8px">⤭ crosses</text>` : ''}</g>`;
     });
   });
   el.innerHTML = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${svg}</svg>`;
@@ -675,6 +671,7 @@ addEventListener('keydown', e => {
   if (e.key === ' ') { e.preventDefault(); inflated = !inflated; paint(); }
   if (e.key === '/') { e.preventDefault(); document.getElementById('search').focus(); }
   if (e.key === 'r') resetView();
+  if (e.key === 'g') { schemaOn = !schemaOn; schematic(); }
   if (scn && e.key === 'ArrowRight' && scn.i < scn.s.steps.length - 1) { scn.i++; scn.view = 'scenario'; sel = null; showStep(); }
   else if (scn && e.key === 'ArrowLeft' && scn.i > 0) { scn.i--; scn.view = 'scenario'; sel = null; showStep(); }
   else if (path && e.key === 'ArrowRight' && path.i < path.p.stations.length - 1) followPath(path.p, path.i + 1, path.side);
