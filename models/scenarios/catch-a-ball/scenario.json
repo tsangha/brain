@@ -13,7 +13,7 @@
     {
       "title": "Keep your eyes with the ball",
       "html": "02.html",
-      "structures": ["Middle Temporal Area", "Medial Superior Temporal Area", "Frontal Eye Fields", "Flocculus", "Vestibular nuclei", "Nucleus of abducens nerve"],
+      "structures": ["Middle Temporal Area", "Medial Superior Temporal Area", "Frontal Eye Fields", "Cerebellar lobule X", "Vestibular nuclei", "Nucleus of abducens nerve"],
       "pathways": ["Cerebello-vestibular output (flocculonodular lobe to vestibular nuclei)", "Medial longitudinal fasciculus (internuclear pathway)"]
     },
     {
@@ -25,19 +25,19 @@
     {
       "title": "Move using a prediction, not an old report",
       "html": "04.html",
-      "structures": ["Dorsal area 6|left", "Primary Motor Cortex|left", "Pons", "Cerebellum"],
+      "structures": ["Dorsal area 6|left", "Primary Motor Cortex|left", "Pons", "Cerebellum", "Dentate nucleus|right", "Ventral lateral thalamic nucleus|left"],
       "pathways": ["Cortico-ponto-cerebello-thalamo-cortical loop"]
     },
     {
       "title": "Close around the ball, then give with it",
       "html": "05.html",
-      "structures": ["Anterior IntraParietal Area|left", "Ventral Area 6|left", "Primary Motor Cortex|left", "Postcentral gyrus|left", "Cerebellum"],
+      "structures": ["Anterior IntraParietal Area|left", "Ventral Area 6|left", "Primary Motor Cortex|left", "Postcentral gyrus|left", "Cerebellum", "Posterior limb of internal capsule|left", "Spinal cord (cervical, schematic)", "Ventral posterolateral thalamic nucleus|left"],
       "pathways": ["Corticospinal (pyramidal) tract|left", "Dorsal column – medial lemniscus|left"]
     },
     {
       "title": "Let this catch improve the next one",
       "html": "06.html",
-      "structures": ["Cerebellum", "Olive", "Postcentral gyrus|left", "Primary Motor Cortex|left"],
+      "structures": ["Cerebellum", "Inferior olivary nucleus", "Postcentral gyrus|left", "Primary Motor Cortex|left", "Spinal cord (cervical, schematic)"],
       "pathways": ["Olivocerebellar climbing fibres", "Spinocerebellar tracts (cerebellar entry)"]
     }
   ]

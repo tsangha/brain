@@ -7,37 +7,37 @@
     {
       "title": "It is your friend, not just a voice",
       "html": "01.html",
-      "structures": ["Transverse temporal gyrus", "Superior temporal gyrus", "Pericalcarine cortex", "Fusiform gyrus", "Temporal pole"],
+      "structures": ["Transverse temporal gyrus", "Superior temporal gyrus", "Pericalcarine cortex", "Fusiform gyrus", "Temporal pole", "Inferior colliculus", "Medial geniculate body", "Lateral geniculate body"],
       "pathways": ["Auditory pathway", "Ventral visual stream (vision for recognition)"]
     },
     {
       "title": "The words and the expression agree",
       "html": "02.html",
-      "structures": ["Banks of superior temporal sulcus", "Superior temporal gyrus", "Middle temporal gyrus", "Basolateral complex"],
+      "structures": ["Banks of superior temporal sulcus", "Superior temporal gyrus", "Middle temporal gyrus", "Lateral nucleus", "Basal amygdalar nucleus"],
       "pathways": ["Auditory ventral ('what') stream"]
     },
     {
       "title": "Their promise comes with a history",
       "html": "03.html",
-      "structures": ["Temporal pole", "Entorhinal cortex", "Hippocampus", "Medial orbitofrontal cortex", "Basolateral complex"],
+      "structures": ["Temporal pole", "Entorhinal cortex", "Hippocampus", "Medial orbitofrontal cortex", "Basal amygdalar nucleus", "Lateral nucleus"],
       "pathways": ["Uncinate fasciculus"]
     },
     {
       "title": "A safer interpretation quietens defence",
       "html": "04.html",
-      "structures": ["Rostral middle frontal gyrus", "Medial orbitofrontal cortex", "Rostral anterior cingulate cortex", "Basolateral complex", "Central nucleus"],
+      "structures": ["Rostral middle frontal gyrus", "Medial orbitofrontal cortex", "Rostral anterior cingulate cortex", "Lateral nucleus", "Basal amygdalar nucleus", "Central nucleus"],
       "pathways": ["Amygdala-prefrontal pathway (uncinate fasciculus)"]
     },
     {
       "title": "Oxytocin is a candidate, not a trust potion",
       "html": "05.html",
-      "structures": ["Anterior hypothalamus", "Neurohypophysis", "Amygdaloid body"],
+      "structures": ["Paraventricular hypothalamic nucleus", "Supraoptic hypothalamic nucleus", "Neurohypophysis", "Amygdaloid body"],
       "pathways": ["Hypothalamo-hypophyseal system"]
     },
     {
       "title": "Your heart can slow before cortisol falls",
       "html": "06.html",
-      "structures": ["Medulla oblongata", "Vagus nerve (X)", "Anterior hypothalamus", "Adenohypophysis", "Insula"],
+      "structures": ["Medulla oblongata", "Vagus nerve (X)", "Paraventricular hypothalamic nucleus", "Adenohypophysis", "Insula"],
       "pathways": []
     }
   ]

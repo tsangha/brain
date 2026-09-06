@@ -43,7 +43,7 @@
     {
       "title": "You turn toward the caller",
       "html": "07.html",
-      "structures": ["Inferior colliculus", "Superior colliculus", "Inferior parietal lobule|right", "Pars opercularis|right", "Frontal Eye Fields", "Pons"],
+      "structures": ["Inferior colliculus", "Superior colliculus", "Inferior parietal lobule|right", "Pars opercularis|right", "Frontal Eye Fields", "Pons", "Spinal cord (cervical, schematic)"],
       "pathways": []
     }
   ]

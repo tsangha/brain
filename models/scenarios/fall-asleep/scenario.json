@@ -7,19 +7,19 @@
     {
       "title": "You read the same sentence twice",
       "html": "01.html",
-      "structures": ["Preoptic hypothalamus", "Lateral hypothalamus"],
+      "structures": ["Medial preoptic nucleus", "Lateral hypothalamic area"],
       "pathways": []
     },
     {
       "title": "The clock says it is night",
       "html": "02.html",
-      "structures": ["Anterior hypothalamus", "Pineal gland", "Optic chiasm"],
+      "structures": ["Suprachiasmatic nucleus", "Paraventricular hypothalamic nucleus", "Pineal gland", "Optic chiasm", "Spinal cord (cervical, schematic)"],
       "pathways": ["Retinohypothalamic-pineal (circadian, melatonin) route"]
     },
     {
       "title": "The balance tips toward sleep",
       "html": "03.html",
-      "structures": ["Preoptic hypothalamus", "Lateral hypothalamus", "Posterior hypothalamus", "Pons", "Midbrain"],
+      "structures": ["Medial preoptic nucleus", "Lateral hypothalamic area", "Tuberomammillary nucleus", "Locus coeruleus", "Dorsal raphe nucleus", "Median raphe nucleus", "Nucleus basalis of Meynert", "Parabrachial complex"],
       "pathways": ["Ascending reticular activating system"]
     },
     {
@@ -43,7 +43,7 @@
     {
       "title": "Yesterday gets another hearing",
       "html": "07.html",
-      "structures": ["Hippocampus", "Entorhinal cortex", "Thalamus"],
+      "structures": ["Hippocampal CA1", "Hippocampal CA2", "Hippocampal CA3", "Dentate gyrus", "Subiculum", "Entorhinal cortex", "Thalamus"],
       "pathways": []
     },
     {

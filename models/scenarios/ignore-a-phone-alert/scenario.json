@@ -13,7 +13,7 @@
     {
       "title": "The chime gets through",
       "html": "02.html",
-      "structures": ["Transverse temporal gyrus", "Superior temporal gyrus", "Supramarginal gyrus|right", "Short insular gyri|right", "Caudal anterior cingulate cortex"],
+      "structures": ["Transverse temporal gyrus", "Superior temporal gyrus", "Supramarginal gyrus|right", "Short insular gyri|right", "Caudal anterior cingulate cortex", "Inferior colliculus", "Medial geniculate body"],
       "pathways": ["Auditory pathway"]
     },
     {
@@ -25,8 +25,8 @@
     {
       "title": "Stop the hand, not the whole brain",
       "html": "04.html",
-      "structures": ["Pars opercularis|right", "Area 6m anterior", "Subthalamic nucleus", "Globus pallidus internal", "Ventral anterior nucleus", "Primary Motor Cortex|left"],
-      "pathways": []
+      "structures": ["Pars opercularis|right", "Area 6m anterior", "Subthalamic nucleus", "Globus pallidus internal", "Ventral anterior nucleus", "Primary Motor Cortex|left", "Substantia nigra pars reticulata", "Spinal cord (cervical, schematic)"],
+      "pathways": ["Basal ganglia – hyperdirect pathway|left"]
     },
     {
       "title": "Find your place again",
