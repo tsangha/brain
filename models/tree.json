@@ -2429,36 +2429,44 @@
 "name": "Medulla oblongata",
 "children": [
 {
-"name": "Olive",
+"name": "Inferior olivary nucleus",
+"children": [],
 "ids": [
-235,
-236
+44922042,
+3776566484
 ],
 "cat": "brainstem",
 "sides": {
-"left": 235,
-"right": 236
+"left": 44922042,
+"right": 3776566484
+}
+},
+{
+"name": "Medullary tegmentum",
+"children": [],
+"ids": [
+2044482308,
+2231545977
+],
+"cat": "brainstem",
+"sides": {
+"left": 2044482308,
+"right": 2231545977
 }
 },
 {
 "name": "Pyramid of medulla oblongata",
+"children": [],
 "ids": [
-327,
-328
+1094524282,
+2684454383
 ],
 "cat": "brainstem",
 "sides": {
-"left": 327,
-"right": 328
+"right": 1094524282,
+"left": 2684454383
 }
 }
-],
-"sides": {
-"left": 196
-},
-"cat": "brainstem",
-"ids": [
-196
 ]
 },
 {
@@ -2483,9 +2491,6 @@
 "name": "Cerebral peduncle",
 "children": [
 {
-"name": "Oculomotor complex",
-"children": [
-{
 "name": "Accessory nucleus of oculomotor nerve",
 "ids": [
 6,
@@ -2495,6 +2500,19 @@
 "sides": {
 "left": 6,
 "right": 7
+}
+},
+{
+"name": "Crus cerebri",
+"children": [],
+"ids": [
+202542854,
+3973163941
+],
+"cat": "white_matter",
+"sides": {
+"left": 202542854,
+"right": 3973163941
 }
 },
 {
@@ -2512,15 +2530,32 @@
 ]
 },
 {
-"name": "Red nucleus",
+"name": "Substantia nigra",
+"children": [
+{
+"name": "Substantia nigra pars compacta",
+"children": [],
 "ids": [
-292,
-293
+343109930,
+2947932814
 ],
 "cat": "brainstem",
 "sides": {
-"left": 292,
-"right": 293
+"left": 343109930,
+"right": 2947932814
+}
+},
+{
+"name": "Substantia nigra pars reticulata",
+"children": [],
+"ids": [
+1673618861,
+3171900003
+],
+"cat": "brainstem",
+"sides": {
+"right": 1673618861,
+"left": 3171900003
 }
 }
 ]
@@ -2530,29 +2565,69 @@
 "children": [
 {
 "name": "Inferior colliculus",
+"children": [],
 "ids": [
-130,
-131
+253307196,
+2852059971
 ],
 "cat": "brainstem",
 "sides": {
-"left": 130,
-"right": 131
+"left": 253307196,
+"right": 2852059971
 }
 },
 {
 "name": "Superior colliculus",
+"children": [],
 "ids": [
-357,
-358
+840840716,
+1063293807
 ],
 "cat": "brainstem",
 "sides": {
-"left": 357,
-"right": 358
+"right": 840840716,
+"left": 1063293807
 }
 }
 ]
+},
+{
+"name": "Ventral tegmental area",
+"children": [
+{
+"name": "Parabrachial pigmented nucleus",
+"children": [],
+"ids": [
+285541963,
+2916217786
+],
+"cat": "brainstem",
+"sides": {
+"left": 285541963,
+"right": 2916217786
+}
+}
+],
+"ids": [
+3429254602,
+4061388195
+],
+"cat": "brainstem",
+"sides": {
+"left": 3429254602,
+"right": 4061388195
+}
+},
+{
+"name": "Dorsal raphe nucleus",
+"children": [],
+"ids": [
+3322723678
+],
+"cat": "brainstem",
+"sides": {
+"median": 3322723678
+}
 },
 {
 "name": "Interpeduncular fossa",
@@ -2565,21 +2640,125 @@
 "left": 151,
 "right": 152
 }
-}
-],
-"sides": {
-"left": 201,
-"right": 202
 },
-"cat": "brainstem",
+{
+"name": "Mesencephalic reticular formation",
+"children": [],
 "ids": [
-201,
-202
+1983303930,
+4129648105
+],
+"cat": "brainstem",
+"sides": {
+"right": 1983303930,
+"left": 4129648105
+}
+},
+{
+"name": "Midbrain tegmentum",
+"children": [],
+"ids": [
+1464616000,
+1822368945
+],
+"cat": "brainstem",
+"sides": {
+"right": 1464616000,
+"left": 1822368945
+}
+},
+{
+"name": "Periaqueductal grey",
+"children": [],
+"ids": [
+2712158176
+],
+"cat": "brainstem",
+"sides": {
+"median": 2712158176
+}
+},
+{
+"name": "Pretectum",
+"children": [],
+"ids": [
+1295544263,
+3048660630
+],
+"cat": "brainstem",
+"sides": {
+"right": 1295544263,
+"left": 3048660630
+}
+},
+{
+"name": "Red nucleus",
+"children": [],
+"ids": [
+1705688155,
+4135704244
+],
+"cat": "brainstem",
+"sides": {
+"left": 1705688155,
+"right": 4135704244
+}
+}
 ]
 },
 {
 "name": "Pons",
 "children": [
+{
+"name": "Basilar pons",
+"children": [],
+"ids": [
+758257990,
+1409376167
+],
+"cat": "brainstem",
+"sides": {
+"right": 758257990,
+"left": 1409376167
+}
+},
+{
+"name": "Laterodorsal tegmental nucleus",
+"children": [],
+"ids": [
+114762290,
+2763211356
+],
+"cat": "brainstem",
+"sides": {
+"left": 114762290,
+"right": 2763211356
+}
+},
+{
+"name": "Locus coeruleus",
+"children": [],
+"ids": [
+233552905,
+2583866371
+],
+"cat": "brainstem",
+"sides": {
+"right": 233552905,
+"left": 2583866371
+}
+},
+{
+"name": "Median raphe nucleus",
+"children": [],
+"ids": [
+1232027478
+],
+"cat": "brainstem",
+"sides": {
+"median": 1232027478
+}
+},
 {
 "name": "Motor nucleus of facial nerve",
 "ids": [
@@ -2602,6 +2781,58 @@
 "sides": {
 "left": 222,
 "right": 223
+}
+},
+{
+"name": "Parabrachial complex",
+"children": [],
+"ids": [
+1222475423,
+2461685616
+],
+"cat": "brainstem",
+"sides": {
+"right": 1222475423,
+"left": 2461685616
+}
+},
+{
+"name": "Pedunculopontine nucleus",
+"children": [],
+"ids": [
+1087239177,
+1731460884
+],
+"cat": "brainstem",
+"sides": {
+"left": 1087239177,
+"right": 1731460884
+}
+},
+{
+"name": "Pontine reticular formation (oral part)",
+"children": [],
+"ids": [
+325054018,
+2131910967
+],
+"cat": "brainstem",
+"sides": {
+"left": 325054018,
+"right": 2131910967
+}
+},
+{
+"name": "Pontine tegmentum",
+"children": [],
+"ids": [
+850123845,
+3009336434
+],
+"cat": "brainstem",
+"sides": {
+"left": 850123845,
+"right": 3009336434
 }
 },
 {
@@ -2628,15 +2859,6 @@
 "right": 432
 }
 }
-],
-"sides": {
-"left": 312,
-"right": 313
-},
-"cat": "brainstem",
-"ids": [
-312,
-313
 ]
 }
 ]
@@ -2997,63 +3219,185 @@
 "name": "Hypothalamus",
 "children": [
 {
-"name": "Anterior hypothalamus",
+"name": "Anterior hypothalamic area",
+"children": [],
 "ids": [
-19,
-20
+556361302,
+4194337159
 ],
-"cat": "diencephalon",
+"cat": "hypothalamus",
 "sides": {
-"left": 19,
-"right": 20
+"right": 556361302,
+"left": 4194337159
 }
 },
 {
-"name": "Lateral hypothalamus",
+"name": "Arcuate hypothalamic nucleus",
+"children": [],
 "ids": [
-163,
-164
+179270978,
+2426237575
 ],
-"cat": "diencephalon",
+"cat": "hypothalamus",
 "sides": {
-"left": 163,
-"right": 164
+"right": 179270978,
+"left": 2426237575
 }
 },
 {
-"name": "Posterior hypothalamus",
+"name": "Dorsal periventricular hypothalamic nucleus",
+"children": [],
 "ids": [
-278,
-279
+3782948147,
+3786126786
 ],
-"cat": "diencephalon",
+"cat": "hypothalamus",
 "sides": {
-"left": 278,
-"right": 279
+"left": 3782948147,
+"right": 3786126786
 }
 },
 {
-"name": "Preoptic hypothalamus",
+"name": "Dorsomedial hypothalamic nucleus",
+"children": [],
 "ids": [
-288,
-289
+774433659,
+1824713733
 ],
-"cat": "diencephalon",
+"cat": "hypothalamus",
 "sides": {
-"left": 288,
-"right": 289
+"left": 774433659,
+"right": 1824713733
 }
 },
 {
-"name": "Tuberal hypothalamus",
+"name": "Lateral hypothalamic area",
+"children": [],
 "ids": [
-414,
-415
+1158863244,
+2024518793
 ],
-"cat": "diencephalon",
+"cat": "hypothalamus",
 "sides": {
-"left": 414,
-"right": 415
+"left": 1158863244,
+"right": 2024518793
+}
+},
+{
+"name": "Mammillary body",
+"children": [],
+"ids": [
+257339959,
+3670957817
+],
+"cat": "hypothalamus",
+"sides": {
+"left": 257339959,
+"right": 3670957817
+}
+},
+{
+"name": "Medial preoptic nucleus",
+"children": [],
+"ids": [
+225012933,
+231118677
+],
+"cat": "hypothalamus",
+"sides": {
+"left": 225012933,
+"right": 231118677
+}
+},
+{
+"name": "Paraventricular hypothalamic nucleus",
+"children": [],
+"ids": [
+2014957967,
+2090408167
+],
+"cat": "hypothalamus",
+"sides": {
+"left": 2014957967,
+"right": 2090408167
+}
+},
+{
+"name": "Periventricular hypothalamic nucleus",
+"children": [],
+"ids": [
+751709706,
+2391234839
+],
+"cat": "hypothalamus",
+"sides": {
+"left": 751709706,
+"right": 2391234839
+}
+},
+{
+"name": "Posterior hypothalamic nucleus",
+"children": [],
+"ids": [
+1476676253,
+1665060829
+],
+"cat": "hypothalamus",
+"sides": {
+"left": 1476676253,
+"right": 1665060829
+}
+},
+{
+"name": "Suprachiasmatic nucleus",
+"children": [],
+"ids": [
+1850242575,
+3082875750
+],
+"cat": "hypothalamus",
+"sides": {
+"right": 1850242575,
+"left": 3082875750
+}
+},
+{
+"name": "Supraoptic hypothalamic nucleus",
+"children": [],
+"ids": [
+2994872469,
+4198813838
+],
+"cat": "hypothalamus",
+"sides": {
+"right": 2994872469,
+"left": 4198813838
+}
+},
+{
+"name": "Tuberomammillary nucleus",
+"children": [],
+"ids": [
+1056470561,
+3572723243
+],
+"cat": "hypothalamus",
+"sides": {
+"left": 1056470561,
+"right": 3572723243
+}
+},
+{
+"name": "Ventromedial hypothalamic nucleus",
+"children": [],
+"ids": [
+252174888,
+4283061024
+],
+"cat": "hypothalamus",
+"sides": {
+"right": 252174888,
+"left": 4283061024
 }
 }
 ]
@@ -3063,86 +3407,197 @@
 "children": [
 {
 "name": "Anterior nuclei of thalamus",
+"children": [],
 "ids": [
-24,
-25
+797729862,
+3731667919
 ],
-"cat": "diencephalon",
+"cat": "thalamus",
 "sides": {
-"left": 24,
-"right": 25
+"left": 797729862,
+"right": 3731667919
 }
 },
 {
-"name": "Intralaminar and lateral posterior nuclei",
+"name": "Centromedian thalamic nucleus",
+"children": [],
 "ids": [
-153,
-154
+618490310,
+3857031924
 ],
-"cat": "diencephalon",
+"cat": "thalamus",
 "sides": {
-"left": 153,
-"right": 154
+"right": 618490310,
+"left": 3857031924
+}
+},
+{
+"name": "Lateral geniculate body",
+"children": [],
+"ids": [
+2215423780,
+3497970317
+],
+"cat": "thalamus",
+"sides": {
+"left": 2215423780,
+"right": 3497970317
+}
+},
+{
+"name": "Lateral posterior thalamic nucleus",
+"children": [],
+"ids": [
+1791214876,
+3371050476
+],
+"cat": "thalamus",
+"sides": {
+"left": 1791214876,
+"right": 3371050476
+}
+},
+{
+"name": "Laterodorsal thalamic nucleus",
+"children": [],
+"ids": [
+2577449184,
+2746132167
+],
+"cat": "thalamus",
+"sides": {
+"left": 2577449184,
+"right": 2746132167
+}
+},
+{
+"name": "Medial geniculate body",
+"children": [],
+"ids": [
+243394982,
+3912261856
+],
+"cat": "thalamus",
+"sides": {
+"left": 243394982,
+"right": 3912261856
 }
 },
 {
 "name": "Mediodorsal nucleus",
+"children": [],
 "ids": [
-194,
-195
+1389878905,
+1993334679
 ],
-"cat": "diencephalon",
+"cat": "thalamus",
 "sides": {
-"left": 194,
-"right": 195
+"left": 1389878905,
+"right": 1993334679
+}
+},
+{
+"name": "Midline thalamic nuclei",
+"children": [],
+"ids": [
+1360798646,
+3368198501
+],
+"cat": "thalamus",
+"sides": {
+"left": 1360798646,
+"right": 3368198501
+}
+},
+{
+"name": "Parafascicular thalamic nucleus",
+"children": [],
+"ids": [
+1005540585,
+2712712463
+],
+"cat": "thalamus",
+"sides": {
+"right": 1005540585,
+"left": 2712712463
 }
 },
 {
 "name": "Pulvinar",
+"children": [],
 "ids": [
-290,
-291
+1629634754,
+3386587178
 ],
-"cat": "diencephalon",
+"cat": "thalamus",
 "sides": {
-"left": 290,
-"right": 291
+"left": 1629634754,
+"right": 3386587178
+}
+},
+{
+"name": "Reuniens thalamic nucleus",
+"children": [],
+"ids": [
+3583773023,
+4048594617
+],
+"cat": "thalamus",
+"sides": {
+"left": 3583773023,
+"right": 4048594617
 }
 },
 {
 "name": "Ventral anterior nucleus",
+"children": [],
 "ids": [
-421,
-422
+836155726,
+1334460379
 ],
-"cat": "diencephalon",
+"cat": "thalamus",
 "sides": {
-"left": 421,
-"right": 422
+"right": 836155726,
+"left": 1334460379
 }
 },
 {
-"name": "Ventral laterodorsal nucleus",
+"name": "Ventral lateral thalamic nucleus",
+"children": [],
 "ids": [
-423,
-424
+521345590,
+3604588871
 ],
-"cat": "diencephalon",
+"cat": "thalamus",
 "sides": {
-"left": 423,
-"right": 424
+"left": 521345590,
+"right": 3604588871
 }
 },
 {
-"name": "Ventral lateroventral nucleus",
+"name": "Ventral posterolateral thalamic nucleus",
+"children": [],
 "ids": [
-425,
-426
+1040348091,
+3077198702
 ],
-"cat": "diencephalon",
+"cat": "thalamus",
 "sides": {
-"left": 425,
-"right": 426
+"left": 1040348091,
+"right": 3077198702
+}
+},
+{
+"name": "Ventral posteromedial thalamic nucleus",
+"children": [],
+"ids": [
+808760669,
+3383019571
+],
+"cat": "thalamus",
+"sides": {
+"right": 808760669,
+"left": 3383019571
 }
 }
 ]
@@ -3150,6 +3605,32 @@
 {
 "name": "White matter of diencephalon",
 "children": [
+{
+"name": "Inferior thalamic peduncle",
+"children": [],
+"ids": [
+1676504221,
+3802844871
+],
+"cat": "white_matter",
+"sides": {
+"left": 1676504221,
+"right": 3802844871
+}
+},
+{
+"name": "Mammillothalamic tract",
+"children": [],
+"ids": [
+985287731,
+3523688185
+],
+"cat": "white_matter",
+"sides": {
+"left": 985287731,
+"right": 3523688185
+}
+},
 {
 "name": "Posterior commissure",
 "ids": [
@@ -3176,48 +3657,15 @@
 },
 {
 "name": "Habenula",
+"children": [],
 "ids": [
-120
+2035852143,
+2402905999
 ],
 "cat": "diencephalon",
 "sides": {
-"median": 120
-}
-},
-{
-"name": "Lateral geniculate body",
-"ids": [
-161,
-162
-],
-"cat": "diencephalon",
-"sides": {
-"left": 161,
-"right": 162
-}
-},
-{
-"name": "Mamillary body",
-"ids": [
-182,
-183
-],
-"cat": "diencephalon",
-"sides": {
-"left": 182,
-"right": 183
-}
-},
-{
-"name": "Medial geniculate body",
-"ids": [
-186,
-187
-],
-"cat": "diencephalon",
-"sides": {
-"left": 186,
-"right": 187
+"right": 2035852143,
+"left": 2402905999
 }
 },
 {
@@ -3243,6 +3691,32 @@
 "left": 247,
 "right": 248
 }
+},
+{
+"name": "Subthalamic nucleus",
+"children": [],
+"ids": [
+2034519421,
+3795962108
+],
+"cat": "diencephalon",
+"sides": {
+"right": 2034519421,
+"left": 3795962108
+}
+},
+{
+"name": "Zona incerta",
+"children": [],
+"ids": [
+1184482541,
+1334726499
+],
+"cat": "diencephalon",
+"sides": {
+"right": 1184482541,
+"left": 1334726499
+}
 }
 ]
 },
@@ -3256,63 +3730,239 @@
 "name": "Amygdaloid body",
 "children": [
 {
-"name": "Basolateral complex",
+"name": "Accessory basal amygdalar nucleus",
+"children": [],
 "ids": [
-39,
-40
+2141885846,
+4114135709
 ],
-"cat": "deep_grey",
+"cat": "amygdala",
 "sides": {
-"left": 39,
-"right": 40
+"left": 2141885846,
+"right": 4114135709
+}
+},
+{
+"name": "Amygdalohippocampal area",
+"children": [],
+"ids": [
+2976320633,
+3692342880
+],
+"cat": "amygdala",
+"sides": {
+"right": 2976320633,
+"left": 3692342880
+}
+},
+{
+"name": "Anterior amygdaloid area",
+"children": [],
+"ids": [
+2713682009,
+3647608357
+],
+"cat": "amygdala",
+"sides": {
+"right": 2713682009,
+"left": 3647608357
+}
+},
+{
+"name": "Anterior cortical amygdalar nucleus",
+"children": [],
+"ids": [
+1285993571,
+4085359232
+],
+"cat": "amygdala",
+"sides": {
+"right": 1285993571,
+"left": 4085359232
+}
+},
+{
+"name": "Basal amygdalar nucleus",
+"children": [],
+"ids": [
+329286041,
+736135616
+],
+"cat": "amygdala",
+"sides": {
+"left": 329286041,
+"right": 736135616
 }
 },
 {
 "name": "Central nucleus",
+"children": [],
 "ids": [
-54,
-55
+46188218,
+3787802418
 ],
-"cat": "deep_grey",
+"cat": "amygdala",
 "sides": {
-"left": 54,
-"right": 55
-}
-},
-{
-"name": "Corticomedial group",
-"ids": [
-77,
-78
-],
-"cat": "deep_grey",
-"sides": {
-"left": 77,
-"right": 78
+"right": 46188218,
+"left": 3787802418
 }
 },
 {
 "name": "Lateral nucleus",
+"children": [],
 "ids": [
-165,
-166
+75588894,
+2097365401
 ],
-"cat": "deep_grey",
+"cat": "amygdala",
 "sides": {
-"left": 165,
-"right": 166
+"right": 75588894,
+"left": 2097365401
+}
+},
+{
+"name": "Medial amygdalar nucleus",
+"children": [],
+"ids": [
+1873901278,
+2237047064
+],
+"cat": "amygdala",
+"sides": {
+"left": 1873901278,
+"right": 2237047064
+}
+},
+{
+"name": "Posterior cortical amygdalar nucleus",
+"children": [],
+"ids": [
+1577760957,
+3448551654
+],
+"cat": "amygdala",
+"sides": {
+"right": 1577760957,
+"left": 3448551654
 }
 }
 ]
 },
 {
-"name": "Septal nuclei",
+"name": "Basal forebrain cholinergic groups Ch1\u20133",
+"children": [],
 "ids": [
-296
+4127534108,
+4142248781
+],
+"cat": "basal_forebrain",
+"sides": {
+"left": 4127534108,
+"right": 4142248781
+}
+},
+{
+"name": "Bed nucleus of the stria terminalis",
+"children": [],
+"ids": [
+2106079370,
+4202205751
+],
+"cat": "basal_forebrain",
+"sides": {
+"right": 2106079370,
+"left": 4202205751
+}
+},
+{
+"name": "Claustrum",
+"children": [],
+"ids": [
+830947553,
+2261931459
 ],
 "cat": "deep_grey",
 "sides": {
-"median": 296
+"left": 830947553,
+"right": 2261931459
+}
+},
+{
+"name": "Diagonal band of Broca",
+"children": [],
+"ids": [
+3673387270,
+4137002456
+],
+"cat": "basal_forebrain",
+"sides": {
+"right": 3673387270,
+"left": 4137002456
+}
+},
+{
+"name": "Islands of Calleja",
+"children": [],
+"ids": [
+2136745018,
+3529344097
+],
+"cat": "basal_forebrain",
+"sides": {
+"left": 2136745018,
+"right": 3529344097
+}
+},
+{
+"name": "Nucleus basalis of Meynert",
+"children": [],
+"ids": [
+426830774,
+2386540382
+],
+"cat": "basal_forebrain",
+"sides": {
+"right": 426830774,
+"left": 2386540382
+}
+},
+{
+"name": "Olfactory tubercle",
+"children": [],
+"ids": [
+262074763,
+2564079843
+],
+"cat": "basal_forebrain",
+"sides": {
+"right": 262074763,
+"left": 2564079843
+}
+},
+{
+"name": "Septal nuclei",
+"children": [],
+"ids": [
+501363203,
+3263484528
+],
+"cat": "basal_forebrain",
+"sides": {
+"right": 501363203,
+"left": 3263484528
+}
+},
+{
+"name": "Ventral pallidum",
+"children": [],
+"ids": [
+229507874,
+3289365129
+],
+"cat": "basal_forebrain",
+"sides": {
+"right": 229507874,
+"left": 3289365129
 }
 }
 ]
@@ -3325,26 +3975,28 @@
 "children": [
 {
 "name": "Caudate nucleus",
+"children": [],
 "ids": [
-49,
-50
+1550154281,
+2673191498
 ],
 "cat": "deep_grey",
 "sides": {
-"left": 49,
-"right": 50
+"left": 1550154281,
+"right": 2673191498
 }
 },
 {
 "name": "Putamen",
+"children": [],
 "ids": [
-325,
-326
+1367501040,
+2027228045
 ],
 "cat": "deep_grey",
 "sides": {
-"left": 325,
-"right": 326
+"right": 1367501040,
+"left": 2027228045
 }
 }
 ]
@@ -3354,65 +4006,44 @@
 "children": [
 {
 "name": "Globus pallidus external",
+"children": [],
 "ids": [
-114,
-115
+724760912,
+2721003146
 ],
 "cat": "deep_grey",
 "sides": {
-"left": 114,
-"right": 115
+"right": 724760912,
+"left": 2721003146
 }
 },
 {
 "name": "Globus pallidus internal",
+"children": [],
 "ids": [
-116,
-117
+2097339279,
+2597954050
 ],
 "cat": "deep_grey",
 "sides": {
-"left": 116,
-"right": 117
-}
-},
-{
-"name": "Nucleus accumbens",
-"ids": [
-220,
-221
-],
-"cat": "deep_grey",
-"sides": {
-"left": 220,
-"right": 221
-}
-},
-{
-"name": "Substantia nigra",
-"ids": [
-344,
-345
-],
-"cat": "deep_grey",
-"sides": {
-"left": 344,
-"right": 345
-}
-},
-{
-"name": "Subthalamic nucleus",
-"ids": [
-346,
-347
-],
-"cat": "deep_grey",
-"sides": {
-"left": 346,
-"right": 347
+"right": 2097339279,
+"left": 2597954050
 }
 }
 ]
+},
+{
+"name": "Nucleus accumbens",
+"children": [],
+"ids": [
+1538427099,
+3985737206
+],
+"cat": "deep_grey",
+"sides": {
+"right": 1538427099,
+"left": 3985737206
+}
 }
 ]
 },
@@ -5691,6 +6322,98 @@
 "name": "Limbic lobe",
 "children": [
 {
+"name": "Hippocampus",
+"ids": [
+122,
+123
+],
+"cat": "cortex",
+"sides": {
+"left": 122,
+"right": 123
+},
+"children": [
+{
+"name": "Dentate gyrus",
+"children": [],
+"ids": [
+3154469676,
+3931821892
+],
+"cat": "hippocampus",
+"sides": {
+"right": 3154469676,
+"left": 3931821892
+}
+},
+{
+"name": "Hippocampal CA1",
+"children": [],
+"ids": [
+1548223366,
+3154224771
+],
+"cat": "hippocampus",
+"sides": {
+"left": 1548223366,
+"right": 3154224771
+}
+},
+{
+"name": "Hippocampal CA2",
+"children": [],
+"ids": [
+2191780708,
+2504213757
+],
+"cat": "hippocampus",
+"sides": {
+"left": 2191780708,
+"right": 2504213757
+}
+},
+{
+"name": "Hippocampal CA3",
+"children": [],
+"ids": [
+73681654,
+457482025
+],
+"cat": "hippocampus",
+"sides": {
+"right": 73681654,
+"left": 457482025
+}
+},
+{
+"name": "Subiculum",
+"children": [],
+"ids": [
+1321913468,
+3195909391
+],
+"cat": "hippocampus",
+"sides": {
+"left": 1321913468,
+"right": 3195909391
+}
+},
+{
+"name": "Transsubiculum",
+"children": [],
+"ids": [
+1319170162,
+3498220595
+],
+"cat": "hippocampus",
+"sides": {
+"right": 1319170162,
+"left": 3498220595
+}
+}
+]
+},
+{
 "name": "Isthmus of cingulate gyrus",
 "scheme": "dk",
 "code": "isthmuscingulate",
@@ -6124,18 +6847,6 @@
 ],
 "cat": "cortex",
 "children": []
-},
-{
-"name": "Hippocampus",
-"ids": [
-122,
-123
-],
-"cat": "cortex",
-"sides": {
-"left": 122,
-"right": 123
-}
 },
 {
 "name": "Rostral anterior cingulate cortex",
@@ -6716,6 +7427,50 @@
 ]
 }
 ]
+}
+]
+},
+{
+"name": "Olfactory structures",
+"children": [
+{
+"name": "Anterior olfactory nucleus",
+"children": [],
+"ids": [
+3516971227,
+3859283519
+],
+"cat": "deep_grey",
+"sides": {
+"right": 3516971227,
+"left": 3859283519
+}
+},
+{
+"name": "Olfactory bulb",
+"children": [],
+"ids": [
+1570476585,
+4040063774
+],
+"cat": "deep_grey",
+"sides": {
+"right": 1570476585,
+"left": 4040063774
+}
+},
+{
+"name": "Olfactory tract",
+"children": [],
+"ids": [
+353066193,
+1327925179
+],
+"cat": "white_matter",
+"sides": {
+"right": 353066193,
+"left": 1327925179
+}
 }
 ]
 },
@@ -9134,23 +9889,72 @@
 "name": "Commissural fibres of telencephalon",
 "children": [
 {
-"name": "Anterior commissure",
+"name": "Corpus callosum",
+"children": [
+{
+"name": "Body of corpus callosum",
+"children": [],
 "ids": [
-15
+2040581199
 ],
 "cat": "white_matter",
 "sides": {
-"median": 15
+"median": 2040581199
 }
 },
 {
-"name": "Corpus callosum",
+"name": "Genu of corpus callosum",
+"children": [],
 "ids": [
-74
+552113072
 ],
 "cat": "white_matter",
 "sides": {
-"median": 74
+"median": 552113072
+}
+},
+{
+"name": "Splenium of corpus callosum",
+"children": [],
+"ids": [
+1584179121
+],
+"cat": "white_matter",
+"sides": {
+"median": 1584179121
+}
+},
+{
+"name": "Tapetum",
+"children": [],
+"ids": [
+1546958921,
+1808922959
+],
+"cat": "white_matter",
+"sides": {
+"right": 1546958921,
+"left": 1808922959
+}
+}
+],
+"ids": [
+3315358202
+],
+"cat": "white_matter",
+"sides": {
+"median": 3315358202
+}
+},
+{
+"name": "Anterior commissure",
+"children": [],
+"ids": [
+1149283719
+],
+"cat": "white_matter",
+"sides": {
+"median": 1149283719
 }
 },
 {
@@ -9166,21 +9970,105 @@
 ]
 },
 {
-"name": "Projection fibers of telencephalon",
+"name": "Corona radiata",
 "children": [
 {
-"name": "Fornix",
+"name": "Anterior corona radiata",
+"children": [],
 "ids": [
-107,
-108
+435158927,
+2330111959
 ],
 "cat": "white_matter",
 "sides": {
-"left": 107,
-"right": 108
+"right": 435158927,
+"left": 2330111959
+}
+},
+{
+"name": "Posterior corona radiata",
+"children": [],
+"ids": [
+1380798322,
+2058563855
+],
+"cat": "white_matter",
+"sides": {
+"left": 1380798322,
+"right": 2058563855
+}
+},
+{
+"name": "Superior corona radiata",
+"children": [],
+"ids": [
+1426707145,
+3287247298
+],
+"cat": "white_matter",
+"sides": {
+"left": 1426707145,
+"right": 3287247298
 }
 }
 ]
+},
+{
+"name": "Internal capsule",
+"children": [
+{
+"name": "Anterior limb of internal capsule",
+"children": [],
+"ids": [
+2447899451,
+3486372426
+],
+"cat": "white_matter",
+"sides": {
+"right": 2447899451,
+"left": 3486372426
+}
+},
+{
+"name": "Posterior limb of internal capsule",
+"children": [],
+"ids": [
+1522612929,
+2610836336
+],
+"cat": "white_matter",
+"sides": {
+"right": 1522612929,
+"left": 2610836336
+}
+},
+{
+"name": "Retrolenticular part of internal capsule",
+"children": [],
+"ids": [
+3303919614,
+3458196880
+],
+"cat": "white_matter",
+"sides": {
+"right": 3303919614,
+"left": 3458196880
+}
+}
+]
+},
+{
+"name": "External capsule",
+"children": [],
+"ids": [
+1675052583,
+3159354262
+],
+"cat": "white_matter",
+"sides": {
+"left": 1675052583,
+"right": 3159354262
+}
 },
 {
 "name": "Stria terminalis",
@@ -9199,6 +10087,76 @@
 {
 "name": "White-matter tracts",
 "children": [
+{
+"name": "Cingulum bundle",
+"children": [
+{
+"name": "Cingulum (frontal\u2013parahippocampal)",
+"children": [],
+"ids": [
+936387646,
+3463345971
+],
+"cat": "tracts",
+"sides": {
+"right": 936387646,
+"left": 3463345971
+}
+},
+{
+"name": "Cingulum (frontal\u2013parietal)",
+"children": [],
+"ids": [
+492878786,
+592594615
+],
+"cat": "tracts",
+"sides": {
+"left": 492878786,
+"right": 592594615
+}
+},
+{
+"name": "Cingulum (parahippocampal)",
+"children": [],
+"ids": [
+777821841,
+2184392858
+],
+"cat": "tracts",
+"sides": {
+"left": 777821841,
+"right": 2184392858
+}
+},
+{
+"name": "Cingulum (parahippocampal\u2013parietal)",
+"children": [],
+"ids": [
+1704648308,
+2439780667
+],
+"cat": "tracts",
+"sides": {
+"left": 1704648308,
+"right": 2439780667
+}
+},
+{
+"name": "Cingulum (parolfactory)",
+"children": [],
+"ids": [
+3097041111,
+4166984580
+],
+"cat": "tracts",
+"sides": {
+"left": 3097041111,
+"right": 4166984580
+}
+}
+]
+},
 {
 "name": "Acoustic radiation",
 "ids": [
@@ -9233,6 +10191,30 @@
 "sides": {
 "left": 35,
 "right": 36
+}
+},
+{
+"name": "Cerebellar intralobar fibres",
+"children": [],
+"ids": [
+456926245,
+2838910380
+],
+"cat": "tracts",
+"sides": {
+"left": 456926245,
+"right": 2838910380
+}
+},
+{
+"name": "Cerebellar vermis fibres",
+"children": [],
+"ids": [
+1455640701
+],
+"cat": "tracts",
+"sides": {
+"median": 1455640701
 }
 },
 {
@@ -9344,6 +10326,32 @@
 }
 },
 {
+"name": "Extreme capsule",
+"children": [],
+"ids": [
+2962095832,
+3649368534
+],
+"cat": "tracts",
+"sides": {
+"right": 2962095832,
+"left": 3649368534
+}
+},
+{
+"name": "Fornix",
+"children": [],
+"ids": [
+127452459,
+3784188987
+],
+"cat": "tracts",
+"sides": {
+"right": 127452459,
+"left": 3784188987
+}
+},
+{
 "name": "Frontal aslant tract",
 "ids": [
 110,
@@ -9438,6 +10446,19 @@
 }
 },
 {
+"name": "Parietal aslant tract",
+"children": [],
+"ids": [
+2269883011,
+3097288716
+],
+"cat": "tracts",
+"sides": {
+"right": 2269883011,
+"left": 3097288716
+}
+},
+{
 "name": "Posterior thalamic radiation",
 "ids": [
 282,
@@ -9520,6 +10541,19 @@
 "left": 416,
 "right": 417
 }
+},
+{
+"name": "Vertical occipital fasciculus",
+"children": [],
+"ids": [
+69021862,
+3992074884
+],
+"cat": "tracts",
+"sides": {
+"right": 69021862,
+"left": 3992074884
+}
 }
 ]
 }
@@ -9589,6 +10623,23 @@
 }
 }
 ]
+}
+]
+},
+{
+"name": "Spinal cord",
+"children": [
+{
+"name": "Spinal cord (cervical, schematic)",
+"children": [],
+"ids": [
+412604249
+],
+"cat": "spinal",
+"sides": {
+"median": 412604249
+},
+"schematic": true
 }
 ]
 },
