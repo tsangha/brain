@@ -7,7 +7,7 @@
     {
       "title": "You flinch before you name the sound",
       "html": "01.html",
-      "structures": ["Vestibulocochlear nerve (VIII)", "Pons", "Motor nucleus of facial nerve", "Reticulospinal tract"],
+      "structures": ["Vestibulocochlear nerve (VIII)", "Pons", "Motor nucleus of facial nerve", "Reticulospinal tract", "Spinal cord (cervical, schematic)"],
       "pathways": ["Reticulospinal tract"]
     },
     {
@@ -31,7 +31,7 @@
     {
       "title": "It is just a dropped tray",
       "html": "05.html",
-      "structures": ["Superior temporal gyrus", "Rostral middle frontal gyrus", "Medial orbitofrontal cortex", "Basolateral complex"],
+      "structures": ["Superior temporal gyrus", "Rostral middle frontal gyrus", "Medial orbitofrontal cortex", "Basal amygdalar nucleus", "Lateral nucleus"],
       "pathways": ["Auditory ventral ('what') stream", "Amygdala-prefrontal pathway (uncinate fasciculus)"]
     },
     {

@@ -13,7 +13,7 @@
     {
       "title": "The shortcut into cortex",
       "html": "02.html",
-      "structures": ["Olfactory nerve (I)", "Piriform Cortex", "Corticomedial group", "Entorhinal cortex"],
+      "structures": ["Olfactory nerve (I)", "Olfactory bulb", "Olfactory tract", "Anterior olfactory nucleus", "Piriform Cortex", "Anterior cortical amygdalar nucleus", "Posterior cortical amygdalar nucleus", "Entorhinal cortex"],
       "pathways": ["Olfactory pathway"]
     },
     {
@@ -25,13 +25,13 @@
     {
       "title": "A kitchen comes back",
       "html": "04.html",
-      "structures": ["Corticomedial group", "Basolateral complex", "Entorhinal cortex", "Hippocampus"],
+      "structures": ["Olfactory bulb", "Olfactory tract", "Posterior cortical amygdalar nucleus", "Basal amygdalar nucleus", "Entorhinal cortex", "Dentate gyrus", "Hippocampal CA3", "Hippocampal CA1"],
       "pathways": ["Olfactory-amygdala-entorhinal route"]
     },
     {
       "title": "You move towards the cup",
       "html": "05.html",
-      "structures": ["Medial orbitofrontal cortex", "Nucleus accumbens", "Lateral hypothalamus", "Precentral gyrus"],
+      "structures": ["Medial orbitofrontal cortex", "Nucleus accumbens", "Lateral hypothalamic area", "Ventral tegmental area", "Precentral gyrus", "Posterior limb of internal capsule", "Spinal cord (cervical, schematic)"],
       "pathways": []
     }
   ]

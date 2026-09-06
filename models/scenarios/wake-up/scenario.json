@@ -7,19 +7,19 @@
     {
       "title": "The alarm reaches a sleeping brain",
       "html": "01.html",
-      "structures": ["Pons", "Midbrain", "Intralaminar and lateral posterior nuclei", "Lateral hypothalamus"],
+      "structures": ["Locus coeruleus", "Dorsal raphe nucleus", "Median raphe nucleus", "Parabrachial complex", "Pedunculopontine nucleus", "Laterodorsal tegmental nucleus", "Centromedian thalamic nucleus", "Parafascicular thalamic nucleus"],
       "pathways": ["Ascending reticular activating system"]
     },
     {
       "title": "Make waking last",
       "html": "02.html",
-      "structures": ["Lateral hypothalamus", "Preoptic hypothalamus", "Septal nuclei", "Hippocampus"],
+      "structures": ["Lateral hypothalamic area", "Medial preoptic nucleus", "Tuberomammillary nucleus", "Nucleus basalis of Meynert", "Basal forebrain cholinergic groups Ch1–3", "Diagonal band of Broca", "Hippocampus", "Suprachiasmatic nucleus"],
       "pathways": ["Septo-hippocampal cholinergic pathway"]
     },
     {
       "title": "The rhythm changes",
       "html": "03.html",
-      "structures": ["Thalamus", "Pericalcarine cortex", "Superior frontal gyrus"],
+      "structures": ["Lateral geniculate body", "Mediodorsal nucleus", "Pericalcarine cortex", "Superior frontal gyrus"],
       "pathways": ["Thalamic radiations"]
     },
     {
@@ -37,7 +37,7 @@
     {
       "title": "Awake is not the same as aware",
       "html": "06.html",
-      "structures": ["Lateral hypothalamus", "Pons", "Midbrain", "Intralaminar and lateral posterior nuclei", "Rostral middle frontal gyrus", "Inferior parietal lobule"],
+      "structures": ["Lateral hypothalamic area", "Pontine reticular formation (oral part)", "Mesencephalic reticular formation", "Centromedian thalamic nucleus", "Parafascicular thalamic nucleus", "Rostral middle frontal gyrus", "Inferior parietal lobule"],
       "pathways": ["Ascending reticular activating system"]
     }
   ]

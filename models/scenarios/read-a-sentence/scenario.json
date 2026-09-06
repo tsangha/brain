@@ -37,7 +37,7 @@
     {
       "title": "When reading comes apart",
       "html": "06.html",
-      "structures": ["Fusiform gyrus|left", "Pericalcarine cortex|left", "Corpus callosum", "Supramarginal gyrus|left", "Pars opercularis|left"],
+      "structures": ["Fusiform gyrus|left", "Pericalcarine cortex|left", "Splenium of corpus callosum", "Supramarginal gyrus|left", "Pars opercularis|left"],
       "pathways": ["Arcuate fasciculus (dorsal language stream)|left"]
     }
   ]

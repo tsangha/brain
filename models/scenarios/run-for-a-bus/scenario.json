@@ -7,7 +7,7 @@
     {
       "title": "The bus makes time expensive",
       "html": "01.html",
-      "structures": ["Rostral middle frontal gyrus", "Caudal anterior cingulate cortex", "Caudate nucleus", "Putamen", "Substantia nigra"],
+      "structures": ["Rostral middle frontal gyrus", "Caudal anterior cingulate cortex", "Caudate nucleus", "Putamen", "Substantia nigra pars compacta"],
       "pathways": ["Corticostriatal associative loop (prefrontal-caudate)", "Nigrostriatal pathway"]
     },
     {
@@ -19,19 +19,19 @@
     {
       "title": "Let the rhythm run; keep watch",
       "html": "03.html",
-      "structures": ["Midbrain", "Pons", "Medulla oblongata", "Paracentral lobule", "Putamen"],
+      "structures": ["Pedunculopontine nucleus", "Pontine reticular formation (oral part)", "Medullary tegmentum", "Paracentral lobule", "Putamen", "Spinal cord (cervical, schematic)"],
       "pathways": ["Reticulospinal tract"]
     },
     {
       "title": "Bring the lungs and heart with you",
       "html": "04.html",
-      "structures": ["Medulla oblongata", "Pons", "Hypothalamus", "Insula", "Vagus nerve (X)"],
+      "structures": ["Medullary tegmentum", "Parabrachial complex", "Hypothalamus", "Insula", "Vagus nerve (X)", "Spinal cord (cervical, schematic)"],
       "pathways": []
     },
     {
       "title": "Land correctly, then change the next stride",
       "html": "05.html",
-      "structures": ["Cerebellum", "Olive", "Vestibular nuclei", "Superior parietal lobule", "Paracentral lobule"],
+      "structures": ["Inferior olivary nucleus", "Vestibular nuclei", "Superior parietal lobule", "Paracentral lobule", "Fastigial nucleus", "Interposed nucleus", "Dentate nucleus"],
       "pathways": ["Spinocerebellar tracts (cerebellar entry)", "Cortico-ponto-cerebello-thalamo-cortical loop"]
     }
   ]
