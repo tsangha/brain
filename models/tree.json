@@ -507,6 +507,13 @@
 "right": 328
 }
 }
+],
+"sides": {
+"left": 196
+},
+"cat": "brainstem",
+"ids": [
+196
 ]
 },
 {
@@ -614,6 +621,15 @@
 "right": 152
 }
 }
+],
+"sides": {
+"left": 201,
+"right": 202
+},
+"cat": "brainstem",
+"ids": [
+201,
+202
 ]
 },
 {
@@ -667,41 +683,16 @@
 "right": 432
 }
 }
-]
-},
-{
-"name": "Medulla oblongata",
-"ids": [
-196
 ],
-"cat": "brainstem",
-"sides": {
-"left": 196
-}
-},
-{
-"name": "Midbrain",
-"ids": [
-201,
-202
-],
-"cat": "brainstem",
-"sides": {
-"left": 201,
-"right": 202
-}
-},
-{
-"name": "Pons",
-"ids": [
-312,
-313
-],
-"cat": "brainstem",
 "sides": {
 "left": 312,
 "right": 313
-}
+},
+"cat": "brainstem",
+"ids": [
+312,
+313
+]
 }
 ]
 },
@@ -2266,7 +2257,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Precentral gyrus",
+"name": "Precentral gyrus (Destrieux)",
 "scheme": "destrieux",
 "code": "G_precentral",
 "ids": [
@@ -3168,7 +3159,7 @@
 ]
 },
 {
-"name": "Superior frontal gyrus",
+"name": "Superior frontal gyrus (Destrieux)",
 "scheme": "destrieux",
 "code": "G_front_sup",
 "ids": [
@@ -3445,25 +3436,6 @@
 "name": "Insula",
 "children": [
 {
-"name": "Insula",
-"scheme": "dk",
-"code": "insula",
-"ids": [
-100035,
-105035
-],
-"sides": {
-"left": 100035,
-"right": 105035
-},
-"color": [
-255,
-192,
-32
-],
-"cat": "cortex",
-"children": [
-{
 "name": "Long insular gyrus and central sulcus of the insula",
 "scheme": "destrieux",
 "code": "G_Ins_lg_and_S_cent_ins",
@@ -3678,8 +3650,22 @@
 }
 ]
 }
-]
-}
+],
+"sides": {
+"left": 100035,
+"right": 105035
+},
+"cat": "cortex",
+"ids": [
+100035,
+105035
+],
+"scheme": "dk",
+"code": "insula",
+"color": [
+255,
+192,
+32
 ]
 },
 {
@@ -3864,7 +3850,7 @@
 "cat": "cortex"
 },
 {
-"name": "Hippocampus",
+"name": "Hippocampus (HCP area)",
 "scheme": "hcp",
 "code": "H_ROI",
 "ids": [
@@ -4177,7 +4163,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Cuneus",
+"name": "Cuneus (Destrieux)",
 "scheme": "destrieux",
 "code": "G_cuneus",
 "ids": [
@@ -5087,7 +5073,7 @@
 ]
 },
 {
-"name": "Postcentral gyrus",
+"name": "Postcentral gyrus (Destrieux)",
 "scheme": "destrieux",
 "code": "G_postcentral",
 "ids": [
@@ -5226,7 +5212,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Precuneus",
+"name": "Precuneus (Destrieux)",
 "scheme": "destrieux",
 "code": "G_precuneus",
 "ids": [
@@ -5616,7 +5602,7 @@
 ]
 },
 {
-"name": "Superior parietal lobule",
+"name": "Superior parietal lobule (Destrieux)",
 "scheme": "destrieux",
 "code": "G_parietal_sup",
 "ids": [
@@ -6446,7 +6432,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Inferior temporal gyrus",
+"name": "Inferior temporal gyrus (Destrieux)",
 "scheme": "destrieux",
 "code": "G_temporal_inf",
 "ids": [
@@ -6527,7 +6513,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Middle temporal gyrus",
+"name": "Middle temporal gyrus (Destrieux)",
 "scheme": "destrieux",
 "code": "G_temporal_middle",
 "ids": [
@@ -6999,7 +6985,7 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Temporal pole",
+"name": "Temporal pole (Destrieux)",
 "scheme": "destrieux",
 "code": "Pole_temporal",
 "ids": [
@@ -7754,18 +7740,6 @@
 }
 },
 {
-"name": "Trigeminal nerve (V)",
-"ids": [
-409,
-410
-],
-"cat": "cranial_nerves",
-"sides": {
-"left": 409,
-"right": 410
-}
-},
-{
 "name": "Trochlear nerve (IV)",
 "ids": [
 411,
@@ -7926,6 +7900,15 @@
 "right": 331
 }
 }
+],
+"sides": {
+"left": 409,
+"right": 410
+},
+"cat": "cranial_nerves",
+"ids": [
+409,
+410
 ]
 }
 ]

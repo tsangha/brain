@@ -72,6 +72,33 @@ def collect(n):
     for c in n.get('children', []): yield from collect(c)
     if 'sides' in n: yield n['name']
 cortex_names = set(collect(cx['cortex'])) | set(collect(cx['views']))
+# names must be unique: they are the keys for links, content and deep links.
+#  - a group that contains a same-named mesh absorbs it (selecting 'Pons' = the pons mesh plus everything inside it)
+#  - the same parcel name in two parcellations keeps the coarser one and qualifies the finer one
+SCHEME_TAG = {'destrieux': 'Destrieux', 'hcp': 'HCP area', 'ba': 'Brodmann', 'yeo17': 'Yeo 17', 'dk': 'DK'}
+aliases = {}
+parent = {}
+def walk(n, p=None):
+    parent[id(n)] = p
+    yield n
+    for c in n.get('children', []): yield from walk(c, n)
+by_name = defaultdict(list)
+for n in walk(tree): by_name[n['name']].append(n)
+for name, ns in by_name.items():
+    if len(ns) < 2: continue
+    groups = [n for n in ns if not n.get('sides')]
+    leaves_ = [n for n in ns if n.get('sides')]
+    if groups and leaves_ and (not leaves_[0].get('scheme') or groups[0].get('children') == [leaves_[0]]):   # group absorbs the same-named structure below it
+        g, l = groups[0], leaves_[0]
+        for k in ('sides', 'cat', 'ids', 'scheme', 'code', 'color'):
+            if k in l: g[k] = l[k]
+        if l.get('children'): g['children'] = [c for c in g.get('children', []) if c is not l] + l['children']
+        else: parent[id(l)]['children'].remove(l)
+        ns = [n for n in ns if n is not l]
+    base_kept = next((n for n in ns if not n.get('scheme')), ns[0])
+    for n in ns:
+        if n is base_kept: continue
+        n['name'] = f"{name} ({SCHEME_TAG.get(n.get('scheme'), n.get('scheme') or 'group')})"; aliases[n['name']] = name
 json.dump(tree, open('models/tree.json', 'w'), indent=0)
 
 # merge pathway parts (models/pathways/part*.json, curated by agents) -> models/pathways.json, then validate
@@ -95,6 +122,8 @@ content = {}
 for f in sorted(glob.glob('models/content/part*.json')):
     try: content.update(json.load(open(f)))
     except Exception as e: print('skip', f, e)
+for new, base in aliases.items():
+    if base in content and new not in content: content[new] = content[base]
 os.makedirs('models/content', exist_ok=True)
 json.dump(content, open('models/content/index.json', 'w'))
 print('content entries', len(content))
