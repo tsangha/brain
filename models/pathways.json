@@ -790,10 +790,10 @@
 "Supramarginal gyrus",
 "Arcuate fasciculus",
 "Pars opercularis",
-"Pars triangularis"
+"Ventral Area 6"
 ],
 "cross": [],
-"summary": "The arcuate fasciculus is the arching bundle that curves around the back of the Sylvian fissure to connect posterior superior and middle temporal cortex (Wernicke's territory) with the inferior frontal gyrus and ventral premotor cortex (Broca's territory), with an indirect two-step route through the inferior parietal lobule. It is the backbone of the dorsal language stream, which maps the sounds of words onto the movements that produce them.",
+"summary": "The arcuate fasciculus is the arching bundle that curves around the back of the Sylvian fissure to connect posterior superior and middle temporal cortex (Wernicke's territory) with the inferior frontal gyrus and ventral premotor cortex (Broca's territory), with an indirect two-step route through the inferior parietal lobule. It is the backbone of the dorsal language stream, which maps the sounds of words onto the movements that produce them. The stations follow a parietofrontal branch onward to the ventral premotor parcel, Ventral Area 6; the bundle mesh does not distinguish the direct and indirect segments.",
 "function": "The dorsal stream translates heard speech into articulation: repeating a word or nonsense syllable, holding a phone number in mind, learning the sound of a new word and sounding out written letters all depend on it. Its direct temporofrontal segment supports fast phonological transfer; the indirect segments through the supramarginal and angular gyri add the parietal areas that link sound with meaning and with motor plans. In most right-handers the bundle is much larger on the left, one of the strongest asymmetries in the brain, and its maturation through childhood and adolescence tracks vocabulary growth and reading skill. It is also engaged by music and by syntax, and the right-sided bundle contributes to prosody. Like other association tracts it is glutamatergic and bidirectional.",
 "lesion": "Damage to the left arcuate fasciculus or the cortex it serves produces conduction aphasia, predicted by Wernicke in 1874 and named by Lichtheim: speech is fluent but littered with sound errors, repetition is disproportionately poor, comprehension is preserved and patients approach the target word by successive corrections (conduite d'approche). The lesion usually comes from a stroke in the posterior middle cerebral artery territory involving the supramarginal gyrus, posterior superior temporal gyrus or insula, and pure white-matter cases are rare, so how much of the syndrome is 'disconnection' is still debated. Stimulating the bundle during awake surgery makes patients produce phonemic paraphasias, and the degree of arcuate damage after stroke predicts how well naming recovers. Reduced integrity of the bundle is found in developmental dyslexia and in some people who cannot learn to sing in tune. Transcortical aphasias, in which repetition is spared, are the mirror image and imply an intact arcuate fasciculus. Right-sided damage impairs the melody of speech rather than its content.",
 "facts": [
@@ -802,7 +802,7 @@
 "The temporal projections of the arcuate fasciculus are far larger in humans than in chimpanzees or macaques, one of the clearest anatomical correlates of language.",
 "Left-lateralisation of the bundle is associated with better verbal memory, whereas the rare people with symmetrical bundles do better on some memory tasks, so asymmetry is not simply 'better'."
 ],
-"missing": "The direct, anterior indirect and posterior indirect segments and the ventral premotor termination are not separately modelled; the bundle is drawn as one arc.",
+"missing": "Separate direct, anterior indirect and posterior indirect arcuate segments and their individual cortical terminal fields are not modelled.",
 "refs": [
 {
 "title": "Perisylvian language networks of the human brain",
@@ -1391,16 +1391,13 @@
 "name": "Oculomotor nerves",
 "system": "Cranial nerve",
 "stations": [
-"Accessory nucleus of oculomotor nerve",
-"Nucleus of oculomotor nerve",
-"Oculomotor nerve (III)",
-"Midbrain",
-"Trochlear nerve (IV)",
-"Nucleus of abducens nerve",
-"Abducens nerve (VI)"
+"Midbrain tegmentum",
+"Trochlear nerve (IV)"
 ],
-"cross": [],
-"summary": "Three nerves move the eyes. The oculomotor nerve arises from its nucleus in the midbrain at the level of the superior colliculus, with the Edinger-Westphal (accessory) nucleus supplying the pupil and lens; the trochlear nerve arises from a nucleus at the level of the inferior colliculus, crosses, and exits the back of the brainstem; the abducens nerve arises in the caudal pons beneath the facial colliculus. All three cross the cavernous sinus and enter the orbit through the superior orbital fissure. The trochlear nucleus is not in the model, so the midbrain stands in for it and its crossing is not drawn.",
+"cross": [
+"Midbrain tegmentum"
+],
+"summary": "Three nerves move the eyes. The oculomotor nerve arises from its nucleus in the midbrain at the level of the superior colliculus, with the Edinger-Westphal (accessory) nucleus supplying the pupil and lens; the trochlear nerve arises from a nucleus at the level of the inferior colliculus, crosses, and exits the back of the brainstem; the abducens nerve arises in the caudal pons beneath the facial colliculus. All three cross the cavernous sinus and enter the orbit through the superior orbital fissure. The stations select the trochlear branch, using the midbrain tegmentum to locate its unresolved nucleus and marking the crossing before the nerve's dorsal exit. The oculomotor and abducens branches run in parallel, not as relays through the trochlear nerve.",
 "function": "The oculomotor nerve drives the superior, inferior and medial recti, the inferior oblique and the levator of the eyelid, and through the ciliary ganglion constricts the pupil and thickens the lens for near vision. The trochlear nerve supplies only the superior oblique, which depresses the eye when it is turned in and intorts it, and the abducens nerve supplies only the lateral rectus. Conjugate horizontal gaze is organised in the abducens nucleus, whose interneurons project across the midline in the medial longitudinal fasciculus to the opposite medial rectus neurons, so both eyes move together; vertical gaze is organised in the midbrain. The nuclei receive commands from the frontal eye fields, superior colliculus and vestibular nuclei, and the motor neurons release acetylcholine onto some of the smallest and fastest motor units in the body. Bedside examination follows the eyes through an H pattern and looks for diplopia, ptosis and unequal pupils.",
 "lesion": "An oculomotor palsy drops the lid and leaves the eye down and out; if the pupil is dilated the cause is usually compression, classically a posterior communicating artery aneurysm or uncal herniation, whereas ischaemic (diabetic) palsies spare the pupil because the pupillary fibres run on the nerve's surface with their own blood supply. Midbrain lesions combine it with contralateral hemiparesis (Weber's syndrome) or tremor and ataxia from the red nucleus (Benedikt's syndrome). A trochlear palsy causes vertical double vision worst on looking down and in, as when descending stairs, with a compensatory head tilt away from the affected side; head trauma is the commonest cause because the nerve is thin and long, and a nuclear lesion affects the opposite eye. An abducens palsy produces horizontal diplopia and failure to abduct; it is the classic false localising sign of raised intracranial pressure, and petrous apex infection adds facial pain (Gradenigo's syndrome). A lesion of the abducens nucleus, unlike the nerve, abolishes conjugate gaze to that side. Lesions in the cavernous sinus or superior orbital fissure affect all three together with the ophthalmic trigeminal division, and myasthenia gravis mimics any of them.",
 "facts": [
@@ -1410,7 +1407,7 @@
 "Extraocular muscles have motor units of only a few fibres each and fire at rates of several hundred per second, making them the most finely controlled muscles in the body.",
 "Internuclear ophthalmoplegia, in which one eye fails to adduct while the other shows nystagmus, results from a lesion of the medial longitudinal fasciculus between the abducens and oculomotor nuclei and in young adults almost always signals multiple sclerosis."
 ],
-"missing": "The trochlear nucleus, the medial longitudinal fasciculus, the ciliary ganglion, the nerves' course through the cavernous sinus and the extraocular muscles are not modelled; the midbrain station stands in for the trochlear nucleus.",
+"missing": "The trochlear nucleus and its dorsal decussation, medial longitudinal fasciculus, ciliary ganglion, intracavernous nerve segments and extraocular muscles are not separately modelled.",
 "refs": [
 {
 "title": "The extraocular motor nuclei: organization and functional neuroanatomy",
@@ -2338,12 +2335,12 @@
 "name": "Ascending reticular activating system",
 "system": "Association",
 "stations": [
-"Mesencephalic reticular formation",
+"Pedunculopontine nucleus",
 "Centromedian thalamic nucleus",
 "Superior frontal gyrus"
 ],
 "cross": [],
-"summary": "Ascending arousal systems reach cortex through several parallel routes. The stations select a reticular-to-intralaminar-thalamic branch, from mesencephalic reticular formation through the centromedian nucleus to frontal cortex. Pedunculopontine and laterodorsal tegmental neurons also innervate thalamus; locus coeruleus, raphe, hypothalamic and basal-forebrain systems provide additional routes rather than successive relays in one chain.",
+"summary": "Ascending arousal systems reach cortex through several parallel routes. The stations select a pedunculopontine-to-intralaminar-thalamic branch, through the centromedian nucleus to frontal cortex. Laterodorsal tegmental and mesencephalic reticular neurons also innervate thalamus; locus coeruleus, raphe, hypothalamic and basal-forebrain systems provide additional routes rather than successive relays in one chain.",
 "function": "Several chemically distinct systems run in parallel: cholinergic neurons of the pedunculopontine and laterodorsal tegmental nuclei drive the thalamus into the tonic firing mode that lets sensory information pass; noradrenergic locus coeruleus, serotonergic raphe, dopaminergic ventral periaqueductal grey and histaminergic tuberomammillary neurons project diffusely to cortex; orexin (hypocretin) neurons of the lateral hypothalamus stabilise the whole system in the waking state. The intralaminar thalamic nuclei, receiving the brainstem input, project broadly to cortex and striatum and set cortical excitability. Moruzzi and Magoun showed in 1949 that stimulating the pontine reticular formation converted the slow-wave EEG of an anaesthetised cat into an awake pattern, whereas sensory pathways alone did not. Sleep is imposed by GABAergic neurons of the ventrolateral preoptic area switching these systems off. The centromedian mesh identifies one intralaminar component, not the whole arousal thalamus. The newly delineated basal forebrain, tuberomammillary nucleus and lateral hypothalamic area belong to parallel arousal systems.",
 "lesion": "A lesion of the paramedian upper pons and midbrain tegmentum, even a small one, causes coma, while large hemispheric lesions do not unless they compress the brainstem; this is why transtentorial herniation kills consciousness before it kills the patient. Bilateral thalamic infarction from occlusion of the artery of Percheron produces sudden coma or hypersomnolence followed by amnesia and apathy. Narcolepsy is the loss of orexin neurons, so wake and sleep boundaries collapse. Lesions of the intralaminar thalamus contribute to the vegetative and minimally conscious states, and deep brain stimulation of the central thalamus has restored responsiveness in a single well-documented case. Encephalitis lethargica, the 1917-1927 epidemic described by von Economo, damaged the posterior hypothalamus and midbrain and left patients in prolonged sleep.",
 "facts": [

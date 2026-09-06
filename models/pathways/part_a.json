@@ -790,10 +790,10 @@
 "Supramarginal gyrus",
 "Arcuate fasciculus",
 "Pars opercularis",
-"Pars triangularis"
+"Ventral Area 6"
 ],
 "cross": [],
-"summary": "The arcuate fasciculus is the arching bundle that curves around the back of the Sylvian fissure to connect posterior superior and middle temporal cortex (Wernicke's territory) with the inferior frontal gyrus and ventral premotor cortex (Broca's territory), with an indirect two-step route through the inferior parietal lobule. It is the backbone of the dorsal language stream, which maps the sounds of words onto the movements that produce them.",
+"summary": "The arcuate fasciculus is the arching bundle that curves around the back of the Sylvian fissure to connect posterior superior and middle temporal cortex (Wernicke's territory) with the inferior frontal gyrus and ventral premotor cortex (Broca's territory), with an indirect two-step route through the inferior parietal lobule. It is the backbone of the dorsal language stream, which maps the sounds of words onto the movements that produce them. The stations follow a parietofrontal branch onward to the ventral premotor parcel, Ventral Area 6; the bundle mesh does not distinguish the direct and indirect segments.",
 "function": "The dorsal stream translates heard speech into articulation: repeating a word or nonsense syllable, holding a phone number in mind, learning the sound of a new word and sounding out written letters all depend on it. Its direct temporofrontal segment supports fast phonological transfer; the indirect segments through the supramarginal and angular gyri add the parietal areas that link sound with meaning and with motor plans. In most right-handers the bundle is much larger on the left, one of the strongest asymmetries in the brain, and its maturation through childhood and adolescence tracks vocabulary growth and reading skill. It is also engaged by music and by syntax, and the right-sided bundle contributes to prosody. Like other association tracts it is glutamatergic and bidirectional.",
 "lesion": "Damage to the left arcuate fasciculus or the cortex it serves produces conduction aphasia, predicted by Wernicke in 1874 and named by Lichtheim: speech is fluent but littered with sound errors, repetition is disproportionately poor, comprehension is preserved and patients approach the target word by successive corrections (conduite d'approche). The lesion usually comes from a stroke in the posterior middle cerebral artery territory involving the supramarginal gyrus, posterior superior temporal gyrus or insula, and pure white-matter cases are rare, so how much of the syndrome is 'disconnection' is still debated. Stimulating the bundle during awake surgery makes patients produce phonemic paraphasias, and the degree of arcuate damage after stroke predicts how well naming recovers. Reduced integrity of the bundle is found in developmental dyslexia and in some people who cannot learn to sing in tune. Transcortical aphasias, in which repetition is spared, are the mirror image and imply an intact arcuate fasciculus. Right-sided damage impairs the melody of speech rather than its content.",
 "facts": [
@@ -802,7 +802,7 @@
 "The temporal projections of the arcuate fasciculus are far larger in humans than in chimpanzees or macaques, one of the clearest anatomical correlates of language.",
 "Left-lateralisation of the bundle is associated with better verbal memory, whereas the rare people with symmetrical bundles do better on some memory tasks, so asymmetry is not simply 'better'."
 ],
-"missing": "The direct, anterior indirect and posterior indirect segments and the ventral premotor termination are not separately modelled; the bundle is drawn as one arc.",
+"missing": "Separate direct, anterior indirect and posterior indirect arcuate segments and their individual cortical terminal fields are not modelled.",
 "refs": [
 {
 "title": "Perisylvian language networks of the human brain",

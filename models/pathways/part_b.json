@@ -437,16 +437,13 @@
   "name": "Oculomotor nerves",
   "system": "Cranial nerve",
   "stations": [
-   "Accessory nucleus of oculomotor nerve",
-   "Nucleus of oculomotor nerve",
-   "Oculomotor nerve (III)",
-   "Midbrain",
-   "Trochlear nerve (IV)",
-   "Nucleus of abducens nerve",
-   "Abducens nerve (VI)"
+   "Midbrain tegmentum",
+   "Trochlear nerve (IV)"
   ],
-  "cross": [],
-  "summary": "Three nerves move the eyes. The oculomotor nerve arises from its nucleus in the midbrain at the level of the superior colliculus, with the Edinger-Westphal (accessory) nucleus supplying the pupil and lens; the trochlear nerve arises from a nucleus at the level of the inferior colliculus, crosses, and exits the back of the brainstem; the abducens nerve arises in the caudal pons beneath the facial colliculus. All three cross the cavernous sinus and enter the orbit through the superior orbital fissure. The trochlear nucleus is not in the model, so the midbrain stands in for it and its crossing is not drawn.",
+  "cross": [
+   "Midbrain tegmentum"
+  ],
+  "summary": "Three nerves move the eyes. The oculomotor nerve arises from its nucleus in the midbrain at the level of the superior colliculus, with the Edinger-Westphal (accessory) nucleus supplying the pupil and lens; the trochlear nerve arises from a nucleus at the level of the inferior colliculus, crosses, and exits the back of the brainstem; the abducens nerve arises in the caudal pons beneath the facial colliculus. All three cross the cavernous sinus and enter the orbit through the superior orbital fissure. The stations select the trochlear branch, using the midbrain tegmentum to locate its unresolved nucleus and marking the crossing before the nerve's dorsal exit. The oculomotor and abducens branches run in parallel, not as relays through the trochlear nerve.",
   "function": "The oculomotor nerve drives the superior, inferior and medial recti, the inferior oblique and the levator of the eyelid, and through the ciliary ganglion constricts the pupil and thickens the lens for near vision. The trochlear nerve supplies only the superior oblique, which depresses the eye when it is turned in and intorts it, and the abducens nerve supplies only the lateral rectus. Conjugate horizontal gaze is organised in the abducens nucleus, whose interneurons project across the midline in the medial longitudinal fasciculus to the opposite medial rectus neurons, so both eyes move together; vertical gaze is organised in the midbrain. The nuclei receive commands from the frontal eye fields, superior colliculus and vestibular nuclei, and the motor neurons release acetylcholine onto some of the smallest and fastest motor units in the body. Bedside examination follows the eyes through an H pattern and looks for diplopia, ptosis and unequal pupils.",
   "lesion": "An oculomotor palsy drops the lid and leaves the eye down and out; if the pupil is dilated the cause is usually compression, classically a posterior communicating artery aneurysm or uncal herniation, whereas ischaemic (diabetic) palsies spare the pupil because the pupillary fibres run on the nerve's surface with their own blood supply. Midbrain lesions combine it with contralateral hemiparesis (Weber's syndrome) or tremor and ataxia from the red nucleus (Benedikt's syndrome). A trochlear palsy causes vertical double vision worst on looking down and in, as when descending stairs, with a compensatory head tilt away from the affected side; head trauma is the commonest cause because the nerve is thin and long, and a nuclear lesion affects the opposite eye. An abducens palsy produces horizontal diplopia and failure to abduct; it is the classic false localising sign of raised intracranial pressure, and petrous apex infection adds facial pain (Gradenigo's syndrome). A lesion of the abducens nucleus, unlike the nerve, abolishes conjugate gaze to that side. Lesions in the cavernous sinus or superior orbital fissure affect all three together with the ophthalmic trigeminal division, and myasthenia gravis mimics any of them.",
   "facts": [
@@ -456,7 +453,7 @@
    "Extraocular muscles have motor units of only a few fibres each and fire at rates of several hundred per second, making them the most finely controlled muscles in the body.",
    "Internuclear ophthalmoplegia, in which one eye fails to adduct while the other shows nystagmus, results from a lesion of the medial longitudinal fasciculus between the abducens and oculomotor nuclei and in young adults almost always signals multiple sclerosis."
   ],
-  "missing": "The trochlear nucleus, the medial longitudinal fasciculus, the ciliary ganglion, the nerves' course through the cavernous sinus and the extraocular muscles are not modelled; the midbrain station stands in for the trochlear nucleus.",
+  "missing": "The trochlear nucleus and its dorsal decussation, medial longitudinal fasciculus, ciliary ganglion, intracavernous nerve segments and extraocular muscles are not separately modelled.",
   "refs": [
    {
     "title": "The extraocular motor nuclei: organization and functional neuroanatomy",
