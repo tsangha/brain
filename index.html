@@ -611,7 +611,7 @@ document.addEventListener('click', e => {
   if (a.dataset.sc != null) { if (a.dataset.sc === '') exitScenario(); else { const sc = scenarios.find(x => x.id === a.dataset.sc); if (sc) enterScenario(sc, 0); } return; }
   if (a.dataset.scstep != null) { if (scn) { scn.i = +a.dataset.scstep; scn.view = 'scenario'; sel = null; showStep(); } return; }
   if (a.dataset.view) { if (!scn) return; scn.view = a.dataset.view; if (scn.view === 'scenario') { sel = null; path = null; showStep(false); } else if (path) { followPath(path.p, path.i, path.side); } else { const ids = scnStepIds(); const n = sel?.node ?? (ids.length ? leafOfId.get(ids[0]) : null); if (n) select(n, sel?.ids ?? (n.sides ? [ids[0]] : n.ids), undefined, false); } return; }
-  if (a.dataset.node && scn && a.dataset.side) { path = null; const n = byName.get(a.dataset.node); if (n) { select(n, n.sides?.[a.dataset.side] != null ? [n.sides[a.dataset.side]] : n.ids); return; } }
+  if (a.dataset.node && a.dataset.side) { path = null; const n = byName.get(a.dataset.node); if (n) { const ids = idsOnSide(n, a.dataset.side); select(n, ids.length ? ids : n.ids, a.dataset.side); return; } }
   if (a.dataset.nav === 'tree') { path = null; select(tree); }
   else if (a.dataset.nav === 'paths') showPathways();
   else if (a.dataset.path) { const pw = pathways.find(p => p.name === a.dataset.path); if (!pw) return; const stepSide = scn ? (scn.s.steps[scn.i].pathways ?? []).map(x => x.split('|')).find(([n]) => n === pw.name)?.[1] : null; followPath(pw, 0, a.dataset.side || stepSide || undefined); }
