@@ -1,0 +1,44 @@
+{
+  "id": "dream",
+  "title": "Dream",
+  "group": "States of mind",
+  "premise": "Run through an impossible city while your body lies still, then discover why the experience feels real and disappears on waking.",
+  "steps": [
+    {
+      "title": "Still asleep, the brain changes state",
+      "html": "01.html",
+      "structures": ["Pons", "Midbrain", "Thalamus"],
+      "pathways": []
+    },
+    {
+      "title": "A world appears behind closed eyes",
+      "html": "02.html",
+      "structures": ["Pons", "Lateral geniculate body", "Pericalcarine cortex", "Lateral occipital cortex", "Fusiform gyrus"],
+      "pathways": []
+    },
+    {
+      "title": "The impossible seems perfectly normal",
+      "html": "03.html",
+      "structures": ["Amygdaloid body", "Rostral anterior cingulate cortex", "DorsoLateral Prefrontal Cortex"],
+      "pathways": []
+    },
+    {
+      "title": "You run, but your legs stay still",
+      "html": "04.html",
+      "structures": ["Pons", "Medulla oblongata", "Reticulospinal tract", "Precentral gyrus"],
+      "pathways": ["Reticulospinal tract"]
+    },
+    {
+      "title": "What, if anything, is the story for?",
+      "html": "05.html",
+      "structures": ["Pons", "Hippocampus", "Amygdaloid body"],
+      "pathways": []
+    },
+    {
+      "title": "By breakfast, the city has vanished",
+      "html": "06.html",
+      "structures": ["Hippocampus", "Entorhinal cortex", "Rostral middle frontal gyrus"],
+      "pathways": []
+    }
+  ]
+}

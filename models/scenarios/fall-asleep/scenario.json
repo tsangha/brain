@@ -1,0 +1,56 @@
+{
+  "id": "fall-asleep",
+  "title": "Fall asleep",
+  "group": "States of mind",
+  "premise": "Follow the last page you cannot finish into sleep: pressure builds, a clock sets the time, and brain circuits change how they work.",
+  "steps": [
+    {
+      "title": "You read the same sentence twice",
+      "html": "01.html",
+      "structures": ["Preoptic hypothalamus", "Lateral hypothalamus"],
+      "pathways": []
+    },
+    {
+      "title": "The clock says it is night",
+      "html": "02.html",
+      "structures": ["Anterior hypothalamus", "Pineal gland", "Optic chiasm"],
+      "pathways": ["Retinohypothalamic-pineal (circadian, melatonin) route"]
+    },
+    {
+      "title": "The balance tips toward sleep",
+      "html": "03.html",
+      "structures": ["Preoptic hypothalamus", "Lateral hypothalamus", "Posterior hypothalamus", "Pons", "Midbrain"],
+      "pathways": ["Ascending reticular activating system"]
+    },
+    {
+      "title": "Your train of thought comes apart",
+      "html": "04.html",
+      "structures": ["Rostral middle frontal gyrus", "Thalamus"],
+      "pathways": []
+    },
+    {
+      "title": "The outside world loses its grip",
+      "html": "05.html",
+      "structures": ["Thalamus", "Superior frontal gyrus"],
+      "pathways": ["Thalamic radiations"]
+    },
+    {
+      "title": "The cortex falls into a slow rhythm",
+      "html": "06.html",
+      "structures": ["Superior frontal gyrus", "Thalamus"],
+      "pathways": []
+    },
+    {
+      "title": "Yesterday gets another hearing",
+      "html": "07.html",
+      "structures": ["Hippocampus", "Entorhinal cortex", "Thalamus"],
+      "pathways": []
+    },
+    {
+      "title": "Sleep changes the brain's fluid rhythms",
+      "html": "08.html",
+      "structures": ["Choroid plexus", "Lateral ventricle"],
+      "pathways": ["Cerebrospinal fluid flow"]
+    }
+  ]
+}
