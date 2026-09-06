@@ -6,7 +6,7 @@
 "Precentral gyrus",
 "Corticospinal tract",
 "Cerebral peduncle",
-"Basilar pons",
+"Pons",
 "Pyramid of medulla oblongata"
 ],
 "cross": [
@@ -51,12 +51,12 @@
 "Precentral gyrus",
 "Corticobulbar tract",
 "Cerebral peduncle",
-"Basilar pons",
+"Pons",
 "Motor nucleus of facial nerve",
 "Facial nerve (VII)"
 ],
 "cross": [
-"Basilar pons"
+"Pons"
 ],
 "summary": "Motor cortex fibres that steer the cranial-nerve motor nuclei for the jaw, face, palate, pharynx, larynx and tongue. They travel with the corticospinal tract through the genu of the internal capsule and the medial cerebral peduncle, then leave it in the brainstem to end, mostly on both sides, in the motor nuclei of V, VII, IX, X, XI and XII.",
 "function": "This is the voluntary channel for speaking, chewing, swallowing and facial expression. Most bulbar nuclei receive input from both hemispheres, so one hemisphere can drive the jaw, palate, pharynx and upper face on its own. Two targets are exceptions: the part of the facial nucleus that moves the lower face, and the hypoglossal neurons for the genioglossus, are driven mainly by the opposite hemisphere. The fibres are glutamatergic and largely act through brainstem interneurons. Emotional facial movement, such as a spontaneous smile, uses a separate route from the anterior cingulate and basal ganglia that bypasses this tract, which is why voluntary and emotional facial weakness can dissociate.",
@@ -87,14 +87,14 @@
 "name": "Dorsal column – medial lemniscus",
 "system": "Somatosensory",
 "stations": [
-"Inferior olivary nucleus",
+"Medulla oblongata",
 "Medial lemniscus",
 "Thalamus",
 "Superior thalamic radiation",
 "Postcentral gyrus"
 ],
 "cross": [
-"Inferior olivary nucleus"
+"Medulla oblongata"
 ],
 "summary": "The high-fidelity touch pathway: it carries discriminative touch, vibration, joint position and two-point discrimination from the body to the postcentral gyrus. Large myelinated afferents ascend uncrossed in the dorsal columns to the gracile and cuneate nuclei of the lower medulla, second-order axons cross as the internal arcuate fibres and climb as the medial lemniscus to the ventral posterolateral thalamus, and third-order neurons reach primary somatosensory cortex through the posterior limb of the internal capsule.",
 "function": "Fast-conducting A-beta fibres from Merkel, Meissner, Pacinian and Ruffini endings and from muscle spindles keep a precise body map from cord to cortex, with the legs medial (gracile fasciculus) and arms lateral (cuneate fasciculus). This precision underlies stereognosis (recognising a key by touch), graphaesthesia (reading a number traced on the palm) and the sense of limb position that guides movement without looking. Transmission is glutamatergic throughout. The medial lemniscus rotates as it ascends: in the medulla the leg fibres lie ventral, in the pons and midbrain they swing lateral, so a laterally placed brainstem lesion can affect the leg before the arm.",
@@ -130,13 +130,13 @@
 "Posterior division of mandibular nerve",
 "Trigeminal nerve (V)",
 "Sensory root of trigeminal nerve",
-"Basilar pons",
+"Pons",
 "Thalamus",
 "Superior thalamic radiation",
 "Postcentral gyrus"
 ],
 "cross": [
-"Basilar pons"
+"Pons"
 ],
 "summary": "Sensation from the face, scalp, cornea, teeth, mouth, nasal cavity and dura reaches the brain through the three trigeminal divisions, whose cell bodies sit in the trigeminal ganglion. The central processes enter the pons; second-order neurons in the principal sensory nucleus (touch) and the spinal trigeminal nucleus (pain and temperature) send crossed axons in the trigeminothalamic tract to the ventral posteromedial thalamus, and from there the face area of the postcentral gyrus is reached.",
 "function": "The ophthalmic division (V1) serves forehead, upper eyelid, cornea and nose tip, the maxillary (V2) the cheek, upper lip, upper teeth and palate, and the mandibular (V3) the lower lip, chin, lower teeth, tongue and the temple. Discriminative touch is processed in the pontine principal nucleus, while pain and temperature fibres descend to the spinal trigeminal nucleus, an upward continuation of the spinal dorsal horn that stretches into the upper cervical cord and is arranged in concentric 'onion-skin' zones around the mouth. Jaw proprioceptors have their cell bodies inside the brainstem in the mesencephalic nucleus, the only primary sensory neurons found within the central nervous system. Trigeminal input also drives the corneal blink and jaw-jerk reflexes and, through dural afferents, the pain of migraine. Primary afferents are glutamatergic, with substance P and CGRP in the pain fibres.",
@@ -257,7 +257,7 @@
 "system": "Auditory",
 "stations": [
 "Vestibulocochlear nerve (VIII)",
-"Basilar pons",
+"Pons",
 "Inferior colliculus",
 "Medial geniculate body",
 "Acoustic radiation",
@@ -265,7 +265,7 @@
 "Superior temporal gyrus"
 ],
 "cross": [
-"Basilar pons"
+"Pons"
 ],
 "summary": "Sound reaches the cortex through a chain of brainstem relays: cochlear nerve fibres end in the cochlear nuclei at the pontomedullary junction, most second-order axons cross in the trapezoid body to the opposite superior olivary complex and lateral lemniscus, nearly all fibres synapse in the inferior colliculus, and the medial geniculate body sends the acoustic radiation through the sublenticular internal capsule to Heschl's gyrus. Because the crossing is only partial, each ear is represented in both hemispheres.",
 "function": "Frequency is mapped systematically, a tonotopic order set up in the cochlea and kept at every relay to the cortex. The superior olivary complex compares the two ears with sub-millisecond precision, using interaural time differences (medial superior olive) and level differences (lateral superior olive) to locate sounds. The inferior colliculus integrates these streams and links hearing to orienting movements; the medial geniculate adds attention and multisensory context; primary cortex on Heschl's gyrus extracts pitch, timing and spectral shape, with surrounding belt areas on the superior temporal gyrus specialising in voices, speech sounds (left) and melody (right). Excitatory transmission is glutamatergic, but the brainstem relies heavily on fast glycinergic and GABAergic inhibition, notably at the calyx of Held synapse in the trapezoid body. Efferent olivocochlear fibres run back to the cochlea to protect it and sharpen hearing in noise.",
@@ -609,7 +609,7 @@
 "name": "Nigrostriatal pathway",
 "system": "Basal ganglia",
 "stations": [
-"Substantia nigra pars compacta",
+"Substantia nigra",
 "Putamen",
 "Caudate nucleus"
 ],
@@ -650,7 +650,7 @@
 "name": "Mesolimbic pathway",
 "system": "Reward",
 "stations": [
-"Substantia nigra pars compacta",
+"Substantia nigra",
 "Lateral hypothalamic area",
 "Nucleus accumbens"
 ],
@@ -693,7 +693,7 @@
 "Precentral gyrus",
 "Corticopontine tract (frontal)",
 "Cerebral peduncle",
-"Basilar pons",
+"Pons",
 "Middle cerebellar peduncle",
 "Cerebellar Crus I",
 "Superior cerebellar peduncle",
@@ -703,7 +703,7 @@
 "Precentral gyrus"
 ],
 "cross": [
-"Basilar pons",
+"Pons",
 "Superior cerebellar peduncle"
 ],
 "summary": "The largest loop in the brain by fibre count: motor, premotor, parietal and prefrontal cortex send corticopontine axons through the cerebral peduncle to the pontine nuclei, whose axons cross the midline in the pons and enter the opposite cerebellar hemisphere through the middle cerebellar peduncle; after processing in the cerebellar cortex, the dentate nucleus sends its output through the superior cerebellar peduncle, which crosses back in the caudal midbrain, skirts or synapses in the red nucleus and ends in the ventral lateral thalamus, which returns the signal to cortex. Two crossings mean each cerebellar hemisphere works with the opposite cerebral hemisphere and hence the same side of the body.",
@@ -742,8 +742,8 @@
 "name": "Reticulospinal tract",
 "system": "Motor",
 "stations": [
-"Basilar pons",
-"Inferior olivary nucleus",
+"Pons",
+"Medulla oblongata",
 "Reticulospinal tract"
 ],
 "cross": [],
@@ -1309,7 +1309,7 @@
 "Accessory nucleus of oculomotor nerve",
 "Nucleus of oculomotor nerve",
 "Oculomotor nerve (III)",
-"Crus cerebri",
+"Midbrain",
 "Trochlear nerve (IV)",
 "Nucleus of abducens nerve",
 "Abducens nerve (VI)"
@@ -1345,7 +1345,7 @@
 "name": "Lower cranial nerves",
 "system": "Cranial nerve",
 "stations": [
-"Inferior olivary nucleus",
+"Medulla oblongata",
 "Vagus nerve (X)",
 "Accessory nerve (XI)",
 "Inferior olivary nucleus",
@@ -1618,8 +1618,8 @@
 "system": "Motor",
 "stations": [
 "Nucleus of abducens nerve",
-"Basilar pons",
-"Crus cerebri",
+"Pons",
+"Midbrain",
 "Nucleus of oculomotor nerve",
 "Oculomotor nerve (III)"
 ],
@@ -1652,8 +1652,8 @@
 "Ophthalmic nerve",
 "Trigeminal nerve (V)",
 "Sensory root of trigeminal nerve",
-"Basilar pons",
-"Inferior olivary nucleus",
+"Pons",
+"Medulla oblongata",
 "Motor nucleus of facial nerve",
 "Facial nerve (VII)"
 ],
@@ -1689,8 +1689,8 @@
 "stations": [
 "Anterior division of mandibular nerve",
 "Trigeminal nerve (V)",
-"Crus cerebri",
-"Basilar pons",
+"Midbrain",
+"Pons",
 "Motor root of trigeminal nerve"
 ],
 "cross": [],
@@ -1724,7 +1724,7 @@
 "system": "Reflex",
 "stations": [
 "Vagus nerve (X)|left",
-"Inferior olivary nucleus",
+"Medulla oblongata",
 "Vagus nerve (X)|right"
 ],
 "cross": [],
@@ -1757,7 +1757,7 @@
 "name": "Mesocortical dopamine pathway",
 "system": "Reward",
 "stations": [
-"Substantia nigra pars compacta",
+"Substantia nigra",
 "Lateral hypothalamic area",
 "Rostral anterior cingulate cortex",
 "Rostral middle frontal gyrus"
@@ -2177,7 +2177,7 @@
 "Globus pallidus internal",
 "Stria medullaris thalami",
 "Habenula",
-"Substantia nigra pars compacta"
+"Substantia nigra"
 ],
 "cross": [],
 "summary": "Neurons at the border of the internal pallidum send axons in the stria medullaris to the lateral habenula, which in turn projects through the fasciculus retroflexus to the rostromedial tegmental nucleus and the dopamine cells of the ventral tegmental area and substantia nigra. It is the brain's main route for signalling disappointment: outcomes worse than expected excite the habenula and silence dopamine neurons.",
@@ -2215,9 +2215,9 @@
 "name": "Ascending reticular activating system",
 "system": "Association",
 "stations": [
-"Inferior olivary nucleus",
-"Basilar pons",
-"Crus cerebri",
+"Medulla oblongata",
+"Pons",
+"Midbrain",
 "Centromedian thalamic nucleus",
 "Caudal anterior cingulate cortex",
 "Superior frontal gyrus"
@@ -2288,7 +2288,7 @@
 "name": "Spinocerebellar tracts (cerebellar entry)",
 "system": "Cerebellar",
 "stations": [
-"Inferior olivary nucleus",
+"Medulla oblongata",
 "Inferior cerebellar peduncle",
 "Cerebellar lobule V",
 "Cerebellar lobules I–IV"
@@ -2477,9 +2477,9 @@
 "system": "Basal ganglia",
 "stations": [
 "Caudate nucleus",
-"Substantia nigra pars compacta",
+"Substantia nigra",
 "Superior colliculus",
-"Basilar pons",
+"Pons",
 "Nucleus of abducens nerve",
 "Abducens nerve (VI)"
 ],
@@ -2518,7 +2518,7 @@
 "Cerebellar lobule X",
 "Cerebellar vermis X",
 "Vestibular nuclei",
-"Inferior olivary nucleus"
+"Medulla oblongata"
 ],
 "cross": [],
 "summary": "Purkinje cells of the flocculus, nodule and uvula send their axons straight to the vestibular nuclei, bypassing the deep cerebellar nuclei; the fastigial nucleus adds a second, partly crossed projection. Through the vestibular nuclei this output tunes the vestibulo-ocular reflex and the vestibulospinal control of balance.",
@@ -2664,7 +2664,7 @@
 "stations": [
 "Vertebral artery",
 "Posterior inferior cerebellar artery",
-"Inferior olivary nucleus",
+"Medulla oblongata",
 "Inferior cerebellar peduncle",
 "Cerebellar lobule IX",
 "Cerebellar Crus II"
@@ -2701,8 +2701,8 @@
 "stations": [
 "Lingual nerve",
 "Facial nerve (VII)",
-"Inferior olivary nucleus",
-"Basilar pons",
+"Medulla oblongata",
+"Pons",
 "Thalamus",
 "Insula",
 "Lateral orbitofrontal cortex"

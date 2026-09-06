@@ -135,6 +135,12 @@ for name, ns in by_name.items():
     for n in ns:
         if n is base_kept: continue
         n['name'] = f"{name} ({SCHEME_TAG.get(n.get('scheme'), n.get('scheme') or 'group')})"; aliases[n['name']] = name
+# a superseded legacy label is renamed only if nothing of that name survives in the hierarchy (broad region groups such as Pons keep their name)
+_names = set()
+def _collect(n):
+    _names.add(n['name']); [_collect(c) for c in n.get('children', [])]
+_collect(tree)
+renames = {k: v for k, v in renames.items() if k not in _names}
 json.dump(tree, open('models/tree.json', 'w'), indent=0)
 
 # merge pathway parts (models/pathways/part*.json, curated by agents) -> models/pathways.json, then validate
