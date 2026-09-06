@@ -1,0 +1,44 @@
+{
+  "id": "see-a-red-cup",
+  "title": "See a red cup",
+  "group": "Sensing",
+  "premise": "A red cup catches your eye: follow how reflected light becomes edges, a coloured surface, and an object you recognise.",
+  "steps": [
+    {
+      "title": "The eye receives light, not a cup",
+      "html": "01.html",
+      "structures": ["Optic nerve (II)"],
+      "pathways": []
+    },
+    {
+      "title": "Two eyes share one side of the scene",
+      "html": "02.html",
+      "structures": ["Optic chiasm", "Optic tract|left", "Lateral geniculate body|left", "Optic radiation|left", "Primary Visual Cortex|left"],
+      "pathways": ["Visual pathway|left"]
+    },
+    {
+      "title": "An edge is a pattern of differences",
+      "html": "03.html",
+      "structures": ["Primary Visual Cortex|left", "Second Visual Area|left"],
+      "pathways": []
+    },
+    {
+      "title": "The red belongs to a surface",
+      "html": "04.html",
+      "structures": ["Second Visual Area", "Fourth Visual Area", "Fusiform gyrus"],
+      "pathways": ["Ventral visual stream (vision for recognition)"]
+    },
+    {
+      "title": "Different views, the same cup",
+      "html": "05.html",
+      "structures": ["Lateral occipital cortex", "Fusiform gyrus", "Inferior temporal gyrus"],
+      "pathways": ["Ventral visual stream (vision for recognition)"]
+    },
+    {
+      "title": "Looking changes what arrives next",
+      "html": "06.html",
+      "structures": ["Frontal Eye Fields", "Superior parietal lobule", "Superior colliculus", "Pulvinar", "Nucleus of abducens nerve", "Nucleus of oculomotor nerve"],
+      "pathways": ["Dorsal visual stream (vision for action)"]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "hear-your-name",
+  "title": "Hear your name",
+  "group": "Sensing",
+  "premise": "In a noisy room, someone says your name: follow how two mixtures of sound become a voice worth turning toward.",
+  "steps": [
+    {
+      "title": "One eardrum, many voices",
+      "html": "01.html",
+      "structures": ["Vestibulocochlear nerve (VIII)"],
+      "pathways": []
+    },
+    {
+      "title": "Two ears reveal a direction",
+      "html": "02.html",
+      "structures": ["Vestibulocochlear nerve (VIII)", "Pons"],
+      "pathways": ["Auditory pathway"]
+    },
+    {
+      "title": "The routes meet, but keep their detail",
+      "html": "03.html",
+      "structures": ["Inferior colliculus", "Medial geniculate body", "Acoustic radiation"],
+      "pathways": ["Auditory pathway"]
+    },
+    {
+      "title": "A sound map is not a word map",
+      "html": "04.html",
+      "structures": ["Primary Auditory Cortex", "Medial Belt Complex", "Lateral Belt Complex"],
+      "pathways": []
+    },
+    {
+      "title": "A voice becomes a possible name",
+      "html": "05.html",
+      "structures": ["Superior temporal gyrus", "Middle temporal gyrus", "Temporal pole", "Planum temporale (superior temporal gyrus)", "Supramarginal gyrus", "Pars opercularis"],
+      "pathways": ["Auditory ventral ('what') stream", "Auditory dorsal ('where/how') stream"]
+    },
+    {
+      "title": "Why this word catches you",
+      "html": "06.html",
+      "structures": ["Superior temporal gyrus", "Superior parietal lobule", "Rostral middle frontal gyrus"],
+      "pathways": []
+    },
+    {
+      "title": "You turn toward the caller",
+      "html": "07.html",
+      "structures": ["Inferior colliculus", "Superior colliculus", "Inferior parietal lobule|right", "Pars opercularis|right", "Frontal Eye Fields", "Pons"],
+      "pathways": []
+    }
+  ]
+}
