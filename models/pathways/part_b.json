@@ -246,17 +246,14 @@
   "name": "Thalamic radiations",
   "system": "Association",
   "stations": [
-   "Thalamus",
-   "Anterior thalamic radiation",
-   "Superior frontal gyrus",
-   "Postcentral gyrus",
-   "Superior thalamic radiation",
    "Pulvinar",
+   "Retrolenticular part of internal capsule",
    "Posterior thalamic radiation",
+   "Posterior corona radiata",
    "Superior parietal lobule"
   ],
   "cross": [],
-  "summary": "The thalamic radiations are the fan of fibres that pass through the internal capsule and corona radiata to join every thalamic nucleus with its cortical partner, in both directions. The route is drawn as that fan: out along the anterior radiation to prefrontal cortex, back down the superior radiation from sensorimotor cortex, and out again along the posterior radiation from the pulvinar to parieto-occipital cortex.",
+  "summary": "Thalamic radiations link thalamic nuclei with their cortical partners through the internal capsule and corona radiata. The stations follow one outward branch from the pulvinar through the retrolenticular capsule and posterior radiation to parietal cortex. Anterior projections from mediodorsal and anterior thalamic nuclei, superior sensorimotor projections and inferior auditory projections are parallel branches, not a single route that repeatedly reverses direction.",
   "function": "Almost everything the cortex knows about the outside world arrives through these fibres, and most of what the thalamus does is shaped by fibres coming the other way. The anterior radiation, in the anterior limb of the internal capsule, links the mediodorsal and anterior nuclei with prefrontal and cingulate cortex and carries the working-memory, executive and memory loops. The superior radiation, in the posterior limb, brings touch and proprioception from the ventral posterior nuclei to the postcentral gyrus and cerebellar and basal-ganglia output from the ventral lateral and ventral anterior nuclei to motor cortex. The posterior radiation, in the retrolenticular capsule, carries pulvinar attention signals to parietal and occipital cortex and includes the optic radiation, while the sublenticular inferior radiation carries hearing from the medial geniculate. Corticothalamic axons outnumber thalamocortical ones roughly ten to one, so the thalamus is better described as being interrogated by the cortex than as merely relaying to it. Both directions are glutamatergic, and the reciprocal loops generate sleep spindles and the alpha rhythm.",
   "lesion": "Small deep strokes in the internal capsule interrupt the radiations together with the corticospinal tract, giving pure motor or pure sensory strokes. Thalamic infarcts map onto the radiations by nucleus: tuberothalamic (anterior) infarcts cause amnesia, apathy and personality change; inferolateral infarcts cause contralateral hemianaesthesia that may evolve into the intractable pain of the Dejerine-Roussy syndrome; paramedian infarcts, often bilateral when a single artery of Percheron supplies both sides, cause coma or somnolence, vertical gaze palsy and amnesia; posterior choroidal infarcts of the pulvinar and lateral geniculate cause visual field defects. The anterior radiation was the target of prefrontal leucotomy and is still cut in anterior capsulotomy for severe obsessive-compulsive disorder, and deep-brain stimulation of the anterior nucleus for epilepsy acts on the same loop.",
   "facts": [
@@ -265,7 +262,7 @@
    "The three-per-second spike-and-wave discharge of absence seizures is a thalamocortical loop rhythm gone wrong, and the same circuitry produces sleep spindles every night.",
    "In roughly a third of people a single paramedian artery, the artery of Percheron, feeds both medial thalami, so one small occlusion can produce bilateral thalamic infarction and coma."
   ],
-  "missing": "The internal capsule and corona radiata, through which all the radiations pass, are not separate structures in the model.",
+  "missing": "The sublenticular internal capsule, individual pulvinar subnuclei and the thalamic reticular nucleus are not separately modelled.",
   "refs": [
    {
     "title": "Non-invasive mapping of connections between human thalamus and cortex using diffusion imaging",
@@ -286,13 +283,13 @@
   "system": "Commissural",
   "stations": [
    "Rostral middle frontal gyrus|left",
-   "Corpus callosum",
+   "Genu of corpus callosum",
    "Rostral middle frontal gyrus|right"
   ],
   "cross": [
-   "Corpus callosum"
+   "Genu of corpus callosum"
   ],
-  "summary": "The corpus callosum is the great bridge between the hemispheres, some two hundred million axons arranged from front to back so that each region connects mainly with its mirror-image partner: prefrontal cortex through the genu and rostrum, motor and somatosensory cortex through the body, temporo-parietal cortex through the isthmus and occipital and posterior parietal cortex through the splenium. The route shown is one such homotopic link, prefrontal to prefrontal.",
+  "summary": "The corpus callosum is the great bridge between the hemispheres, some two hundred million axons arranged from front to back so that each region connects mainly with its mirror-image partner: prefrontal cortex through the genu and rostrum, motor and somatosensory cortex through the body, temporo-parietal cortex through the isthmus and occipital and posterior parietal cortex through the splenium. The route shown is one such homotopic link, prefrontal to prefrontal through the genu. The body and splenium carry parallel sensorimotor and posterior association connections, not successive segments of this frontal crossing.",
   "function": "Each hemisphere sees half of visual space, feels half of the body and controls half of the limbs, and the callosum makes those halves one world. It joins the two halves of the visual midline, coordinates the two hands, lets the right hemisphere reach the language machinery of the left, and transfers learning so that a skill practised with one hand is available to the other. Its axons are glutamatergic but end on both excitatory and inhibitory neurons, so callosal input can excite or, through interhemispheric inhibition, suppress the opposite cortex, which is how the motor cortices keep one another in balance. Fibre diameters vary systematically: the thick, fast axons link sensorimotor areas through the posterior body and splenium, while thin, slow fibres join the prefrontal and temporal association areas.",
   "lesion": "Sectioning it for epilepsy produces the split-brain state studied by Sperry and Gazzaniga: a patient cannot name an object felt by the left hand or a word flashed to the left visual field, because that information reaches only the right hemisphere, yet the left hand can pick the object out. Partial or anterior lesions produce alien-hand behaviour and intermanual conflict, left-hand apraxia and agraphia (the callosal apraxia described by Liepmann in 1907), and left-hand tactile anomia. Damage to the splenium together with the left occipital lobe causes alexia without agraphia. Agenesis of the callosum, present in about one in four thousand births, can be strikingly mild because of early reorganisation, though bimanual coordination and social inference suffer. It is also the site of Marchiafava-Bignami demyelination in alcoholism, of the periventricular lesions of multiple sclerosis and of butterfly glioblastomas, and it is infarcted in anterior cerebral artery stroke.",
   "facts": [
@@ -302,7 +299,7 @@
    "Karl Lashley is said to have quipped that its only known function was to keep the hemispheres from sagging, a joke that lasted until the split-brain studies of the 1960s.",
    "Kim Peek, the savant who inspired the film Rain Man, was born without a corpus callosum."
   ],
-  "missing": "",
+  "missing": "The callosal rostrum and isthmus and individual homotopic axon populations are not separately modelled.",
   "refs": [
    {
     "title": "Cerebral specialization and interhemispheric communication: does the corpus callosum enable the human condition?",
@@ -366,14 +363,11 @@
   "name": "Hypothalamo-hypophyseal system",
   "system": "Endocrine",
   "stations": [
-   "Preoptic hypothalamus",
-   "Anterior hypothalamus",
-   "Tuberal hypothalamus",
-   "Neurohypophysis",
-   "Adenohypophysis"
+   "Supraoptic hypothalamic nucleus",
+   "Neurohypophysis"
   ],
   "cross": [],
-  "summary": "Two routes carry hypothalamic commands to the pituitary. Large magnocellular neurons of the supraoptic and paraventricular nuclei send axons down the infundibulum to the posterior pituitary, where they release vasopressin and oxytocin directly into the blood; small parvocellular neurons of the preoptic, periventricular, paraventricular and arcuate regions release releasing and inhibiting hormones into capillaries of the median eminence, from which portal veins carry them down the stalk to the anterior pituitary.",
+  "summary": "Two routes carry hypothalamic commands to the pituitary. Large magnocellular neurons of the supraoptic and paraventricular nuclei send axons down the infundibulum to the posterior pituitary, where they release vasopressin and oxytocin directly into the blood; small parvocellular neurons of the preoptic, periventricular, paraventricular and arcuate regions release releasing and inhibiting hormones into capillaries of the median eminence, from which portal veins carry them down the stalk to the anterior pituitary. The stations select the supraoptic-to-posterior-pituitary branch. Paraventricular neurons supply a parallel magnocellular projection, while arcuate and other parvocellular neurons control the anterior lobe through the portal circulation; the two pituitary lobes are not serial relays.",
   "function": "This is where the nervous system becomes the endocrine system. The posterior route works like any nerve: osmoreceptor and baroreceptor signals make the supraoptic and paraventricular cells fire, and vasopressin leaves their terminals to make the kidney retain water, while suckling or labour triggers pulses of oxytocin that eject milk and contract the uterus. The anterior route works by blood: corticotropin-releasing hormone drives ACTH and cortisol in the stress response, thyrotropin-releasing hormone drives thyroid hormone, gonadotropin-releasing hormone pulses from preoptic neurons drive LH and FSH and hence puberty and fertility, growth-hormone-releasing hormone and somatostatin set growth hormone, and dopamine from the arcuate nucleus tonically holds prolactin down. Feedback from each target gland returns to the hypothalamus and pituitary, and the whole system is entrained by the suprachiasmatic clock.",
   "lesion": "Interrupting the stalk, by tumour, head injury or surgery, produces central diabetes insipidus (litres of dilute urine and thirst), which after surgery often follows a triphasic course as the severed terminals first fail, then leak stored hormone, then fail again. Loss of hypothalamic drive causes hypopituitarism, and stalk compression paradoxically raises prolactin because dopamine no longer reaches the lactotrophs. Pituitary adenomas and craniopharyngiomas, Sheehan's post-partum pituitary infarction and pituitary apoplexy damage the gland end; excess vasopressin causes the hyponatraemia of SIADH. Failure of gonadotropin-releasing neurons to migrate into the hypothalamus during development causes Kallmann syndrome, absent puberty combined with loss of smell. Posterior pituitary function can recover after stalk section because the cut axons regrow and release hormone from the median eminence.",
   "facts": [
@@ -383,7 +377,7 @@
    "The gonadotropin-releasing neurons are born in the nose, in the olfactory placode, and migrate along the olfactory nerve into the hypothalamus, which is why loss of smell and absent puberty travel together in Kallmann syndrome.",
    "Vasopressin and oxytocin differ by only two of their nine amino acids, and Vincent du Vigneaud received the 1955 Nobel Prize for synthesising oxytocin, the first peptide hormone made in a laboratory."
   ],
-  "missing": "The supraoptic, paraventricular and arcuate nuclei, the median eminence and the portal veins are not separate structures in the model; the hypothalamic regions stand in for them.",
+  "missing": "The median eminence, hypophyseal portal vessels, separate hypothalamo-neurohypophyseal axon bundle and identified magnocellular and parvocellular cell populations are not modelled.",
   "refs": [
    {
     "title": "Neural control of the pituitary gland",
@@ -405,14 +399,15 @@
   "stations": [
    "Precentral gyrus",
    "Corticobulbar tract",
+   "Crus cerebri",
+   "Pontine tegmentum",
    "Motor nucleus of facial nerve",
-   "Superior salivatory nucleus",
    "Facial nerve (VII)"
   ],
   "cross": [
-   "Corticobulbar tract"
+   "Pontine tegmentum"
   ],
-  "summary": "Motor commands for the face leave the precentral gyrus in the corticobulbar tract, cross to the facial motor nucleus in the caudal pons, and travel in the facial nerve to the muscles of expression. The nerve also carries parasympathetic fibres from the superior salivatory nucleus to the lacrimal, submandibular and sublingual glands and brings taste from the front two-thirds of the tongue to the solitary nucleus, these last components travelling as the nervus intermedius.",
+  "summary": "Motor commands for the face leave the precentral gyrus in the corticobulbar tract, cross to the facial motor nucleus in the caudal pons, and travel in the facial nerve to the muscles of expression. The nerve also carries parasympathetic fibres from the superior salivatory nucleus to the lacrimal, submandibular and sublingual glands and brings taste from the front two-thirds of the tongue to the solitary nucleus, these last components travelling as the nervus intermedius. The stations select the predominantly crossed lower-facial motor branch through the crus cerebri and pontine tegmentum. Superior salivatory fibres join the facial nerve independently; they do not relay through its motor nucleus.",
   "function": "The motor root supplies every muscle of facial expression together with the stapedius, the posterior belly of digastric and stylohyoid. Its axons first loop around the abducens nucleus, raising the facial colliculus on the floor of the fourth ventricle, exit at the cerebellopontine angle beside the vestibulocochlear nerve, enter the internal acoustic meatus, run through the longest bony canal of any nerve past the geniculate ganglion, and leave through the stylomastoid foramen to fan out within the parotid gland. Cortical input is asymmetric: the upper face receives fibres from both hemispheres, the lower face mainly from the opposite one. Parasympathetic fibres reach the lacrimal and nasal glands through the greater petrosal nerve and the salivary glands through the chorda tympani, which also carries taste. Acetylcholine is the transmitter at the muscles and in the ganglia. Emotional smiles and voluntary smiles use different upstream routes, which is why they can be lost separately.",
   "lesion": "An upper motor neuron lesion, typically a middle cerebral artery stroke or capsular infarct, weakens the opposite lower face but spares forehead wrinkling and eye closure; the patient may still smile symmetrically when genuinely amused. A lower motor neuron lesion paralyses the whole ipsilateral face, so the eye cannot close and the eyeball rolls up on trying (Bell's phenomenon). Bell's palsy, the commonest cause, is an acute inflammatory swelling of the nerve in its canal, probably from herpes simplex reactivation, and most patients recover, more reliably with early steroids. The level of a lesion can be read from the associated signs: dry eye means the lesion is at or above the geniculate ganglion, hyperacusis means the stapedius branch is involved, loss of taste means the chorda tympani is, and a purely motor palsy places it beyond the stylomastoid foramen. Herpes zoster of the geniculate ganglion (Ramsay Hunt syndrome) adds vesicles in the ear; pontine lesions add an abducens palsy or contralateral hemiparesis (Millard-Gubler syndrome); cerebellopontine angle tumours, parotid cancers, temporal bone fractures, Lyme disease and Guillain-Barre syndrome are other causes. Misdirected regrowth after injury produces synkinesis and crocodile tears, weeping while eating.",
   "facts": [
@@ -422,7 +417,7 @@
    "The nerve's internal loop around the abducens nucleus means a single small pontine lesion can knock out both facial movement and lateral gaze on the same side.",
    "Because emotional facial movement is driven from cingulate and limbic areas rather than the precentral gyrus, patients with stroke may smile symmetrically at a joke while unable to smile on command, and patients with medial frontal damage show the reverse."
   ],
-  "missing": "The nucleus of the solitary tract (taste), the geniculate ganglion, the greater petrosal nerve and chorda tympani, and the facial muscles are not in the model.",
+  "missing": "The genu of the internal capsule, nucleus of the solitary tract, geniculate ganglion, greater petrosal nerve, chorda tympani and facial muscles are not separately modelled.",
   "refs": [
    {
     "title": "Clinical practice. Bell's Palsy",
@@ -481,14 +476,11 @@
   "name": "Lower cranial nerves",
   "system": "Cranial nerve",
   "stations": [
-   "Medulla oblongata",
-   "Vagus nerve (X)",
-   "Accessory nerve (XI)",
-   "Olive",
-   "Hypoglossal nerve (XII)"
+   "Spinal cord (cervical, schematic)",
+   "Accessory nerve (XI)"
   ],
   "cross": [],
-  "summary": "The glossopharyngeal, vagus and cranial accessory nerves leave the medulla behind the olive and exit the skull through the jugular foramen together with the spinal accessory nerve, which has climbed up from the cervical cord; the hypoglossal nerve leaves in front of the olive and exits through its own canal. Their nuclei are the nucleus ambiguus (muscles of the pharynx and larynx), the dorsal motor nucleus of the vagus (parasympathetic outflow to the chest and abdomen), the solitary nucleus (taste and visceral sensation), the spinal trigeminal nucleus (touch and pain from the ear and throat), the hypoglossal nucleus (tongue) and the spinal accessory nucleus (sternocleidomastoid and trapezius).",
+  "summary": "The glossopharyngeal, vagus and cranial accessory nerves leave the medulla behind the olive and exit the skull through the jugular foramen together with the spinal accessory nerve, which has climbed up from the cervical cord; the hypoglossal nerve leaves in front of the olive and exits through its own canal. Their nuclei are the nucleus ambiguus (muscles of the pharynx and larynx), the dorsal motor nucleus of the vagus (parasympathetic outflow to the chest and abdomen), the solitary nucleus (taste and visceral sensation), the spinal trigeminal nucleus (touch and pain from the ear and throat), the hypoglossal nucleus (tongue) and the spinal accessory nucleus (sternocleidomastoid and trapezius). The stations now select the spinal accessory component, from the schematic cervical cord to nerve XI. The medullary origins of IX, X and XII are separate branches, not relays through the inferior olive or through one another. The cord mesh is a regional teaching schematic, not a spinal accessory nucleus boundary.",
   "function": "Between them these nerves run swallowing, speech and the internal organs. The glossopharyngeal nerve senses the back of the tongue and pharynx (the afferent limb of the gag reflex), carries taste from the posterior third, drives the parotid gland and reports blood pressure and oxygen from the carotid sinus and body. The vagus supplies the soft palate, pharynx and larynx (including the recurrent laryngeal nerves that move the vocal cords), slows the heart, constricts the bronchi and drives gut motility and secretion; four-fifths of its fibres are sensory, making it the main channel through which the viscera inform the brain. The accessory nerve turns the head and shrugs the shoulder, and the hypoglossal nerve moves the tongue for speech and swallowing. All motor and parasympathetic terminals use acetylcholine, and the vagal afferents end on the solitary nucleus, the hub of reflex control of breathing, circulation and digestion.",
   "lesion": "Wallenberg's lateral medullary syndrome, from occlusion of the vertebral or posterior inferior cerebellar artery, hits the nucleus ambiguus and produces hoarseness, dysphagia and a palate that fails to rise on the affected side, together with vertigo, ipsilateral facial and contralateral body loss of pain and temperature, Horner's syndrome and limb ataxia, with strength preserved. A medial medullary infarct instead weakens the ipsilateral tongue with contralateral hemiparesis and loss of position sense. Lesions at the jugular foramen, such as glomus tumours and schwannomas, produce combined palsies of the ninth, tenth and eleventh nerves (Vernet's syndrome), and adding the twelfth gives Collet-Sicard syndrome. Bedside rules: with a vagal lesion the uvula deviates away from the weak side; with a hypoglossal lesion the tongue deviates toward it, wasted and fasciculating if the lesion is in the nerve or nucleus. Bilateral lower motor neuron damage, as in motor neuron disease, causes bulbar palsy, whereas bilateral corticobulbar damage causes pseudobulbar palsy with a spastic tongue, brisk jaw jerk and emotional lability. The recurrent laryngeal nerves are injured by thyroid surgery, the left one also by aortic aneurysms and apical lung tumours, and the accessory nerve by lymph-node biopsy in the posterior triangle, leaving a drooping shoulder.",
   "facts": [
@@ -498,7 +490,7 @@
    "Stimulating the left vagus with an implanted device is an established treatment for epilepsy and depression; the left side is chosen because the right vagus carries more fibres to the heart's pacemaker.",
    "The gag reflex is absent in a substantial minority of healthy people, so its absence alone proves little."
   ],
-  "missing": "The glossopharyngeal nerve, the nucleus ambiguus, dorsal motor nucleus of the vagus, solitary nucleus, hypoglossal nucleus, spinal accessory nucleus and the cervical spinal cord are not in the model.",
+  "missing": "The glossopharyngeal nerve, nucleus ambiguus, dorsal motor nucleus of the vagus, solitary nucleus, hypoglossal nucleus, spinal accessory nucleus and peripheral muscles are not separately modelled.",
   "refs": [
    {
     "title": "Disorders of the lower cranial nerves",
@@ -709,6 +701,32 @@
     "authors": "Ferro JM et al.",
     "year": 2004,
     "pmid": "14976332"
+   }
+  ]
+ },
+ {
+  "name": "Basal forebrain cholinergic projection to cortex",
+  "system": "Limbic",
+  "stations": [
+   "Nucleus basalis of Meynert",
+   "External capsule",
+   "Superior frontal gyrus"
+  ],
+  "cross": [],
+  "summary": "Cholinergic neurons of the nucleus basalis of Meynert, the Ch4 group, supply much of the cerebral cortex with acetylcholine. The stations select a lateral capsular projection to frontal cortex. The external capsule marks the course of these fibres, not another cholinergic relay.",
+  "function": "Acetylcholine changes cortical excitability, attention to incoming information and the conditions for plasticity. Ch4 projections reach many cortical territories and the amygdala; a medial route also travels with the cingulum. The septal and diagonal-band groups that supply the hippocampus are related but distinct from this neocortical system.",
+  "lesion": "Ch4 neurons and their cortical axons are vulnerable in Alzheimer's disease and other neurodegenerative disorders. Their loss contributes to cholinergic dysfunction, but does not explain dementia by itself. Cholinesterase inhibitors increase available acetylcholine; they do not restore the missing neurons.",
+  "facts": [
+   "Ch4 names the cholinergic cell group, not every neuron within the nucleus basalis region.",
+   "A small basal-forebrain population can affect many cortical areas through widely branching axons."
+  ],
+  "missing": "Ch4 subdivisions, separately traced medial and lateral cholinergic bundles, and cortical terminal layers are not modelled.",
+  "refs": [
+   {
+    "title": "Cholinergic circuitry of the human nucleus basalis and its fate in Alzheimer's disease",
+    "authors": "Mesulam MM",
+    "year": 2013,
+    "pmid": "23852922"
    }
   ]
  }

@@ -1,0 +1,1832 @@
+{
+"Medullary tegmentum": {
+"summary": "The medullary tegmentum is the core of the medulla oblongata: everything behind the pyramids and inferior olives, from the pontomedullary junction down to the start of the spinal cord. It packs the lower cranial nerve nuclei, the medullary reticular formation, the caudal raphe, and the ascending and descending tracts that pass between cord and brain into a piece of tissue roughly the size of a thumb. This mesh is the Allen Human Reference Atlas label for that core and replaces the older single medulla mesh; the pyramid and the inferior olive are shown separately.",
+"why": "Breathing, blood pressure, heart rate, swallowing and vomiting are all run from here, which is why medullary lesions can be fatal while sparing the mind entirely. It is also the level tested when brain death is diagnosed, the first station of alpha-synuclein pathology in Braak's staging of Parkinson's disease, and the site of the lateral medullary stroke that every neurology trainee learns to recognise.",
+"function": "Three kinds of machinery share the tegmentum. The first is the cranial nerve nuclei: the hypoglossal nucleus that moves the tongue; the dorsal motor nucleus of the vagus that slows the heart and drives the gut; the nucleus ambiguus that moves the pharynx, larynx and palate; the nucleus of the solitary tract that receives taste, blood-pressure and lung-stretch information from the seventh, ninth and tenth nerves; and the spinal trigeminal nucleus that handles pain and temperature from the face. The second is the reticular formation and the raphe: the ventrolateral medulla contains the pre-Bötzinger complex that generates the breathing rhythm (Smith and colleagues, 1991) and the rostral ventrolateral medulla whose neurons set sympathetic tone and hence blood pressure (Guyenet, 2006); the raphe magnus, obscurus and pallidus send serotonin down the cord to modulate pain and motor excitability; and reticulospinal cells carry postural commands. The third is traffic: the medial lemniscus forms here from the crossing fibres of the gracile and cuneate nuclei, the spinothalamic tract and spinal trigeminal tract climb through the lateral tegmentum, the medial longitudinal fasciculus and tectospinal tract run near the midline, and the inferior cerebellar peduncle gathers spinocerebellar and olivary fibres on its way to the cerebellum. Cells here also contribute to the ascending arousal system that keeps the forebrain awake.",
+"lesion": "Occlusion of the vertebral artery or its posterior inferior cerebellar branch infarcts the lateral tegmentum and produces Wallenberg's lateral medullary syndrome: loss of pain and temperature on the same side of the face and the opposite side of the body, hoarseness and difficulty swallowing from nucleus ambiguus damage, vertigo, nystagmus and vomiting from the vestibular nuclei, ipsilateral Horner's syndrome from interrupted descending sympathetic fibres, and limb ataxia from the inferior cerebellar peduncle; Kim's series of 130 patients showed how variable the picture is with the exact extent of the infarct. Medial medullary infarction spares all this and instead causes contralateral weakness and loss of position sense with tongue weakness on the side of the lesion. Compression of the medulla by a cerebellar haemorrhage, a Chiari malformation or tonsillar herniation causes irregular breathing, hypertension with bradycardia (the Cushing response) and finally respiratory arrest; the apnoea test in brain death confirmation asks whether the medullary respiratory centre still responds to a rising carbon dioxide level. Congenital central hypoventilation syndrome, historically called Ondine's curse, results from a PHOX2B mutation that disrupts the medullary chemoreceptor circuitry so that breathing fails during sleep. In Parkinson's disease, Braak's staging places the earliest alpha-synuclein pathology in the dorsal motor nucleus of the vagus, which may help explain the constipation and cardiovascular symptoms that precede the motor disorder by years.",
+"connections": {
+"inputs": [
+"Spinal cord (cervical, schematic)",
+"Vagus nerve (X)",
+"Trigeminal nerve (V)",
+"Vestibular nuclei",
+"Corticobulbar tract",
+"Paraventricular hypothalamic nucleus",
+"Periaqueductal grey",
+"Parabrachial complex"
+],
+"outputs": [
+"Hypoglossal nerve (XII)",
+"Vagus nerve (X)",
+"Accessory nerve (XI)",
+"Medial lemniscus",
+"Reticulospinal tract",
+"Inferior cerebellar peduncle",
+"Parabrachial complex",
+"Thalamus"
+]
+},
+"facts": [
+"The breathing rhythm generator, the pre-Bötzinger complex, was identified in 1991 by slicing the rat medulla progressively thinner until only a small ventrolateral region remained that still produced rhythmic bursts.",
+"Wallenberg described the lateral medullary syndrome in 1895 from a single patient and correctly predicted the site of the infarct, which he confirmed at autopsy years later.",
+"Confirming brain death depends on this region: absent gag and cough reflexes and no breathing effort at a raised carbon dioxide level show that the medullary centres are no longer working.",
+"Braak's staging of Parkinson's disease begins here, in the dorsal motor nucleus of the vagus, which is why the disease may declare itself with constipation long before tremor.",
+"Chemoreceptor neurons on the ventral surface of the medulla sense carbon dioxide through changes in pH; their developmental dependence on the PHOX2B gene explains congenital central hypoventilation."
+],
+"related": [
+"Medulla oblongata",
+"Pyramid of medulla oblongata",
+"Inferior olivary nucleus",
+"Vestibular nuclei",
+"Vagus nerve (X)",
+"Hypoglossal nerve (XII)",
+"Posterior inferior cerebellar artery",
+"Vertebral artery",
+"Medial lemniscus",
+"Reticulospinal tract"
+],
+"refs": [
+{
+"title": "Pre-Bötzinger complex: a brainstem region that may generate respiratory rhythm in mammals.",
+"authors": "Smith JC et al.",
+"year": 1991,
+"pmid": "1683005"
+},
+{
+"title": "The sympathetic control of blood pressure.",
+"authors": "Guyenet PG.",
+"year": 2006,
+"pmid": "16760914"
+},
+{
+"title": "Pure lateral medullary infarction: clinical-radiological correlation of 130 acute, consecutive patients.",
+"authors": "Kim JS.",
+"year": 2003,
+"pmid": "12805095"
+},
+{
+"title": "Staging of brain pathology related to sporadic Parkinson's disease.",
+"authors": "Braak H et al.",
+"year": 2003,
+"pmid": "12498954"
+},
+{
+"title": "Neuroanatomic connectivity of the human ascending arousal system critical to consciousness and its disorders.",
+"authors": "Edlow BL et al.",
+"year": 2012,
+"pmid": "22592840"
+}
+]
+},
+"Mesencephalic reticular formation": {
+"summary": "The mesencephalic reticular formation is the loosely organised core of the midbrain tegmentum, lying between the periaqueductal grey above, the substantia nigra and red nucleus below, and the colliculi behind. It includes the cuneiform and subcuneiform nuclei and the deep mesencephalic nucleus. The mesh is the Harvard Ascending Arousal Network label, drawn as a component of the arousal system rather than as a cytoarchitectonic boundary.",
+"why": "This is the tissue that Moruzzi and Magoun stimulated in 1949 to wake a sleeping cat's cortex, founding the idea of an ascending reticular activating system. Damage here on both sides produces coma, and the same region contains the mesencephalic locomotor region that starts and speeds walking, now a target of deep brain stimulation for gait freezing.",
+"function": "Reticular neurons of the midbrain have long, sparsely branched dendrites that sample almost every passing tract, and their axons split into an ascending branch to the thalamus and hypothalamus and a descending branch to the pons, medulla and cord. The ascending branch, working with the cholinergic pedunculopontine and laterodorsal tegmental nuclei and the monoamine nuclei nearby, drives the intralaminar thalamus and the basal forebrain to keep the cortex desynchronised and awake; Moruzzi and Magoun showed that stimulating it converts sleeping slow waves into the fast, low-voltage rhythm of alertness. The cuneiform nucleus, together with the pedunculopontine nucleus, forms the mesencephalic locomotor region: stimulation here in decerebrate animals produces walking that quickens to trotting and galloping as the current rises, and Caggiano and colleagues showed in 2018 that glutamatergic cuneiform neurons set locomotor speed and gait through their projections to the medullary reticulospinal system. The central mesencephalic reticular formation also participates in saccadic eye movements and orienting, receiving from the superior colliculus and the frontal eye field, and reticular cells project to the spinal cord to adjust posture and muscle tone. The region receives descending input from the prefrontal cortex, the hypothalamus and the amygdala, which is one route by which emotion and motivation alter alertness.",
+"lesion": "Bilateral destruction of the paramedian midbrain tegmentum, typically from a basilar artery thrombosis, a haemorrhage into the midbrain, or downward herniation of the temporal lobe against the brainstem, produces coma even when the cerebral hemispheres are intact; Parvizi and Damasio's review of autopsied cases placed the critical lesion in the upper pontine and mesencephalic tegmentum. Smaller or one-sided lesions cause somnolence and a reduced level of alertness rather than complete unresponsiveness. Because the third nerve nuclei and the vertical gaze centres lie close by, such lesions commonly add pupillary abnormalities and vertical gaze palsy. Diffusion imaging of patients with severe traumatic brain injury shows that disconnection of these arousal pathways from the thalamus and basal forebrain predicts the depth of coma. Degeneration of the pedunculopontine and cuneiform region in Parkinson's disease and progressive supranuclear palsy is associated with freezing of gait and falls that respond poorly to levodopa, and low-frequency stimulation of the pedunculopontine region has been tried for this indication with mixed results. In progressive supranuclear palsy the midbrain tegmentum shrinks so much that the midline MRI resembles a hummingbird's head, a useful diagnostic sign.",
+"connections": {
+"inputs": [
+"Superior colliculus",
+"Periaqueductal grey",
+"Lateral hypothalamic area",
+"Central nucleus",
+"Frontal Eye Fields",
+"Pedunculopontine nucleus",
+"Spinal cord (cervical, schematic)"
+],
+"outputs": [
+"Centromedian thalamic nucleus",
+"Parafascicular thalamic nucleus",
+"Basal forebrain",
+"Lateral hypothalamic area",
+"Pontine reticular formation (oral part)",
+"Medullary tegmentum",
+"Reticulospinal tract"
+]
+},
+"facts": [
+"Moruzzi and Magoun's 1949 paper was rejected at first as too speculative; it became one of the most cited papers in neuroscience and gave the reticular activating system its name.",
+"Stimulating the mesencephalic locomotor region in a cat whose forebrain has been disconnected produces walking on a treadmill, and turning up the current makes the animal trot and then gallop.",
+"The midbrain tegmentum is compressed against the tentorium when the temporal lobe herniates, which is why a fixed, dilated pupil with falling consciousness is a neurosurgical emergency.",
+"On a midline MRI slice the atrophied midbrain of progressive supranuclear palsy looks like a hummingbird, a sign that reflects loss of exactly these tegmental neurons.",
+"Reticular neurons were named for their net-like appearance in early stains; each one receives input from tens of thousands of fibres of different origin."
+],
+"related": [
+"Midbrain tegmentum",
+"Pedunculopontine nucleus",
+"Laterodorsal tegmental nucleus",
+"Periaqueductal grey",
+"Pontine reticular formation (oral part)",
+"Centromedian thalamic nucleus",
+"Superior colliculus",
+"Red nucleus",
+"Reticulospinal tract"
+],
+"refs": [
+{
+"title": "Brain stem reticular formation and activation of the EEG.",
+"authors": "Moruzzi G, Magoun HW.",
+"year": 1949,
+"pmid": "18421835"
+},
+{
+"title": "Neuroanatomical correlates of brainstem coma.",
+"authors": "Parvizi J, Damasio AR.",
+"year": 2003,
+"pmid": "12805123"
+},
+{
+"title": "Midbrain circuits that set locomotor speed and gait selection.",
+"authors": "Caggiano V et al.",
+"year": 2018,
+"pmid": "29342142"
+},
+{
+"title": "Disruption of the ascending arousal network in acute traumatic disorders of consciousness.",
+"authors": "Snider SB et al.",
+"year": 2019,
+"pmid": "31484715"
+},
+{
+"title": "Neuroanatomic connectivity of the human ascending arousal system critical to consciousness and its disorders.",
+"authors": "Edlow BL et al.",
+"year": 2012,
+"pmid": "22592840"
+}
+]
+},
+"Periaqueductal grey": {
+"summary": "The periaqueductal grey is the sleeve of grey matter that surrounds the cerebral aqueduct along the whole length of the midbrain, bounded in front by the oculomotor nuclei and behind by the colliculi. It is organised into longitudinal columns, each with its own inputs, outputs and behavioural repertoire. The mesh is the Harvard Ascending Arousal Network label and is drawn as a single midline structure.",
+"why": "This small midbrain column is where the brain decides how to cope with threat and pain: whether to fight or run, whether to freeze, and how much pain to let through. Electrical stimulation of it can abolish pain in animals and humans, its opioid receptors are a major site of action of morphine, and it is the source of the descending pain-control pathway that underlies placebo analgesia.",
+"function": "Bandler and Shipley showed in 1994 that the periaqueductal grey is built of columns running along the aqueduct. The dorsolateral and lateral columns organise active defence: stimulation produces running or fighting, raises blood pressure and heart rate, redirects blood flow to the limbs and suppresses pain through a non-opioid mechanism. The ventrolateral column organises passive coping: freezing or immobility, lowered blood pressure, and opioid-dependent analgesia. All columns act through the medulla; the ventrolateral column drives the rostral ventromedial medulla, whose serotonergic and other neurons project down the dorsolateral funiculus to gate pain transmission in the dorsal horn. Reynolds discovered this system in 1969 when he performed abdominal surgery on rats kept pain-free only by stimulating the central grey, and Hosobuchi showed in 1977 that the same stimulation relieved chronic pain in patients and that naloxone reversed it. The periaqueductal grey also coordinates vocalisation, from the cat's growl to the human cry, integrates the micturition reflex through Barrington's nucleus, and participates in fever and defensive rage. It is heavily connected with the amygdala, the hypothalamus, the prefrontal and cingulate cortex and the ascending arousal system, and Mobbs and colleagues showed in human imaging that as a threat comes closer, activity shifts from the prefrontal cortex to the periaqueductal grey.",
+"lesion": "Isolated lesions of the periaqueductal grey are rare in humans because it is deep in the midbrain, so most clinical knowledge comes from stimulation and from animal work. Bilateral lesions in cats and monkeys abolish vocalisation and blunt defensive behaviour; in people, damage here from tumours, haemorrhage or Wernicke's encephalopathy is usually part of a wider midbrain lesion and contributes to mutism, akinesia and impaired arousal. Electrical stimulation in awake patients, used since the 1970s for intractable pain, can also evoke intense fear, a sense of impending death and autonomic surges, which is one reason the technique fell out of favour and why the dorsal periaqueductal grey is thought to be part of the circuitry of panic. The periaqueductal grey lies at the centre of the fluid-filled aqueduct's wall, so it is one of the regions damaged early in thiamine deficiency; Wernicke's encephalopathy produces haemorrhagic lesions here alongside those in the mammillary bodies and the walls of the third ventricle. Loss of descending inhibition from this region is thought to contribute to chronic pain states and to central sensitisation, and the analgesic action of opioid drugs depends in large part on the periaqueductal grey and its medullary relay.",
+"connections": {
+"inputs": [
+"Central nucleus",
+"Lateral hypothalamic area",
+"Anterior hypothalamic area",
+"Medial orbitofrontal cortex",
+"Rostral anterior cingulate cortex",
+"Insula",
+"Spinal cord (cervical, schematic)",
+"Superior colliculus"
+],
+"outputs": [
+"Medullary tegmentum",
+"Dorsal raphe nucleus",
+"Locus coeruleus",
+"Parabrachial complex",
+"Lateral hypothalamic area",
+"Centromedian thalamic nucleus",
+"Mesencephalic reticular formation"
+]
+},
+"facts": [
+"In 1969 Reynolds operated on rats with no anaesthetic other than an electrode in the central grey, the first demonstration that the brain contains its own pain-suppressing system.",
+"Stimulation-produced analgesia in patients is reversed by naloxone, showing that the periaqueductal grey works partly by releasing the brain's own opioids.",
+"Different columns run along the aqueduct like the stripes on a barber's pole; activating one makes an animal flee and raises its blood pressure, activating another makes it freeze and lowers it.",
+"Every mammalian vocalisation from purring to speech depends on this region; bilateral lesions leave cats and monkeys silent even though the larynx works.",
+"Human imaging shows that as a virtual predator closes in, control shifts from the prefrontal cortex to the periaqueductal grey, matching the animal data on threat imminence."
+],
+"related": [
+"Aqueduct of midbrain",
+"Midbrain tegmentum",
+"Dorsal raphe nucleus",
+"Locus coeruleus",
+"Central nucleus",
+"Lateral hypothalamic area",
+"Mesencephalic reticular formation",
+"Rostral anterior cingulate cortex",
+"Superior colliculus"
+],
+"refs": [
+{
+"title": "Columnar organization in the midbrain periaqueductal gray: modules for emotional expression?",
+"authors": "Bandler R, Shipley MT.",
+"year": 1994,
+"pmid": "7817403"
+},
+{
+"title": "Surgery in the rat during electrical analgesia induced by focal brain stimulation.",
+"authors": "Reynolds DV.",
+"year": 1969,
+"pmid": "4887743"
+},
+{
+"title": "Pain relief by electrical stimulation of the central gray matter in humans and its reversal by naloxone.",
+"authors": "Hosobuchi Y et al.",
+"year": 1977,
+"pmid": "301658"
+},
+{
+"title": "Midbrain circuits for defensive behaviour.",
+"authors": "Tovote P et al.",
+"year": 2016,
+"pmid": "27279213"
+},
+{
+"title": "When fear is near: threat imminence elicits prefrontal-periaqueductal gray shifts in humans.",
+"authors": "Mobbs D et al.",
+"year": 2007,
+"pmid": "17717184"
+}
+]
+},
+"Ventral tegmental area": {
+"summary": "The ventral tegmental area is a group of nuclei on the floor of the midbrain, medial to the substantia nigra and flanking the interpeduncular fossa, that contains the dopamine neurons of cell group A10. It is not sharply bounded and is defined by its cells rather than by a capsule. The mesh is the Harvard Ascending Arousal Network label, updated on histological grounds; the parabrachial pigmented nucleus from the CIT168 atlas is shown as a separate subregion within it.",
+"why": "The dopamine neurons here supply the nucleus accumbens and prefrontal cortex and are the common target of every addictive drug from nicotine to heroin. Their firing reports whether the world has just turned out better or worse than expected, the reward prediction error at the heart of reinforcement learning, and their dysfunction is implicated in addiction, schizophrenia, depression and apathy.",
+"function": "About six in ten neurons of the ventral tegmental area use dopamine, a third use GABA, and a few use glutamate or more than one transmitter. The dopamine cells project along the medial forebrain bundle to the nucleus accumbens and olfactory tubercle (the mesolimbic pathway), to the prefrontal and cingulate cortex (the mesocortical pathway), and to the amygdala, hippocampus, septum and habenula. Schultz's recordings in monkeys showed that these neurons fire briefly to an unexpected reward, transfer that response to a cue that predicts reward, and pause when a predicted reward fails to arrive, the profile of a prediction-error teaching signal; Tsai and colleagues showed in 2009 that driving them optogenetically in this phasic pattern is enough to condition a place preference. Lammel's work established that the area is a mosaic: neurons projecting to the lateral shell of the accumbens are excited by reward-related inputs, while a separate population projecting to the prefrontal cortex is driven by aversive inputs from the lateral habenula. GABA neurons in the area both inhibit their dopamine neighbours and project to the accumbens, and they are one substrate through which opioids act, since morphine silences them and so releases the dopamine cells. Di Chiara and Imperato showed in 1988 that amphetamine, cocaine, opiates, nicotine and alcohol all raise dopamine in the accumbens, which is the shared pharmacology of addiction. The area also contributes to arousal and to the motivation to work for reward.",
+"lesion": "Focal damage to the ventral tegmental area in humans is uncommon, but paramedian midbrain infarcts from occlusion of the top of the basilar artery or its perforators can involve it together with the third nerve nuclei and the red nucleus, and such patients often show profound apathy, sleepiness and loss of motivation as well as eye-movement palsies. In Parkinson's disease the A10 neurons are lost far less severely than the neighbouring nigral cells, but their partial loss contributes to the apathy, depression and reward insensitivity that patients experience. Excessive dopamine signalling from this region is a leading account of the positive symptoms of schizophrenia, and all effective antipsychotic drugs block dopamine receptors in its target regions; conversely, dopamine agonists given for Parkinson's disease can trigger pathological gambling, compulsive shopping and hypersexuality, apparently by overdriving the mesolimbic circuit. Chronic drug exposure remodels the synapses onto the dopamine neurons, which is thought to underlie the persistence of craving. In animals, lesions of the area produce a syndrome of inattention, loss of exploration and failure to work for reward, and lesions of the mesocortical projection impair working memory.",
+"connections": {
+"inputs": [
+"Habenula",
+"Lateral hypothalamic area",
+"Pedunculopontine nucleus",
+"Laterodorsal tegmental nucleus",
+"Nucleus accumbens",
+"Ventral pallidum",
+"Bed nucleus of the stria terminalis",
+"Medial orbitofrontal cortex",
+"Dorsal raphe nucleus"
+],
+"outputs": [
+"Nucleus accumbens",
+"Olfactory tubercle",
+"Medial orbitofrontal cortex",
+"Rostral anterior cingulate cortex",
+"Basal amygdalar nucleus",
+"Central nucleus",
+"Hippocampus",
+"Septal nuclei",
+"Habenula"
+]
+},
+"facts": [
+"Olds and Milner found in 1954 that rats would press a lever thousands of times an hour to stimulate the medial forebrain bundle, the pathway carrying axons from this region; the finding launched the study of brain reward.",
+"Dopamine neurons here behave like the error term of a reinforcement-learning algorithm, firing to surprise and falling silent when an expected reward is withheld.",
+"Every drug of abuse tested raises dopamine in the nucleus accumbens, whether it acts directly on dopamine terminals like cocaine or indirectly through GABA cells like heroin.",
+"Its dopamine cells are relatively spared in Parkinson's disease compared with the substantia nigra, which is one reason patients keep feeling reward even as movement fails.",
+"Parkinson patients given dopamine agonists occasionally develop compulsive gambling or shopping, a drug effect traced to overstimulation of this circuit."
+],
+"related": [
+"Parabrachial pigmented nucleus",
+"Substantia nigra pars compacta",
+"Nucleus accumbens",
+"Habenula",
+"Olfactory tubercle",
+"Ventral pallidum",
+"Pedunculopontine nucleus",
+"Interpeduncular fossa",
+"Medial orbitofrontal cortex"
+],
+"refs": [
+{
+"title": "Ventral tegmental area: cellular heterogeneity, connectivity and behaviour.",
+"authors": "Morales M, Margolis EB.",
+"year": 2017,
+"pmid": "28053327"
+},
+{
+"title": "Phasic firing in dopaminergic neurons is sufficient for behavioral conditioning.",
+"authors": "Tsai HC et al.",
+"year": 2009,
+"pmid": "19389999"
+},
+{
+"title": "Input-specific control of reward and aversion in the ventral tegmental area.",
+"authors": "Lammel S et al.",
+"year": 2012,
+"pmid": "23064228"
+},
+{
+"title": "Drugs abused by humans preferentially increase synaptic dopamine concentrations in the mesolimbic system of freely moving rats.",
+"authors": "Di Chiara G, Imperato A.",
+"year": 1988,
+"pmid": "2899326"
+},
+{
+"title": "Dopamine neuron systems in the brain: an update.",
+"authors": "Björklund A, Dunnett SB.",
+"year": 2007,
+"pmid": "17408759"
+}
+]
+},
+"Parabrachial pigmented nucleus": {
+"summary": "The parabrachial pigmented nucleus is the largest subdivision of the ventral tegmental area, a lateral, dorsally placed sheet of pigmented dopamine neurons that lies along the medial edge of the substantia nigra and the superior cerebellar peduncle's decussating fibres. The mesh is the CIT168 atlas label, which splits the human ventral tegmental region into this nucleus and a smaller medial remainder.",
+"why": "Most of the dopamine that reaches the prefrontal cortex and amygdala comes from the neurons of this nucleus, so it carries the mesocortical signal that shapes working memory, motivation and the emotional weighting of experience. Recognising it on modern MRI atlases lets researchers ask whether the lateral and medial parts of the ventral tegmental area behave differently in addiction, apathy and psychosis.",
+"function": "Halliday and Törk mapped the human ventral midbrain in 1986 and showed that the parabrachial pigmented nucleus holds the largest share of A10 dopamine cells, so named because they contain neuromelanin, the dark pigment that also colours the substantia nigra. Its neurons are continuous with the dorsal tier of the pars compacta and share that tier's biochemistry: they express calbindin, lack the potassium channels that make ventral-tier nigral cells vulnerable, and send long axons to the prefrontal cortex, the anterior cingulate, the basolateral amygdala, the hippocampus and the lateral shell of the nucleus accumbens. In rodents the same lateral part of the ventral tegmental area is where Lammel and colleagues found reward-encoding neurons projecting to the accumbens shell and aversion-encoding neurons projecting to the prefrontal cortex, and Ikemoto's review of the dopamine reward circuitry places the lateral projections to the accumbens and olfactory tubercle here. Its dopamine neurons receive inputs from the lateral habenula through the rostromedial tegmental nucleus, from the pedunculopontine and laterodorsal tegmental nuclei, from the lateral hypothalamus and from the prefrontal cortex, and their firing conveys prediction error, salience and the value of effort. Whether the human nucleus keeps exactly the same wiring as the rodent lateral ventral tegmental area is not settled, and imaging atlases such as CIT168 were built partly to make this question testable in living people.",
+"lesion": "The nucleus is too small and too deep to be damaged in isolation by disease, so its pathology is inferred from the fate of the ventral tegmental area as a whole. In Parkinson's disease the A10 cells here survive far better than those of the ventral nigra, which fits their calbindin-rich, dorsal-tier profile, but a partial loss of 40 to 60 percent has been reported and is thought to contribute to apathy, fatigue and depression. In schizophrenia, the hypothesis of excessive mesolimbic and deficient mesocortical dopamine implicates exactly the populations that originate here; positron emission tomography shows raised dopamine synthesis capacity in the midbrain and striatum of patients. Paramedian midbrain strokes that involve the ventral tegmental region produce apathy, sleepiness and impaired motivation. Because the nucleus lies beside the decussation of the superior cerebellar peduncle, lesions in the area are frequently accompanied by tremor and ataxia. Deep brain stimulation has not targeted the nucleus, but it lies within the field of the medial forebrain bundle stimulation that has been tested for treatment-resistant depression, and the antidepressant effect, if real, is presumed to run through its dopamine cells.",
+"connections": {
+"inputs": [
+"Habenula",
+"Lateral hypothalamic area",
+"Pedunculopontine nucleus",
+"Laterodorsal tegmental nucleus",
+"Nucleus accumbens",
+"Medial orbitofrontal cortex",
+"Central nucleus"
+],
+"outputs": [
+"Nucleus accumbens",
+"Medial orbitofrontal cortex",
+"Rostral anterior cingulate cortex",
+"Basal amygdalar nucleus",
+"Lateral nucleus",
+"Hippocampus",
+"Olfactory tubercle"
+]
+},
+"facts": [
+"Its name comes from its position beside the brachium conjunctivum, the old name for the superior cerebellar peduncle, and from the neuromelanin pigment in its neurons.",
+"It holds the largest share of the A10 dopamine neurons in the human midbrain and supplies most of the dopamine reaching the prefrontal cortex.",
+"Its cells are calbindin-rich like the dorsal tier of the nigra, which is thought to protect them in Parkinson's disease.",
+"The CIT168 atlas that defines this mesh was built from 168 Human Connectome Project subjects; in it the nucleus is drawn as a thin band lateral to a much smaller medial ventral tegmental core.",
+"Neuromelanin-sensitive MRI can now image pigmented midbrain dopamine cells in living people, and signal in the ventral tegmental region has been linked to psychosis risk."
+],
+"related": [
+"Ventral tegmental area",
+"Substantia nigra pars compacta",
+"Nucleus accumbens",
+"Habenula",
+"Medial orbitofrontal cortex",
+"Superior cerebellar peduncle",
+"Interpeduncular fossa",
+"Red nucleus"
+],
+"refs": [
+{
+"title": "Comparative anatomy of the ventromedial mesencephalic tegmentum in the rat, cat, monkey and human.",
+"authors": "Halliday GM, Törk I.",
+"year": 1986,
+"pmid": "3782510"
+},
+{
+"title": "A high-resolution probabilistic in vivo atlas of human subcortical brain nuclei.",
+"authors": "Pauli WM et al.",
+"year": 2018,
+"pmid": "29664465"
+},
+{
+"title": "Dopamine reward circuitry: two projection systems from the ventral midbrain to the nucleus accumbens-olfactory tubercle complex.",
+"authors": "Ikemoto S.",
+"year": 2007,
+"pmid": "17574681"
+},
+{
+"title": "Input-specific control of reward and aversion in the ventral tegmental area.",
+"authors": "Lammel S et al.",
+"year": 2012,
+"pmid": "23064228"
+},
+{
+"title": "Functional neuroanatomical review of the ventral tegmental area.",
+"authors": "Trutti AC et al.",
+"year": 2019,
+"pmid": "30710678"
+}
+]
+},
+"Locus coeruleus": {
+"summary": "The locus coeruleus is a slender column of pigmented neurons in the upper pons, tucked beneath the floor of the fourth ventricle at the lateral edge of the periaqueductal grey. It is the brain's main source of noradrenaline, sending axons to the entire cerebral cortex, the hippocampus, the thalamus, the cerebellum and the spinal cord. The mesh is the Harvard Ascending Arousal Network label; the real nucleus is about 15 mm long and less than 3 mm wide.",
+"why": "A few tens of thousands of neurons here set the brain's level of arousal, sharpen attention and flag what is worth remembering. They are among the first cells to accumulate tau in Alzheimer's disease and alpha-synuclein in Parkinson's disease, decades before diagnosis, and the drugs used for opioid withdrawal, attention deficit disorder and narcolepsy all act on this system.",
+"function": "Locus coeruleus neurons fire slowly and steadily during waking, fall almost silent in slow-wave sleep, and stop entirely in REM sleep. Superimposed on this tone are brief bursts triggered by anything novel, salient or threatening, and Aston-Jones and Cohen's adaptive gain theory proposes that tonic firing sets how broadly attention is spread while phasic bursts sharpen responses to the task at hand. Each neuron branches so widely that a single cell may supply several cortical areas, and noradrenaline released from these axons increases the signal-to-noise ratio of cortical neurons, promotes synaptic plasticity in the hippocampus and prefrontal cortex, and, through beta receptors in the amygdala, strengthens memories laid down in emotional moments. Carter and colleagues showed in 2010 that optogenetic activation of the nucleus wakes sleeping mice within seconds and that silencing it lengthens sleep. The nucleus receives inputs from the prefrontal cortex, the central amygdala, the hypothalamus, the periaqueductal grey and the nucleus of the solitary tract, so that stress, pain, blood-pressure changes and cognitive demands all raise its activity; corticotropin-releasing hormone from the amygdala is a potent driver. Descending projections to the spinal cord dampen pain transmission, and the coeruleus also regulates cerebral blood flow and the clearance of waste through the glymphatic system.",
+"lesion": "The locus coeruleus is affected earlier and more severely than almost any other nucleus in the common neurodegenerative diseases. Braak's staging finds abnormal tau in its neurons in young adults, long before the entorhinal cortex is involved, and Zarow's autopsy series showed greater neuronal loss here than in the nucleus basalis or the substantia nigra in both Alzheimer's and Parkinson's disease. Loss of its noradrenergic supply is thought to contribute to the attentional and sleep problems of these disorders and possibly to accelerate the underlying pathology, since noradrenaline is anti-inflammatory and supports amyloid clearance. In Parkinson's disease alpha-synuclein reaches the coeruleus in Braak stage 2, and the resulting noradrenaline deficit contributes to REM sleep behaviour disorder, depression, orthostatic hypotension and cognitive slowing. Neuromelanin-sensitive MRI now allows the nucleus to be measured in living patients, and reduced signal tracks these diseases. Pharmacologically, the alpha-2 agonists clonidine and dexmedetomidine silence the nucleus, which is why clonidine relieves the noradrenergic storm of opioid withdrawal and dexmedetomidine produces a sleep-like sedation; atomoxetine and other noradrenaline reuptake blockers treat attention deficit disorder by prolonging its signal, and vagus nerve stimulation for epilepsy and depression appears to work partly by activating it. Focal pontine lesions that destroy it produce sleep disturbance and impaired attention but rarely a distinctive syndrome, because the rest of the brainstem arousal system compensates.",
+"connections": {
+"inputs": [
+"Central nucleus",
+"Paraventricular hypothalamic nucleus",
+"Lateral hypothalamic area",
+"Periaqueductal grey",
+"Medial orbitofrontal cortex",
+"Rostral anterior cingulate cortex",
+"Medullary tegmentum",
+"Dorsal raphe nucleus"
+],
+"outputs": [
+"Thalamus",
+"Hippocampus",
+"Amygdaloid body",
+"Cerebellum",
+"Frontal lobe",
+"Parietal lobe",
+"Temporal lobe",
+"Occipital lobe",
+"Hypothalamus",
+"Spinal cord (cervical, schematic)"
+]
+},
+"facts": [
+"The name means blue spot: the neuromelanin in its neurons tints the floor of the fourth ventricle so that the nucleus is visible to the naked eye at autopsy.",
+"Estimates of its size range from about 20,000 to 50,000 neurons in each nucleus, yet their axons reach virtually every part of the brain and cord.",
+"It falls silent during REM sleep, which is one reason dreams are so easily forgotten: the noradrenaline that stamps memories in is absent.",
+"Tau pathology appears in the locus coeruleus of some people in their twenties, which Braak argued is where Alzheimer's disease begins.",
+"The pupil dilates in step with its bursts, so pupil size is used as a window on locus coeruleus activity in humans."
+],
+"related": [
+"Pons",
+"Pontine tegmentum",
+"Dorsal raphe nucleus",
+"Periaqueductal grey",
+"Parabrachial complex",
+"Laterodorsal tegmental nucleus",
+"Fourth ventricle",
+"Central nucleus",
+"Nucleus basalis of Meynert"
+],
+"refs": [
+{
+"title": "An integrative theory of locus coeruleus-norepinephrine function: adaptive gain and optimal performance.",
+"authors": "Aston-Jones G, Cohen JD.",
+"year": 2005,
+"pmid": "16022602"
+},
+{
+"title": "Tuning arousal with optogenetic modulation of locus coeruleus neurons.",
+"authors": "Carter ME et al.",
+"year": 2010,
+"pmid": "21037585"
+},
+{
+"title": "Stages of the pathologic process in Alzheimer disease: age categories from 1 to 100 years.",
+"authors": "Braak H et al.",
+"year": 2011,
+"pmid": "22002422"
+},
+{
+"title": "Neuronal loss is greater in the locus coeruleus than nucleus basalis and substantia nigra in Alzheimer and Parkinson diseases.",
+"authors": "Zarow C et al.",
+"year": 2003,
+"pmid": "12633144"
+},
+{
+"title": "Locus coeruleus: a new look at the blue spot.",
+"authors": "Poe GR et al.",
+"year": 2020,
+"pmid": "32943779"
+}
+]
+},
+"Parabrachial complex": {
+"summary": "The parabrachial complex is a cluster of nuclei wrapped around the superior cerebellar peduncle in the upper pons, at the junction of pons and midbrain. It has a lateral division, a medial division and, tucked ventrally, the Kölliker-Fuse nucleus. The mesh is the Harvard Ascending Arousal Network label, which treats the three together as one structure.",
+"why": "Almost everything the body reports to the brain about its internal state passes through here on its way to the amygdala, hypothalamus and cortex: taste, nausea, pain, itch, heat, hunger, blood gases and inflammation. It contains the alarm neurons that stop eating when an animal is sick or in danger, it switches breathing between inspiration and expiration, and it is one of the pontine nodes whose destruction causes coma.",
+"function": "The complex receives the ascending output of the nucleus of the solitary tract, which brings taste and visceral signals from the seventh, ninth and tenth cranial nerves, and of lamina I of the spinal and trigeminal dorsal horn, which brings pain, temperature and itch. Fulwiler and Saper's subnuclear mapping showed that different parabrachial cell groups send this information to the central amygdala, the bed nucleus of the stria terminalis, the lateral and paraventricular hypothalamus, the intralaminar and gustatory thalamus, and the insular cortex. Within the lateral division, neurons expressing calcitonin gene-related peptide act as a general alarm: Carter and colleagues showed in 2013 that activating them suppresses appetite and that they mediate the anorexia of illness, and Palmiter's review argues that the same cells encode threat from many sources, from lithium-induced nausea to pain and fear conditioning. The Kölliker-Fuse nucleus and neighbouring cells project to the medullary respiratory groups and the phrenic motor neurons and control the timing of the switch from inspiration to expiration; they also drive breathing in response to carbon dioxide. Glutamatergic parabrachial neurons are a major source of forebrain arousal: Fuller and colleagues found in 2011 that lesions here produce coma in rats, and Kaur showed that these neurons wake an animal when carbon dioxide rises, the mechanism that ends an apnoea. In rodents the complex is also the second relay of the taste pathway, although in primates most taste fibres go directly from the solitary nucleus to the thalamus.",
+"lesion": "The parabrachial region is destroyed in the pontine tegmental lesions, from basilar artery branch occlusion, haemorrhage or central pontine myelinolysis, that produce coma or persisting unresponsiveness, and the human arousal network atlas from which this mesh derives was built from such cases. Lesions of the Kölliker-Fuse region in animals produce apneusis, a pattern of prolonged inspiratory holds, and similar breathing patterns are seen in humans with upper pontine damage. Neuropathological studies report loss of Kölliker-Fuse and parabrachial neurons in multiple system atrophy and Parkinson's disease, which may contribute to the breathing and sleep-apnoea problems of those diseases, and the region is implicated in the failure of arousal from apnoea that is thought to underlie sudden death in epilepsy and some cases of sudden infant death. Overactivity of the parabrachial alarm neurons is proposed to account for the loss of appetite that accompanies cancer, chronic inflammation and severe illness. Because the complex sits beside the superior cerebellar peduncle and the locus coeruleus, clinical lesions here typically add ataxia, tremor and disrupted sleep to the picture.",
+"connections": {
+"inputs": [
+"Medullary tegmentum",
+"Spinal cord (cervical, schematic)",
+"Periaqueductal grey",
+"Central nucleus",
+"Bed nucleus of the stria terminalis",
+"Lateral hypothalamic area",
+"Insula",
+"Locus coeruleus"
+],
+"outputs": [
+"Central nucleus",
+"Bed nucleus of the stria terminalis",
+"Lateral hypothalamic area",
+"Paraventricular hypothalamic nucleus",
+"Ventral posteromedial thalamic nucleus",
+"Insula",
+"Medullary tegmentum",
+"Basal forebrain"
+]
+},
+"facts": [
+"The complex is named for its position beside the brachium conjunctivum, the superior cerebellar peduncle, which it surrounds like a cuff.",
+"A single population of parabrachial neurons, marked by calcitonin gene-related peptide, is activated by nausea, pain, heat, hypercapnia and fear; silencing them lets a sick animal keep eating.",
+"Lesions of this region in the rat abolish waking, whereas lesions of the more famous cholinergic and monoamine nuclei do not, which forced a rethink of the ascending arousal system in 2011.",
+"The Kölliker-Fuse nucleus, named after two nineteenth-century Swiss anatomists, decides when each breath in should end.",
+"In rodents the parabrachial nucleus is the second station of the taste pathway, but primates route taste from the solitary nucleus directly to the thalamus."
+],
+"related": [
+"Pons",
+"Pontine tegmentum",
+"Locus coeruleus",
+"Superior cerebellar peduncle",
+"Central nucleus",
+"Bed nucleus of the stria terminalis",
+"Lateral hypothalamic area",
+"Medullary tegmentum",
+"Insula"
+],
+"refs": [
+{
+"title": "Subnuclear organization of the efferent connections of the parabrachial nucleus in the rat.",
+"authors": "Fulwiler CE, Saper CB.",
+"year": 1984,
+"pmid": "6478256"
+},
+{
+"title": "Genetic identification of a neural circuit that suppresses appetite.",
+"authors": "Carter ME et al.",
+"year": 2013,
+"pmid": "24121436"
+},
+{
+"title": "The Parabrachial Nucleus: CGRP Neurons Function as a General Alarm.",
+"authors": "Palmiter RD.",
+"year": 2018,
+"pmid": "29703377"
+},
+{
+"title": "Reassessment of the structural basis of the ascending arousal system.",
+"authors": "Fuller PM et al.",
+"year": 2011,
+"pmid": "21280045"
+},
+{
+"title": "Glutamatergic signaling from the parabrachial nucleus plays a critical role in hypercapnic arousal.",
+"authors": "Kaur S et al.",
+"year": 2013,
+"pmid": "23637157"
+}
+]
+},
+"Pontine reticular formation (oral part)": {
+"summary": "The oral part of the pontine reticular formation is the rostral half of the large-celled reticular core of the pons, lying in the tegmentum between the medial lemniscus below and the fourth ventricle above, medial to the locus coeruleus and parabrachial nuclei. It continues caudally as the caudal pontine reticular nucleus and rostrally as the mesencephalic reticular formation. The mesh is the Harvard Ascending Arousal Network label.",
+"why": "This is the tissue that generates REM sleep, the state in which we dream with our muscles paralysed, and it is a core relay of the arousal system that keeps the cortex awake. Injecting a cholinergic drug here throws a cat into REM within minutes, degeneration here is linked to the violent dream enactment of REM sleep behaviour disorder that foreshadows Parkinson's disease, and its reticulospinal neurons set the tone of the trunk and limb muscles.",
+"function": "The giant and medium-sized neurons of the pontine reticular formation give rise to the medial reticulospinal tract, which descends uncrossed to facilitate extensor motor neurons and antigravity posture and to trigger startle and orienting movements of the trunk; the caudal continuation of this region also contains the paramedian pontine reticular formation, the burst generator for horizontal saccades. Ascending axons reach the intralaminar thalamus, the hypothalamus and the basal forebrain and form part of the pathway by which the brainstem desynchronises the cortex. The region is best known, however, for REM sleep. Jouvet's work in cats in the 1960s showed that the pons alone is enough to produce the periodic state of cortical activation with muscle atonia, and Baghdoyan and colleagues showed that microinjecting the cholinergic agonist carbachol into the oral pontine reticular formation rapidly induces long-lasting REM sleep. Acetylcholine from the pedunculopontine and laterodorsal tegmental nuclei excites these reticular cells, which in turn drive the glutamatergic neurons of the sublaterodorsal region that relay to medullary and spinal inhibitory interneurons and switch off the motor neurons; Lu and colleagues described a mutually inhibitory flip-flop between REM-on cells in this area and REM-off cells in the ventrolateral periaqueductal grey and lateral pontine tegmentum that keeps the state stable. The same pontine neurons generate the ponto-geniculo-occipital waves that accompany rapid eye movements, and their descending atonia pathway is what keeps a dreamer from acting out the dream.",
+"lesion": "The classic experiment is the lesion made by Jouvet and later by Sastre in cats just dorsal to this region, which abolished atonia without abolishing REM sleep, so that the sleeping animals stood, stalked and attacked invisible prey. The human counterpart is REM sleep behaviour disorder, described by Schenck and colleagues in 1986, in which patients punch, kick and shout while dreaming; it is now recognised as a very early manifestation of the synucleinopathies, with most patients developing Parkinson's disease, dementia with Lewy bodies or multiple system atrophy within a decade or two, and the pontine tegmentum shows alpha-synuclein pathology at Braak stage 2. Pontine strokes, tumours and demyelinating plaques that involve the reticular formation can produce the same disorder acutely. Larger bilateral tegmental lesions in the upper pons abolish REM sleep altogether and, if they also involve the parabrachial and coeruleus region, cause coma. Damage to the paramedian pontine reticular formation, just caudal to this mesh, produces a palsy of horizontal gaze toward the side of the lesion. Narcolepsy, in which REM sleep intrudes into waking as cataplexy and sleep paralysis, arises not here but from loss of the hypothalamic orexin neurons that normally restrain this pontine machinery.",
+"connections": {
+"inputs": [
+"Pedunculopontine nucleus",
+"Laterodorsal tegmental nucleus",
+"Lateral hypothalamic area",
+"Periaqueductal grey",
+"Mesencephalic reticular formation",
+"Superior colliculus",
+"Frontal Eye Fields",
+"Vestibular nuclei"
+],
+"outputs": [
+"Reticulospinal tract",
+"Medullary tegmentum",
+"Centromedian thalamic nucleus",
+"Basal forebrain",
+"Nucleus of abducens nerve",
+"Lateral geniculate body",
+"Spinal cord (cervical, schematic)"
+]
+},
+"facts": [
+"Jouvet called REM sleep paradoxical sleep because the brain is as active as in waking while the muscles are more relaxed than in any other state; the pons is where the paradox is made.",
+"A drop of carbachol, a drug that mimics acetylcholine, injected here sends a cat into REM sleep within minutes and keeps it there for hours.",
+"Cats with a small lesion above this region act out their dreams, stalking and pouncing while fast asleep; the same phenomenon in humans is REM sleep behaviour disorder.",
+"Most people with REM sleep behaviour disorder go on to develop Parkinson's disease or a related synucleinopathy, making it one of the strongest known predictors of neurodegeneration.",
+"The medial reticulospinal tract from these neurons is the main brainstem pathway for extensor tone, and its unopposed action after midbrain damage produces the rigid extended posture of decerebration."
+],
+"related": [
+"Pons",
+"Pontine tegmentum",
+"Mesencephalic reticular formation",
+"Pedunculopontine nucleus",
+"Laterodorsal tegmental nucleus",
+"Locus coeruleus",
+"Reticulospinal tract",
+"Nucleus of abducens nerve",
+"Periaqueductal grey"
+],
+"refs": [
+{
+"title": "Site-specific enhancement and suppression of desynchronized sleep signs following cholinergic stimulation of three brainstem regions.",
+"authors": "Baghdoyan HA et al.",
+"year": 1984,
+"pmid": "6466986"
+},
+{
+"title": "A putative flip-flop switch for control of REM sleep.",
+"authors": "Lu J et al.",
+"year": 2006,
+"pmid": "16688184"
+},
+{
+"title": "The rat ponto-medullary network responsible for paradoxical sleep onset and maintenance: a combined microinjection and functional neuroanatomical study.",
+"authors": "Boissard R et al.",
+"year": 2002,
+"pmid": "12453060"
+},
+{
+"title": "Chronic behavioral disorders of human REM sleep: a new category of parasomnia.",
+"authors": "Schenck CH et al.",
+"year": 1986,
+"pmid": "3505730"
+},
+{
+"title": "The brainstem control of saccadic eye movements.",
+"authors": "Sparks DL.",
+"year": 2002,
+"pmid": "12461552"
+}
+]
+},
+"Cerebellar lobule VIIIa": {
+"summary": "Lobule VIIIa is the upper half of lobule VIII of the cerebellar hemisphere, the biventral lobule of older nomenclature, lying on the underside of the cerebellum behind and below the horizontal fissure. In the SUIT atlas that supplies this mesh, lobule VIII is divided into VIIIa and VIIIb, and this hemispheric part is shown separately from the vermal part.",
+"why": "Lobule VIII holds the cerebellum's second body map. When you move a hand or foot, activity appears not only in the anterior lobe but also here, so lesions of this lobule contribute to limb ataxia and to the loss of fine motor timing, and its swelling or tumour can compress the fourth ventricle from below.",
+"function": "Functional imaging by Grodd and colleagues in 2001 confirmed what electrophysiology in animals had suggested: the cerebellum contains two somatotopic maps, one in lobules IV to VI of the anterior lobe and an inverted second map in lobule VIII, with the foot, hand and face represented in separate patches. Lobule VIIIa receives mossy fibres from the pontine nuclei that carry copies of motor commands from the motor and premotor cortex, from the spinocerebellar tracts that report the state of the limbs, and climbing fibres from the inferior olive that signal errors. Its Purkinje cells project to the interposed and dentate nuclei, which return the processed signal through the thalamus to the motor cortex and through the red nucleus to the spinal cord. Stoodley and Schmahmann's meta-analysis and King's multi-domain task battery found that lobule VIII is engaged chiefly by movement and by tasks with a motor component such as finger tapping and speech articulation, whereas the neighbouring lobules VI, VII and Crus I and II handle cognitive and linguistic tasks; resting-state connectivity mapping by Buckner shows lobule VIII coupled to the somatomotor cortex. It also shows activity during motor imagery and during tasks that require precise timing, in keeping with the cerebellar role in predicting the sensory consequences of movement.",
+"lesion": "Infarction in the territory of the posterior inferior cerebellar artery involves the inferior surface of the cerebellum, including lobule VIII, and produces limb ataxia, dysmetria and intention tremor on the same side, often with vertigo and vomiting if the vermis and flocculonodular region are involved as well. Because the lobule lies on the underside of the cerebellum, swelling after such an infarct or a haemorrhage can compress the fourth ventricle and medulla and demands close observation. Focal lesion mapping in patients with cerebellar strokes and tumours links lobule VIII damage to impaired hand coordination and gait adaptation. The lobule is a common site of paediatric cerebellar tumours arising in the hemisphere, and it is affected in the hemispheric degeneration of spinocerebellar ataxias and in paraneoplastic cerebellar degeneration. Alcoholic cerebellar degeneration spares it relatively, concentrating instead on the anterior vermis. Isolated lesions here produce little cognitive change, consistent with its motor role.",
+"connections": {
+"inputs": [
+"Middle cerebellar peduncle",
+"Inferior cerebellar peduncle",
+"Inferior olivary nucleus",
+"Basilar pons",
+"Spinal cord (cervical, schematic)"
+],
+"outputs": [
+"Interposed nucleus",
+"Dentate nucleus",
+"Fastigial nucleus"
+]
+},
+"facts": [
+"The cerebellum contains two body maps; lobule VIII holds the second, inverted one, so the foot lies closer to the cerebellar midline than the face.",
+"The old name biventral lobule described its appearance as two bellies of tissue on the underside of the cerebellum.",
+"Finger tapping in an MRI scanner lights up lobule VIII on the same side as the hand, because cerebellar output crosses twice on its way to the muscles.",
+"The SUIT atlas that defines this mesh was built by aligning 20 brains' cerebella separately from the cortex, which improves the match of small lobules across people.",
+"Lobule VIII is supplied by the posterior inferior cerebellar artery, and its swelling after stroke can squeeze the fourth ventricle shut."
+],
+"related": [
+"Cerebellar lobule VIIIb",
+"Cerebellar vermis VIIIa",
+"Cerebellar vermis VIIIb",
+"Cerebellar lobule VIIb",
+"Cerebellar lobule IX",
+"Cerebellar lobules",
+"Dentate nucleus",
+"Interposed nucleus",
+"Posterior inferior cerebellar artery"
+],
+"refs": [
+{
+"title": "Sensorimotor mapping of the human cerebellum: fMRI evidence of somatotopic organization.",
+"authors": "Grodd W et al.",
+"year": 2001,
+"pmid": "11346886"
+},
+{
+"title": "A probabilistic MR atlas of the human cerebellum.",
+"authors": "Diedrichsen J et al.",
+"year": 2009,
+"pmid": "19457380"
+},
+{
+"title": "Functional topography in the human cerebellum: a meta-analysis of neuroimaging studies.",
+"authors": "Stoodley CJ, Schmahmann JD.",
+"year": 2009,
+"pmid": "18835452"
+},
+{
+"title": "Functional boundaries in the human cerebellum revealed by a multi-domain task battery.",
+"authors": "King M et al.",
+"year": 2019,
+"pmid": "31285616"
+},
+{
+"title": "The organization of the human cerebellum estimated by intrinsic functional connectivity.",
+"authors": "Buckner RL et al.",
+"year": 2011,
+"pmid": "21795627"
+}
+]
+},
+"Cerebellar vermis VIIIb": {
+"summary": "Vermis VIIIb is the lower part of lobule VIII of the cerebellar midline, corresponding to the pyramis of the older nomenclature, a wedge-shaped lobule on the inferior surface of the vermis between the tuber above and the uvula below. The mesh is the SUIT atlas label for the vermal portion of lobule VIIIb.",
+"why": "The inferior vermis is the part of the cerebellum that keeps the trunk upright and the gait steady. Damage here produces the wide-based, lurching walk of cerebellar ataxia with relatively spared limb coordination, and the vermis is where alcohol, medulloblastoma and developmental malformations do their characteristic damage.",
+"function": "The vermis is the cerebellum's midline strip, and its Purkinje cells project to the fastigial nucleus and directly to the vestibular nuclei, from which the vestibulospinal and reticulospinal tracts control the axial and proximal muscles. Lobule VIII of the vermis receives spinocerebellar input reporting the position of the trunk and legs, vestibular input, and pontine mossy fibres carrying cortical motor commands, and it houses part of the second somatotopic map with the legs and trunk represented near the midline. Morton and Bastian showed that the vermis and fastigial nucleus are essential for balance, for scaling the anticipatory postural adjustments that precede a step, and for adapting gait to a moving surface, whereas the hemispheres handle limb accuracy. Stoodley and Schmahmann's meta-analysis associates the posterior vermis with emotional and affective processing, and the vermis is one of the regions whose abnormality is most consistently reported in imaging of autism and schizophrenia, although the functional meaning of that finding is still debated. The lobule also contributes to the coordination of eye and head movement through its fastigial output.",
+"lesion": "Lesions of the inferior vermis cause truncal and gait ataxia: patients sway when standing with the feet together, walk with a wide base and irregular steps, and may be unable to sit unsupported, while finger-to-nose testing in the lying position can be nearly normal. Ilg and colleagues showed that focal vermal lesions impair balance and gait adaptation specifically. Medulloblastoma, the commonest malignant brain tumour of childhood, typically arises in the vermis and presents with early-morning headache and vomiting from hydrocephalus followed by unsteady gait; surgery to remove it can produce the posterior fossa syndrome of mutism, irritability and ataxia. Chronic alcohol misuse destroys Purkinje cells preferentially in the anterior and superior vermis, giving a permanent stance and gait ataxia, and the pyramis and uvula are involved in more severe cases. The vermis is absent or malformed in Dandy-Walker malformation and Joubert syndrome, and it is affected early in several spinocerebellar ataxias and in paraneoplastic degeneration. Schmahmann and Sherman noted that vermal lesions produce more emotional change than hemispheric ones, contributing the affective component of the cerebellar cognitive affective syndrome.",
+"connections": {
+"inputs": [
+"Vestibular nuclei",
+"Inferior cerebellar peduncle",
+"Middle cerebellar peduncle",
+"Inferior olivary nucleus",
+"Spinal cord (cervical, schematic)"
+],
+"outputs": [
+"Fastigial nucleus",
+"Vestibular nuclei"
+]
+},
+"facts": [
+"The vermis is named for its worm-like appearance, and the old name pyramis for this lobule describes its wedge shape on the underside of the cerebellum.",
+"A patient with a vermal lesion may score normally on finger-to-nose testing lying down and yet be unable to stand, because the vermis governs the trunk rather than the limbs.",
+"Medulloblastoma, the commonest malignant brain tumour of childhood, usually grows from the vermis into the fourth ventricle.",
+"Alcohol destroys Purkinje cells of the vermis selectively, which is why heavy drinkers develop a lasting stagger long before their arms become clumsy.",
+"Imaging studies report a smaller posterior vermis in autism more consistently than any other cerebellar finding, though its meaning is still argued over."
+],
+"related": [
+"Cerebellar vermis VIIIa",
+"Cerebellar vermis IX",
+"Cerebellar vermis VIIb",
+"Cerebellar vermis",
+"Cerebellar lobule VIIIb",
+"Fastigial nucleus",
+"Vestibular nuclei",
+"Cerebellar vermis fibres",
+"Fourth ventricle"
+],
+"refs": [
+{
+"title": "Cerebellar control of balance and locomotion.",
+"authors": "Morton SM, Bastian AJ.",
+"year": 2004,
+"pmid": "15155063"
+},
+{
+"title": "The influence of focal cerebellar lesions on the control and adaptation of gait.",
+"authors": "Ilg W et al.",
+"year": 2008,
+"pmid": "18835866"
+},
+{
+"title": "Functional topography in the human cerebellum: a meta-analysis of neuroimaging studies.",
+"authors": "Stoodley CJ, Schmahmann JD.",
+"year": 2009,
+"pmid": "18835452"
+},
+{
+"title": "The cerebellar cognitive affective syndrome.",
+"authors": "Schmahmann JD, Sherman JC.",
+"year": 1998,
+"pmid": "9577385"
+},
+{
+"title": "A probabilistic MR atlas of the human cerebellum.",
+"authors": "Diedrichsen J et al.",
+"year": 2009,
+"pmid": "19457380"
+}
+]
+},
+"Fastigial nucleus": {
+"summary": "The fastigial nucleus is the most medial of the deep cerebellar nuclei, a small grey mass in the white matter of the vermis just above the roof of the fourth ventricle, close to the midline. It receives the output of the vermis and sends it to the vestibular nuclei and reticular formation of both sides. The mesh is the SUIT atlas label, drawn at 2 mm resolution.",
+"why": "This is the cerebellum's output station for balance, posture and gaze. Its neurons keep the body upright, steer walking, and ensure that a saccade lands exactly on its target; lesions here make patients fall and their eyes overshoot. Recent work shows its output modules also reach the brain's arousal, autonomic and emotional circuits.",
+"function": "Purkinje cells of the vermis inhibit the fastigial nucleus, and its neurons in turn send excitatory axons through the inferior cerebellar peduncle and the crossed hook bundle to the vestibular nuclei and the pontine and medullary reticular formation, from which the vestibulospinal and reticulospinal tracts control the axial muscles. Through this route the rostral fastigial nucleus scales anticipatory postural adjustments, adapts gait, and keeps the trunk steady over the legs. The caudal fastigial nucleus is the cerebellum's oculomotor region: Fuchs, Robinson and Straube showed that its neurons burst before contraversive saccades and at the end of ipsiversive ones, adding a braking signal that makes saccades accurate, and that it also drives smooth pursuit and vergence. Fujita, Kodama and du Lac's 2020 analysis of the mouse nucleus found at least five output modules with distinct cell types and targets, reaching not only the vestibular and reticular nuclei but the parabrachial complex, the periaqueductal grey, the hypothalamus, the ventral tegmental area and the thalamus, providing an anatomical basis for the cerebellum's reported roles in autonomic regulation, arousal and emotion. Stimulation of the nucleus also raises blood pressure and cerebral blood flow, the fastigial pressor response, and its projections to the thalamus and superior colliculus contribute to orienting.",
+"lesion": "Robinson, Straube and Fuchs showed in 1993 that inactivating the caudal fastigial nucleus with muscimol makes saccades toward the same side overshoot and saccades toward the opposite side fall short, and patients with midline cerebellar lesions show the same saccadic dysmetria along with impaired pursuit. Bilateral fastigial damage in monkeys and humans produces severe truncal and gait ataxia with a tendency to fall backward, while limb coordination is relatively preserved. The nucleus lies in the path of surgeons removing midline tumours such as medulloblastoma, and damage to it, to the vermis and to the superior cerebellar peduncles is implicated in the cerebellar mutism syndrome that follows some of these operations, in which a child stops speaking for weeks and shows emotional lability and hypotonia. Haemorrhage or infarction of the vermis that involves the fastigial region causes vertigo, vomiting, nystagmus and inability to stand. Its autonomic projections mean that fastigial lesions in animals blunt the cardiovascular responses to posture and exercise, but this has been difficult to demonstrate in patients.",
+"connections": {
+"inputs": [
+"Cerebellar vermis",
+"Cerebellar vermis VIIIb",
+"Cerebellar vermis IX",
+"Cerebellar vermis X",
+"Vestibular nuclei",
+"Inferior olivary nucleus"
+],
+"outputs": [
+"Vestibular nuclei",
+"Medullary tegmentum",
+"Pontine reticular formation (oral part)",
+"Inferior cerebellar peduncle",
+"Ventral lateral thalamic nucleus",
+"Superior colliculus",
+"Parabrachial complex"
+]
+},
+"facts": [
+"Its name comes from fastigium, the ridge of a roof, because it sits in the peak of the tent-shaped roof of the fourth ventricle.",
+"Its axons leave the cerebellum by the inferior peduncle and by the crossed hook bundle of Russell, which loops around the superior peduncle to reach the opposite side.",
+"Silencing one caudal fastigial nucleus makes eye movements toward that side overshoot and those toward the other side fall short.",
+"Stimulating the nucleus raises blood pressure and cerebral blood flow, a response discovered in the 1970s and still called the fastigial pressor response.",
+"The mouse fastigial nucleus contains at least five separate output modules, including ones that reach the arousal and autonomic centres of the brainstem and the hypothalamus."
+],
+"related": [
+"Deep cerebellar nuclei",
+"Interposed nucleus",
+"Dentate nucleus",
+"Cerebellar vermis",
+"Cerebellar vermis VIIIb",
+"Vestibular nuclei",
+"Inferior cerebellar peduncle",
+"Fourth ventricle",
+"Superior colliculus"
+],
+"refs": [
+{
+"title": "Role of the caudal fastigial nucleus in saccade generation. II. Effects of muscimol inactivation.",
+"authors": "Robinson FR, Straube A, Fuchs AF.",
+"year": 1993,
+"pmid": "8294950"
+},
+{
+"title": "Modular output circuits of the fastigial nucleus for diverse motor and nonmotor functions of the cerebellar vermis.",
+"authors": "Fujita H, Kodama T, du Lac S.",
+"year": 2020,
+"pmid": "32639229"
+},
+{
+"title": "Cerebellar fastigial nucleus: from anatomic construction to physiological functions.",
+"authors": "Zhang XY, Wang JJ, Zhu JN.",
+"year": 2016,
+"pmid": "27144010"
+},
+{
+"title": "Cerebellar control of balance and locomotion.",
+"authors": "Morton SM, Bastian AJ.",
+"year": 2004,
+"pmid": "15155063"
+},
+{
+"title": "Consensus paper on post-operative pediatric cerebellar mutism syndrome: the Iceland Delphi results.",
+"authors": "Gudrunardottir T et al.",
+"year": 2016,
+"pmid": "27142103"
+}
+]
+},
+"Zona incerta": {
+"summary": "The zona incerta is a thin sheet of grey matter in the subthalamus, lying between the two white-matter laminae of the fields of Forel, beneath the thalamus and above the subthalamic nucleus, and extending from the hypothalamus behind toward the midbrain reticular formation. Its name, the zone of uncertainty, was given by Auguste Forel in 1877 because he could not say what it did. The mesh is the Neudorfer atlas label.",
+"why": "Long ignored, the zona incerta has become one of the most studied small structures in the brain: its GABA neurons can switch on hunting, binge eating, sleep and fear extinction in mice, and its caudal part is the target of deep brain stimulation that suppresses tremor more effectively than the neighbouring subthalamic nucleus in some series. It is also an unavoidable neighbour of every electrode placed in the subthalamic region.",
+"function": "Mitrofanis's 2005 review described the zona incerta as a hub with four sectors, rostral, dorsal, ventral and caudal, that differ in cell types and connections. Most of its neurons are GABAergic, but it also contains the A13 dopamine group, glutamatergic cells and several peptides. It receives inputs from nearly the whole cerebral cortex, from the basal ganglia, the superior colliculus, the reticular formation, the cerebellum, the spinal cord and the hypothalamus, and it sends inhibitory projections to the higher-order thalamic nuclei, the superior colliculus, the periaqueductal grey, the brainstem motor centres and the spinal cord. Through its thalamic projection it gates which sensory signals reach the cortex, an inhibitory role that has been shown for somatosensory and visual relays. Work in mice has uncovered specific behavioural switches: Zhao and colleagues found that GABAergic incertal neurons integrate prey cues and drive hunting, Zhang and van den Pol showed that activating them causes rapid binge-like eating and weight gain through a projection to the paraventricular thalamus, other groups have identified sleep-promoting and fear-extinction populations, and Wang and colleagues' review treats the structure as an integrative node for global behavioural state. The caudal zona incerta, adjacent to the cerebellothalamic fibres, has a particular relationship with tremor and posture.",
+"lesion": "Isolated natural lesions of the zona incerta are hard to identify, so most clinical knowledge comes from surgery. Lesions placed in the fields of Forel and the caudal zona incerta, the campotomy of the 1960s, relieved tremor and rigidity in Parkinson's disease before levodopa arrived. Plaha and colleagues reported in 2006 that stimulation of the caudal zona incerta improved contralateral parkinsonism, including tremor, more than stimulation of the subthalamic nucleus itself, and Blomstedt's group has used stimulation of the posterior subthalamic area, which includes the caudal zona incerta and the cerebellothalamic fibres, for essential tremor with strong effect; the field is still debating how much of the benefit comes from the nucleus and how much from the passing fibres. Because the zona incerta lies directly above the subthalamic nucleus, electrodes intended for that target commonly pass through it, and current spread into it may contribute to both the benefits and the dysarthria, gait change and mood effects seen after stimulation. In animals, lesions here alter drinking, sensory gating and locomotion, and damage to the A13 dopamine cells has been proposed to contribute to some forms of parkinsonism, although that remains unproven in humans.",
+"connections": {
+"inputs": [
+"Precentral gyrus",
+"Postcentral gyrus",
+"Superior frontal gyrus",
+"Superior colliculus",
+"Mesencephalic reticular formation",
+"Deep cerebellar nuclei",
+"Lateral hypothalamic area",
+"Spinal cord (cervical, schematic)",
+"Globus pallidus internal"
+],
+"outputs": [
+"Pulvinar",
+"Lateral posterior thalamic nucleus",
+"Parafascicular thalamic nucleus",
+"Superior colliculus",
+"Periaqueductal grey",
+"Pontine reticular formation (oral part)",
+"Lateral hypothalamic area",
+"Spinal cord (cervical, schematic)"
+]
+},
+"facts": [
+"Forel named it the zone of uncertainty in 1877 because nothing was known about it, and the name has stuck through a century and a half of discoveries.",
+"Turning on its GABA neurons makes a well-fed mouse eat a large meal within minutes and hunt crickets with unusual vigour.",
+"Deep brain stimulation of its caudal part relieves tremor so well that some surgeons prefer it to the subthalamic nucleus, though the passing cerebellar fibres may deserve much of the credit.",
+"It contains the A13 dopamine cell group, one of the few dopamine populations outside the midbrain.",
+"It is the only structure in this atlas whose name openly confesses ignorance."
+],
+"related": [
+"Subthalamic nucleus",
+"Thalamus",
+"Hypothalamus",
+"Lateral hypothalamic area",
+"Dentatorubrothalamic tract",
+"Superior colliculus",
+"Periaqueductal grey",
+"Ventral lateral thalamic nucleus",
+"Diencephalon"
+],
+"refs": [
+{
+"title": "Some certainty for the \"zone of uncertainty\"? Exploring the function of the zona incerta.",
+"authors": "Mitrofanis J.",
+"year": 2005,
+"pmid": "15561420"
+},
+{
+"title": "Stimulation of the caudal zona incerta is superior to stimulation of the subthalamic nucleus in improving contralateral parkinsonism.",
+"authors": "Plaha P et al.",
+"year": 2006,
+"pmid": "16720681"
+},
+{
+"title": "Deep brain stimulation in the posterior subthalamic area in the treatment of essential tremor.",
+"authors": "Blomstedt P, Sandvik U, Tisch S.",
+"year": 2010,
+"pmid": "20544817"
+},
+{
+"title": "Rapid binge-like eating and body weight gain driven by zona incerta GABA neuron activation.",
+"authors": "Zhang X, van den Pol AN.",
+"year": 2017,
+"pmid": "28546212"
+},
+{
+"title": "Zona Incerta: An Integrative Node for Global Behavioral Modulation.",
+"authors": "Wang X et al.",
+"year": 2020,
+"pmid": "31864676"
+}
+]
+},
+"Dorsomedial hypothalamic nucleus": {
+"summary": "The dorsomedial hypothalamic nucleus lies in the tuberal hypothalamus above the ventromedial nucleus and below the paraventricular nucleus, against the wall of the third ventricle. It is a poorly encapsulated cluster of small neurons that is easier to define by its connections than by its borders. The mesh is the Neudorfer atlas label, and its boundaries in the human should be regarded as approximate.",
+"why": "This nucleus is the relay that turns the clock signal of the suprachiasmatic nucleus into daily rhythms of sleep, feeding, body temperature, cortisol and activity. It is also the hypothalamic engine of the stress response, driving the rise in heart rate, blood pressure and temperature that accompanies fear, and it can reset the daily rhythm when food arrives at an unexpected time.",
+"function": "Chou, Saper and colleagues showed in 2003 that the dorsomedial nucleus receives the main output of the suprachiasmatic nucleus, mostly indirectly through the subparaventricular zone, and distributes it: its GABAergic neurons project to the ventrolateral preoptic sleep-promoting neurons, its glutamatergic neurons to the orexin cells of the lateral hypothalamus and to the corticotropin-releasing hormone neurons of the paraventricular nucleus, and further projections reach the autonomic preganglionic neurons of the brainstem and cord. Destroying the nucleus in rats flattened the circadian rhythms of sleep, locomotion, feeding and corticosterone while leaving the clock itself ticking. Gooley and colleagues reported that the nucleus is also required for the anticipatory activity that develops when food is available only at a fixed time each day, though later studies found this food-entrainable rhythm can survive its loss, and the location of the food clock remains disputed. DiMicco's work established the nucleus as a key node in emotional stress: disinhibiting it in rats produces tachycardia, hypertension, hyperthermia and a surge of adrenocorticotropin, and blocking it prevents these responses to an air-jet stressor. Through the raphe pallidus it drives thermogenesis in brown fat and so contributes to fever and to stress-induced hyperthermia. Lesion studies reviewed by Bellinger and Bernardis show that it also sustains normal food intake and growth: animals without it eat less, weigh less and grow less, the opposite of the obesity that follows ventromedial lesions.",
+"lesion": "No isolated human syndrome of the dorsomedial nucleus is established, because clinical lesions of the tuberal hypothalamus almost always involve neighbouring nuclei. Its role is inferred from the disorganised sleep-wake, temperature and feeding rhythms that follow hypothalamic damage from craniopharyngioma, sarcoidosis, trauma or surgery, and from the loss of daily rhythms seen in advanced Alzheimer's disease, in which the circadian output pathways degenerate. In rats, lesions abolish the circadian rhythm of wakefulness, feeding and corticosterone despite an intact suprachiasmatic nucleus, reduce food intake and body weight, and blunt the cardiovascular and endocrine responses to stress. Overactivity of the nucleus has been proposed as a model of panic, since chemical disinhibition produces the autonomic storm of a panic attack, and drugs that act on orexin and corticotropin-releasing hormone signalling downstream of it are under study for anxiety and insomnia. Because the nucleus projects to the orexin neurons, its dysfunction would be expected to add to the daytime sleepiness of hypothalamic disease.",
+"connections": {
+"inputs": [
+"Suprachiasmatic nucleus",
+"Arcuate hypothalamic nucleus",
+"Ventromedial hypothalamic nucleus",
+"Medial preoptic nucleus",
+"Bed nucleus of the stria terminalis",
+"Medial amygdalar nucleus",
+"Parabrachial complex",
+"Lateral hypothalamic area"
+],
+"outputs": [
+"Paraventricular hypothalamic nucleus",
+"Lateral hypothalamic area",
+"Medial preoptic nucleus",
+"Periaqueductal grey",
+"Medullary tegmentum",
+"Anterior hypothalamic area",
+"Posterior hypothalamic nucleus"
+]
+},
+"facts": [
+"The suprachiasmatic clock keeps time, but it is largely this nucleus that tells the rest of the brain what time it is; without it rats sleep and eat at random even though the clock still runs.",
+"Chemically disinhibiting the nucleus in a resting rat reproduces the racing heart, rising blood pressure and warming body of a panic attack.",
+"Animals that expect food at a fixed hour become active in anticipation, and this nucleus was proposed as the food clock, a claim that is still being argued over.",
+"Unlike its ventromedial neighbour, whose destruction makes animals obese, damage here makes them eat less and grow less.",
+"Its output to the orexin neurons links the daily clock to the wake-promoting system, one reason we feel most alert at particular times of day."
+],
+"related": [
+"Hypothalamus",
+"Suprachiasmatic nucleus",
+"Ventromedial hypothalamic nucleus",
+"Paraventricular hypothalamic nucleus",
+"Lateral hypothalamic area",
+"Arcuate hypothalamic nucleus",
+"Medial preoptic nucleus",
+"Posterior hypothalamic nucleus",
+"Third ventricle"
+],
+"refs": [
+{
+"title": "Critical role of dorsomedial hypothalamic nucleus in a wide range of behavioral circadian rhythms.",
+"authors": "Chou TC et al.",
+"year": 2003,
+"pmid": "14627654"
+},
+{
+"title": "Hypothalamic regulation of sleep and circadian rhythms.",
+"authors": "Saper CB, Scammell TE, Lu J.",
+"year": 2005,
+"pmid": "16251950"
+},
+{
+"title": "The dorsomedial hypothalamic nucleus is critical for the expression of food-entrainable circadian rhythms.",
+"authors": "Gooley JJ, Schomer A, Saper CB.",
+"year": 2006,
+"pmid": "16491082"
+},
+{
+"title": "The dorsomedial hypothalamus and the response to stress: part renaissance, part revolution.",
+"authors": "DiMicco JA et al.",
+"year": 2002,
+"pmid": "11830181"
+},
+{
+"title": "The dorsomedial hypothalamic nucleus and its role in ingestive behavior and body weight regulation: lessons learned from lesioning studies.",
+"authors": "Bellinger LL, Bernardis LL.",
+"year": 2002,
+"pmid": "12117580"
+}
+]
+},
+"Periventricular hypothalamic nucleus": {
+"summary": "The periventricular hypothalamic nucleus is the thin layer of small neurons lining the wall of the third ventricle beneath the ependyma, running the length of the hypothalamus from the preoptic region to the mammillary level. With the arcuate and paraventricular nuclei it forms the periventricular zone, the neuroendocrine strip of the hypothalamus. The mesh is the Neudorfer atlas label; the nucleus is only a millimetre or two thick and its limits vary between atlases.",
+"why": "This inconspicuous sheet contains the neurons that brake growth hormone and the thyroid axis. Its somatostatin cells are the main source of the hormone that stops the pituitary releasing growth hormone, and its thyrotropin-releasing hormone and dopamine cells feed the portal vessels of the median eminence, so damage to the wall of the third ventricle from tumours or their treatment produces endocrine failure in children and adults.",
+"function": "The periventricular zone is the part of the hypothalamus that talks to the pituitary. Swanson and Sawchenko's mapping of the paraventricular region showed that the parvocellular neurons controlling the anterior pituitary are gathered along the third ventricle, and the periventricular nucleus contributes several of these populations. Its somatostatin neurons, concentrated in the anterior periventricular region, send axons to the median eminence and release somatostatin into the portal blood to inhibit growth hormone and thyrotropin secretion, working in alternation with the growth-hormone-releasing hormone cells of the arcuate nucleus to produce the pulsatile growth hormone pattern. Thyrotropin-releasing hormone neurons in the periventricular and paraventricular region set the thyroid axis, and Lechan and Fekete showed how they integrate signals of energy balance such as leptin so that thyroid hormone falls during fasting. Dopamine neurons of the A14 group lie here and, with the arcuate A12 group, supply the dopamine that tonically inhibits prolactin. The nucleus also contains neurons that project to autonomic centres and to other hypothalamic nuclei, and its position beneath the ependyma places it in contact with cerebrospinal fluid, from which it can sample hormones and cytokines. Saper and Lowell's overview places it within the medial periventricular system that coordinates endocrine, autonomic and behavioural outputs.",
+"lesion": "Isolated lesions do not occur, but the periventricular wall is damaged by craniopharyngiomas, germinomas, hypothalamic gliomas, sarcoidosis, Langerhans cell histiocytosis, hydrocephalus and the surgery or radiotherapy used to treat them, and the result is a mixed hypothalamic endocrine failure: growth failure or, less often, excess in children, secondary hypothyroidism, hyperprolactinaemia from loss of dopamine inhibition, and disturbed pubertal timing. Because the somatostatin neurons brake growth hormone, their loss in animals raises basal growth hormone and abolishes its pulsatility; conversely, the drug analogues of somatostatin, octreotide and lanreotide, mimic their action and are the mainstay of treating acromegaly. The region is also affected in Wernicke's encephalopathy, which produces haemorrhagic lesions in the walls of the third ventricle, and in the hypothalamic damage that follows severe traumatic brain injury and subarachnoid haemorrhage, both of which can leave patients with hypopituitarism. Endocrine assessment after any lesion of the third ventricle wall is standard practice for this reason.",
+"connections": {
+"inputs": [
+"Arcuate hypothalamic nucleus",
+"Paraventricular hypothalamic nucleus",
+"Suprachiasmatic nucleus",
+"Medial preoptic nucleus",
+"Bed nucleus of the stria terminalis",
+"Medullary tegmentum"
+],
+"outputs": [
+"Adenohypophysis",
+"Arcuate hypothalamic nucleus",
+"Paraventricular hypothalamic nucleus",
+"Medial preoptic nucleus",
+"Medullary tegmentum"
+]
+},
+"facts": [
+"Somatostatin was discovered in 1973 in extracts of sheep hypothalamus as the factor that stops growth hormone release; the neurons that make most of it for the pituitary lie in this nucleus.",
+"Growth hormone is released in pulses because these somatostatin cells and the arcuate releasing-hormone cells fire in alternation.",
+"Octreotide, the drug used to treat acromegaly and some neuroendocrine tumours, is a synthetic version of the hormone these neurons make.",
+"The nucleus lies just beneath the ependyma, close enough to the cerebrospinal fluid to sample the hormones and inflammatory signals it carries.",
+"Prolactin is the one pituitary hormone under tonic inhibition, and the dopamine that provides it comes partly from the A14 cells here; dopamine-blocking drugs therefore cause milk secretion."
+],
+"related": [
+"Hypothalamus",
+"Arcuate hypothalamic nucleus",
+"Paraventricular hypothalamic nucleus",
+"Dorsal periventricular hypothalamic nucleus",
+"Third ventricle",
+"Adenohypophysis",
+"Pituitary gland",
+"Medial preoptic nucleus",
+"Suprachiasmatic nucleus"
+],
+"refs": [
+{
+"title": "Hypothalamic integration: organization of the paraventricular and supraoptic nuclei.",
+"authors": "Swanson LW, Sawchenko PE.",
+"year": 1983,
+"pmid": "6132586"
+},
+{
+"title": "The TRH neuron: a hypothalamic integrator of energy metabolism.",
+"authors": "Lechan RM, Fekete C.",
+"year": 2006,
+"pmid": "16876577"
+},
+{
+"title": "The hypothalamus.",
+"authors": "Saper CB, Lowell BB.",
+"year": 2014,
+"pmid": "25465326"
+},
+{
+"title": "A high-resolution in vivo magnetic resonance imaging atlas of the human hypothalamic region.",
+"authors": "Neudorfer C et al.",
+"year": 2020,
+"pmid": "32934244"
+}
+]
+},
+"Suprachiasmatic nucleus": {
+"summary": "The suprachiasmatic nucleus is a pair of tiny cell clusters in the anterior hypothalamus, sitting directly on top of the optic chiasm on either side of the third ventricle. Each is about the size of a grain of rice and contains a few tens of thousands of densely packed small neurons. The mesh is the Neudorfer atlas label and is among the smallest structures in this atlas.",
+"why": "This is the master clock of the body. Its neurons keep an intrinsic 24-hour rhythm, reset it each morning using light from the eye, and impose that rhythm on sleep, hormone release, temperature, metabolism and behaviour. Jet lag, shift-work disorder and the sundowning of dementia are what happens when it is desynchronised or damaged.",
+"function": "Moore and Eichler and Stephan and Zucker showed in 1972 that destroying this nucleus abolishes the daily rhythms of corticosterone, drinking and activity in rats, and Ralph and colleagues proved in 1990 that it is the clock itself by transplanting the nucleus from a mutant hamster with a short period into a lesioned host, which then adopted the donor's rhythm. Welsh and colleagues showed that individual neurons dissociated in culture each keep their own circadian rhythm of firing, so the clock is cellular, built from a feedback loop of Period, Cryptochrome, Clock and Bmal1 genes whose products take about a day to accumulate and then shut off their own transcription; the nucleus's job is to couple thousands of these cellular clocks into one coherent signal. The clock is set by light. Berson, Dunn and Takao discovered in 2002 that a class of retinal ganglion cells containing the pigment melanopsin responds directly to light and projects through the retinohypothalamic tract to the nucleus; light in the early night delays the clock and light in the late night advances it. Output goes mainly to the subparaventricular zone and dorsomedial nucleus, and from there to the sleep, arousal, feeding and endocrine systems, and to the paraventricular nucleus, whose sympathetic pathway through the superior cervical ganglion drives the pineal gland to secrete melatonin at night. The nucleus also has a vasopressin-rich shell and a vasoactive intestinal peptide-rich core, the latter receiving most of the retinal input.",
+"lesion": "Cohen and Albers described a woman whose small tumour in the suprachiasmatic region abolished her daily rhythms of sleep, temperature and hormones and left her sleeping in short bouts scattered through the day and night, the human equivalent of the animal lesion. Tumours of the suprasellar region, craniopharyngiomas, pituitary macroadenomas and germinomas, and the surgery for them can produce the same fragmentation. Swaab and colleagues showed that the nucleus loses neurons in old age and much more in Alzheimer's disease, which contributes to the broken sleep, night-time wandering and evening confusion of dementia; bright light during the day partly restores the rhythm. Because the clock is reset by light, blind people without melanopsin cell function often run free with a period slightly longer than 24 hours, drifting in and out of phase with the world, and melatonin taken at a fixed evening time can entrain them. Jet lag and shift work desynchronise the clock from the local day and from the peripheral clocks in liver and muscle, and long-term shift work raises the risk of metabolic and cardiovascular disease. Mutations in the clock genes themselves cause familial advanced and delayed sleep-phase syndromes.",
+"connections": {
+"inputs": [
+"Optic chiasm",
+"Optic nerve (II)",
+"Median raphe nucleus",
+"Lateral geniculate body",
+"Arcuate hypothalamic nucleus"
+],
+"outputs": [
+"Dorsomedial hypothalamic nucleus",
+"Paraventricular hypothalamic nucleus",
+"Medial preoptic nucleus",
+"Lateral hypothalamic area",
+"Periventricular hypothalamic nucleus",
+"Pineal gland"
+]
+},
+"facts": [
+"Transplanting the nucleus from a mutant hamster with a 20-hour day into a normal hamster whose own nucleus had been destroyed gave the recipient a 20-hour day, the decisive proof that this is the clock.",
+"Each of its neurons keeps its own daily rhythm even alone in a dish; the nucleus's real task is to make them agree.",
+"It is set by a special class of retinal cells that contain melanopsin and respond to light on their own, which is why some blind people still entrain to the day.",
+"Light in the early night pushes the clock later and light before dawn pushes it earlier, the principle behind treating jet lag with timed light.",
+"The nucleus loses neurons in Alzheimer's disease, one reason patients wander at night and grow confused in the evening."
+],
+"related": [
+"Hypothalamus",
+"Optic chiasm",
+"Dorsomedial hypothalamic nucleus",
+"Paraventricular hypothalamic nucleus",
+"Pineal gland",
+"Medial preoptic nucleus",
+"Anterior hypothalamic area",
+"Third ventricle",
+"Optic nerve (II)"
+],
+"refs": [
+{
+"title": "Loss of a circadian adrenal corticosterone rhythm following suprachiasmatic lesions in the rat.",
+"authors": "Moore RY, Eichler VB.",
+"year": 1972,
+"pmid": "5047187"
+},
+{
+"title": "Transplanted suprachiasmatic nucleus determines circadian period.",
+"authors": "Ralph MR et al.",
+"year": 1990,
+"pmid": "2305266"
+},
+{
+"title": "Phototransduction by retinal ganglion cells that set the circadian clock.",
+"authors": "Berson DM, Dunn FA, Takao M.",
+"year": 2002,
+"pmid": "11834835"
+},
+{
+"title": "Generation of circadian rhythms in the suprachiasmatic nucleus.",
+"authors": "Hastings MH, Maywood ES, Brancaccio M.",
+"year": 2018,
+"pmid": "29934559"
+},
+{
+"title": "The suprachiasmatic nucleus of the human brain in relation to sex, age and senile dementia.",
+"authors": "Swaab DF, Fliers E, Partiman TS.",
+"year": 1985,
+"pmid": "4041816"
+},
+{
+"title": "Disruption of human circadian and cognitive regulation following a discrete hypothalamic lesion: a case study.",
+"authors": "Cohen RA, Albers HE.",
+"year": 1991,
+"pmid": "2027490"
+}
+]
+},
+"Ventromedial hypothalamic nucleus": {
+"summary": "The ventromedial hypothalamic nucleus is the largest and best-defined nucleus of the tuberal hypothalamus, an ovoid cell mass lying above the arcuate nucleus and median eminence, medial to the lateral hypothalamic area and below the dorsomedial nucleus, surrounded by a cell-poor capsule. The mesh is the Neudorfer atlas label and replaces a coarser tuberal hypothalamus mesh in earlier versions of this site.",
+"why": "Destroying this nucleus turns a rat into an obese, irritable animal that eats without stopping, the experiment that in 1940 launched the idea of a satiety centre. It is now known also to sense glucose and leptin, to raise blood sugar in response to hypoglycaemia, and to house the neurons that trigger attack, mating and defensive fear, and its damage in humans produces the hypothalamic obesity that follows craniopharyngioma surgery.",
+"function": "Hetherington and Ranson's lesions produced hyperphagia and obesity, and for decades the nucleus was called the satiety centre; King's 2006 review recounts how that idea fell from favour, when the effect was attributed to damaged passing fibres, and then returned with the discovery of specific cell types. Neurons expressing steroidogenic factor 1 fill the nucleus and are activated by leptin; Dhillon and colleagues showed that removing leptin receptors from them alone causes obesity, and they promote energy expenditure and restrain feeding through projections to the arcuate nucleus, the paraventricular nucleus and the brainstem. The nucleus contains glucose-sensing neurons, and Borg and colleagues showed that lesioning it abolishes the glucagon and adrenaline response to hypoglycaemia, so it is the brain's main defence against low blood sugar. The ventrolateral part is a different world: it is rich in oestrogen and progesterone receptors, is required for lordosis in female rodents, and, as Lin and Anderson's group showed in 2011, contains neurons whose optogenetic activation makes a male mouse attack whatever is nearby, even a glove. Lee and colleagues found that oestrogen-receptor-expressing cells there control mounting at low activation and attack at higher, and Kunwar and colleagues identified dorsomedial cells that produce a lasting state of defensive fear. The nucleus receives inputs from the medial amygdala, the bed nucleus of the stria terminalis and the arcuate nucleus, and sends outputs to the periaqueductal grey, the anterior hypothalamus and the brainstem.",
+"lesion": "In humans the nucleus is injured by craniopharyngiomas, other suprasellar tumours, and above all by surgery and radiotherapy to remove them: Lustig's review describes the resulting hypothalamic obesity, in which weight climbs relentlessly despite dieting because satiety signalling is lost and vagal tone drives insulin secretion, together with daytime sleepiness, temperature dysregulation and endocrine failure. Bilateral ventromedial damage, from tumours, trauma or inflammation, has been associated in case reports with hyperphagia and outbursts of rage, the human parallel of the ferocious lesioned rat, though such reports are rare and the lesions usually extend beyond the nucleus. Impaired glucose sensing here is thought to contribute to the hypoglycaemia unawareness that develops in people with diabetes after repeated hypoglycaemia. In animals, lesions cause obesity with reduced sympathetic activity and increased insulin, abolish counter-regulation, and in females abolish sexual receptivity; stimulation elicits aggression, defensive behaviour and, in humans undergoing hypothalamic surgery, autonomic surges and fear. The nucleus is not a deep brain stimulation target, although the neighbouring lateral hypothalamus has been tried for obesity.",
+"connections": {
+"inputs": [
+"Arcuate hypothalamic nucleus",
+"Medial amygdalar nucleus",
+"Bed nucleus of the stria terminalis",
+"Medial preoptic nucleus",
+"Lateral hypothalamic area",
+"Dorsomedial hypothalamic nucleus",
+"Subiculum"
+],
+"outputs": [
+"Periaqueductal grey",
+"Anterior hypothalamic area",
+"Paraventricular hypothalamic nucleus",
+"Dorsomedial hypothalamic nucleus",
+"Bed nucleus of the stria terminalis",
+"Medullary tegmentum",
+"Arcuate hypothalamic nucleus"
+]
+},
+"facts": [
+"Hetherington and Ranson's 1940 rats with ventromedial lesions doubled or tripled their body weight and became so aggressive that they were hard to handle.",
+"Switching on a small group of its neurons with light makes a male mouse attack a female, a castrated male or an inflated glove; switching them off stops a fight in progress.",
+"The same region houses the neurons that make a female rodent receptive to mating, and they are turned on by oestrogen and progesterone.",
+"It is the brain's glucose alarm: without it, blood sugar can fall without any release of glucagon or adrenaline.",
+"Children whose craniopharyngioma surgery damages this region gain weight relentlessly even on strict diets, a condition called hypothalamic obesity."
+],
+"related": [
+"Hypothalamus",
+"Arcuate hypothalamic nucleus",
+"Dorsomedial hypothalamic nucleus",
+"Lateral hypothalamic area",
+"Medial amygdalar nucleus",
+"Bed nucleus of the stria terminalis",
+"Periaqueductal grey",
+"Paraventricular hypothalamic nucleus",
+"Pituitary gland"
+],
+"refs": [
+{
+"title": "The rise, fall, and resurrection of the ventromedial hypothalamus in the regulation of feeding behavior and body weight.",
+"authors": "King BM.",
+"year": 2006,
+"pmid": "16412483"
+},
+{
+"title": "Leptin directly activates SF1 neurons in the VMH, and this action by leptin is required for normal body-weight homeostasis.",
+"authors": "Dhillon H et al.",
+"year": 2006,
+"pmid": "16423694"
+},
+{
+"title": "Ventromedial hypothalamic lesions in rats suppress counterregulatory responses to hypoglycemia.",
+"authors": "Borg WP et al.",
+"year": 1994,
+"pmid": "8163668"
+},
+{
+"title": "Functional identification of an aggression locus in the mouse hypothalamus.",
+"authors": "Lin D et al.",
+"year": 2011,
+"pmid": "21307935"
+},
+{
+"title": "Hypothalamic obesity after craniopharyngioma: mechanisms, diagnosis, and treatment.",
+"authors": "Lustig RH.",
+"year": 2011,
+"pmid": "22654817"
+}
+]
+},
+"Laterodorsal thalamic nucleus": {
+"summary": "The laterodorsal nucleus lies on the upper surface of the thalamus behind the anterior nuclear group, wrapped in the fibrous stratum zonale and separated from the lateral posterior nucleus behind it only by a gradual change in cell type. It is often grouped with the anterior nuclei as part of the limbic thalamus. The mesh is the Allen Human Reference Atlas label.",
+"why": "This nucleus is a thalamic partner of the hippocampal formation and the retrosplenial and cingulate cortex, the circuit that lets us know where we are and remember where we have been. Its neurons signal the direction the head is pointing, it carries visual input from the pretectum into that navigation circuit, and it is caught up in the thalamic strokes and Wernicke-Korsakoff lesions that cause amnesia.",
+"function": "Van Groen and Wyss traced the projections of the rat laterodorsal nucleus in 1992 and found them directed to the retrosplenial and cingulate cortex, the presubiculum and parasubiculum, the subiculum and the visual cortex, with reciprocal connections from the same regions; in primates the retrosplenial and posterior cingulate cortex and the parietal lobe are its main partners. Unlike the anterior nuclei, which receive the mammillothalamic tract, the laterodorsal nucleus gets its subcortical input from the pretectum, the superior colliculus, the hippocampal formation and the reticular formation, and Bezdudnaya and Keller showed in rats that it also processes somatosensory input from the whiskers. Mizumori and Williams recorded neurons in it that fire when the animal's head faces a particular direction, and unlike the head-direction cells of the anterior thalamus these depended on visual landmarks and stopped responding in the dark after a few minutes, suggesting that the nucleus anchors the internal compass to the visible world. Perry and Mitchell argue that the anterior and laterodorsal nuclei should be regarded as higher-order relays, transmitting signals between cortical areas rather than simply passing sensory input upward, and that they are essential for the retrosplenial-hippocampal dialogue in spatial memory. In humans the nucleus is thought to contribute to episodic memory and spatial orientation through the same network.",
+"lesion": "Isolated damage to the laterodorsal nucleus is rare, but it is involved in infarcts of the tuberothalamic and paramedian arteries that also destroy the anterior and mediodorsal nuclei, in thalamic haemorrhage, and in the thalamic lesions of Wernicke-Korsakoff syndrome; these produce anterograde amnesia with disorientation, sometimes with confabulation and apathy, the pattern Bogousslavsky and Schmahmann described for anterior and dorsal thalamic strokes. Aggleton's work on the hippocampal-anterior thalamic system assigns a share of this amnesia to the laterodorsal and anterior nuclei jointly, since both connect the hippocampal formation to the retrosplenial cortex. In rats, lesions of the nucleus impair spatial learning in mazes and disrupt place-cell firing in the hippocampus, and combined lesions with the anterior nuclei are more damaging than either alone. Tumours and gliomas of the dorsal thalamus often present with memory and attentional change rather than sensory or motor signs, consistent with the limbic role of this region.",
+"connections": {
+"inputs": [
+"Pretectum",
+"Superior colliculus",
+"Subiculum",
+"PreSubiculum",
+"RetroSplenial Complex",
+"Posterior cingulate cortex",
+"Mesencephalic reticular formation"
+],
+"outputs": [
+"RetroSplenial Complex",
+"Posterior cingulate cortex",
+"Isthmus of cingulate gyrus",
+"PreSubiculum",
+"Subiculum",
+"Precuneus",
+"Superior parietal lobule"
+]
+},
+"facts": [
+"Some of its neurons act as a compass, firing only when the head points in a particular direction, and they lose their bearings within minutes in the dark.",
+"It receives fibres from the pretectum, so a nucleus on top of the thalamus carries a trace of the visual world into the memory circuit.",
+"It is bounded above by the stratum zonale, the thin white sheet that covers the thalamus, and merges behind into the lateral posterior nucleus without a clear border.",
+"Together with the anterior nuclei it forms the limbic thalamus, whose damage by stroke or thiamine deficiency causes amnesia.",
+"Its cortical partner, the retrosplenial cortex, is one of the first areas to lose activity in early Alzheimer's disease."
+],
+"related": [
+"Thalamus",
+"Anterior nuclei of thalamus",
+"Lateral posterior thalamic nucleus",
+"Mediodorsal nucleus",
+"RetroSplenial Complex",
+"Posterior cingulate cortex",
+"Subiculum",
+"Pretectum",
+"Mammillothalamic tract"
+],
+"refs": [
+{
+"title": "Projections from the laterodorsal nucleus of the thalamus to the limbic and visual cortices in the rat.",
+"authors": "van Groen T, Wyss JM.",
+"year": 1992,
+"pmid": "1383292"
+},
+{
+"title": "Directionally selective mnemonic properties of neurons in the lateral dorsal nucleus of the thalamus of rats.",
+"authors": "Mizumori SJ, Williams JD.",
+"year": 1993,
+"pmid": "8366357"
+},
+{
+"title": "Laterodorsal nucleus of the thalamus: A processor of somatosensory inputs.",
+"authors": "Bezdudnaya T, Keller A.",
+"year": 2008,
+"pmid": "18273888"
+},
+{
+"title": "Hippocampal-anterior thalamic pathways for memory: uncovering a network of direct and indirect actions.",
+"authors": "Aggleton JP et al.",
+"year": 2010,
+"pmid": "20550571"
+},
+{
+"title": "Considering the Evidence for Anterior and Laterodorsal Thalamic Nuclei as Higher Order Relays to Cortex.",
+"authors": "Perry BAL, Mitchell AS.",
+"year": 2019,
+"pmid": "31333412"
+}
+]
+},
+"Parafascicular thalamic nucleus": {
+"summary": "The parafascicular nucleus is the medial member of the centromedian-parafascicular complex, the large posterior intralaminar cell group that sits in the internal medullary lamina of the thalamus. It is named for the habenulo-interpeduncular tract, the fasciculus retroflexus, which passes through it. The mesh is the Allen Human Reference Atlas label and replaces a coarser intralaminar mesh in earlier versions of this site.",
+"why": "The centromedian-parafascicular complex is the thalamus's main input to the striatum and a key node of the arousal system. Its neurons alert the basal ganglia to unexpected, behaviourally important events, they die in Parkinson's disease and progressive supranuclear palsy, and the complex is stimulated to treat Tourette syndrome, epilepsy and disorders of consciousness.",
+"function": "Smith and colleagues described the thalamostriatal system as highly specific: the parafascicular nucleus projects to the caudate nucleus and the associative and limbic striatum, whereas the centromedian nucleus projects to the sensorimotor putamen, and in primates the two nuclei are distinguishable by cell size and by these targets. Parafascicular axons end preferentially on the dendritic shafts of striatal projection neurons and, crucially, on the cholinergic interneurons. Matsumoto, Minamimoto and Kimura recorded neurons in the monkey complex that responded to unexpected sounds, lights and touches regardless of reward, and inactivating it abolished the pause response of the cholinergic interneurons, so the nucleus supplies the striatum with a signal that something salient has happened. Bradfield and colleagues showed in rats that the parafascicular projection to cholinergic interneurons is needed to update a learned action when its outcome changes, and Mandelbaum's 2019 tracing revealed separate cortical-parafascicular-striatal loops for motor, associative and limbic territories. The nucleus receives inputs from the reticular formation, the superior colliculus, the pedunculopontine nucleus, the internal pallidum and the substantia nigra pars reticulata as well as from the cortex, which places it at the meeting point of arousal, attention and action selection. Sadikot and Rymar's account of the primate complex emphasises that it is, with the centromedian nucleus, the largest of the intralaminar group in humans.",
+"lesion": "Henderson and colleagues found that the centromedian-parafascicular complex loses 30 to 40 percent of its neurons in Parkinson's disease and progressive supranuclear palsy, one of the few thalamic nuclei to degenerate in these conditions, and this loss is thought to contribute to the attentional and cognitive symptoms and to the failure of the striatum to adapt behaviour. In rats, parafascicular lesions impair attentional set-shifting and the flexibility of goal-directed action. The nucleus lies in the territory of the paramedian thalamic arteries, and bilateral paramedian infarcts that involve the intralaminar nuclei cause hypersomnolence, apathy and sometimes prolonged reduced consciousness. Schiff and colleagues reported in 2007 that stimulating the central thalamus, including the centromedian-parafascicular region, in a man six years into a minimally conscious state after head injury improved his arousal, feeding and communication, and the same target is used for Tourette syndrome, where it reduces tics, for generalised and drug-resistant epilepsy, and as one option for Parkinson's tremor. The complex is also part of the pathway through which the reticular formation keeps the striatum and cortex alert, so its dysfunction is implicated in disorders of consciousness generally.",
+"connections": {
+"inputs": [
+"Mesencephalic reticular formation",
+"Pedunculopontine nucleus",
+"Superior colliculus",
+"Globus pallidus internal",
+"Substantia nigra pars reticulata",
+"Precentral gyrus",
+"Rostral anterior cingulate cortex",
+"Periaqueductal grey"
+],
+"outputs": [
+"Caudate nucleus",
+"Putamen",
+"Nucleus accumbens",
+"Subthalamic nucleus",
+"Precentral gyrus",
+"Rostral anterior cingulate cortex",
+"Claustrum"
+]
+},
+"facts": [
+"Its name means beside the bundle: the habenulo-interpeduncular tract, the fasciculus retroflexus, runs straight through it.",
+"Its neurons fire to any unexpected event, rewarded or not, and tell the striatum's cholinergic cells to pause, a signal that says pay attention.",
+"It is one of the few thalamic nuclei to lose neurons in Parkinson's disease, alongside its centromedian partner.",
+"Stimulating this region in a man who had been minimally conscious for six years let him name objects, chew and speak short phrases.",
+"In humans the centromedian-parafascicular complex is proportionally much larger than in rodents, in step with the size of the striatum it serves."
+],
+"related": [
+"Thalamus",
+"Centromedian thalamic nucleus",
+"Midline thalamic nuclei",
+"Caudate nucleus",
+"Putamen",
+"Habenula",
+"Pedunculopontine nucleus",
+"Mesencephalic reticular formation",
+"Subthalamic nucleus"
+],
+"refs": [
+{
+"title": "The thalamostriatal system: a highly specific network of the basal ganglia circuitry.",
+"authors": "Smith Y et al.",
+"year": 2004,
+"pmid": "15331233"
+},
+{
+"title": "Neurons in the thalamic CM-Pf complex supply striatal neurons with information about behaviorally significant sensory events.",
+"authors": "Matsumoto N et al.",
+"year": 2001,
+"pmid": "11160526"
+},
+{
+"title": "Loss of thalamic intralaminar nuclei in progressive supranuclear palsy and Parkinson's disease: clinical and therapeutic implications.",
+"authors": "Henderson JM et al.",
+"year": 2000,
+"pmid": "10869053"
+},
+{
+"title": "The thalamostriatal pathway and cholinergic control of goal-directed action: interlacing new with existing learning in the striatum.",
+"authors": "Bradfield LA et al.",
+"year": 2013,
+"pmid": "23770257"
+},
+{
+"title": "Behavioural improvements with thalamic stimulation after severe traumatic brain injury.",
+"authors": "Schiff ND et al.",
+"year": 2007,
+"pmid": "17671503"
+}
+]
+},
+"Ventral posterolateral thalamic nucleus": {
+"summary": "The ventral posterolateral nucleus is the somatosensory relay of the thalamus for the body, occupying the lateral part of the ventral posterior complex behind the ventral lateral nucleus and lateral to the ventral posteromedial nucleus that serves the face. The medial lemniscus and the spinothalamic tract end here, and its axons run through the posterior limb of the internal capsule to the postcentral gyrus. The mesh is the Allen Human Reference Atlas label.",
+"why": "Every touch, vibration, joint position and pain signal from the trunk and limbs passes through this nucleus before it can be felt. A small stroke here causes numbness of one side of the body, and a slightly larger one can leave a lifelong burning pain in the numb territory, the thalamic pain syndrome that Dejerine and Roussy described in 1906.",
+"function": "The nucleus is laid out as a map of the opposite half of the body, with the leg represented laterally and the arm and hand medially next to the face representation in the ventral posteromedial nucleus; Kaas and colleagues showed in monkeys that the map is precise enough to contain separate representations of individual digits. Medial lemniscal fibres from the gracile and cuneate nuclei bring discriminative touch, vibration and proprioception and end in the core of the nucleus, where relay neurons with small, sharply tuned receptive fields project to areas 3b and 1 of the postcentral gyrus, while proprioceptive input is directed to areas 3a and 2. Spinothalamic fibres carrying pain and temperature end in scattered patches in and around the nucleus and in the posterior and intralaminar nuclei, and their thalamic targets project to the postcentral gyrus, the second somatosensory area in the parietal operculum, and the insula. The nucleus is not a passive relay: it receives a far larger corticothalamic projection back from the somatosensory cortex than it sends up, and this feedback, together with inhibition from the reticular nucleus of the thalamus, sharpens receptive fields and gates transmission according to attention and behavioural state. During slow-wave sleep and anaesthesia the relay neurons switch from tonic firing to rhythmic bursting and the gate closes. The nucleus is also a mapped landmark in stereotactic surgery, since its front border defines the back of the ventral intermediate nucleus used for tremor.",
+"lesion": "Infarction of the nucleus, usually from occlusion of a thalamogeniculate branch of the posterior cerebral artery, causes the pure sensory stroke of the lacunar syndromes: sudden numbness or tingling of the face, arm and leg on one side with no weakness, as Kim documented in a series of 21 patients, and smaller lesions produce the cheiro-oral pattern in which only the hand and the corner of the mouth are affected because their representations lie side by side. Bogousslavsky's series and Schmahmann's review describe the inferolateral thalamic syndrome that follows, and in a proportion of patients, weeks to months later, the numb side develops the intense burning, aching pain with allodynia that is the Dejerine-Roussy syndrome; Klit and colleagues estimate that central post-stroke pain follows around 8 percent of strokes and is commonest after thalamic lesions. Lenz recorded abnormal bursting from the thalamus of patients with central pain, consistent with the idea that deafferented neurons fire spontaneously. Treatment is difficult; amitriptyline, lamotrigine and pregabalin help some patients, and stimulation of the nucleus itself, introduced by Hosobuchi in 1973 for facial anaesthesia dolorosa, and motor cortex stimulation are used in refractory cases. Thalamic haemorrhage in this region adds hemiparesis from involvement of the neighbouring internal capsule and eye-movement signs from downward extension into the midbrain.",
+"connections": {
+"inputs": [
+"Medial lemniscus",
+"Spinal cord (cervical, schematic)",
+"Medullary tegmentum",
+"Postcentral gyrus",
+"Deep cerebellar nuclei"
+],
+"outputs": [
+"Postcentral gyrus",
+"Area 3a",
+"Area 1",
+"Area 2",
+"Area OP1/SII",
+"Precentral gyrus",
+"Insula",
+"Superior thalamic radiation"
+]
+},
+"facts": [
+"The body is mapped across the nucleus with the leg on the outside and the hand on the inside next to the face, which is why a tiny lesion can numb only the hand and the corner of the mouth.",
+"Dejerine and Roussy's 1906 patients felt severe, unrelenting pain in limbs that were partly numb, a paradox that is still not fully explained.",
+"The cortex sends far more fibres down to this nucleus than the nucleus sends up, so touch is filtered by expectation before it is perceived.",
+"During deep sleep its neurons switch to rhythmic bursting and stop relaying, which is one reason a light touch does not wake a sleeper.",
+"Neurosurgeons record from it during operations for tremor to find the border of the neighbouring motor thalamus."
+],
+"related": [
+"Thalamus",
+"Ventral posteromedial thalamic nucleus",
+"Ventral lateral thalamic nucleus",
+"Medial lemniscus",
+"Postcentral gyrus",
+"Posterior limb of internal capsule",
+"Superior thalamic radiation",
+"Posterior cerebral artery",
+"Pulvinar"
+],
+"refs": [
+{
+"title": "The somatotopic organization of the ventroposterior thalamus of the squirrel monkey, Saimiri sciureus.",
+"authors": "Kaas JH et al.",
+"year": 1984,
+"pmid": "6736292"
+},
+{
+"title": "Pure sensory stroke. Clinical-radiological correlates of 21 cases.",
+"authors": "Kim JS.",
+"year": 1992,
+"pmid": "1615549"
+},
+{
+"title": "Vascular syndromes of the thalamus.",
+"authors": "Schmahmann JD.",
+"year": 2003,
+"pmid": "12933968"
+},
+{
+"title": "Central post-stroke pain: clinical characteristics, pathophysiology, and management.",
+"authors": "Klit H, Finnerup NB, Jensen TS.",
+"year": 2009,
+"pmid": "19679277"
+},
+{
+"title": "Characteristics of the bursting pattern of action potentials that occurs in the thalamus of patients with central pain.",
+"authors": "Lenz FA et al.",
+"year": 1989,
+"pmid": "2804648"
+}
+]
+},
+"Inferior thalamic peduncle": {
+"summary": "The inferior thalamic peduncle is the bundle of fibres that leaves the front and underside of the thalamus, passes beneath the anterior limb of the internal capsule through the region of the substantia innominata, and connects the mediodorsal and midline thalamus with the orbitofrontal cortex, the temporal pole, the amygdala and the basal forebrain. It forms part of the ansa peduncularis. The mesh is the Neudorfer atlas label and represents the segment near the thalamus rather than the whole pathway.",
+"why": "This is the ventral route by which emotional, olfactory and visceral information reaches the thalamus and by which the orbitofrontal cortex and amygdala talk to it. Because it gathers so many limbic connections into one bundle, it has been chosen as a surgical target: stimulation here has been tested for obsessive-compulsive disorder and severe depression.",
+"function": "The thalamus communicates with the cortex through four peduncles, and the inferior one is the odd one out because it does not run through the internal capsule. Its fibres arise chiefly from the magnocellular part of the mediodorsal nucleus, the midline nuclei and the intralaminar nuclei and sweep forward and downward around the medial edge of the internal capsule, where they mingle with the ventral amygdalofugal pathway and the amygdalofugal and basal forebrain fibres of the ansa peduncularis before fanning out into the orbital and medial prefrontal cortex, the anterior insula and the temporal pole; fibres from the amygdala, the olfactory cortex and the basal forebrain travel the other way into the thalamus by the same route. Mai and Majtanik's review of thalamic terminology notes that the term covers a heterogeneous bundle whose exact composition in humans is inferred largely from monkey tracing. Functionally the peduncle carries the affective and reward-related signals that the orbitofrontal-mediodorsal loop uses to evaluate outcomes, and it links the amygdala's appraisal of emotional stimuli to the mediodorsal nucleus. Velasco and colleagues argued from these connections and from electrophysiological findings that the peduncle acts as a gate between the limbic thalamus and the prefrontal cortex and proposed it as a stimulation target when the loop becomes overactive in depression and obsessive-compulsive disorder.",
+"lesion": "The peduncle is not damaged in isolation by natural disease, but it is interrupted by lesions of the basal forebrain and the anterior thalamus, including the tuberothalamic infarcts that cause apathy, personality change and memory loss, and it lies in the zone injured by rupture and repair of anterior communicating artery aneurysms. In the mid-twentieth century the thalamofrontal connections were cut deliberately in some psychosurgical procedures, with results that included apathy and blunted emotion. Jiménez and Velasco's group reported in 2005 a patient with resistant major depression whose symptoms improved with chronic stimulation of the peduncle, and Jiménez-Ponce and colleagues in 2009 reported a small open series of patients with severe obsessive-compulsive disorder who improved with the same target; these remain small studies without controlled trials, and the peduncle is one of several candidate targets, alongside the ventral capsule and the nucleus accumbens, whose relative merits are unresolved. Diffusion imaging suggests the bundle is altered in depression and schizophrenia, but its small size makes such measurements uncertain.",
+"connections": {
+"inputs": [
+"Mediodorsal nucleus",
+"Midline thalamic nuclei",
+"Medial orbitofrontal cortex",
+"Lateral orbitofrontal cortex",
+"Amygdaloid body",
+"Temporal pole",
+"Nucleus basalis of Meynert"
+],
+"outputs": [
+"Medial orbitofrontal cortex",
+"Lateral orbitofrontal cortex",
+"Temporal pole",
+"Insula",
+"Mediodorsal nucleus",
+"Amygdaloid body"
+]
+},
+"facts": [
+"It is the only one of the four thalamic peduncles that avoids the internal capsule, slipping beneath it through the basal forebrain instead.",
+"It travels with the ansa peduncularis, the loop of fibres that hooks under the lentiform nucleus and joins the amygdala, basal forebrain and thalamus.",
+"Neurosurgeons in Mexico City proposed it as a stimulation target for depression and obsessive-compulsive disorder because it funnels the limbic loop into a single bundle.",
+"Most of what is known of its composition comes from tracing in monkeys; in humans it is identified on diffusion MRI only with difficulty.",
+"Its fibres from the mediodorsal nucleus are the ones that carry the sense of smell and taste to the orbitofrontal cortex, where flavour is assembled."
+],
+"related": [
+"Thalamus",
+"Mediodorsal nucleus",
+"White matter of diencephalon",
+"Anterior thalamic radiation",
+"Medial orbitofrontal cortex",
+"Amygdaloid body",
+"Nucleus basalis of Meynert",
+"Anterior limb of internal capsule",
+"Anterior commissure"
+],
+"refs": [
+{
+"title": "Neurobiological background for performing surgical intervention in the inferior thalamic peduncle for treatment of major depression disorders.",
+"authors": "Velasco F et al.",
+"year": 2005,
+"pmid": "16145522"
+},
+{
+"title": "A patient with a resistant major depression disorder treated with deep brain stimulation in the inferior thalamic peduncle.",
+"authors": "Jiménez F et al.",
+"year": 2005,
+"pmid": "16145540"
+},
+{
+"title": "Preliminary study in patients with obsessive-compulsive disorder treated with electrical stimulation in the inferior thalamic peduncle.",
+"authors": "Jiménez-Ponce F et al.",
+"year": 2009,
+"pmid": "19934996"
+},
+{
+"title": "Toward a Common Terminology for the Thalamus.",
+"authors": "Mai JK, Majtanik M.",
+"year": 2018,
+"pmid": "30687023"
+},
+{
+"title": "A high-resolution in vivo magnetic resonance imaging atlas of the human hypothalamic region.",
+"authors": "Neudorfer C et al.",
+"year": 2020,
+"pmid": "32934244"
+}
+]
+},
+"Basal forebrain cholinergic groups Ch1–3": {
+"summary": "Ch1, Ch2 and Ch3 are the cholinergic cell groups of the medial septal nucleus, the vertical limb of the diagonal band of Broca and the horizontal limb of the diagonal band, respectively, in Mesulam's numbering of the basal forebrain cholinergic system. They lie beneath the front of the corpus callosum and along the base of the forebrain in front of the anterior commissure. The mesh is the Julich-Brain label, which maps the three groups together as one region.",
+"why": "These neurons supply the hippocampus and olfactory bulb with acetylcholine. They pace the hippocampal theta rhythm that organises memory encoding, their loss contributes to the amnesia of Alzheimer's disease and of anterior communicating artery aneurysm rupture, and they are the reason anticholinergic drugs impair memory and cholinesterase inhibitors modestly improve it.",
+"function": "Mesulam and colleagues introduced the Ch nomenclature in 1983 after showing that cholinergic neurons of the basal forebrain form a continuous band with distinct projection targets: Ch1 and Ch2, the medial septum and vertical diagonal band, project through the fornix and fimbria to the hippocampus, the dentate gyrus and the entorhinal cortex; Ch3, the horizontal limb, projects to the olfactory bulb; and Ch4, the nucleus basalis, supplies the neocortex and amygdala. The septal cholinergic cells fire rhythmically and, together with GABAergic septal neurons that pace hippocampal interneurons, generate the theta rhythm of 4 to 10 Hz that dominates the hippocampus during exploration and REM sleep. Vandecasteele and colleagues showed in 2014 that activating them optogenetically enhances theta and suppresses the sharp-wave ripples of quiet rest, so the septum switches the hippocampus between an encoding mode and a consolidation mode. Hasselmo proposed that acetylcholine sets this balance by strengthening afferent input and plasticity while damping recurrent recall, making new memories less likely to be corrupted by old ones. The cholinergic cells receive inputs from the hippocampus itself, the lateral hypothalamus, the brainstem arousal nuclei and the prefrontal cortex, and they are excited by novelty and reward. Zaborszky's probabilistic maps place these groups within a few millimetres of the midline beneath the rostrum of the corpus callosum, and Ballinger's review summarises how the same cells regulate attention and cortical plasticity in concert with Ch4.",
+"lesion": "Rupture of an anterior communicating artery aneurysm, or the surgery to clip it, damages the basal forebrain and produces the syndrome Alexander and Freedman described in 1984: dense anterograde amnesia, confabulation and personality change, attributed to loss of the septal and diagonal band projection to the hippocampus and of the neighbouring orbitofrontal connections. In Alzheimer's disease the basal forebrain cholinergic neurons degenerate early, with Ch4 most affected but the septal groups also depleted, and imaging shows basal forebrain atrophy preceding hippocampal atrophy; the cholinesterase inhibitors donepezil, rivastigmine and galantamine offer a modest symptomatic benefit by prolonging the action of the acetylcholine that remains. Muscarinic antagonists such as scopolamine produce a reversible amnesia that mimics the disease, and long-term use of anticholinergic medication is associated with cognitive decline. In animals, selective immunotoxin lesions of the septal cholinergic cells abolish hippocampal theta driven by the septum and impair attention and the encoding of spatial memory, although the deficit is milder than after complete septal destruction, which also removes the GABAergic pacemaker cells. Damage to Ch3 is thought to contribute to the olfactory deficits of Alzheimer's and Parkinson's disease.",
+"connections": {
+"inputs": [
+"Hippocampus",
+"Subiculum",
+"Lateral hypothalamic area",
+"Ventral tegmental area",
+"Locus coeruleus",
+"Median raphe nucleus",
+"Medial orbitofrontal cortex",
+"Nucleus accumbens"
+],
+"outputs": [
+"Hippocampus",
+"Dentate gyrus",
+"Entorhinal cortex",
+"Olfactory bulb",
+"Fornix",
+"Rostral anterior cingulate cortex"
+]
+},
+"facts": [
+"Mesulam numbered the cholinergic cell groups Ch1 to Ch6 in 1983; the first three sit within a few millimetres of each other under the front of the corpus callosum.",
+"Their axons reach the hippocampus by looping through the fornix, so damage to the fornix cuts off the hippocampus from its acetylcholine.",
+"Turning these cells on with light shifts the hippocampus from replaying old memories to encoding new ones.",
+"Rupture of an aneurysm on the anterior communicating artery can destroy them and leave a patient who confidently invents memories.",
+"Scopolamine, a drug that blocks acetylcholine, was used to produce twilight sleep in childbirth in the early twentieth century precisely because it prevents new memories from forming."
+],
+"related": [
+"Basal forebrain",
+"Diagonal band of Broca",
+"Septal nuclei",
+"Nucleus basalis of Meynert",
+"Fornix",
+"Hippocampus",
+"Olfactory bulb",
+"Anterior communicating artery",
+"Anterior commissure"
+],
+"refs": [
+{
+"title": "Cholinergic innervation of cortex by the basal forebrain: cytochemistry and cortical connections of the septal area, diagonal band nuclei, nucleus basalis (substantia innominata), and hypothalamus in the rhesus monkey.",
+"authors": "Mesulam MM et al.",
+"year": 1983,
+"pmid": "6841683"
+},
+{
+"title": "Stereotaxic probabilistic maps of the magnocellular cell groups in human basal forebrain.",
+"authors": "Zaborszky L et al.",
+"year": 2008,
+"pmid": "18585468"
+},
+{
+"title": "Optogenetic activation of septal cholinergic neurons suppresses sharp wave ripples and enhances theta oscillations in the hippocampus.",
+"authors": "Vandecasteele M et al.",
+"year": 2014,
+"pmid": "25197052"
+},
+{
+"title": "The role of acetylcholine in learning and memory.",
+"authors": "Hasselmo ME.",
+"year": 2006,
+"pmid": "17011181"
+},
+{
+"title": "Amnesia after anterior communicating artery aneurysm rupture.",
+"authors": "Alexander MP, Freedman M.",
+"year": 1984,
+"pmid": "6539437"
+},
+{
+"title": "Basal Forebrain Cholinergic Circuits and Signaling in Cognition and Cognitive Decline.",
+"authors": "Ballinger EC et al.",
+"year": 2016,
+"pmid": "27657448"
+}
+]
+},
+"Claustrum": {
+"summary": "The claustrum is a thin sheet of grey matter, a few millimetres thick at most, that lies between the insular cortex and the putamen, separated from the insula by the extreme capsule and from the putamen by the external capsule. It runs the length of the insula and thins ventrally into an endopiriform part beneath the piriform cortex. The mesh is the Allen Human Reference Atlas label.",
+"why": "No other structure of its size is connected to so much of the cortex. Francis Crick's last paper proposed it as the conductor that binds the cortical orchestra into a single conscious experience, and although that idea remains unproven, the claustrum has since been shown to control attention, to synchronise cortical slow waves in sleep, and to be selectively damaged in a rare form of childhood status epilepticus.",
+"function": "Almost every cortical area sends axons to the claustrum and receives axons back, with the connections roughly mapped so that each part of the sheet talks to a particular set of areas; Torgerson's diffusion tractography in humans confirmed connections with the frontal, parietal, temporal and occipital lobes and found the strongest to the prefrontal cortex. The neurons are glutamatergic projection cells with wide dendritic fields, interspersed with inhibitory interneurons, and the sheet is too thin for local circuits to be extensive, so it appears built to integrate signals across the whole cortex rather than within regions. Crick and Koch argued in 2005 that this architecture suits a role in binding the contents of consciousness, and Koubeissi's 2014 observation that stimulating one patient's claustral region reversibly arrested her awareness while she remained awake was taken as support, though it was a single case with the electrode near the insula and anterior cingulate fibres. Rodent work has been more specific: Atlan and colleagues found that claustral neurons projecting to the anterior cingulate cortex support resistance to distraction, and other studies show that the claustrum can coordinate slow-wave activity across the cortex during sleep and modulate the gain of sensory cortex. Smith, Lee and Jackson's review concludes that the claustrum is best understood as a regulator of cortical network state and attention rather than a seat of consciousness. It receives neuromodulatory input from the brainstem and basal forebrain and projects to the entorhinal cortex and the amygdala as well.",
+"lesion": "The claustrum is rarely damaged alone; it is involved in middle cerebral artery infarcts with the insula and putamen and in putaminal haemorrhage, where its contribution cannot be separated. The clearest human lesion is the claustrum sign: Meletti and colleagues described bilateral claustral signal change on MRI in patients with febrile infection-related epilepsy syndrome, a devastating refractory status epilepticus that follows a fever in children and young adults, and the same finding occurs in some autoimmune encephalitides. The claustrum shows characteristic signal changes in Wilson disease and is affected in some cases of herpes encephalitis. Because it is one of the most densely dopamine-receptor-rich and endocannabinoid-rich regions, it has been suggested as a site of action of psychedelic and cannabinoid drugs, and imaging shows altered claustral connectivity in schizophrenia and after psilocybin, but these are associations rather than established mechanisms. In rodents, lesions or silencing impair the ability to ignore distractors and alter sleep slow waves, without producing loss of consciousness.",
+"connections": {
+"inputs": [
+"Insula",
+"Precentral gyrus",
+"Postcentral gyrus",
+"Superior frontal gyrus",
+"Rostral anterior cingulate cortex",
+"Superior temporal gyrus",
+"Lateral occipital cortex",
+"Basal amygdalar nucleus",
+"Parafascicular thalamic nucleus"
+],
+"outputs": [
+"Insula",
+"Precentral gyrus",
+"Postcentral gyrus",
+"Superior frontal gyrus",
+"Rostral anterior cingulate cortex",
+"Superior temporal gyrus",
+"Lateral occipital cortex",
+"Entorhinal cortex",
+"Basal amygdalar nucleus"
+]
+},
+"facts": [
+"Its name means enclosure or cloister, from its position walled in between the external and extreme capsules.",
+"Francis Crick was correcting the proofs of his paper on the claustrum the day he died in 2004; it proposed the structure as the conductor of the cortical orchestra.",
+"Stimulating a single electrode near the claustrum in one epilepsy patient made her stop reading and stare blankly until the current was switched off, with no memory of the interval.",
+"It has one of the highest densities of kappa-opioid and serotonin 2A receptors in the brain, which has led to speculation about its role in psychedelic experience.",
+"A bilateral claustrum lesion on MRI, the claustrum sign, points to a rare fever-triggered epilepsy syndrome of children and young adults."
+],
+"related": [
+"Insula",
+"Putamen",
+"External capsule",
+"Extreme capsule",
+"Basal forebrain",
+"Rostral anterior cingulate cortex",
+"Entorhinal cortex",
+"Middle cerebral artery (M1-segment)",
+"Amygdaloid body"
+],
+"refs": [
+{
+"title": "What is the function of the claustrum?",
+"authors": "Crick FC, Koch C.",
+"year": 2005,
+"pmid": "16147522"
+},
+{
+"title": "The claustrum in review.",
+"authors": "Mathur BN.",
+"year": 2014,
+"pmid": "24772070"
+},
+{
+"title": "Electrical stimulation of a small brain area reversibly disrupts consciousness.",
+"authors": "Koubeissi MZ et al.",
+"year": 2014,
+"pmid": "24967698"
+},
+{
+"title": "The Claustrum Supports Resilience to Distraction.",
+"authors": "Atlan G et al.",
+"year": 2018,
+"pmid": "30122531"
+},
+{
+"title": "Claustrum damage and refractory status epilepticus following febrile illness.",
+"authors": "Meletti S et al.",
+"year": 2015,
+"pmid": "26341869"
+},
+{
+"title": "The claustrum.",
+"authors": "Smith JB, Lee AK, Jackson J.",
+"year": 2020,
+"pmid": "33290700"
+}
+]
+},
+"Islands of Calleja": {
+"summary": "The islands of Calleja are dense clusters of very small granule cells embedded in the olfactory tubercle and the neighbouring ventral striatum at the base of the forebrain. Several small islands lie within the tubercle, and a larger one, the insula magna, lies medially against the nucleus accumbens and the septum. The mesh is the Julich-Brain label; in the adult human the islands are small, scattered and hard to see even on histological sections.",
+"why": "These curious cell clusters are among the least understood grey-matter structures in the human brain, yet they receive a dense dopamine input, carry an unusually high density of dopamine D3 receptors, and in mice have been shown to control grooming. They matter to anyone studying reward, addiction and the antipsychotic drugs that act on D3 receptors.",
+"function": "Fallon and colleagues described the organisation of the islands in 1978: each is a tightly packed cap of granule cells, among the smallest neurons in the brain, resting on a hilus of larger cells, with a rich capillary bed and a dense dopamine innervation from the ventral tegmental area. Millhouse's Golgi study showed that the granule cells are GABAergic, with dendrites confined to the island and axons that project locally into the tubercle and ventral pallidum. Their most striking chemical feature is the D3 dopamine receptor, which is expressed here at higher density than anywhere else, alongside receptors for oestrogen and the neuropeptide relaxin-3, which has led to suggestions that the islands couple hormonal and reward signals. The islands receive inputs from the olfactory tubercle and piriform cortex, the amygdala and the hippocampus, and their outputs are believed to reach the ventral pallidum and the lateral hypothalamus. Zhang and colleagues showed in 2021 that the granule cells of the mouse islands are activated during grooming, that stimulating them provokes bouts of grooming, and that silencing them reduces it, giving the structure its first assigned behaviour. The islands are large and conspicuous in rodents and diminish through primates; whether the small human islands retain the same functions is unknown.",
+"lesion": "No human disease is known to target the islands of Calleja, and no clinical syndrome is attributed to them; they are destroyed together with the olfactory tubercle and ventral striatum by infarcts in the anterior perforated substance and by anterior communicating artery aneurysm haemorrhage, without a recognisable contribution to the resulting picture. Their interest to medicine lies in pharmacology: the D3 receptor that they express so densely is a target of antipsychotic drugs, of the Parkinson's drug pramipexole and of experimental treatments for cocaine and nicotine dependence, and the islands are used as a landmark for D3 binding in autoradiography and positron emission tomography. In animal models, chronic exposure to psychostimulants alters gene expression in the islands, and in rodent studies of grooming their overactivity produces compulsive repetitive behaviour that has been compared with obsessive-compulsive symptoms, although that comparison is speculative.",
+"connections": {
+"inputs": [
+"Olfactory tubercle",
+"Ventral tegmental area",
+"Piriform Cortex",
+"Basal amygdalar nucleus",
+"Hippocampus",
+"Nucleus accumbens"
+],
+"outputs": [
+"Ventral pallidum",
+"Olfactory tubercle",
+"Lateral hypothalamic area"
+]
+},
+"facts": [
+"They were described by the Spanish anatomist Camilo Calleja in 1893 and have puzzled anatomists ever since.",
+"Their granule cells are among the smallest neurons in the brain, packed so tightly that the islands stand out as dark dots in a stained section.",
+"They contain the highest density of D3 dopamine receptors in the brain, which makes them a landmark in receptor imaging.",
+"In mice, switching on their granule cells with light makes the animal groom itself, the first behaviour ever assigned to the structure.",
+"They shrink with evolutionary distance from rodents; in the adult human they are small and irregular, and the largest, the insula magna, hides against the septum."
+],
+"related": [
+"Olfactory tubercle",
+"Basal forebrain",
+"Nucleus accumbens",
+"Ventral pallidum",
+"Ventral tegmental area",
+"Septal nuclei",
+"Diagonal band of Broca",
+"Olfactory tract"
+],
+"refs": [
+{
+"title": "The islands of Calleja: organization and connections.",
+"authors": "Fallon JH et al.",
+"year": 1978,
+"pmid": "80412"
+},
+{
+"title": "Granule cells of the olfactory tubercle and the question of the islands of Calleja.",
+"authors": "Millhouse OE.",
+"year": 1987,
+"pmid": "3693600"
+},
+{
+"title": "Ventral striatal islands of Calleja neurons control grooming in mice.",
+"authors": "Zhang YF et al.",
+"year": 2021,
+"pmid": "34795450"
+},
+{
+"title": "Sniffing out the contributions of the olfactory tubercle to the sense of smell: hedonics, sensory integration, and more?",
+"authors": "Wesson DW, Wilson DA.",
+"year": 2011,
+"pmid": "20800615"
+},
+{
+"title": "Julich-Brain: A 3D probabilistic atlas of the human brain's cytoarchitecture.",
+"authors": "Amunts K et al.",
+"year": 2020,
+"pmid": "32732281"
+}
+]
+},
+"Olfactory tubercle": {
+"summary": "The olfactory tubercle is a small, layered region on the underside of the forebrain, behind the olfactory tract and in front of the optic chiasm, forming the surface of the anterior perforated substance where the striate arteries pierce the brain. Despite its cortex-like layering it is part of the ventral striatum, continuous with the nucleus accumbens. The mesh is the Julich-Brain label.",
+"why": "The tubercle is where smell meets reward: it receives direct input from the olfactory bulb and a dense dopamine supply from the ventral tegmental area, and animals will self-administer cocaine into it more avidly than into the nucleus accumbens. It also marks the anterior perforated substance, whose small arteries cause the commonest deep strokes.",
+"function": "Heimer recognised in the 1970s that the tubercle, although it looks like a three-layered cortex with a molecular layer, a dense cell layer and a polymorph layer, has the cell types, connections and chemistry of the striatum: its principal neurons are medium spiny GABAergic cells that project to the ventral pallidum, and it receives dopamine from the ventral tegmental area and glutamate from the cortex and amygdala. Its special feature is direct input from the olfactory bulb through the lateral olfactory tract, together with input from the piriform cortex, so that it is at once olfactory cortex and ventral striatum. Wesson and Wilson's review argues that this places it in charge of the hedonic side of smell: Gadziola and colleagues found that neurons of the mouse tubercle encode the learned value of an odour, firing more to odours paired with reward, and Zhang and colleagues showed in 2017 that activating the dopamine projection from the ventral tegmental area to the medial tubercle makes mice prefer whatever odour is present. Ikemoto's studies demonstrated that rats work to inject cocaine and amphetamine into the medial tubercle at rates exceeding those for the accumbens, and his model of dopamine reward circuitry treats the tubercle and accumbens as a single ventral striatal target. The tubercle also contains the islands of Calleja and dense clusters of D3 receptors, and its dense cell layer is one of the most dopamine-rich territories in the brain. In humans it is much smaller relative to the striatum than in rodents, and its function is inferred from animal work.",
+"lesion": "The tubercle itself is not the site of a recognised human syndrome, but the anterior perforated substance that it forms is the entry point of the lenticulostriate and recurrent arteries, and aneurysms of the anterior communicating and middle cerebral arteries, and surgery on them, injure this region and the basal forebrain above it. Loss of the pleasure of smell and of the ability to distinguish pleasant from unpleasant odours occurs in Parkinson's disease, in which alpha-synuclein pathology involves the olfactory bulb, anterior olfactory nucleus and tubercle early, and in depression; in both the tubercle's hedonic role is suspected but unproven. In rodents, lesions of the tubercle reduce the rewarding effects of psychostimulants and impair odour-guided approach without abolishing odour detection. The tubercle is also part of the ventral striatal territory reached by deep brain stimulation for depression and obsessive-compulsive disorder, though not deliberately targeted. Its D3-rich islands are a focus of drug development for addiction.",
+"connections": {
+"inputs": [
+"Olfactory bulb",
+"Olfactory tract",
+"Anterior olfactory nucleus",
+"Piriform Cortex",
+"Ventral tegmental area",
+"Basal amygdalar nucleus",
+"Medial orbitofrontal cortex",
+"Hippocampus"
+],
+"outputs": [
+"Ventral pallidum",
+"Ventral tegmental area",
+"Lateral hypothalamic area",
+"Islands of Calleja",
+"Nucleus accumbens"
+]
+},
+"facts": [
+"Its surface is the anterior perforated substance, pierced by dozens of tiny arteries that supply the striatum and internal capsule; hypertensive damage to these vessels causes lacunar strokes.",
+"Rats press a lever to inject cocaine directly into it more eagerly than into the nucleus accumbens, the structure usually credited with drug reward.",
+"It looks like a three-layered cortex but is built of striatal cells, a puzzle that Lennart Heimer solved by calling it ventral striatum.",
+"Turning on the dopamine fibres that reach it makes mice prefer whichever odour they are smelling at the time.",
+"In rodents it is a large, prominent bulge; in humans it is a modest patch a few millimetres across, hidden behind the olfactory tract."
+],
+"related": [
+"Basal forebrain",
+"Nucleus accumbens",
+"Islands of Calleja",
+"Ventral pallidum",
+"Olfactory tract",
+"Olfactory bulb",
+"Ventral tegmental area",
+"Piriform Cortex",
+"Proximal lateral striate branches"
+],
+"refs": [
+{
+"title": "Sniffing out the contributions of the olfactory tubercle to the sense of smell: hedonics, sensory integration, and more?",
+"authors": "Wesson DW, Wilson DA.",
+"year": 2011,
+"pmid": "20800615"
+},
+{
+"title": "Involvement of the olfactory tubercle in cocaine reward: intracranial self-administration studies.",
+"authors": "Ikemoto S.",
+"year": 2003,
+"pmid": "14561857"
+},
+{
+"title": "The olfactory tubercle encodes odor valence in behaving mice.",
+"authors": "Gadziola MA et al.",
+"year": 2015,
+"pmid": "25788670"
+},
+{
+"title": "Activation of the dopaminergic pathway from VTA to the medial olfactory tubercle generates odor-preference and reward.",
+"authors": "Zhang Z et al.",
+"year": 2017,
+"pmid": "29251597"
+},
+{
+"title": "Illustrated Review of the Ventral Striatum's Olfactory Tubercle.",
+"authors": "Xiong A, Wesson DW.",
+"year": 2016,
+"pmid": "27340137"
+}
+]
+}
+}

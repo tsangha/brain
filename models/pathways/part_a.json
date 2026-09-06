@@ -5,14 +5,16 @@
 "stations": [
 "Precentral gyrus",
 "Corticospinal tract",
-"Cerebral peduncle",
-"Pons",
-"Pyramid of medulla oblongata"
+"Posterior limb of internal capsule",
+"Crus cerebri",
+"Basilar pons",
+"Pyramid of medulla oblongata",
+"Spinal cord (cervical, schematic)"
 ],
 "cross": [
 "Pyramid of medulla oblongata"
 ],
-"summary": "The direct line from motor cortex to the spinal cord, carrying the commands for voluntary movement and above all for skilled, individuated finger movements. Its axons funnel through the internal capsule and the cerebral peduncle, scatter among the pontine nuclei, regroup as the medullary pyramids, and most of them switch sides at the pyramidal decussation before descending in the lateral column of the cord.",
+"summary": "The direct line from motor cortex to the spinal cord, carrying the commands for voluntary movement and above all for skilled, individuated finger movements. Its axons funnel through the posterior limb of the internal capsule and the crus cerebri, pass among the pontine nuclei in the basilar pons, regroup as the medullary pyramids, and most of them switch sides at the pyramidal decussation before descending in the lateral column of the cord. The drawn route follows the crossed lateral component into a schematic cervical cord; the cord mesh does not resolve individual tracts or spinal levels.",
 "function": "About one million axons leave each hemisphere, only a third of them from primary motor cortex; the rest come from premotor and supplementary motor areas and from the parietal lobe, so the tract also carries sensory-gating signals to the dorsal horn. The glutamatergic terminals contact spinal interneurons and, in humans and other great apes, contact motor neurons directly; these cortico-motoneuronal connections are what allow a single finger to be moved on its own. Roughly 85 to 90 per cent of the fibres cross in the lower medulla and control the opposite side of the body (lateral corticospinal tract); the remaining uncrossed fibres form the anterior corticospinal tract and supply trunk and neck muscles on both sides. The largest and fastest axons, from Betz cells in the leg and arm areas, make up only a few per cent of the total.",
 "lesion": "Interruption anywhere along the route produces the upper motor neuron picture: weakness that favours arm extensors and leg flexors, loss of fine finger movement, spasticity, brisk reflexes and an extensor plantar response (Babinski sign). The level of the lesion fixes the pattern. A lacunar infarct in the posterior limb of the internal capsule gives a pure motor hemiparesis of the opposite face, arm and leg; a midbrain lesion adds an ipsilateral third-nerve palsy (Weber syndrome); a ventral pontine lesion combines contralateral hemiparesis with ipsilateral sixth- or seventh-nerve palsy (Millard-Gubler); a medial medullary infarct (Dejerine syndrome) pairs contralateral hemiparesis that spares the face with contralateral loss of position sense and ipsilateral tongue weakness. Below the decussation, in the spinal cord, the weakness is on the same side as the lesion. Degenerative loss of the tract is the upper motor neuron half of amyotrophic lateral sclerosis and the whole of primary lateral sclerosis and hereditary spastic paraplegia. Monkeys with both pyramids cut still walk, climb and reach but never recover independent finger movements, showing what the tract uniquely provides.",
 "facts": [
@@ -22,7 +24,7 @@
 "Direct synapses from cortex onto spinal motor neurons are found only in primates, and their number across species tracks manual dexterity.",
 "Joseph Babinski described the extensor plantar response in 1896; it remains the most reliable bedside marker of corticospinal damage."
 ],
-"missing": "The internal capsule, the pyramidal decussation itself, the anterior corticospinal tract and the spinal cord are not modelled; the route ends at the pyramid.",
+"missing": "The pyramidal decussation, separate lateral and anterior corticospinal columns, spinal interneurons and motor nuclei, and the thoracic, lumbar and sacral cord are not separately modelled.",
 "refs": [
 {
 "title": "Descending pathways in motor control",
@@ -50,15 +52,15 @@
 "stations": [
 "Precentral gyrus",
 "Corticobulbar tract",
-"Cerebral peduncle",
-"Pons",
+"Crus cerebri",
+"Pontine tegmentum",
 "Motor nucleus of facial nerve",
 "Facial nerve (VII)"
 ],
 "cross": [
-"Pons"
+"Pontine tegmentum"
 ],
-"summary": "Motor cortex fibres that steer the cranial-nerve motor nuclei for the jaw, face, palate, pharynx, larynx and tongue. They travel with the corticospinal tract through the genu of the internal capsule and the medial cerebral peduncle, then leave it in the brainstem to end, mostly on both sides, in the motor nuclei of V, VII, IX, X, XI and XII.",
+"summary": "Motor cortex fibres that steer the cranial-nerve motor nuclei for the jaw, face, palate, pharynx, larynx and tongue. They travel with the corticospinal tract through the genu of the internal capsule and the medial crus cerebri, then leave it in the brainstem to end, mostly on both sides, in the motor nuclei of V, VII, IX, X, XI and XII. The stations follow the predominantly crossed lower-facial branch into the pontine tegmentum; other bulbar targets receive parallel projections.",
 "function": "This is the voluntary channel for speaking, chewing, swallowing and facial expression. Most bulbar nuclei receive input from both hemispheres, so one hemisphere can drive the jaw, palate, pharynx and upper face on its own. Two targets are exceptions: the part of the facial nucleus that moves the lower face, and the hypoglossal neurons for the genioglossus, are driven mainly by the opposite hemisphere. The fibres are glutamatergic and largely act through brainstem interneurons. Emotional facial movement, such as a spontaneous smile, uses a separate route from the anterior cingulate and basal ganglia that bypasses this tract, which is why voluntary and emotional facial weakness can dissociate.",
 "lesion": "A one-sided lesion above the facial nucleus (cortex, internal capsule, upper brainstem) produces central facial palsy: weakness of the opposite lower face with sparing of forehead wrinkling and eye closure, usually with some dysarthria and deviation of the protruded tongue toward the weak side; a spontaneous smile is often symmetrical. This forehead-sparing pattern separates a corticobulbar lesion from Bell's palsy or other facial-nerve lesions, which paralyse the whole half of the face. Bilateral interruption, from repeated lacunar strokes, motor neuron disease or multiple sclerosis, causes pseudobulbar palsy: spastic dysarthria, dysphagia, a brisk jaw jerk and pathological laughing or crying. Bilateral damage to the frontal operculum (Foix-Chavany-Marie syndrome) abolishes voluntary facial, lingual and pharyngeal movement while automatic and emotional movements survive.",
 "facts": [
@@ -67,7 +69,7 @@
 "Pseudobulbar affect, sudden crying or laughing without matching emotion, follows bilateral corticobulbar damage and is treated with a dextromethorphan-quinidine combination.",
 "A patient with a central facial palsy who cannot bare the teeth on command may still smile symmetrically at a joke, exposing the separate emotional motor pathway."
 ],
-"missing": "The genu of the internal capsule, the trigeminal motor nucleus, nucleus ambiguus and hypoglossal nucleus are not modelled; the facial nucleus stands for all bulbar targets.",
+"missing": "The genu of the internal capsule, trigeminal motor nucleus, nucleus ambiguus and hypoglossal nucleus are not separately modelled.",
 "refs": [
 {
 "title": "Organization of the facial nucleus and corticofacial projection in the monkey: a reconsideration of the upper motor neuron facial palsy",
@@ -87,16 +89,18 @@
 "name": "Dorsal column – medial lemniscus",
 "system": "Somatosensory",
 "stations": [
-"Medulla oblongata",
+"Spinal cord (cervical, schematic)",
+"Medullary tegmentum",
 "Medial lemniscus",
-"Thalamus",
+"Ventral posterolateral thalamic nucleus",
+"Posterior limb of internal capsule",
 "Superior thalamic radiation",
 "Postcentral gyrus"
 ],
 "cross": [
-"Medulla oblongata"
+"Medullary tegmentum"
 ],
-"summary": "The high-fidelity touch pathway: it carries discriminative touch, vibration, joint position and two-point discrimination from the body to the postcentral gyrus. Large myelinated afferents ascend uncrossed in the dorsal columns to the gracile and cuneate nuclei of the lower medulla, second-order axons cross as the internal arcuate fibres and climb as the medial lemniscus to the ventral posterolateral thalamus, and third-order neurons reach primary somatosensory cortex through the posterior limb of the internal capsule.",
+"summary": "The high-fidelity touch pathway: it carries discriminative touch, vibration, joint position and two-point discrimination from the body to the postcentral gyrus. Large myelinated afferents ascend uncrossed in the dorsal columns to the gracile and cuneate nuclei of the lower medulla, second-order axons cross as the internal arcuate fibres and climb as the medial lemniscus to the ventral posterolateral thalamus, and third-order neurons reach primary somatosensory cortex through the posterior limb of the internal capsule. The cervical cord is a schematic starting point, the medullary tegmentum locates the unresolved dorsal-column nuclei and sensory crossing, and VPL is now the specific thalamic relay.",
 "function": "Fast-conducting A-beta fibres from Merkel, Meissner, Pacinian and Ruffini endings and from muscle spindles keep a precise body map from cord to cortex, with the legs medial (gracile fasciculus) and arms lateral (cuneate fasciculus). This precision underlies stereognosis (recognising a key by touch), graphaesthesia (reading a number traced on the palm) and the sense of limb position that guides movement without looking. Transmission is glutamatergic throughout. The medial lemniscus rotates as it ascends: in the medulla the leg fibres lie ventral, in the pons and midbrain they swing lateral, so a laterally placed brainstem lesion can affect the leg before the arm.",
 "lesion": "Damage below the crossing, in the dorsal columns, produces loss of vibration and position sense on the same side, with sensory ataxia and a positive Romberg sign; classic causes are tabes dorsalis, vitamin B12 deficiency (subacute combined degeneration) and Friedreich ataxia, and a hemisection of the cord (Brown-Sequard) pairs ipsilateral dorsal-column loss with contralateral pain and temperature loss. Above the crossing the loss is contralateral: a medial medullary infarct (Dejerine syndrome) gives contralateral loss of position sense with contralateral hemiparesis and ipsilateral tongue weakness; thalamic lesions remove all modalities on the opposite side and may be followed by central post-stroke pain (Dejerine-Roussy). Cortical lesions in the postcentral gyrus leave crude touch intact but abolish stereognosis, two-point discrimination and graphaesthesia and cause extinction to double simultaneous stimulation. Pain and temperature sense, which travel in the anterolateral system, are spared by a pure dorsal-column lesion.",
 "facts": [
@@ -105,7 +109,7 @@
 "Fibres carrying visceral pain also run in the midline of the dorsal columns; a tiny midline myelotomy at this spot has been used to relieve pelvic cancer pain.",
 "The pathway keeps the body map so precisely that the medial lemniscus contains a rotated but intact homunculus at every level."
 ],
-"missing": "The spinal cord, dorsal columns and gracile and cuneate nuclei are not modelled; the route starts at the medulla, and the ventral posterolateral nucleus is represented by the thalamus as a whole.",
+"missing": "Peripheral receptors, dorsal root ganglia, dorsal-column fasciculi, gracile and cuneate nuclei, internal arcuate fibres and the cord below the cervical schematic are not separately modelled.",
 "refs": [
 {
 "title": "The sensory neurons of touch",
@@ -126,19 +130,18 @@
 "system": "Somatosensory",
 "stations": [
 "Ophthalmic nerve",
-"Maxillary nerve",
-"Posterior division of mandibular nerve",
 "Trigeminal nerve (V)",
 "Sensory root of trigeminal nerve",
-"Pons",
-"Thalamus",
+"Pontine tegmentum",
+"Ventral posteromedial thalamic nucleus",
+"Posterior limb of internal capsule",
 "Superior thalamic radiation",
 "Postcentral gyrus"
 ],
 "cross": [
-"Pons"
+"Pontine tegmentum"
 ],
-"summary": "Sensation from the face, scalp, cornea, teeth, mouth, nasal cavity and dura reaches the brain through the three trigeminal divisions, whose cell bodies sit in the trigeminal ganglion. The central processes enter the pons; second-order neurons in the principal sensory nucleus (touch) and the spinal trigeminal nucleus (pain and temperature) send crossed axons in the trigeminothalamic tract to the ventral posteromedial thalamus, and from there the face area of the postcentral gyrus is reached.",
+"summary": "Sensation from the face, scalp, cornea, teeth, mouth, nasal cavity and dura reaches the brain through the three trigeminal divisions, whose cell bodies sit in the trigeminal ganglion. The central processes enter the pons; second-order neurons in the principal sensory nucleus (touch) and the spinal trigeminal nucleus (pain and temperature) send crossed axons in the trigeminothalamic tract to the ventral posteromedial thalamus, and from there the face area of the postcentral gyrus is reached. The stations follow an ophthalmic-division touch signal through the pontine tegmentum, VPM and posterior internal capsule; the maxillary and mandibular divisions converge in parallel rather than forming successive relays.",
 "function": "The ophthalmic division (V1) serves forehead, upper eyelid, cornea and nose tip, the maxillary (V2) the cheek, upper lip, upper teeth and palate, and the mandibular (V3) the lower lip, chin, lower teeth, tongue and the temple. Discriminative touch is processed in the pontine principal nucleus, while pain and temperature fibres descend to the spinal trigeminal nucleus, an upward continuation of the spinal dorsal horn that stretches into the upper cervical cord and is arranged in concentric 'onion-skin' zones around the mouth. Jaw proprioceptors have their cell bodies inside the brainstem in the mesencephalic nucleus, the only primary sensory neurons found within the central nervous system. Trigeminal input also drives the corneal blink and jaw-jerk reflexes and, through dural afferents, the pain of migraine. Primary afferents are glutamatergic, with substance P and CGRP in the pain fibres.",
 "lesion": "A lesion of one peripheral division gives numbness in its territory: an orbital floor fracture numbs the cheek (V2), a tumour infiltrating the mental nerve causes the ominous 'numb chin', and zoster of V1 threatens the cornea. Trigeminal neuralgia, brief electric shocks of pain in V2 or V3, usually comes from a vessel pulsing against the root at the pons, and microvascular decompression relieves it. A tumour in the cerebellopontine angle often announces itself by loss of the corneal reflex on that side. A lateral medullary infarct (Wallenberg syndrome) damages the spinal trigeminal nucleus and the spinothalamic tract together, producing the tell-tale crossed pattern of pain and temperature loss on the same side of the face and the opposite side of the body. Lesions above the pontine crossing, in the thalamus or cortex, remove facial sensation on the opposite side together with the body. Cutting the descending pain fibres in the medulla (trigeminal tractotomy) abolishes facial pain while touch survives.",
 "facts": [
@@ -147,7 +150,7 @@
 "In multiple sclerosis a demyelinating plaque at the root entry zone can cause trigeminal neuralgia, so the condition in a young adult prompts a search for the disease.",
 "The onion-skin somatotopy of the spinal trigeminal nucleus means a lesion low in the medulla numbs the outer face while sparing the lips and nose."
 ],
-"missing": "The trigeminal ganglion, the principal, spinal and mesencephalic trigeminal nuclei and the trigeminothalamic tract are not modelled; the pons stands for the nuclei and the thalamus for the ventral posteromedial nucleus.",
+"missing": "The trigeminal ganglion, principal, spinal and mesencephalic trigeminal nuclei, and trigeminothalamic tract are not separately modelled.",
 "refs": [
 {
 "title": "Acute and chronic craniofacial pain: brainstem mechanisms of nociceptive transmission and neuroplasticity, and their clinical correlates",
@@ -177,13 +180,12 @@
 "Optic chiasm",
 "Optic tract",
 "Lateral geniculate body",
+"Retrolenticular part of internal capsule",
 "Optic radiation",
-"Pericalcarine cortex",
-"Cuneus",
-"Lingual gyrus"
+"Pericalcarine cortex"
 ],
 "cross": [],
-"summary": "Retinal ganglion cell axons form the optic nerve, are re-sorted at the optic chiasm, and continue as the optic tract to the lateral geniculate nucleus, whose neurons sweep through the optic radiation to primary visual cortex in and around the calcarine sulcus. The route as a whole is not a crossed pathway: at the chiasm only the fibres from the nasal half of each retina cross, so that each optic tract and each occipital lobe receives the opposite half of the visual field from both eyes.",
+"summary": "Retinal ganglion cell axons form the optic nerve, are re-sorted at the optic chiasm, and continue as the optic tract to the lateral geniculate nucleus, whose neurons sweep through the optic radiation to primary visual cortex in and around the calcarine sulcus. The route as a whole is not a crossed pathway: at the chiasm only the fibres from the nasal half of each retina cross, so that each optic tract and each occipital lobe receives the opposite half of the visual field from both eyes. The stations follow the geniculocalcarine route through the retrolenticular capsule to primary visual cortex. The lingual and cuneus banks represent upper and lower visual fields in parallel, and the empty crossing list depicts one uncrossed temporal-retinal component, not the absence of nasal-retinal crossing.",
 "function": "The pathway keeps a point-to-point retinotopic map from eye to cortex. Fibres from the fovea take up nearly half of primary visual cortex at the occipital pole, while the upper visual field maps to the lingual gyrus below the calcarine sulcus and the lower field to the cuneus above it. Parallel channels travel side by side: magnocellular neurons carry motion and coarse luminance, parvocellular neurons fine detail and red-green colour, and koniocellular neurons blue-yellow signals. The optic radiation splits as it leaves the geniculate: fibres for the upper field loop forward into the temporal lobe (Meyer's loop) before turning back, while lower-field fibres run more directly through the parietal white matter. Transmission is glutamatergic; the geniculate is not a simple relay, since most of its synapses come from cortical feedback and brainstem modulation rather than from the retina.",
 "lesion": "Where the damage sits determines the field defect. Optic nerve disease (optic neuritis, ischaemic optic neuropathy) blinds one eye and produces a relative afferent pupillary defect. Compression of the chiasm from a pituitary adenoma or craniopharyngioma cuts the crossing nasal fibres and yields bitemporal hemianopia. Behind the chiasm every lesion produces a homonymous defect in the opposite visual field: an optic tract lesion gives an incongruous hemianopia with a contralateral pupillary defect, a temporal-lobe lesion or anterior temporal lobectomy involving Meyer's loop gives a superior quadrantanopia ('pie in the sky'), a parietal lesion an inferior quadrantanopia, and a posterior cerebral artery infarct a hemianopia that often spares the macula because the occipital pole has a second supply from the middle cerebral artery. Bilateral occipital infarcts produce cortical blindness with preserved pupillary reflexes, sometimes with denial of blindness (Anton syndrome). Some patients with V1 damage can still point toward or track stimuli they deny seeing, the phenomenon of blindsight, which reflects surviving routes through the superior colliculus and pulvinar.",
 "facts": [
@@ -193,7 +195,7 @@
 "The retinotopic layout of human V1 was first mapped by Tatsuji Inouye from bullet wounds of the Russo-Japanese War and refined by Gordon Holmes from First World War casualties.",
 "Only about a tenth of the synapses onto geniculate relay cells come from the retina; the rest are feedback from cortex and modulatory input from the brainstem."
 ],
-"missing": "The retina, the pretectal and collicular branches of the optic tract, and the separate Meyer's loop and parietal bundles of the optic radiation are not modelled.",
+"missing": "The retina, separately resolved pretectal and collicular optic-tract branches, and separate temporal (Meyer's loop) and parietal optic-radiation bundles are not modelled.",
 "refs": [
 {
 "title": "Visual field maps in human cortex",
@@ -222,13 +224,13 @@
 "Optic nerve (II)",
 "Optic chiasm",
 "Optic tract",
-"Superior colliculus",
+"Pretectum",
 "Accessory nucleus of oculomotor nerve",
 "Oculomotor nerve (III)"
 ],
 "cross": [],
-"summary": "A four-neuron autonomic reflex that shrinks both pupils when light falls on either retina. Retinal ganglion cells, including the melanopsin-containing intrinsically photosensitive cells, send axons along the optic nerve and tract that bypass the lateral geniculate nucleus to reach the pretectal olivary nucleus; each pretectal nucleus projects to the Edinger-Westphal nuclei on both sides, whose preganglionic parasympathetic axons run in the oculomotor nerve to the ciliary ganglion and on to the sphincter pupillae.",
-"function": "The reflex protects the retina from glare, improves depth of field in bright light and keeps the two pupils matched. Because each pretectal nucleus feeds both Edinger-Westphal nuclei through the posterior commissure, shining a light into one eye constricts that pupil (direct response) and the other pupil equally (consensual response). This symmetry is the basis of the swinging-flashlight test: if one optic nerve carries less signal, both pupils dilate when the light moves to that eye. Glutamate carries the retinal signal; acetylcholine acts at the ciliary ganglion and, through muscarinic receptors, on the sphincter muscle. Melanopsin cells add a slow, sustained component of constriction that persists after the light goes off. The opposing dilator is sympathetic, driven from the hypothalamus through the cervical sympathetic chain.",
+"summary": "A four-neuron autonomic reflex that shrinks both pupils when light falls on either retina. Retinal ganglion cells, including the melanopsin-containing intrinsically photosensitive cells, send axons along the optic nerve and tract that bypass the lateral geniculate nucleus to reach the pretectal olivary nucleus; each pretectal nucleus projects to the Edinger-Westphal nuclei on both sides, whose preganglionic parasympathetic axons run in the oculomotor nerve to the ciliary ganglion and on to the sphincter pupillae. The pretectum now locates the retinal relay. The stations show an uncrossed component of the direct response; retinal input and pretectal output also reach the opposite side, so this is not a drawing of both pupils' responses.",
+"function": "The reflex protects the retina from glare, improves depth of field in bright light and keeps the two pupils matched. Because each pretectal nucleus feeds both Edinger-Westphal nuclei, with crossed fibres passing through the posterior commissure, shining a light into one eye constricts that pupil (direct response) and the other pupil equally (consensual response). This symmetry is the basis of the swinging-flashlight test: if one optic nerve carries less signal, both pupils dilate when the light moves to that eye. Glutamate carries the retinal signal; acetylcholine acts at the ciliary ganglion and, through muscarinic receptors, on the sphincter muscle. Melanopsin cells add a slow, sustained component of constriction that persists after the light goes off. The opposing dilator is sympathetic, driven from the hypothalamus through the cervical sympathetic chain.",
 "lesion": "An optic nerve lesion produces a relative afferent pupillary defect (Marcus Gunn pupil) without anisocoria, because the efferent limb is shared. Damage to the oculomotor nerve dilates and fixes the pupil on that side: the pupillomotor fibres run on the surface of the nerve, so compression by a posterior communicating artery aneurysm or by the herniating uncus (Hutchinson's pupil) hits them early, whereas the ischaemic third-nerve palsy of diabetes usually spares the pupil. A lesion of the ciliary ganglion produces the large, slowly reacting tonic pupil of Adie syndrome. Dorsal midbrain lesions from pineal tumours (Parinaud syndrome) and the Argyll Robertson pupils of neurosyphilis interrupt the pretectal input so the pupils no longer react to light yet still constrict for near vision (light-near dissociation). Lesions behind the geniculate, in the optic radiation or occipital cortex, leave the reflex intact, which separates cortical blindness from anterior visual pathway disease. Bilateral loss of the reflex is one of the brainstem criteria for death.",
 "facts": [
 "Melanopsin-expressing retinal ganglion cells, identified in 2002, explain why some people blind from rod and cone degeneration still show pupillary constriction to bright blue light.",
@@ -236,7 +238,7 @@
 "The reflex has a latency of roughly 200 to 250 milliseconds and constriction is slower than dilation, which is why a brief flash produces a long-lasting pupil change.",
 "The pupil-constricting fibres occupy the outer, dorsomedial part of the oculomotor nerve, the anatomical basis of the rule that a 'pupil-involving' third-nerve palsy is a surgical emergency."
 ],
-"missing": "The pretectal olivary nucleus, the crossing through the posterior commissure and the ciliary ganglion are not modelled; the superior colliculus stands in for the neighbouring pretectum, and the consensual (crossed) half of the reflex is described in the text rather than drawn.",
+"missing": "The olivary pretectal subnucleus, posterior commissure, ciliary ganglion, short ciliary nerves and sphincter pupillae are not separately modelled.",
 "refs": [
 {
 "title": "Human and macaque pupil responses driven by melanopsin-containing retinal ganglion cells",
@@ -257,7 +259,7 @@
 "system": "Auditory",
 "stations": [
 "Vestibulocochlear nerve (VIII)",
-"Pons",
+"Pontine tegmentum",
 "Inferior colliculus",
 "Medial geniculate body",
 "Acoustic radiation",
@@ -265,9 +267,9 @@
 "Superior temporal gyrus"
 ],
 "cross": [
-"Pons"
+"Pontine tegmentum"
 ],
-"summary": "Sound reaches the cortex through a chain of brainstem relays: cochlear nerve fibres end in the cochlear nuclei at the pontomedullary junction, most second-order axons cross in the trapezoid body to the opposite superior olivary complex and lateral lemniscus, nearly all fibres synapse in the inferior colliculus, and the medial geniculate body sends the acoustic radiation through the sublenticular internal capsule to Heschl's gyrus. Because the crossing is only partial, each ear is represented in both hemispheres.",
+"summary": "Sound reaches the cortex through a chain of brainstem relays: cochlear nerve fibres end in the cochlear nuclei at the pontomedullary junction, most second-order axons cross in the trapezoid body to the opposite superior olivary complex and lateral lemniscus, nearly all fibres synapse in the inferior colliculus, and the medial geniculate body sends the acoustic radiation through the sublenticular internal capsule to Heschl's gyrus. Because the crossing is only partial, each ear is represented in both hemispheres. The pontine tegmentum locates the unresolved auditory relays and the crossing of the representative contralateral branch; it is not a separately delineated cochlear or superior olivary nucleus.",
 "function": "Frequency is mapped systematically, a tonotopic order set up in the cochlea and kept at every relay to the cortex. The superior olivary complex compares the two ears with sub-millisecond precision, using interaural time differences (medial superior olive) and level differences (lateral superior olive) to locate sounds. The inferior colliculus integrates these streams and links hearing to orienting movements; the medial geniculate adds attention and multisensory context; primary cortex on Heschl's gyrus extracts pitch, timing and spectral shape, with surrounding belt areas on the superior temporal gyrus specialising in voices, speech sounds (left) and melody (right). Excitatory transmission is glutamatergic, but the brainstem relies heavily on fast glycinergic and GABAergic inhibition, notably at the calyx of Held synapse in the trapezoid body. Efferent olivocochlear fibres run back to the cochlea to protect it and sharpen hearing in noise.",
 "lesion": "Deafness in one ear points to the cochlea, the cochlear nerve or the cochlear nuclei: examples are presbycusis, noise damage, Meniere disease and a vestibular schwannoma in the cerebellopontine angle. Above the cochlear nuclei the bilateral representation means a one-sided lesion of the lateral lemniscus, inferior colliculus, geniculate or cortex does not cause deafness; it degrades sound localisation and produces a subtle disadvantage for the opposite ear in dichotic listening, detectable with brainstem auditory evoked potentials. Bilateral lesions of the inferior colliculi or of both temporal lobes cause central deafness. Damage to the left posterior superior temporal region, or to both, can spare hearing but abolish the understanding of speech (pure word deafness); right-sided lesions can abolish the recognition of melody (amusia). Temporal-lobe seizures and cortical stimulation produce auditory hallucinations, as Penfield showed in the operating theatre.",
 "facts": [
@@ -277,7 +279,7 @@
 "The calyx of Held, a terminal in the medial nucleus of the trapezoid body, is one of the largest synapses in the mammalian brain.",
 "Heschl's gyrus is frequently doubled, and its grey-matter volume is larger in professional musicians."
 ],
-"missing": "The cochlea, cochlear nuclei, superior olivary complex, trapezoid body and lateral lemniscus are not modelled; the pons stands for the crossing brainstem relays.",
+"missing": "The cochlea, cochlear nuclei, superior olivary complex, trapezoid body, lateral lemniscus and sublenticular internal capsule are not separately modelled.",
 "refs": [
 {
 "title": "Auditory pathways: anatomy and physiology",
@@ -346,14 +348,14 @@
 "system": "Olfactory",
 "stations": [
 "Olfactory nerve (I)",
-"Medial orbitofrontal cortex",
+"Olfactory bulb",
+"Olfactory tract",
 "Piriform Cortex",
-"Corticomedial group",
-"Entorhinal cortex",
+"Mediodorsal nucleus",
 "Lateral orbitofrontal cortex"
 ],
 "cross": [],
-"summary": "Smell begins with receptor neurons in the nasal roof whose thin axons pass through the cribriform plate to the olfactory bulb; bulb output neurons run back in the olfactory tract along the olfactory sulcus of the frontal lobe and end, through the lateral olfactory stria, in piriform cortex, the cortical nuclei of the amygdala and the anterior entorhinal cortex. It is the only sense that reaches cortex without a thalamic relay, and its signal stays on the same side; orbitofrontal cortex receives the next step directly and via the mediodorsal thalamus.",
+"summary": "Olfactory receptor axons reach the bulb, whose mitral and tufted cells send output through the olfactory tract to primary olfactory targets without an intervening thalamic relay. The stations follow the piriform-to-mediodorsal-to-orbitofrontal branch for odour evaluation. Cortical amygdala and entorhinal projections, and direct piriform-to-orbitofrontal fibres, are parallel routes rather than successive obligatory stations.",
 "function": "Humans express roughly 400 working odorant receptor genes, one per receptor neuron, and all neurons sharing a receptor converge onto a few glomeruli in the bulb, so each odour is coded as a spatial pattern. Piriform cortex assembles these patterns into odour objects, the amygdala attaches emotional and social significance, the entorhinal-hippocampal link gives odours their power to evoke memories, and orbitofrontal cortex judges pleasantness and merges smell with taste and texture into flavour, most of which is smell arriving through the back of the mouth. Glutamate is the transmitter at each step, with heavy GABAergic and dopaminergic modulation in the bulb. The receptor sheet renews itself from basal stem cells every month or two, a rare example of ongoing neuronal replacement.",
 "lesion": "Loss of smell (anosmia) is commonly caused by head injury shearing the olfactory filaments at the cribriform plate, by viral damage to the epithelium (COVID-19 infects its supporting cells), by nasal obstruction and by ageing. A meningioma of the olfactory groove can silently abolish smell on one side and, when large, produce Foster Kennedy syndrome with optic atrophy on the same side and papilloedema on the other. Congenital absence of the bulbs with hypogonadotropic hypogonadism is Kallmann syndrome. Smell loss is among the earliest features of Parkinson disease, where Lewy pathology appears in the olfactory bulb before the substantia nigra, and of Alzheimer disease, whose tangles begin in entorhinal cortex. Seizures in the medial temporal lobe produce brief foul olfactory hallucinations, the 'uncinate fits' of Hughlings Jackson. Because the pathway stays on one side, a unilateral lesion produces unilateral anosmia, which patients seldom notice.",
 "facts": [
@@ -363,7 +365,7 @@
 "Anosmia in older adults predicts five-year mortality more strongly than heart failure or cancer in large cohort studies, presumably as a marker of general neural health.",
 "A single receptor neuron expresses one of the roughly 400 receptor genes and silences the rest, a choice the cell makes at random and then keeps for life."
 ],
-"missing": "The olfactory epithelium, olfactory bulb, olfactory tract and striae are not modelled; piriform cortex is the Glasser area of that name on the surface; the medial orbitofrontal cortex stands for the tract's course along the olfactory sulcus and the corticomedial amygdala completes the primary olfactory targets.",
+"missing": "The olfactory epithelium, bulb glomeruli and cell layers, and separate medial and lateral olfactory striae are not modelled.",
 "refs": [
 {
 "title": "Central mechanisms of odour object perception",
@@ -389,19 +391,23 @@
 "name": "Papez circuit",
 "system": "Memory",
 "stations": [
-"Hippocampus",
+"Subiculum",
 "Fornix",
-"Mamillary body",
+"Mammillary body",
+"Mammillothalamic tract",
 "Anterior nuclei of thalamus",
 "Caudal anterior cingulate cortex",
+"Cingulum (frontal–parietal)",
 "Posterior cingulate cortex",
-"Isthmus of cingulate gyrus",
+"RetroSplenial Complex",
+"Cingulum (parahippocampal–parietal)",
 "Parahippocampal gyrus",
 "Entorhinal cortex",
-"Hippocampus"
+"Hippocampal CA1",
+"Subiculum"
 ],
 "cross": [],
-"summary": "A closed loop through the medial temporal lobe and diencephalon: hippocampal output leaves in the fornix to the mammillary body, the mammillothalamic tract carries it to the anterior thalamic nuclei, which project to the cingulate gyrus, and the cingulum bundle returns the signal through parahippocampal and entorhinal cortex to the hippocampus. James Papez proposed it in 1937 as the anatomy of emotion; it is now understood as the core of the extended hippocampal system for episodic memory.",
+"summary": "The subiculum sends hippocampal output through the postcommissural fornix to the mammillary body, which reaches the anterior thalamic nuclei through the mammillothalamic tract. Thalamic projections reach cingulate and retrosplenial cortex; cingulum connections link these regions with parahippocampal and entorhinal cortex. The drawn loop returns through the direct entorhinal-to-CA1 projection and subiculum; the parallel dentate–CA3 route appears in the trisynaptic circuit. This extended hippocampal system supports episodic memory, not a single serial mechanism for emotion.",
 "function": "Every station is needed to lay down new memories of events and to recollect them with their context. The hippocampus binds what, where and when; the mammillary bodies and anterior thalamus carry head-direction and theta-rhythm signals that support spatial orientation and the timing of hippocampal activity; the anterior thalamus and retrosplenial-posterior cingulate cortex support recollection as opposed to mere familiarity, which depends more on perirhinal cortex outside the loop. Transmission is glutamatergic, with cholinergic input arriving from the septal nuclei through the fornix. Consolidation moves the dependence of a memory away from this loop toward neocortex over months to years, though the details of that shift are still argued.",
 "lesion": "Damage at any point produces anterograde amnesia, the inability to form new declarative memories, with variable loss of recent past memories and preservation of intelligence, language, working memory and skill learning. Bilateral hippocampal loss is the classic cause, from surgery (patient H.M.), anoxia, herpes simplex encephalitis or Alzheimer disease; fornix damage from colloid-cyst or third-ventricle surgery gives a similar but usually milder picture. Thiamine deficiency in alcoholism damages the mammillary bodies and anterior-medial thalamus, producing Korsakoff syndrome with dense amnesia and confabulation; small infarcts in the anterior thalamus or the mammillothalamic tract (polar or paramedian artery territory) cause amnesia on their own. Left-sided damage impairs verbal memory more, right-sided damage spatial and visual memory. Retrosplenial and posterior cingulate lesions leave patients unable to find their way in familiar surroundings. Transient global amnesia, a benign hours-long amnesia of older adults, shows tiny lesions in hippocampal CA1 on diffusion imaging.",
 "facts": [
@@ -411,7 +417,7 @@
 "Head-direction cells, neurons that fire whenever the animal faces a particular compass bearing, were discovered in the anterior thalamus and mammillary system, and lesions there disorient rats as badly as hippocampal lesions do.",
 "Paul MacLean folded Papez's circuit into his broader 'limbic system' in 1952, a term still in use although its boundaries have never been agreed."
 ],
-"missing": "The mammillothalamic tract, the cingulum bundle, the subiculum and retrosplenial cortex are not modelled as separate stations.",
+"missing": "Separate precommissural and postcommissural fornix bundles, hippocampal and entorhinal cell layers, and the individual axons linking the cortical stations are not modelled.",
 "refs": [
 {
 "title": "Episodic memory, amnesia, and the hippocampal-anterior thalamic axis",
@@ -437,15 +443,14 @@
 "name": "Amygdala – stria terminalis",
 "system": "Limbic",
 "stations": [
-"Amygdaloid body",
+"Central nucleus",
 "Stria terminalis",
-"Septal nuclei",
-"Preoptic hypothalamus",
-"Anterior hypothalamus"
+"Bed nucleus of the stria terminalis",
+"Paraventricular hypothalamic nucleus"
 ],
 "cross": [],
-"summary": "The stria terminalis is the amygdala's long, C-shaped fibre bundle. Arising mainly from the corticomedial and central nuclei, it follows the tail and body of the caudate nucleus in the groove between caudate and thalamus, then dives near the anterior commissure to end in the bed nucleus of the stria terminalis, the septal region, the nucleus accumbens and the preoptic, anterior and ventromedial hypothalamus, carrying fibres in both directions.",
-"function": "Through this route the amygdala tells the hypothalamus what matters emotionally and socially, and the hypothalamus answers with hormones and autonomic change. Threat signals reach the corticotropin-releasing neurons of the paraventricular nucleus and drive the stress axis; medial amygdala fibres to the medial preoptic and ventromedial hypothalamus regulate sexual, maternal and aggressive behaviour, a sexually dimorphic circuit rich in sex-steroid receptors; olfactory and pheromonal information from the cortical amygdala travels the same way. The bed nucleus at the end of the bundle, part of the 'extended amygdala', appears to generate sustained anxiety in response to diffuse or unpredictable threat, in contrast to the brief fear responses of the central amygdala itself. The projection neurons are largely GABAergic, with corticotropin-releasing factor, neuropeptide Y, enkephalin and vasopressin as co-transmitters.",
+"summary": "The stria terminalis carries amygdala output around the caudate to the bed nucleus of the stria terminalis and to septal and hypothalamic targets. The stations select the central-amygdala-to-bed-nucleus route and its influence on the paraventricular hypothalamic stress system. Medial amygdala projections to the medial preoptic and ventromedial hypothalamic nuclei are parallel branches, not relays in this chain.",
+"function": "Through this route the amygdala tells the hypothalamus what matters emotionally and socially, and the hypothalamus answers with hormones and autonomic change. Threat signals reach the corticotropin-releasing neurons of the paraventricular nucleus and drive the stress axis; medial amygdala fibres to the medial preoptic and ventromedial hypothalamus regulate sexual, maternal and aggressive behaviour, a sexually dimorphic circuit rich in sex-steroid receptors; olfactory and pheromonal information from the cortical amygdala travels the same way. The bed nucleus at the end of the bundle, part of the 'extended amygdala', appears to generate sustained anxiety in response to diffuse or unpredictable threat, in contrast to the brief fear responses of the central amygdala itself. The projection neurons are largely GABAergic, with corticotropin-releasing factor, neuropeptide Y, enkephalin and vasopressin as co-transmitters. The bed nucleus contains several cell populations with opposing effects on paraventricular neurons; this simplified route does not imply that every amygdala input raises cortisol.",
 "lesion": "The bundle is rarely damaged on its own, so most knowledge comes from lesions of its origin and from animal work. Bilateral amygdala destruction, as in Urbach-Wiethe disease (patient S.M.), abolishes fear conditioning and the recognition of fearful faces while leaving declarative memory intact; bilateral temporal lobectomy in monkeys produces the Kluver-Bucy syndrome of placidity, hyperorality and hypersexuality. Cutting the stria terminalis in rats blunts the hormonal stress response to fearful cues, and lesions of the bed nucleus reduce long-lasting anxiety while leaving cued fear intact. In humans the bed nucleus is implicated by imaging in anxiety disorders, post-traumatic stress disorder and stress-induced relapse in addiction, and it has been a target of deep brain stimulation for obsessive-compulsive disorder. Ventricular tumours and surgery in the caudothalamic groove can injure the bundle along with the thalamostriate vein that runs beside it.",
 "facts": [
 "The stria lies in the groove between the caudate nucleus and thalamus alongside the thalamostriate vein, and both follow the whole C-shaped curve of the caudate.",
@@ -453,7 +458,7 @@
 "Michael Davis's work in rats separated 'fear' (phasic, amygdala) from 'anxiety' (sustained, bed nucleus), a distinction now used to design anxiolytic drugs.",
 "The amygdala has a second, more direct output, the ventral amygdalofugal pathway, which runs beneath the lentiform nucleus and carries most basolateral output to the hypothalamus, thalamus and forebrain."
 ],
-"missing": "The bed nucleus of the stria terminalis, the ventromedial and paraventricular hypothalamic nuclei and the ventral amygdalofugal pathway are not modelled.",
+"missing": "Bed-nucleus subnuclei, identified stress-regulating cell populations and the separate ventral amygdalofugal fibre bundle are not modelled.",
 "refs": [
 {
 "title": "Overshadowed by the amygdala: the bed nucleus of the stria terminalis emerges as key to psychiatric disorders",
@@ -482,10 +487,10 @@
 "Septal nuclei",
 "Stria medullaris thalami",
 "Habenula",
-"Interpeduncular fossa"
+"Dorsal raphe nucleus"
 ],
 "cross": [],
-"summary": "The habenula, a pair of small nuclei beside the pineal stalk, links the limbic forebrain to the midbrain. Septal nuclei, basal forebrain, lateral hypothalamus and the internal pallidum send fibres along the stria medullaris, the white ridge on the upper surface of the thalamus, to the habenula; from there the fasciculus retroflexus carries medial habenula output to the interpeduncular nucleus and lateral habenula output to the midbrain dopamine and serotonin systems.",
+"summary": "The habenula, a pair of small nuclei beside the pineal stalk, links the limbic forebrain to the midbrain. Septal nuclei, basal forebrain, lateral hypothalamus and the internal pallidum send fibres along the stria medullaris, the white ridge on the upper surface of the thalamus, to the habenula; from there the fasciculus retroflexus carries medial habenula output to the interpeduncular nucleus and lateral habenula output to the midbrain dopamine and serotonin systems. The stations now follow a septal–habenular connection onward to the dorsal raphe. Medial-habenula output to the interpeduncular nucleus and lateral-habenula control of dopamine neurons are parallel branches, not additional relays on this serotonergic branch.",
 "function": "The lateral habenula is the brain's disappointment detector. Its glutamatergic neurons fire when an expected reward fails to arrive or when punishment is predicted, and through the GABAergic rostromedial tegmental nucleus they silence dopamine neurons in the ventral tegmental area and substantia nigra; the two signals are mirror images, so the habenula helps the dopamine system learn from bad outcomes and steer behaviour away from them. The medial habenula, using acetylcholine and substance P, projects to the interpeduncular nucleus and regulates nicotine aversion, anxiety and the response to stress. Both divisions also influence the raphe serotonin neurons and the sleep-wake cycle.",
 "lesion": "Habenular disease is seldom recognised in human neurology, but the circuit is a focus of psychiatry. In animal models of depression the lateral habenula is hyperactive and its bursting is dampened by ketamine, which parallels the drug's rapid antidepressant action; deep brain stimulation of the lateral habenula produced remission in a patient with intractable depression in 2010 and is under trial. Experimental habenular lesions impair learning from negative feedback and make animals impulsive and less flexible when rules change. A common variant of the alpha-5 nicotinic receptor, expressed in the medial habenula-interpeduncular circuit, raises the risk of heavy smoking by weakening the aversive response to high nicotine doses. Binges of amphetamine or cocaine in rats degenerate the fasciculus retroflexus, offering a possible substrate for post-stimulant anhedonia. Habenular calcification is a frequent and harmless finding on skull imaging.",
 "facts": [
@@ -495,7 +500,7 @@
 "The two habenulae are joined across the midline by the habenular commissure, which runs in the stalk of the pineal gland.",
 "The stria medullaris also carries fibres from the anterior thalamus and hypothalamus to the pineal region, part of the route by which light-dark information governs melatonin."
 ],
-"missing": "The fasciculus retroflexus, interpeduncular nucleus, rostromedial tegmental nucleus, ventral tegmental area and raphe nuclei are not modelled; the interpeduncular fossa stands for the interpeduncular nucleus.",
+"missing": "Separate medial and lateral habenular nuclei, fasciculus retroflexus, interpeduncular nucleus and rostromedial tegmental nucleus are not modelled.",
 "refs": [
 {
 "title": "The habenula: from stress evasion to value-based decision-making",
@@ -529,7 +534,7 @@
 "Superior frontal gyrus"
 ],
 "cross": [],
-"summary": "The movement-releasing loop of the basal ganglia. Glutamatergic cortical axons excite striatal projection neurons carrying D1 dopamine receptors; these GABAergic cells inhibit the internal segment of the globus pallidus (and the substantia nigra pars reticulata), whose own tonic GABAergic output normally clamps the motor thalamus, so striatal activity releases the ventral anterior and ventral lateral thalamus and boosts its drive to the supplementary motor, premotor and motor cortex.",
+"summary": "The movement-releasing loop of the basal ganglia. Glutamatergic cortical axons excite striatal projection neurons carrying D1 dopamine receptors; these GABAergic cells inhibit the internal segment of the globus pallidus (and the substantia nigra pars reticulata), whose own tonic GABAergic output normally clamps the motor thalamus, so striatal activity releases the ventral anterior and ventral lateral thalamus and boosts its drive to the supplementary motor, premotor and motor cortex. The stations select the internal-pallidal output through the ventral anterior nucleus to frontal motor-planning cortex; ventral lateral thalamic and nigral output channels run in parallel.",
 "function": "Two inhibitory steps in series produce disinhibition, the signature computation of the basal ganglia: the striatum lifts the pallidal brake from the specific thalamocortical channel that corresponds to a chosen action, letting that action go while the rest stay suppressed. Dopamine from the substantia nigra pars compacta excites D1 neurons and strengthens their cortical synapses when an outcome is better than expected, so actions that paid off become easier to release next time. The same architecture is repeated in parallel loops through oculomotor, prefrontal and limbic territories, so the pathway also releases eye movements, thoughts and motivated behaviour, not only limb movements. Optogenetic activation of D1 striatal neurons in mice increases movement and relieves parkinsonian slowness.",
 "lesion": "Underactivity of this loop is the core of parkinsonism: loss of dopamine leaves D1 neurons weakly driven, pallidal output rises, the thalamus is over-inhibited and movement becomes slow, small and hard to start (bradykinesia, hypomimia, micrographia). Symptoms appear on the side opposite the more depleted striatum. Lesioning or stimulating the internal pallidum (pallidotomy, pallidal deep brain stimulation) relieves parkinsonism and dystonia, and the observation that pallidotomy does not itself cause dyskinesia showed that the timing and pattern of pallidal firing matter as much as its rate. Structural striatal damage, from lenticulostriate infarcts, carbon monoxide poisoning or Wilson disease, produces contralateral dystonia, chorea or parkinsonism depending on the balance of cell loss between the two pathways. In late Huntington disease loss of direct-pathway neurons converts early chorea into rigidity and akinesia.",
 "facts": [
@@ -538,7 +543,7 @@
 "Lars Leksell performed pallidotomies for Parkinson disease in the 1950s; the operation was abandoned after L-DOPA and revived in the 1990s when Laitinen showed it abolished drug-induced dyskinesias.",
 "The striatum receives input from almost the entire cerebral cortex, and the basal ganglia in turn talk to the cerebellum, so the two great subcortical systems are not as separate as textbooks once drew them."
 ],
-"missing": "The substantia nigra pars reticulata, the ventral lateral thalamic nucleus and the internal capsule course of the pallidothalamic fibres are not modelled as stations.",
+"missing": "The ansa lenticularis, lenticular fasciculus and thalamic fasciculus are not separately modelled.",
 "refs": [
 {
 "title": "The functional anatomy of basal ganglia disorders",
@@ -574,7 +579,7 @@
 "Superior frontal gyrus"
 ],
 "cross": [],
-"summary": "The movement-suppressing loop of the basal ganglia. Striatal projection neurons carrying D2 dopamine receptors inhibit the external segment of the globus pallidus; that releases the subthalamic nucleus, whose glutamatergic neurons excite the internal pallidum and so tighten its inhibitory grip on the motor thalamus. A faster 'hyperdirect' branch runs straight from cortex to the subthalamic nucleus.",
+"summary": "The movement-suppressing loop of the basal ganglia. Striatal projection neurons carrying D2 dopamine receptors inhibit the external segment of the globus pallidus; that releases the subthalamic nucleus, whose glutamatergic neurons excite the internal pallidum and so tighten its inhibitory grip on the motor thalamus. A faster 'hyperdirect' branch runs straight from cortex to the subthalamic nucleus. The stations follow the pallidal branch through the ventral anterior thalamic nucleus to frontal cortex. Nigral and pedunculopontine outputs are parallel branches; the hyperdirect pathway has its own route.",
 "function": "Where the direct pathway says go, this loop says stop or not that one. It suppresses competing motor programmes so a selected action stands out, halts a movement already under way when a stop signal arrives (the right inferior frontal cortex reaches the subthalamic nucleus through the hyperdirect route for exactly this purpose) and holds impulses in check. Dopamine acting at D2 receptors inhibits these striatal neurons, so a rewarding outcome weakens the brake at the same time as it strengthens the accelerator. The external pallidum and subthalamic nucleus form a tightly coupled pair that can oscillate; exaggerated beta-band oscillation in this pair is the electrophysiological hallmark of parkinsonism. Optogenetic activation of D2 striatal neurons freezes mice.",
 "lesion": "Loss of the brake produces excess movement. In Huntington disease the D2-bearing striatal neurons die first, chorea follows, and the caudate wastes until the frontal horns of the ventricles take a square 'boxcar' shape. A lesion of the subthalamic nucleus, usually a small infarct or haemorrhage, produces hemiballismus, violent flinging movements of the opposite arm and leg that usually settle over weeks. Overactivity of the loop, as in dopamine loss or dopamine-blocking drugs, produces parkinsonism; chronic D2 blockade eventually produces the opposite problem, tardive dyskinesia. The subthalamic nucleus is the commonest target for deep brain stimulation in Parkinson disease, following the 1990 demonstration that lesioning it reverses parkinsonism in MPTP-treated monkeys; stimulation that spreads to the nucleus's limbic part can cause impulsivity or hypomania, a clinical echo of its role in restraint.",
 "facts": [
@@ -583,7 +588,7 @@
 "Bergman, Wichmann and DeLong showed in 1990 that a subthalamic lesion reverses experimental parkinsonism, the finding that led directly to subthalamic stimulation in patients.",
 "The stop-signal task, in which a go response must be aborted, activates the right inferior frontal gyrus and subthalamic nucleus together, and stopping is slowed when either is damaged."
 ],
-"missing": "The substantia nigra pars reticulata, the hyperdirect cortico-subthalamic projection and the pedunculopontine nucleus are not modelled.",
+"missing": "The ansa lenticularis, lenticular fasciculus, thalamic fasciculus and individual cortico-subthalamic axons are not separately modelled.",
 "refs": [
 {
 "title": "Functional architecture of basal ganglia circuits: neural substrates of parallel processing",
@@ -609,12 +614,11 @@
 "name": "Nigrostriatal pathway",
 "system": "Basal ganglia",
 "stations": [
-"Substantia nigra",
-"Putamen",
-"Caudate nucleus"
+"Substantia nigra pars compacta",
+"Putamen"
 ],
 "cross": [],
-"summary": "Dopamine neurons of the substantia nigra pars compacta (cell group A9) send their axons forward through the ventral midbrain and the medial forebrain bundle to blanket the dorsal striatum, the putamen and caudate nucleus, with dopamine terminals. Each neuron innervates a huge striatal territory, and a few hundred thousand cells per side are enough to supply the whole striatum.",
+"summary": "Dopamine neurons of the substantia nigra pars compacta (cell group A9) send their axons forward through the ventral midbrain and the medial forebrain bundle to blanket the dorsal striatum, the putamen and caudate nucleus, with dopamine terminals. Each neuron innervates a huge striatal territory, and a few hundred thousand cells per side are enough to supply the whole striatum. The stations select the putaminal projection from pars compacta; the caudate receives a parallel dopaminergic projection, not a serial relay from putamen.",
 "function": "Dopamine sets the gain of the striatum. Through D1 receptors it enhances the direct, movement-releasing pathway; through D2 receptors it suppresses the indirect, movement-braking pathway; and its phasic bursts and pauses report whether an outcome was better or worse than predicted, teaching the corticostriatal synapses that were active moments earlier. The result is movement that is vigorous and easy to initiate, and habits that form from reinforced actions. A tonic background level of dopamine is also needed for normal speed and amplitude of movement. The neurons fire slowly and continuously and release dopamine from an enormous axonal tree, which makes them metabolically stressed and, together with their pigment and iron load, unusually vulnerable.",
 "lesion": "Parkinson disease is the disease of this pathway. By the time rest tremor, rigidity and bradykinesia appear, roughly half the pigmented nigral neurons and some 70 to 80 per cent of striatal dopamine, most of it in the posterior putamen, are gone; symptoms begin asymmetrically on the side opposite the more depleted nigra, and Lewy bodies of alpha-synuclein mark the surviving cells. MPTP, a contaminant of a synthetic opioid, destroyed these neurons selectively in young drug users in 1982 and gave the field its best animal model. Dopamine-blocking antipsychotics and dopamine-depleting drugs reproduce the syndrome pharmacologically. Treatment restores dopamine (L-DOPA, dopamine agonists, MAO-B inhibitors), bypasses the loss by stimulating the subthalamic nucleus or internal pallidum, or, experimentally, replaces the cells with fetal or stem-cell-derived dopamine neurons. Vascular parkinsonism, progressive supranuclear palsy and multiple system atrophy damage the pathway or its targets in other ways and respond poorly to L-DOPA.",
 "facts": [
@@ -624,7 +628,7 @@
 "A single nigral dopamine axon in the rat can carry up to several hundred thousand release sites along a combined length approaching half a metre.",
 "The nucleus owes its name to neuromelanin, a dark pigment that accumulates with age; loss of the pigmented 'swallow-tail' band in the nigra is visible on high-field MRI in Parkinson disease."
 ],
-"missing": "The substantia nigra is not split into pars compacta and pars reticulata, and the medial forebrain bundle and internal capsule course of the axons is not modelled.",
+"missing": "The medial forebrain bundle and separately delineated nigrostriatal axon trajectories are not modelled.",
 "refs": [
 {
 "title": "Ageing and Parkinson's disease: substantia nigra regional selectivity",
@@ -650,12 +654,12 @@
 "name": "Mesolimbic pathway",
 "system": "Reward",
 "stations": [
-"Substantia nigra",
-"Lateral hypothalamus",
+"Ventral tegmental area",
+"Lateral hypothalamic area",
 "Nucleus accumbens"
 ],
 "cross": [],
-"summary": "Dopamine neurons of the ventral tegmental area (cell group A10, medial to the substantia nigra, which stands in for it here) send axons through the medial forebrain bundle in the lateral hypothalamus to the nucleus accumbens in the ventral striatum, with branches to the amygdala, hippocampus, septum and, as the mesocortical branch, prefrontal cortex. It is the pathway that assigns value to things and drives the effort to obtain them.",
+"summary": "Dopamine neurons of the ventral tegmental area (cell group A10, medial to the substantia nigra) send axons through the medial forebrain bundle in the lateral hypothalamus to the nucleus accumbens in the ventral striatum, with branches to the amygdala, hippocampus, septum and, as the mesocortical branch, prefrontal cortex. It is the pathway that assigns value to things and drives the effort to obtain them. The lateral hypothalamic area marks the medial forebrain bundle's course, not an obligatory synapse; accumbens output to the ventral pallidum is a subsequent GABAergic pathway.",
 "function": "Dopamine released in the accumbens signals reward prediction error, the difference between what was expected and what actually happened, and thereby teaches the ventral striatum which cues and actions predict good outcomes. Its behavioural expression is incentive salience or 'wanting': animals with intact dopamine work hard for rewards, animals without it still enjoy rewards placed in the mouth but will not lift a paw for them. Food, water, sex, social contact, music and money all activate the pathway, and every major drug of abuse, from cocaine and amphetamine to opioids, alcohol and nicotine, raises accumbens dopamine directly or by disinhibiting the tegmental neurons. Inputs from the lateral habenula, laterodorsal tegmentum, lateral hypothalamus (orexin) and prefrontal cortex set the firing, and some tegmental neurons co-release glutamate or GABA. The accumbens in turn reaches the ventral pallidum and motor circuits, making it the interface between limbic evaluation and action.",
 "lesion": "Isolated human lesions are rare, but the pathway's failures are everywhere in psychiatry. Blocking dopamine receptors with antipsychotics flattens motivation and pleasure-seeking; excessive dopamine signalling in the striatum is the leading account of psychotic symptoms, although the imaging evidence points more to the associative than the ventral striatum. Addiction is understood as the hijacking of this learning system by drugs that produce dopamine surges no natural reward can match. Parkinson patients given dopamine agonists may develop pathological gambling or hypersexuality, apparently because the relatively spared ventral striatum is overdosed while the dorsal striatum is being treated. Blunted accumbens responses to reward accompany anhedonia in depression. Deep brain stimulation of the accumbens has been tried for obsessive-compulsive disorder, depression and addiction. Midbrain strokes or tumours involving the tegmentum can produce profound apathy or akinetic mutism.",
 "facts": [
@@ -664,7 +668,7 @@
 "Di Chiara and Imperato showed in 1988 that drugs humans abuse share one feature: they all raise dopamine in the nucleus accumbens.",
 "Kent Berridge's work separated 'wanting', which is dopaminergic, from 'liking', which depends on small opioid hotspots in the accumbens shell and ventral pallidum."
 ],
-"missing": "The ventral tegmental area, medial forebrain bundle and ventral pallidum are not modelled; the substantia nigra stands in for the ventral tegmental area.",
+"missing": "The medial forebrain bundle and separate accumbens core and shell are not modelled.",
 "refs": [
 {
 "title": "A neural substrate of prediction and reward",
@@ -692,21 +696,21 @@
 "stations": [
 "Precentral gyrus",
 "Corticopontine tract (frontal)",
-"Cerebral peduncle",
-"Pons",
+"Crus cerebri",
+"Basilar pons",
 "Middle cerebellar peduncle",
 "Superior semilunar lobule",
+"Dentate nucleus",
 "Superior cerebellar peduncle",
 "Dentatorubrothalamic tract",
-"Red nucleus",
-"Ventral laterodorsal nucleus",
+"Ventral lateral thalamic nucleus",
 "Precentral gyrus"
 ],
 "cross": [
-"Pons",
+"Basilar pons",
 "Superior cerebellar peduncle"
 ],
-"summary": "The largest loop in the brain by fibre count: motor, premotor, parietal and prefrontal cortex send corticopontine axons through the cerebral peduncle to the pontine nuclei, whose axons cross the midline in the pons and enter the opposite cerebellar hemisphere through the middle cerebellar peduncle; after processing in the cerebellar cortex, the dentate nucleus sends its output through the superior cerebellar peduncle, which crosses back in the caudal midbrain, skirts or synapses in the red nucleus and ends in the ventral lateral thalamus, which returns the signal to cortex. Two crossings mean each cerebellar hemisphere works with the opposite cerebral hemisphere and hence the same side of the body.",
+"summary": "Motor cortex sends corticopontine fibres through the crus cerebri to pontine nuclei in the basilar pons. Pontocerebellar fibres cross there and enter the opposite cerebellar hemisphere through the middle peduncle. Purkinje-cell output reaches the dentate nucleus; dentatothalamic fibres leave through the superior peduncle, cross in the caudal midbrain and reach the ventral lateral thalamus, which returns to motor cortex. Dentate projections to the red nucleus are a parallel branch, not an obligatory thalamic relay. The two crossings return the loop to its starting cerebral hemisphere.",
 "function": "The cerebellum receives a copy of what cortex intends and reports on what the body is doing, and from the mismatch it learns forward models that predict the sensory consequences of a command. That lets movements be corrected before feedback arrives, keeps them smoothly timed and scaled, and adapts them when the world changes, as when a prism shifts vision or a load changes on the arm. Mossy fibres from the pontine nuclei excite granule cells, whose parallel fibres drive GABAergic Purkinje cells; climbing fibres from the inferior olive supply the error signal that changes their synapses. The dentate nucleus output is glutamatergic. Because the loop includes prefrontal and posterior parietal cortex and the enlarged ventral dentate, the same machinery serves timing and prediction in language, working memory, spatial thought and emotional regulation, not only in movement.",
 "lesion": "A lesion in the cerebellar hemisphere, dentate nucleus or superior cerebellar peduncle produces ataxia of the limbs on the same side: dysmetria, intention tremor, dysdiadochokinesia, hypotonia and scanning dysarthria, with strength and sensation intact. Once the fibres have crossed in the midbrain the deficit flips: a midbrain lesion near the red nucleus gives a third-nerve palsy with contralateral ataxia (Claude syndrome) or with contralateral tremor and involuntary movement (Benedikt syndrome), and a lesion of the corticopontine fibres in the pontine base or of the ventral lateral thalamus produces ataxic hemiparesis on the opposite side. Slow, coarse tremor at rest, on posture and on movement (Holmes tremor) follows midbrain damage to this pathway. Damage to the posterior lobe or vermis, especially in children after posterior fossa tumour surgery, causes the cerebellar cognitive affective syndrome of executive, visuospatial and language impairment with flattened or disinhibited affect, and transient cerebellar mutism. A large cerebral infarct silences the opposite cerebellar hemisphere metabolically, the crossed cerebellar diaschisis seen on PET.",
 "facts": [
@@ -716,7 +720,7 @@
 "Purkinje cells are the only output of the cerebellar cortex and they are inhibitory, so the cerebellum acts by sculpting the tonic activity of its deep nuclei.",
 "The dentatorubrothalamic tract is the target of thalamic (VIM) deep brain stimulation and focused ultrasound for essential tremor, and tractography of this bundle now guides the electrode."
 ],
-"missing": "The pontine nuclei, dentate nucleus, inferior olive and the decussation of the superior cerebellar peduncle are not separate stations; the superior semilunar lobule stands for the lateral cerebellar hemisphere.",
+"missing": "Pontine nuclei, cerebellar cortical cell layers and the decussation of the superior cerebellar peduncle are not separately modelled.",
 "refs": [
 {
 "title": "Cerebellum and nonmotor function",
@@ -742,12 +746,12 @@
 "name": "Reticulospinal tract",
 "system": "Motor",
 "stations": [
-"Pons",
-"Medulla oblongata",
-"Reticulospinal tract"
+"Pontine reticular formation (oral part)",
+"Reticulospinal tract",
+"Spinal cord (cervical, schematic)"
 ],
 "cross": [],
-"summary": "A descending motor system from the reticular formation of the pons and medulla to the spinal cord. The pontine (medial) reticulospinal tract descends uncrossed in the anterior funiculus and facilitates extensor, anti-gravity muscles; the medullary (lateral) tract descends on both sides in the lateral funiculus and inhibits extensors and modulates flexors. Together with the vestibulospinal tracts it forms the medial motor system for posture, locomotion and the proximal limbs, and it receives its cortical instructions from premotor, supplementary motor and motor cortex.",
+"summary": "Reticulospinal neurons in the pons and medulla send descending commands for posture, locomotion and coordinated muscle activity. The stations select an uncrossed pontine component from the oral pontine reticular formation to the schematic cervical cord. Medullary and caudal pontine populations provide parallel descending projections, often bilateral; they are not serial relays between the oral pons and the cord.",
 "function": "The tract sets the body's postural background before and during voluntary movement: it stiffens the trunk and legs in anticipation of lifting an arm, keeps the head and body upright, and carries the rhythmic drive for walking from the mesencephalic locomotor region to the spinal pattern generators. It controls muscle groups on both sides at once, suits axial and proximal muscles, and mediates the startle reflex through giant neurons of the caudal pontine reticular nucleus. Related medullary neurons switch off muscle tone in REM sleep. Work in monkeys and humans shows it also contributes to hand and grip strength, and after corticospinal damage it is the main route through which strength returns. Transmission is glutamatergic, with serotonergic and noradrenergic fibres from the raphe and locus coeruleus descending alongside to modulate spinal excitability.",
 "lesion": "The tract is rarely damaged alone; its importance shows in what happens when the corticospinal system fails around it. Loss of cortical drive to the medullary inhibitory area with preserved pontine facilitation is one basis for spasticity after stroke and spinal injury, and the recovery of gross strength while fine finger control stays poor reflects reticulospinal rather than corticospinal repair; in monkeys with corticospinal lesions, reticulospinal connections to flexor motoneurons strengthen, which may explain the flexed-arm synergy of hemiplegia. Brainstem transection between the red nucleus and vestibular nuclei produces decerebrate rigidity, extension of all four limbs, whereas damage above the red nucleus produces decorticate posturing with flexed arms. Damage to the pontine and medullary circuits that produce REM atonia releases dream-enacting behaviour (REM sleep behaviour disorder), an early sign of synuclein disease. Bilateral interruption abolishes postural control and gait.",
 "facts": [
@@ -756,7 +760,7 @@
 "Shik and colleagues showed in 1966 that stimulating the mesencephalic locomotor region makes a decerebrate cat walk on a treadmill, and the drive reaches the cord through this tract.",
 "The human startle response, a bilateral flexor jerk at around 50 to 100 milliseconds, is one of the few reticulospinal reflexes that can be measured at the bedside, and its exaggeration defines hyperekplexia."
 ],
-"missing": "The pontine and medullary reticular nuclei, the corticoreticular input, the vestibulospinal tracts and the spinal cord are not modelled.",
+"missing": "The caudal pontine and medullary reticular nuclei, separate corticoreticular and vestibulospinal bundles, spinal grey-matter targets and the cord below the cervical schematic are not modelled.",
 "refs": [
 {
 "title": "The primate reticulospinal tract, hand function and functional recovery",
@@ -825,14 +829,12 @@
 "system": "Language",
 "stations": [
 "Lateral occipital cortex",
-"Middle temporal gyrus",
 "Inferior fronto-occipital fasciculus",
-"Pars triangularis",
-"Pars orbitalis",
-"Lateral orbitofrontal cortex"
+"Extreme capsule",
+"Pars triangularis"
 ],
 "cross": [],
-"summary": "The longest association bundle in the brain, running from occipital, posterior temporal and parietal cortex forward through the temporal stem and the ventral part of the external and extreme capsules beneath the insula, then fanning into the inferior frontal gyrus, dorsolateral prefrontal cortex, orbitofrontal cortex and frontal pole. It is the direct component of the ventral stream that links what we see and hear to what it means.",
+"summary": "The longest association bundle in the brain, running from occipital, posterior temporal and parietal cortex forward through the temporal stem and the ventral part of the external and extreme capsules beneath the insula, then fanning into the inferior frontal gyrus, dorsolateral prefrontal cortex, orbitofrontal cortex and frontal pole. It is the direct component of the ventral stream that links what we see and hear to what it means. The stations select an occipital-to-inferior-frontal component through the extreme-capsule region; temporal and parietal origins and other frontal terminations form parallel branches. The capsule is a course landmark, not a synaptic relay.",
 "function": "The bundle carries visual and auditory information about objects and words to the frontal areas that retrieve and control meaning. Electrical stimulation of it during awake surgery produces semantic paraphasias, saying 'cat' for 'dog', without disturbing articulation, which established it as the direct route of the ventral semantic stream, with the inferior longitudinal and uncinate fasciculi forming a slower two-step alternative. It contributes to reading through connections from the visual word form area in the fusiform region, to non-verbal semantic judgement, and, in the right hemisphere, to visuospatial attention and face and emotion processing. Its deep layer to prefrontal and orbitofrontal cortex probably serves the top-down control of visual attention and the evaluation of visual scenes. Transmission is glutamatergic.",
 "lesion": "Interrupting the left bundle degrades access to meaning: patients name pictures with related but wrong words, misunderstand words they can repeat, and fail on picture-to-word matching, a picture resembling transcortical sensory aphasia. Because these deficits do not recover as well as cortical ones, glioma surgeons treat the bundle as a boundary and stop resection where stimulation provokes semantic errors. Strokes of the lenticulostriate and insular branches of the middle cerebral artery, temporal stem damage in herpes encephalitis and infiltrating insular gliomas are the usual causes. Right-sided damage contributes to visuospatial neglect and impaired recognition of facial emotion, although the evidence is mixed. Degeneration of the ventral stream in semantic dementia reflects anterior temporal atrophy more than damage to the bundle itself.",
 "facts": [
@@ -841,7 +843,7 @@
 "It shares the narrow temporal stem, a passage only a centimetre or two wide beneath the insula, with the uncinate fasciculus, the anterior commissure and the optic radiation, so a small lesion there can disconnect several systems at once.",
 "Post-mortem dissections show at least two layers: a superficial one ending in the inferior frontal gyrus and a deep one reaching the dorsolateral prefrontal cortex, orbitofrontal cortex and frontal pole."
 ],
-"missing": "The external and extreme capsules, temporal stem, fusiform visual word form region and the parietal terminations are not separate stations.",
+"missing": "The temporal stem as a separate region, individual inferior fronto-occipital fasciculus layers and their exact cortical terminal fields are not separately modelled.",
 "refs": [
 {
 "title": "New insights into the anatomo-functional connectivity of the semantic system: a study using cortico-subcortical electrostimulations",
@@ -860,6 +862,94 @@
 "authors": "Sarubbo S et al.",
 "year": 2013,
 "pmid": "22200882"
+}
+]
+},
+{
+"name": "Basal ganglia – hyperdirect pathway",
+"system": "Basal ganglia",
+"stations": [
+"Precentral gyrus",
+"Subthalamic nucleus",
+"Globus pallidus internal",
+"Ventral anterior nucleus",
+"Superior frontal gyrus"
+],
+"cross": [],
+"summary": "Motor cortex can influence basal-ganglia output without first passing through the striatum. Its glutamatergic projection excites the subthalamic nucleus, which excites the internal pallidum and strengthens pallidal inhibition of motor thalamus. The stations follow one ipsilateral pallido-thalamocortical branch.",
+"function": "This fast route can briefly constrain motor output while slower striatal circuits shape which action proceeds. It is often described as a rapid brake, but its role depends on cortical input, timing and task; it is not a dedicated stop wire. The subthalamic nucleus also excites substantia nigra pars reticulata in a parallel output channel.",
+"lesion": "Subthalamic damage can produce contralateral hemiballismus, although a clinical lesion is not selective for hyperdirect fibres. Subthalamic stimulation helps selected patients with Parkinson's disease by affecting several local and connected circuits, not by simply switching this pathway off.",
+"facts": [
+"The first subthalamic step bypasses both putamen and external pallidum.",
+"Cortex-to-subthalamic and subthalamic-to-pallidal synapses are excitatory; pallidal output to thalamus is inhibitory."
+],
+"missing": "A separately delineated cortico-subthalamic bundle and the ansa lenticularis, lenticular fasciculus and thalamic fasciculus are not modelled.",
+"refs": [
+{
+"title": "Functional significance of the cortico-subthalamo-pallidal 'hyperdirect' pathway",
+"authors": "Nambu A, Tokuno H, Takada M",
+"year": 2002,
+"pmid": "12067746"
+}
+]
+},
+{
+"name": "Dentatothalamic cerebellar output",
+"system": "Cerebellar",
+"stations": [
+"Dentate nucleus",
+"Superior cerebellar peduncle",
+"Dentatorubrothalamic tract",
+"Ventral lateral thalamic nucleus",
+"Posterior limb of internal capsule",
+"Superior thalamic radiation",
+"Precentral gyrus"
+],
+"cross": [
+"Superior cerebellar peduncle"
+],
+"summary": "The dentate nucleus sends cerebellar output through the superior cerebellar peduncle, across the caudal midbrain and into the opposite ventral lateral thalamus. Thalamocortical fibres then reach motor cortex through the posterior internal capsule and superior thalamic radiation. The red nucleus receives a parallel dentate projection; it is not an obligatory synapse before thalamus.",
+"function": "Glutamatergic dentate output adjusts the timing and scaling of cortical motor commands. Other dentate territories reach prefrontal and parietal cortex through thalamus, supporting nonmotor cerebellar loops. The depicted motor branch reaches the opposite cerebral hemisphere, which in turn controls the body on the dentate nucleus's side.",
+"lesion": "Damage to the dentate nucleus or superior peduncle before its crossing can produce ipsilateral limb dysmetria and intention tremor. Lesions above the crossing affect cerebellar output from the opposite side. Nearby structures and nonmotor dentate channels often contribute to the clinical picture.",
+"facts": [
+"Purkinje cells inhibit the dentate nucleus; its principal projection neurons excite their thalamic targets.",
+"Tract meshes show a fibre-occupancy envelope, not individual axons or proof that every fibre follows the same crossing pattern."
+],
+"missing": "The superior-peduncle decussation, cerebellar-recipient subdivisions of the ventral lateral nucleus and individual dentatothalamic axons are not separately modelled.",
+"refs": [
+{
+"title": "Cerebellum and nonmotor function",
+"authors": "Strick PL, Dum RP, Fiez JA",
+"year": 2009,
+"pmid": "19555291"
+}
+]
+},
+{
+"name": "Fastigial–vestibulospinal postural pathway",
+"system": "Cerebellar",
+"stations": [
+"Fastigial nucleus",
+"Inferior cerebellar peduncle",
+"Vestibular nuclei",
+"Medullary tegmentum",
+"Spinal cord (cervical, schematic)"
+],
+"cross": [],
+"summary": "Fastigial output reaches vestibular nuclei and helps set the descending vestibulospinal drive to axial and proximal muscles. The stations select an ipsilateral component through the juxtarestiform region of the inferior cerebellar peduncle and continue to a schematic cervical cord. Other fastigial projections cross or reach reticular nuclei in parallel.",
+"function": "The fastigial nucleus combines cerebellar vermal processing with vestibular and proprioceptive signals to adjust balance, head position and posture. Vestibular nuclei distribute this output to spinal interneurons and motor pools. The medullary tegmentum and cord are course landmarks; neither resolves a vestibulospinal tract or its motor targets.",
+"lesion": "Midline cerebellar and fastigial damage can contribute to truncal instability and gait ataxia. Isolated human fastigial lesions are uncommon, so these signs cannot identify this pathway alone.",
+"facts": [
+"Fastigial and direct Purkinje-cell projections provide distinct cerebellar inputs to vestibular nuclei.",
+"An empty crossing list selects one uncrossed component; fastigial output as a whole is bilateral."
+],
+"missing": "Separate juxtarestiform and uncinate fastigial bundles, medial and lateral vestibulospinal tracts, spinal motor pools and the cord below the cervical schematic are not modelled.",
+"refs": [
+{
+"title": "Central vestibular system: vestibular nuclei and posterior cerebellum",
+"authors": "Barmack NH",
+"year": 2003,
+"pmid": "12787870"
 }
 ]
 }

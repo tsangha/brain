@@ -1,0 +1,1232 @@
+{
+ "edlow2012": {
+  "title": "Neuroanatomic connectivity of the human ascending arousal system critical to consciousness and its disorders.",
+  "authors": "Edlow BL et al.",
+  "year": 2012,
+  "pmid": "22592840"
+ },
+ "hornung2003": {
+  "title": "The human raphe nuclei and the serotonergic system.",
+  "authors": "Hornung JP",
+  "year": 2003,
+  "pmid": "14729135"
+ },
+ "monti2010": {
+  "title": "The role of dorsal raphe nucleus serotonergic and non-serotonergic neurons, and of their receptors, in regulating waking and rapid eye movement (REM) sleep.",
+  "authors": "Monti JM",
+  "year": 2010,
+  "pmid": "20153670"
+ },
+ "ren2018": {
+  "title": "Anatomically Defined and Functionally Distinct Dorsal Raphe Serotonin Sub-systems.",
+  "authors": "Ren J et al.",
+  "year": 2018,
+  "pmid": "30146164"
+ },
+ "ding2016": {
+  "title": "Comprehensive cellular-resolution atlas of the adult human brain.",
+  "authors": "Ding SL et al.",
+  "year": 2016,
+  "pmid": "27418273"
+ },
+ "parvizi2003": {
+  "title": "Neuroanatomical correlates of brainstem coma.",
+  "authors": "Parvizi J et al.",
+  "year": 2003,
+  "pmid": "12805123"
+ },
+ "kinomura1996": {
+  "title": "Activation by attention of the human reticular formation and thalamic intralaminar nuclei.",
+  "authors": "Kinomura S et al.",
+  "year": 1996,
+  "pmid": "8560267"
+ },
+ "kumral2002": {
+  "title": "Mesencephalic and associated posterior circulation infarcts.",
+  "authors": "Kumral E et al.",
+  "year": 2002,
+  "pmid": "12215591"
+ },
+ "gamlin2006": {
+  "title": "The pretectum: connections and oculomotor-related roles.",
+  "authors": "Gamlin PD",
+  "year": 2006,
+  "pmid": "16221595"
+ },
+ "keane1990": {
+  "title": "The pretectal syndrome: 206 patients.",
+  "authors": "Keane JR",
+  "year": 1990,
+  "pmid": "2320246"
+ },
+ "hattar2002": {
+  "title": "Melanopsin-containing retinal ganglion cells: architecture, projections, and intrinsic photosensitivity.",
+  "authors": "Hattar S et al.",
+  "year": 2002,
+  "pmid": "11834834"
+ },
+ "hikosaka2000": {
+  "title": "Role of the basal ganglia in the control of purposive saccadic eye movements.",
+  "authors": "Hikosaka O et al.",
+  "year": 2000,
+  "pmid": "10893428"
+ },
+ "hikosaka1983": {
+  "title": "Visual and oculomotor functions of monkey substantia nigra pars reticulata. I. Relation of visual and auditory responses to saccades.",
+  "authors": "Hikosaka O et al.",
+  "year": 1983,
+  "pmid": "6864248"
+ },
+ "deniau2007": {
+  "title": "The pars reticulata of the substantia nigra: a window to basal ganglia output.",
+  "authors": "Deniau JM et al.",
+  "year": 2007,
+  "pmid": "17499113"
+ },
+ "pauli2018": {
+  "title": "A high-resolution probabilistic in vivo atlas of human subcortical brain nuclei.",
+  "authors": "Pauli WM et al.",
+  "year": 2018,
+  "pmid": "29664465"
+ },
+ "depaulis1994": {
+  "title": "Endogenous control of epilepsy: the nigral inhibitory system.",
+  "authors": "Depaulis A et al.",
+  "year": 1994,
+  "pmid": "7480786"
+ },
+ "menasegovia2017": {
+  "title": "Rethinking the Pedunculopontine Nucleus: From Cellular Organization to Function.",
+  "authors": "Mena-Segovia J et al.",
+  "year": 2017,
+  "pmid": "28384477"
+ },
+ "lodge2006": {
+  "title": "The laterodorsal tegmentum is essential for burst firing of ventral tegmental area dopamine neurons.",
+  "authors": "Lodge DJ et al.",
+  "year": 2006,
+  "pmid": "16549786"
+ },
+ "lammel2012": {
+  "title": "Input-specific control of reward and aversion in the ventral tegmental area.",
+  "authors": "Lammel S et al.",
+  "year": 2012,
+  "pmid": "23064228"
+ },
+ "boucetta2014": {
+  "title": "Discharge profiles across the sleep-waking cycle of identified cholinergic, GABAergic, and glutamatergic neurons in the pontomesencephalic tegmentum of the rat.",
+  "authors": "Boucetta S et al.",
+  "year": 2014,
+  "pmid": "24672016"
+ },
+ "mesulam1983ch": {
+  "title": "Central cholinergic pathways in the rat: an overview based on an alternative nomenclature (Ch1-Ch6).",
+  "authors": "Mesulam MM et al.",
+  "year": 1983,
+  "pmid": "6320048"
+ },
+ "vertes1999": {
+  "title": "Projections of the median raphe nucleus in the rat.",
+  "authors": "Vertes RP et al.",
+  "year": 1999,
+  "pmid": "10235645"
+ },
+ "jackson2008": {
+  "title": "Median raphe stimulation disrupts hippocampal theta via rapid inhibition and state-dependent phase reset of theta-related neural circuitry.",
+  "authors": "Jackson J et al.",
+  "year": 2008,
+  "pmid": "18436639"
+ },
+ "szonyi2019": {
+  "title": "Median raphe controls acquisition of negative experience in the mouse.",
+  "authors": "Szőnyi A et al.",
+  "year": 2019,
+  "pmid": "31780530"
+ },
+ "hamani2016": {
+  "title": "Pedunculopontine Nucleus Region Deep Brain Stimulation in Parkinson Disease: Surgical Anatomy and Terminology.",
+  "authors": "Hamani C et al.",
+  "year": 2016,
+  "pmid": "27723662"
+ },
+ "thevathasan2018": {
+  "title": "Pedunculopontine nucleus deep brain stimulation in Parkinson's disease: A clinical review.",
+  "authors": "Thevathasan W et al.",
+  "year": 2018,
+  "pmid": "28960543"
+ },
+ "hirsch1987": {
+  "title": "Neuronal loss in the pedunculopontine tegmental nucleus in Parkinson disease and in progressive supranuclear palsy.",
+  "authors": "Hirsch EC et al.",
+  "year": 1987,
+  "pmid": "3475716"
+ },
+ "karachi2010": {
+  "title": "Cholinergic mesencephalic neurons are involved in gait and postural disorders in Parkinson disease.",
+  "authors": "Karachi C et al.",
+  "year": 2010,
+  "pmid": "20628197"
+ },
+ "fischer2016": {
+  "title": "A human brain network derived from coma-causing brainstem lesions.",
+  "authors": "Fischer DB et al.",
+  "year": 2016,
+  "pmid": "27815400"
+ },
+ "bassetti1996": {
+  "title": "Isolated infarcts of the pons.",
+  "authors": "Bassetti C et al.",
+  "year": 1996,
+  "pmid": "8559368"
+ },
+ "fuller2011": {
+  "title": "Reassessment of the structural basis of the ascending arousal system.",
+  "authors": "Fuller PM et al.",
+  "year": 2011,
+  "pmid": "21280045"
+ },
+ "peever2017": {
+  "title": "The Biology of REM Sleep.",
+  "authors": "Peever J et al.",
+  "year": 2017,
+  "pmid": "29161567"
+ },
+ "smith2005": {
+  "title": "Locked-in syndrome.",
+  "authors": "Smith E et al.",
+  "year": 2005,
+  "pmid": "15718541"
+ },
+ "diedrichsen2009": {
+  "title": "A probabilistic MR atlas of the human cerebellum.",
+  "authors": "Diedrichsen J et al.",
+  "year": 2009,
+  "pmid": "19457380"
+ },
+ "schmahmann1999": {
+  "title": "Three-dimensional MRI atlas of the human cerebellum in proportional stereotaxic space.",
+  "authors": "Schmahmann JD et al.",
+  "year": 1999,
+  "pmid": "10458940"
+ },
+ "stoodley2009": {
+  "title": "Functional topography in the human cerebellum: a meta-analysis of neuroimaging studies.",
+  "authors": "Stoodley CJ et al.",
+  "year": 2009,
+  "pmid": "18835452"
+ },
+ "king2019": {
+  "title": "Functional boundaries in the human cerebellum revealed by a multi-domain task battery.",
+  "authors": "King M et al.",
+  "year": 2019,
+  "pmid": "31285616"
+ },
+ "dum2003": {
+  "title": "An unfolded map of the cerebellar dentate nucleus and its projections to the cerebral cortex.",
+  "authors": "Dum RP et al.",
+  "year": 2003,
+  "pmid": "12522208"
+ },
+ "sultan2010": {
+  "title": "The human dentate nucleus: a complex shape untangled.",
+  "authors": "Sultan F et al.",
+  "year": 2010,
+  "pmid": "20223281"
+ },
+ "diedrichsen2011": {
+  "title": "Imaging the deep cerebellar nuclei: a probabilistic atlas and normalization procedure.",
+  "authors": "Diedrichsen J et al.",
+  "year": 2011,
+  "pmid": "20965257"
+ },
+ "kanda2014": {
+  "title": "High signal intensity in the dentate nucleus and globus pallidus on unenhanced T1-weighted MR images: relationship with increasing cumulative dose of a gadolinium-based contrast material.",
+  "authors": "Kanda T et al.",
+  "year": 2014,
+  "pmid": "24475844"
+ },
+ "gudrunardottir2016": {
+  "title": "Consensus paper on post-operative pediatric cerebellar mutism syndrome: the Iceland Delphi results.",
+  "authors": "Gudrunardottir T et al.",
+  "year": 2016,
+  "pmid": "27142103"
+ },
+ "bostan2018": {
+  "title": "The basal ganglia and the cerebellum: nodes in an integrated network.",
+  "authors": "Bostan AC et al.",
+  "year": 2018,
+  "pmid": "29643480"
+ },
+ "manto2009": {
+  "title": "Mechanisms of human cerebellar dysmetria: experimental evidence and current conceptual bases.",
+  "authors": "Manto M",
+  "year": 2009,
+  "pmid": "19364396"
+ },
+ "thach1992": {
+  "title": "The cerebellum and the adaptive coordination of movement.",
+  "authors": "Thach WT et al.",
+  "year": 1992,
+  "pmid": "1575449"
+ },
+ "freeman2011": {
+  "title": "Neural circuitry and plasticity mechanisms underlying delay eyeblink conditioning.",
+  "authors": "Freeman JH et al.",
+  "year": 2011,
+  "pmid": "21969489"
+ },
+ "low2021": {
+  "title": "Reverse-translational identification of a cerebellar satiation network.",
+  "authors": "Low AYT et al.",
+  "year": 2021,
+  "pmid": "34789878"
+ },
+ "neudorfer2020": {
+  "title": "A high-resolution in vivo magnetic resonance imaging atlas of the human hypothalamic region.",
+  "authors": "Neudorfer C et al.",
+  "year": 2020,
+  "pmid": "32934244"
+ },
+ "saper2014": {
+  "title": "The hypothalamus.",
+  "authors": "Saper CB et al.",
+  "year": 2014,
+  "pmid": "25465326"
+ },
+ "baroncini2012": {
+  "title": "MRI atlas of the human hypothalamus.",
+  "authors": "Baroncini M et al.",
+  "year": 2012,
+  "pmid": "21777680"
+ },
+ "swanson1983": {
+  "title": "Hypothalamic integration: organization of the paraventricular and supraoptic nuclei.",
+  "authors": "Swanson LW et al.",
+  "year": 1983,
+  "pmid": "6132586"
+ },
+ "ulrichlai2009": {
+  "title": "Neural regulation of endocrine and autonomic stress responses.",
+  "authors": "Ulrich-Lai YM et al.",
+  "year": 2009,
+  "pmid": "19469025"
+ },
+ "ferguson2008": {
+  "title": "The paraventricular nucleus of the hypothalamus - a potential target for integrative treatment of autonomic dysfunction.",
+  "authors": "Ferguson AV et al.",
+  "year": 2008,
+  "pmid": "18479218"
+ },
+ "swaab1995": {
+  "title": "Alterations in the hypothalamic paraventricular nucleus and its oxytocin neurons (putative satiety cells) in Prader-Willi syndrome: a study of five cases.",
+  "authors": "Swaab DF et al.",
+  "year": 1995,
+  "pmid": "7852523"
+ },
+ "krashes2016": {
+  "title": "Melanocortin-4 receptor-regulated energy homeostasis.",
+  "authors": "Krashes MJ et al.",
+  "year": 2016,
+  "pmid": "26814590"
+ },
+ "sano1988": {
+  "title": "Posteromedial hypothalamotomy in the treatment of violent, aggressive behaviour.",
+  "authors": "Sano K et al.",
+  "year": 1988,
+  "pmid": "3066130"
+ },
+ "leone2001": {
+  "title": "Stereotactic stimulation of posterior hypothalamic gray matter in a patient with intractable cluster headache.",
+  "authors": "Leone M et al.",
+  "year": 2001,
+  "pmid": "11794190"
+ },
+ "franzini2010": {
+  "title": "Deep brain stimulation of the posteromedial hypothalamus: indications, long-term results, and neurophysiological considerations.",
+  "authors": "Franzini A et al.",
+  "year": 2010,
+  "pmid": "20672915"
+ },
+ "haas2008": {
+  "title": "Histamine in the nervous system.",
+  "authors": "Haas HL et al.",
+  "year": 2008,
+  "pmid": "18626069"
+ },
+ "saper2005": {
+  "title": "Hypothalamic regulation of sleep and circadian rhythms.",
+  "authors": "Saper CB et al.",
+  "year": 2005,
+  "pmid": "16251950"
+ },
+ "bourque2008": {
+  "title": "Central mechanisms of osmosensation and systemic osmoregulation.",
+  "authors": "Bourque CW",
+  "year": 2008,
+  "pmid": "18509340"
+ },
+ "hatton1997": {
+  "title": "Function-related plasticity in hypothalamus.",
+  "authors": "Hatton GI",
+  "year": 1997,
+  "pmid": "9056719"
+ },
+ "christcrain2019": {
+  "title": "Diabetes insipidus.",
+  "authors": "Christ-Crain M et al.",
+  "year": 2019,
+  "pmid": "31395885"
+ },
+ "kaas2007": {
+  "title": "Pulvinar contributions to the dorsal and ventral streams of visual processing in primates.",
+  "authors": "Kaas JH et al.",
+  "year": 2007,
+  "pmid": "17433837"
+ },
+ "cappe2009": {
+  "title": "The thalamocortical projection systems in primate: an anatomical support for multisensory and sensorimotor interplay.",
+  "authors": "Cappe C et al.",
+  "year": 2009,
+  "pmid": "19150924"
+ },
+ "schmahmann2003": {
+  "title": "Vascular syndromes of the thalamus.",
+  "authors": "Schmahmann JD",
+  "year": 2003,
+  "pmid": "12933968"
+ },
+ "roth2016": {
+  "title": "Thalamic nuclei convey diverse contextual information to layer 1 of visual cortex.",
+  "authors": "Roth MM et al.",
+  "year": 2016,
+  "pmid": "26691828"
+ },
+ "karnath2002": {
+  "title": "The subcortical anatomy of human spatial neglect: putamen, caudate nucleus and pulvinar.",
+  "authors": "Karnath HO et al.",
+  "year": 2002,
+  "pmid": "11844735"
+ },
+ "vanderwerf2002": {
+  "title": "The intralaminar and midline nuclei of the thalamus. Anatomical and functional evidence for participation in processes of arousal and awareness.",
+  "authors": "Van der Werf YD et al.",
+  "year": 2002,
+  "pmid": "12423763"
+ },
+ "vertes2015": {
+  "title": "Limbic circuitry of the midline thalamus.",
+  "authors": "Vertes RP et al.",
+  "year": 2015,
+  "pmid": "25616182"
+ },
+ "kirouac2015": {
+  "title": "Placing the paraventricular nucleus of the thalamus within the brain circuits that control behavior.",
+  "authors": "Kirouac GJ",
+  "year": 2015,
+  "pmid": "26255593"
+ },
+ "carrera2006": {
+  "title": "The thalamus and behavior: effects of anatomically distinct strokes.",
+  "authors": "Morel A",
+  "year": 2007,
+  "pmid": "17485660"
+ },
+ "vertes2006": {
+  "title": "Efferent projections of reuniens and rhomboid nuclei of the thalamus in the rat.",
+  "authors": "Vertes RP et al.",
+  "year": 2006,
+  "pmid": "17048232"
+ },
+ "dolleman2019": {
+  "title": "The nucleus reuniens of the thalamus sits at the nexus of a hippocampus and medial prefrontal cortex circuit enabling memory and behavior.",
+  "authors": "Dolleman-van der Weel MJ et al.",
+  "year": 2019,
+  "pmid": "31209114"
+ },
+ "ito2015": {
+  "title": "A prefrontal-thalamo-hippocampal circuit for goal-directed spatial navigation.",
+  "authors": "Ito HT et al.",
+  "year": 2015,
+  "pmid": "26017312"
+ },
+ "xu2013": {
+  "title": "A neural circuit for memory specificity and generalization.",
+  "authors": "Xu W et al.",
+  "year": 2013,
+  "pmid": "23493706"
+ },
+ "hauer2019": {
+  "title": "The Reuniens Nucleus of the Thalamus Has an Essential Role in Coordinating Slow-Wave Activity between Neocortex and Hippocampus.",
+  "authors": "Hauer BE et al.",
+  "year": 2019,
+  "pmid": "31548369"
+ },
+ "jones1982": {
+  "title": "Projection pattern of functional components of thalamic ventrobasal complex on monkey somatosensory cortex.",
+  "authors": "Jones EG et al.",
+  "year": 1982,
+  "pmid": "7119861"
+ },
+ "pritchard1986": {
+  "title": "Projections of thalamic gustatory and lingual areas in the monkey, Macaca fascicularis.",
+  "authors": "Pritchard TC et al.",
+  "year": 1986,
+  "pmid": "3950095"
+ },
+ "klit2009": {
+  "title": "Central post-stroke pain: clinical characteristics, pathophysiology, and management.",
+  "authors": "Klit H et al.",
+  "year": 2009,
+  "pmid": "19679277"
+ },
+ "vann2004": {
+  "title": "The mammillary bodies: two memory systems in one?.",
+  "authors": "Vann SD et al.",
+  "year": 2004,
+  "pmid": "14708002"
+ },
+ "kopelman2015": {
+  "title": "What does a comparison of the alcoholic Korsakoff syndrome and thalamic infarction tell us about thalamic amnesia?.",
+  "authors": "Kopelman MD",
+  "year": 2015,
+  "pmid": "25218758"
+ },
+ "vanderwerf2000": {
+  "title": "Neuropsychology of infarctions in the thalamus: a review.",
+  "authors": "Van der Werf YD et al.",
+  "year": 2000,
+  "pmid": "10689038"
+ },
+ "danet2015": {
+  "title": "Thalamic amnesia after infarct: The role of the mammillothalamic tract and mediodorsal nucleus.",
+  "authors": "Danet L et al.",
+  "year": 2015,
+  "pmid": "26567269"
+ },
+ "carlesimo2011": {
+  "title": "Vascular thalamic amnesia: a reappraisal.",
+  "authors": "Carlesimo GA et al.",
+  "year": 2011,
+  "pmid": "21255590"
+ },
+ "lebow2016": {
+  "title": "Overshadowed by the amygdala: the bed nucleus of the stria terminalis emerges as key to psychiatric disorders.",
+  "authors": "Lebow MA et al.",
+  "year": 2016,
+  "pmid": "26878891"
+ },
+ "walker2003": {
+  "title": "Role of the bed nucleus of the stria terminalis versus the amygdala in fear, stress, and anxiety.",
+  "authors": "Walker DL et al.",
+  "year": 2003,
+  "pmid": "12600711"
+ },
+ "avery2016": {
+  "title": "The Human BNST: Functional Role in Anxiety and Addiction.",
+  "authors": "Avery SN et al.",
+  "year": 2016,
+  "pmid": "26105138"
+ },
+ "zhou1995": {
+  "title": "A sex difference in the human brain and its relation to transsexuality.",
+  "authors": "Zhou JN et al.",
+  "year": 1995,
+  "pmid": "7477289"
+ },
+ "luyten2016": {
+  "title": "Electrical stimulation in the bed nucleus of the stria terminalis alleviates severe obsessive-compulsive disorder.",
+  "authors": "Luyten L et al.",
+  "year": 2016,
+  "pmid": "26303665"
+ },
+ "mesulam1983": {
+  "title": "Cholinergic innervation of cortex by the basal forebrain: cytochemistry and cortical connections of the septal area, diagonal band nuclei, nucleus basalis (substantia innominata), and hypothalamus in the rhesus monkey.",
+  "authors": "Mesulam MM et al.",
+  "year": 1983,
+  "pmid": "6841683"
+ },
+ "ballinger2016": {
+  "title": "Basal Forebrain Cholinergic Circuits and Signaling in Cognition and Cognitive Decline.",
+  "authors": "Ballinger EC et al.",
+  "year": 2016,
+  "pmid": "27657448"
+ },
+ "vandecasteele2014": {
+  "title": "Optogenetic activation of septal cholinergic neurons suppresses sharp wave ripples and enhances theta oscillations in the hippocampus.",
+  "authors": "Vandecasteele M et al.",
+  "year": 2014,
+  "pmid": "25197052"
+ },
+ "zaborszky2008": {
+  "title": "Stereotaxic probabilistic maps of the magnocellular cell groups in human basal forebrain.",
+  "authors": "Zaborszky L et al.",
+  "year": 2008,
+  "pmid": "18585468"
+ },
+ "freund1988": {
+  "title": "GABA-containing neurons in the septum control inhibitory interneurons in the hippocampus.",
+  "authors": "Freund TF et al.",
+  "year": 1988,
+  "pmid": "3185735"
+ },
+ "whitehouse1982": {
+  "title": "Alzheimer's disease and senile dementia: loss of neurons in the basal forebrain.",
+  "authors": "Whitehouse PJ et al.",
+  "year": 1982,
+  "pmid": "7058341"
+ },
+ "mesulam2013": {
+  "title": "Cholinergic circuitry of the human nucleus basalis and its fate in Alzheimer's disease.",
+  "authors": "Mesulam MM",
+  "year": 2013,
+  "pmid": "23852922"
+ },
+ "kuhn2015": {
+  "title": "Deep brain stimulation of the nucleus basalis of Meynert in Alzheimer's dementia.",
+  "authors": "Kuhn J et al.",
+  "year": 2015,
+  "pmid": "24798585"
+ },
+ "gratwicke2018": {
+  "title": "Bilateral Deep Brain Stimulation of the Nucleus Basalis of Meynert for Parkinson Disease Dementia: A Randomized Clinical Trial.",
+  "authors": "Gratwicke J et al.",
+  "year": 2018,
+  "pmid": "29255885"
+ },
+ "schmitz2016": {
+  "title": "Basal forebrain degeneration precedes and predicts the cortical spread of Alzheimer's pathology.",
+  "authors": "Schmitz TW et al.",
+  "year": 2016,
+  "pmid": "27811848"
+ },
+ "smith2009": {
+  "title": "Ventral pallidum roles in reward and motivation.",
+  "authors": "Smith KS et al.",
+  "year": 2009,
+  "pmid": "18955088"
+ },
+ "root2015": {
+  "title": "The ventral pallidum: Subregion-specific functional anatomy and roles in motivated behaviors.",
+  "authors": "Root DH et al.",
+  "year": 2015,
+  "pmid": "25857550"
+ },
+ "miller2006": {
+  "title": "Anhedonia after a selective bilateral lesion of the globus pallidus.",
+  "authors": "Miller JM et al.",
+  "year": 2006,
+  "pmid": "16648316"
+ },
+ "faget2018": {
+  "title": "Opponent control of behavioral reinforcement by inhibitory and excitatory projections from the ventral pallidum.",
+  "authors": "Faget L et al.",
+  "year": 2018,
+  "pmid": "29487284"
+ },
+ "price2003": {
+  "title": "Comparative aspects of amygdala connectivity.",
+  "authors": "Price JL",
+  "year": 2003,
+  "pmid": "12724147"
+ },
+ "mcdonald2016": {
+  "title": "Functional neuroanatomy of amygdalohippocampal interconnections and their role in learning and memory.",
+  "authors": "McDonald AJ et al.",
+  "year": 2017,
+  "pmid": "26876924"
+ },
+ "saygin2017": {
+  "title": "High-resolution magnetic resonance imaging reveals nuclei of the human amygdala: manual segmentation to automatic atlas.",
+  "authors": "Saygin ZM et al.",
+  "year": 2017,
+  "pmid": "28479476"
+ },
+ "canteras1992": {
+  "title": "Connections of the posterior nucleus of the amygdala.",
+  "authors": "Canteras NS et al.",
+  "year": 1992,
+  "pmid": "1430327"
+ },
+ "ledoux2000": {
+  "title": "Emotion circuits in the brain.",
+  "authors": "LeDoux JE",
+  "year": 2000,
+  "pmid": "10845062"
+ },
+ "janak2015": {
+  "title": "From circuits to behaviour in the amygdala.",
+  "authors": "Janak PH et al.",
+  "year": 2015,
+  "pmid": "25592533"
+ },
+ "ghashghaei2007": {
+  "title": "Sequence of information processing for emotions based on the anatomic dialogue between prefrontal cortex and amygdala.",
+  "authors": "Ghashghaei HT et al.",
+  "year": 2007,
+  "pmid": "17126037"
+ },
+ "adolphs1994": {
+  "title": "Impaired recognition of emotion in facial expressions following bilateral damage to the human amygdala.",
+  "authors": "Adolphs R et al.",
+  "year": 1994,
+  "pmid": "7990957"
+ },
+ "feinstein2011": {
+  "title": "The human amygdala and the induction and experience of fear.",
+  "authors": "Feinstein JS et al.",
+  "year": 2011,
+  "pmid": "21167712"
+ },
+ "root2014": {
+  "title": "The participation of cortical amygdala in innate, odour-driven behaviour.",
+  "authors": "Root CM et al.",
+  "year": 2014,
+  "pmid": "25383519"
+ },
+ "meredith2001": {
+  "title": "Human vomeronasal organ function: a critical review of best and worst cases.",
+  "authors": "Meredith M",
+  "year": 2001,
+  "pmid": "11369678"
+ },
+ "gottfried2010": {
+  "title": "Central mechanisms of odour object perception.",
+  "authors": "Gottfried JA",
+  "year": 2010,
+  "pmid": "20700142"
+ },
+ "zelano2005": {
+  "title": "Humans as an animal model for systems-level organization of olfaction.",
+  "authors": "Zelano C et al.",
+  "year": 2005,
+  "pmid": "16269361"
+ },
+ "palomero2020": {
+  "title": "Multimodal mapping and analysis of the cyto- and receptorarchitecture of the human hippocampus.",
+  "authors": "Palomero-Gallagher N et al.",
+  "year": 2020,
+  "pmid": "31955294"
+ },
+ "zolamorgan1986": {
+  "title": "Human amnesia and the medial temporal region: enduring memory impairment following a bilateral lesion limited to field CA1 of the hippocampus.",
+  "authors": "Zola-Morgan S et al.",
+  "year": 1986,
+  "pmid": "3760943"
+ },
+ "braak1991": {
+  "title": "Neuropathological stageing of Alzheimer-related changes.",
+  "authors": "Braak H et al.",
+  "year": 1991,
+  "pmid": "1759558"
+ },
+ "small2011": {
+  "title": "A pathophysiological framework of hippocampal dysfunction in ageing and disease.",
+  "authors": "Small SA et al.",
+  "year": 2011,
+  "pmid": "21897434"
+ },
+ "blumcke2013": {
+  "title": "International consensus classification of hippocampal sclerosis in temporal lobe epilepsy: a Task Force report from the ILAE Commission on Diagnostic Methods.",
+  "authors": "Blümcke I et al.",
+  "year": 2013,
+  "pmid": "23692496"
+ },
+ "amaral1989": {
+  "title": "The three-dimensional organization of the hippocampal formation: a review of anatomical data.",
+  "authors": "Amaral DG et al.",
+  "year": 1989,
+  "pmid": "2687721"
+ },
+ "rolls2013": {
+  "title": "The mechanisms for pattern completion and pattern separation in the hippocampus.",
+  "authors": "Rolls ET",
+  "year": 2013,
+  "pmid": "24198767"
+ },
+ "nakazawa2002": {
+  "title": "Requirement for hippocampal CA3 NMDA receptors in associative memory recall.",
+  "authors": "Nakazawa K et al.",
+  "year": 2002,
+  "pmid": "12040087"
+ },
+ "buzsaki2015": {
+  "title": "Hippocampal sharp wave-ripple: A cognitive biomarker for episodic memory and planning.",
+  "authors": "Buzsáki G",
+  "year": 2015,
+  "pmid": "26135716"
+ },
+ "kesner2007": {
+  "title": "Behavioral functions of the CA3 subregion of the hippocampus.",
+  "authors": "Kesner RP",
+  "year": 2007,
+  "pmid": "18007020"
+ },
+ "ding2013": {
+  "title": "Comparative anatomy of the prosubiculum, subiculum, presubiculum, postsubiculum, and parasubiculum in human, monkey, and rodent.",
+  "authors": "Ding SL",
+  "year": 2013,
+  "pmid": "23839777"
+ },
+ "aggleton2015": {
+  "title": "The subiculum: the heart of the extended hippocampal system.",
+  "authors": "Aggleton JP et al.",
+  "year": 2015,
+  "pmid": "26072234"
+ },
+ "amunts2020": {
+  "title": "Julich-Brain: A 3D probabilistic atlas of the human brain's cytoarchitecture.",
+  "authors": "Amunts K et al.",
+  "year": 2020,
+  "pmid": "32732281"
+ },
+ "nagayama2014": {
+  "title": "Neuronal organization of olfactory bulb circuits.",
+  "authors": "Nagayama S et al.",
+  "year": 2014,
+  "pmid": "25232305"
+ },
+ "buck1991": {
+  "title": "A novel multigene family may encode odorant receptors: a molecular basis for odor recognition.",
+  "authors": "Buck L et al.",
+  "year": 1991,
+  "pmid": "1840504"
+ },
+ "doty2012": {
+  "title": "Olfactory dysfunction in Parkinson disease.",
+  "authors": "Doty RL",
+  "year": 2012,
+  "pmid": "22584158"
+ },
+ "bergmann2012": {
+  "title": "The age of olfactory bulb neurons in humans.",
+  "authors": "Bergmann O et al.",
+  "year": 2012,
+  "pmid": "22632721"
+ },
+ "meinhardt2021": {
+  "title": "Olfactory transmucosal SARS-CoV-2 invasion as a port of central nervous system entry in individuals with COVID-19.",
+  "authors": "Meinhardt J et al.",
+  "year": 2021,
+  "pmid": "33257876"
+ },
+ "weiss2020": {
+  "title": "Human Olfaction without Apparent Olfactory Bulbs.",
+  "authors": "Weiss T et al.",
+  "year": 2019,
+  "pmid": "31805258"
+ },
+ "schmahmann2007": {
+  "title": "The complex history of the fronto-occipital fasciculus.",
+  "authors": "Schmahmann JD et al.",
+  "year": 2007,
+  "pmid": "17966054"
+ },
+ "mori2008": {
+  "title": "Stereotaxic white matter atlas based on diffusion tensor imaging in an ICBM template.",
+  "authors": "Mori S et al.",
+  "year": 2008,
+  "pmid": "18255316"
+ },
+ "duffau2005": {
+  "title": "New insights into the anatomo-functional connectivity of the semantic system: a study using cortico-subcortical electrostimulations.",
+  "authors": "Duffau H et al.",
+  "year": 2005,
+  "pmid": "15705610"
+ },
+ "makris2009": {
+  "title": "The extreme capsule in humans and rethinking of the language circuitry.",
+  "authors": "Makris N et al.",
+  "year": 2009,
+  "pmid": "19104833"
+ },
+ "crick2005": {
+  "title": "What is the function of the claustrum?.",
+  "authors": "Crick FC et al.",
+  "year": 2005,
+  "pmid": "16147522"
+ },
+ "wardlaw2013": {
+  "title": "Neuroimaging standards for research into small vessel disease and its contribution to ageing and neurodegeneration.",
+  "authors": "Wardlaw JM et al.",
+  "year": 2013,
+  "pmid": "23867200"
+ },
+ "hofer2006": {
+  "title": "Topography of the human corpus callosum revisited--comprehensive fiber tractography using diffusion tensor magnetic resonance imaging.",
+  "authors": "Hofer S et al.",
+  "year": 2006,
+  "pmid": "16854598"
+ },
+ "aboitiz1992": {
+  "title": "Fiber composition of the human corpus callosum.",
+  "authors": "Aboitiz F et al.",
+  "year": 1992,
+  "pmid": "1486477"
+ },
+ "sperry1982": {
+  "title": "Some effects of disconnecting the cerebral hemispheres.",
+  "authors": "Sperry R",
+  "year": 1982,
+  "pmid": "7112125"
+ },
+ "paul2007": {
+  "title": "Agenesis of the corpus callosum: genetic, developmental and functional aspects of connectivity.",
+  "authors": "Paul LK et al.",
+  "year": 2007,
+  "pmid": "17375041"
+ },
+ "gazzaniga2000": {
+  "title": "Cerebral specialization and interhemispheric communication: does the corpus callosum enable the human condition?.",
+  "authors": "Gazzaniga MS",
+  "year": 2000,
+  "pmid": "10869045"
+ },
+ "kier2004": {
+  "title": "MR imaging of the temporal stem: anatomic dissection tractography of the uncinate fasciculus, inferior occipitofrontal fasciculus, and Meyer's loop of the optic radiation.",
+  "authors": "Kier EL et al.",
+  "year": 2004,
+  "pmid": "15140705"
+ },
+ "goga2015": {
+  "title": "The anatomy of Meyer's loop revisited: changing the anatomical paradigm of the temporal loop based on evidence from fiber microdissection.",
+  "authors": "Goga C et al.",
+  "year": 2015,
+  "pmid": "25635481"
+ },
+ "burgel2006": {
+  "title": "White matter fiber tracts of the human brain: three-dimensional mapping at microscopic resolution, topography and intersubject variability.",
+  "authors": "Bürgel U et al.",
+  "year": 2006,
+  "pmid": "16236527"
+ },
+ "catani2002": {
+  "title": "Virtual in vivo interactive dissection of white matter fasciculi in the human brain.",
+  "authors": "Catani M et al.",
+  "year": 2002,
+  "pmid": "12482069"
+ },
+ "bogousslavsky1992": {
+  "title": "Centrum ovale infarcts: subcortical infarction in the superficial territory of the middle cerebral artery.",
+  "authors": "Bogousslavsky J et al.",
+  "year": 1992,
+  "pmid": "1340771"
+ },
+ "momjian2005": {
+  "title": "The pathophysiology of watershed infarction in internal carotid artery disease: review of cerebral perfusion studies.",
+  "authors": "Momjian-Mayor I et al.",
+  "year": 2005,
+  "pmid": "15692123"
+ },
+ "nuttin1999": {
+  "title": "Electrical stimulation in anterior limbs of internal capsules in patients with obsessive-compulsive disorder.",
+  "authors": "Nuttin B et al.",
+  "year": 1999,
+  "pmid": "10551504"
+ },
+ "greenberg2010": {
+  "title": "Deep brain stimulation of the ventral internal capsule/ventral striatum for obsessive-compulsive disorder: worldwide experience.",
+  "authors": "Greenberg BD et al.",
+  "year": 2010,
+  "pmid": "18490925"
+ },
+ "safadi2018": {
+  "title": "Functional Segmentation of the Anterior Limb of the Internal Capsule: Linking White Matter Abnormalities to Specific Connections.",
+  "authors": "Safadi Z et al.",
+  "year": 2018,
+  "pmid": "29358360"
+ },
+ "lehman2011": {
+  "title": "Rules ventral prefrontal cortical axons use to reach their targets: implications for diffusion tensor imaging tractography and deep brain stimulation for psychiatric illness.",
+  "authors": "Lehman JF et al.",
+  "year": 2011,
+  "pmid": "21753016"
+ },
+ "ruck2008": {
+  "title": "Capsulotomy for obsessive-compulsive disorder: long-term follow-up of 25 patients.",
+  "authors": "Rück C et al.",
+  "year": 2008,
+  "pmid": "18678796"
+ },
+ "helgason1986": {
+  "title": "Anterior choroidal artery-territory infarction. Report of cases and review.",
+  "authors": "Helgason C et al.",
+  "year": 1986,
+  "pmid": "3729746"
+ },
+ "palomeras2008": {
+  "title": "Anterior choroidal artery infarction: a clinical, etiologic and prognostic study.",
+  "authors": "Palomeras E et al.",
+  "year": 2008,
+  "pmid": "18205882"
+ },
+ "ebeling1988": {
+  "title": "Neurosurgical topography of the optic radiation in the temporal lobe.",
+  "authors": "Ebeling U et al.",
+  "year": 1988,
+  "pmid": "3407471"
+ },
+ "winston2012": {
+  "title": "Optic radiation tractography and vision in anterior temporal lobe resection.",
+  "authors": "Winston GP et al.",
+  "year": 2012,
+  "pmid": "22451201"
+ },
+ "yeh2022": {
+  "title": "Population-based tract-to-region connectome of the human brain and its hierarchical topology.",
+  "authors": "Yeh FC",
+  "year": 2022,
+  "pmid": "35995773"
+ },
+ "voogd1998": {
+  "title": "The anatomy of the cerebellum.",
+  "authors": "Voogd J et al.",
+  "year": 1998,
+  "pmid": "9735944"
+ },
+ "apps2009": {
+  "title": "Cerebellar cortical organization: a one-map hypothesis.",
+  "authors": "Apps R et al.",
+  "year": 2009,
+  "pmid": "19693030"
+ },
+ "sullivan2005": {
+  "title": "Neurocircuitry in alcoholism: a substrate of disruption and repair.",
+  "authors": "Sullivan EV et al.",
+  "year": 2005,
+  "pmid": "15834536"
+ },
+ "coffman2011": {
+  "title": "Cerebellar vermis is a target of projections from the motor areas in the cerebral cortex.",
+  "authors": "Coffman KA et al.",
+  "year": 2011,
+  "pmid": "21911381"
+ },
+ "panesar2019": {
+  "title": "Structure, asymmetry, and connectivity of the human temporo-parietal aslant and vertical occipital fasciculi.",
+  "authors": "Panesar SS et al.",
+  "year": 2019,
+  "pmid": "30542766"
+ },
+ "kamali2014": {
+  "title": "Decoding the superior parietal lobule connections of the superior longitudinal fasciculus/arcuate fasciculus in the human brain.",
+  "authors": "Kamali A et al.",
+  "year": 2014,
+  "pmid": "25086308"
+ },
+ "lin2021": {
+  "title": "Anatomy and White Matter Connections of the Superior Parietal Lobule.",
+  "authors": "Lin YH et al.",
+  "year": 2021,
+  "pmid": "34246196"
+ },
+ "bubb2018": {
+  "title": "The cingulum bundle: Anatomy, function, and dysfunction.",
+  "authors": "Bubb EJ et al.",
+  "year": 2018,
+  "pmid": "29753752"
+ },
+ "jones2013": {
+  "title": "Distinct subdivisions of the cingulum bundle revealed by diffusion MRI fibre tracking: implications for neuropsychological investigations.",
+  "authors": "Jones DK et al.",
+  "year": 2013,
+  "pmid": "23178227"
+ },
+ "heilbronner2014": {
+  "title": "Frontal cortical and subcortical projections provide a basis for segmenting the cingulum bundle: implications for neuroimaging and psychiatric disorders.",
+  "authors": "Heilbronner SR et al.",
+  "year": 2014,
+  "pmid": "25057206"
+ },
+ "ballantine1987": {
+  "title": "Treatment of psychiatric illness by stereotactic cingulotomy.",
+  "authors": "Ballantine HT et al.",
+  "year": 1987,
+  "pmid": "3300791"
+ },
+ "wu2016": {
+  "title": "Segmentation of the Cingulum Bundle in the Human Brain: A New Perspective Based on DSI Tractography and Fiber Dissection Study.",
+  "authors": "Wu Y et al.",
+  "year": 2016,
+  "pmid": "27656132"
+ },
+ "metzler2012": {
+  "title": "Cingulum microstructure predicts cognitive control in older age and mild cognitive impairment.",
+  "authors": "Metzler-Baddeley C et al.",
+  "year": 2012,
+  "pmid": "23223284"
+ },
+ "rivaposse2014": {
+  "title": "Defining critical white matter pathways mediating successful subcallosal cingulate deep brain stimulation for treatment-resistant depression.",
+  "authors": "Riva-Posse P et al.",
+  "year": 2014,
+  "pmid": "24832866"
+ },
+ "michelsen2007": {
+  "title": "The dorsal raphe nucleus--from silver stainings to a role in depression.",
+  "authors": "Michelsen KA et al.",
+  "year": 2007,
+  "pmid": "17316819"
+ },
+ "schmahmann1998": {
+  "title": "The cerebellar cognitive affective syndrome.",
+  "authors": "Schmahmann JD et al.",
+  "year": 1998,
+  "pmid": "9577385"
+ },
+ "kim1992": {
+  "title": "Pure sensory stroke. Clinical-radiological correlates of 21 cases.",
+  "authors": "Kim JS",
+  "year": 1992,
+  "pmid": "1615549"
+ },
+ "weiss2013": {
+  "title": "Nigral stimulation for resistant axial motor impairment in Parkinson's disease? A randomized controlled trial.",
+  "authors": "Weiss D et al.",
+  "year": 2013,
+  "pmid": "23757762"
+ },
+ "grinberg2009": {
+  "title": "The dorsal raphe nucleus shows phospho-tau neurofibrillary changes before the transentorhinal region in Alzheimer's disease. A precocious onset?.",
+  "authors": "Grinberg LT et al.",
+  "year": 2009,
+  "pmid": "19508444"
+ },
+ "miyazaki2014": {
+  "title": "Optogenetic activation of dorsal raphe serotonin neurons enhances patience for future rewards.",
+  "authors": "Miyazaki KW et al.",
+  "year": 2014,
+  "pmid": "25155504"
+ },
+ "shik1966": {
+  "title": "[Control of walking and running by means of electric stimulation of the midbrain].",
+  "authors": "Shik ML et al.",
+  "year": 1966,
+  "pmid": "6000625"
+ },
+ "caggiano2018": {
+  "title": "Midbrain circuits that set locomotor speed and gait selection.",
+  "authors": "Caggiano V et al.",
+  "year": 2018,
+  "pmid": "29342142"
+ },
+ "bohnen2009": {
+  "title": "History of falls in Parkinson disease is associated with reduced cholinergic activity.",
+  "authors": "Bohnen NI et al.",
+  "year": 2009,
+  "pmid": "19917989"
+ },
+ "baker2023": {
+  "title": "Cerebellar deep brain stimulation for chronic post-stroke motor rehabilitation: a phase I trial.",
+  "authors": "Baker KB et al.",
+  "year": 2023,
+  "pmid": "37580534"
+ },
+ "raadsheer1994": {
+  "title": "Increased numbers of corticotropin-releasing hormone expressing neurons in the hypothalamic paraventricular nucleus of depressed patients.",
+  "authors": "Raadsheer FC et al.",
+  "year": 1994,
+  "pmid": "7824085"
+ },
+ "fontaine2010": {
+  "title": "Anatomical location of effective deep brain stimulation electrodes in chronic cluster headache.",
+  "authors": "Fontaine D et al.",
+  "year": 2010,
+  "pmid": "20237130"
+ },
+ "kanda2015": {
+  "title": "Gadolinium-based Contrast Agent Accumulates in the Brain Even in Subjects without Severe Renal Dysfunction: Evaluation of Autopsy Brain Specimens with Inductively Coupled Plasma Mass Spectroscopy.",
+  "authors": "Kanda T et al.",
+  "year": 2015,
+  "pmid": "25942417"
+ },
+ "daum1993": {
+  "title": "Classical conditioning after cerebellar lesions in humans.",
+  "authors": "Daum I et al.",
+  "year": 1993,
+  "pmid": "8280385"
+ },
+ "courchesne1988": {
+  "title": "Hypoplasia of cerebellar vermal lobules VI and VII in autism.",
+  "authors": "Courchesne E et al.",
+  "year": 1988,
+  "pmid": "3367935"
+ },
+ "hoover1999": {
+  "title": "The organization of cerebellar and basal ganglia outputs to primary motor cortex as revealed by retrograde transneuronal transport of herpes simplex virus type 1.",
+  "authors": "Hoover JE et al.",
+  "year": 1999,
+  "pmid": "9952421"
+ },
+ "levine2009": {
+  "title": "Oxytocin during pregnancy and early postpartum: individual patterns and maternal-fetal attachment.",
+  "authors": "Levine A et al.",
+  "year": 2007,
+  "pmid": "17513013"
+ },
+ "kilgard1998": {
+  "title": "Cortical map reorganization enabled by nucleus basalis activity.",
+  "authors": "Kilgard MP et al.",
+  "year": 1998,
+  "pmid": "9497289"
+ },
+ "fisher2010": {
+  "title": "Electrical stimulation of the anterior nucleus of thalamus for treatment of refractory epilepsy.",
+  "authors": "Fisher R et al.",
+  "year": 2010,
+  "pmid": "20331461"
+ },
+ "damasio1985": {
+  "title": "Amnesia following basal forebrain lesions.",
+  "authors": "Damasio AR et al.",
+  "year": 1985,
+  "pmid": "3977657"
+ },
+ "mogenson1980": {
+  "title": "From motivation to action: functional interface between the limbic system and the motor system.",
+  "authors": "Mogenson GJ et al.",
+  "year": 1980,
+  "pmid": "6999537"
+ },
+ "penzo2015": {
+  "title": "The paraventricular thalamus controls a central amygdala fear circuit.",
+  "authors": "Penzo MA et al.",
+  "year": 2015,
+  "pmid": "25600269"
+ },
+ "sherman2002": {
+  "title": "The role of the thalamus in the flow of information to the cortex.",
+  "authors": "Sherman SM et al.",
+  "year": 2002,
+  "pmid": "12626004"
+ },
+ "andersen1995": {
+  "title": "Incidence of central post-stroke pain.",
+  "authors": "Andersen G et al.",
+  "year": 1995,
+  "pmid": "7659428"
+ },
+ "hosobuchi1973": {
+  "title": "Chronic thalamic stimulation for the control of facial anesthesia dolorosa.",
+  "authors": "Hosobuchi Y et al.",
+  "year": 1973,
+  "pmid": "4591720"
+ },
+ "laplane1984": {
+  "title": "Pure psychic akinesia with bilateral lesions of basal ganglia.",
+  "authors": "Laplane D et al.",
+  "year": 1984,
+  "pmid": "6726263"
+ },
+ "varela2014": {
+  "title": "Anatomical substrates for direct interactions between hippocampus, medial prefrontal cortex, and the thalamic nucleus reuniens.",
+  "authors": "Varela C et al.",
+  "year": 2014,
+  "pmid": "23571778"
+ },
+ "alheid1988": {
+  "title": "New perspectives in basal forebrain organization of special relevance for neuropsychiatric disorders: the striatopallidal, amygdaloid, and corticopetal components of substantia innominata.",
+  "authors": "Alheid GF et al.",
+  "year": 1988,
+  "pmid": "3059226"
+ }
+}
