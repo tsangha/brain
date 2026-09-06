@@ -28,14 +28,15 @@
   #search:focus { border-color: #2f4a7a; }
   #tree { flex: 1; min-height: 0; overflow-y: auto; padding: 0 6px; font-size: 13px; scrollbar-width: thin; scrollbar-color: #222 transparent; }
   #tree details { margin: 0; }
-  #tree summary { list-style: none; display: flex; align-items: center; cursor: pointer; padding: 3px 6px 3px 0; border-radius: 5px; color: #d6d6da; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #tree summary { list-style: none; display: flex; align-items: center; cursor: pointer; padding: 3px 6px 3px 0; border-radius: 5px; color: #d6d6da; line-height: 1.3; }
   #tree summary::-webkit-details-marker { display: none; }
   #tree summary::before { content: "+"; display: inline-block; width: 14px; color: var(--dim); font: 12px var(--mono); flex: none; }
   #tree details[open] > summary::before { content: "–"; }
   #tree .leaf::before { content: ""; }
   #tree summary:hover, #tree .leaf:hover { background: #151519; }
   #tree .sel > summary, #tree .leaf.sel { background: #1a2036; color: #fff; font-weight: 600; }
-  #tree .leaf { display: flex; align-items: center; padding: 3px 6px 3px 0; border-radius: 5px; color: #c9c9cf; cursor: pointer; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #tree .leaf { display: flex; align-items: center; padding: 3px 6px 3px 0; border-radius: 5px; color: #c9c9cf; cursor: pointer; line-height: 1.3; }
+  #tree summary::before, #tree .leaf::before { align-self: flex-start; }
   #tree details > div { padding-left: 11px; }
   #tree .sw { width: 7px; height: 7px; border-radius: 2px; margin-right: 6px; flex: none; }
   #tree.filtering details:not(.hit) { display: none; } #tree.filtering .leaf:not(.hit) { display: none; }
@@ -84,8 +85,8 @@
 <main id="stage">
   <canvas id="c"></canvas>
   <div id="loading">loading</div>
-  <div id="modes"><button data-mode="interior">interior</button><button data-mode="inflate">inflate</button><button data-mode="scheme">parcellation</button></div>
-  <div id="hint"><b>drag</b> rotate · <b>scroll</b> zoom · <b>click</b> select · <b>p</b> parcellation · <b>space</b> inflate · <b>c</b> interior · <b>i</b> isolate · <b>f</b> focus · <b>←→</b> pathway · <b>esc</b> back</div>
+  <div id="modes"><button data-mode="interior">interior</button><button data-mode="inflate">inflate</button><button data-mode="scheme">parcellation</button><button data-mode="reset" title="reset view (r)">⟲</button></div>
+  <div id="hint"><b>drag</b> rotate · <b>scroll</b> zoom · <b>click</b> select · <b>p</b> parcellation · <b>space</b> inflate · <b>c</b> interior · <b>i</b> isolate · <b>f</b> focus · <b>←→</b> pathway · <b>r</b> reset view · <b>esc</b> back</div>
 </main>
 <aside id="right"><div id="info"></div></aside>
 <div id="hover"></div>
@@ -102,7 +103,7 @@ T.BufferGeometry.prototype.disposeBoundsTree = disposeBoundsTree;
 T.Mesh.prototype.raycast = acceleratedRaycast;
 
 const PAL = { cortex: '#9a8f86', white_matter: '#d8d2c8', deep_grey: '#b8875a', diencephalon: '#c9a24a', brainstem: '#8f9a7a', cerebellum: '#7a8f9a', ventricles: '#4aa3c9', tracts: '#c9c9c9', arteries: '#c94a4a', veins_sinuses: '#4a5ac9', cranial_nerves: '#d9c94a', meninges_dura: '#6a6a70' };
-const OPACITY = { meninges_dura: 0.25, ventricles: 0.85 };
+const OPACITY = { meninges_dura: 0.25, ventricles: 0.85, arteries: 0.55, veins_sinuses: 0.55, cranial_nerves: 0.45 };
 const RAS = new T.Matrix4().set(1, 0, 0, 0, 0, 0, 1, 0, 0, -1, 0, 0, 0, 0, 0, 1);   // MNI RAS (x right, y anterior, z up) -> three (x right, y up, z toward viewer = posterior)
 
 /* ---------- scene ---------- */
@@ -114,13 +115,14 @@ const scene = new T.Scene();
 const camera = new T.PerspectiveCamera(35, 1, 1, 5000);
 camera.position.set(-470, 90, 60);
 const controls = new OrbitControls(camera, canvas);
-controls.enableDamping = true; controls.zoomSpeed = 0.6;
+controls.enableDamping = true; controls.zoomSpeed = 0.6; controls.target.set(0, 10, 0);
 scene.add(new T.HemisphereLight(0xdde4ff, 0x141418, 0.7));
 const key = new T.DirectionalLight(0xffffff, 1.1); key.position.set(-400, 600, 700); scene.add(key);
 const rim = new T.DirectionalLight(0x9ad0ff, 0.5); rim.position.set(400, 200, -800); scene.add(rim);
 
 /* ---------- data ---------- */
 const jget = u => fetch(u).then(r => r.ok ? r.json() : null).catch(() => null);
+const loadEl = document.getElementById('loading'); loadEl.textContent = 'loading atlas…';
 const [tree, pathways, book, content, cx, reg, names] = await Promise.all([jget('./models/tree.json'), jget('./models/pathways.json'), jget('./models/book.json').then(b => b ?? {}),
   jget('./models/content/index.json').then(c => c ?? {}), jget('./models/cortex/cortex.json'), jget('./models/registration.json'), jget('./models/cortex/names.json').then(n => n ?? {})]);
 const byName = new Map(), leafOfId = new Map();
@@ -206,6 +208,7 @@ const cortexIds = cx.ids;                          // id -> {scheme, hemi, label
 const hemis = [];
 let colorScheme = null;                           // null = neutral; else scheme key
 let pickScheme = 'destrieux';
+loadEl.textContent = 'loading cortex (16 MB)…';
 await Promise.all(['lh', 'rh'].map(async (h, hi) => {
   const buf = await fetch(`./models/cortex/${h}.bin`).then(r => r.arrayBuffer());
   const arr = {}; for (const l of cx.hemis[h].layout) arr[l.name] = new ({ int16: Int16Array, uint32: Uint32Array, uint8: Uint8Array, uint16: Uint16Array }[l.dtype])(buf, l.offset, l.count);
@@ -247,7 +250,7 @@ new GLTFLoader().setDRACOLoader(new DRACOLoader().setDecoderPath('./vendor/draco
 /* ---------- state ---------- */
 let sel = null;            // { node, ids, side }
 let path = null;           // { p, i, side }
-let hovered = null, cortexFaded = false, isolate = false, inflated = false, inflT = 0;
+let hovered = null, hoverSet = new Set(), cortexFaded = false, isolate = false, inflated = false, inflT = 0;
 const selIds = () => new Set(sel?.ids ?? []);
 
 /* Visual emphasis model. One rule everywhere: what you asked about is bright and solid, everything else recedes.
@@ -273,11 +276,11 @@ function paint() {
     const op = isCur ? 1 : inPath ? 0.75 : restMeshOp * u.opacity;
     m.material.opacity = op; m.visible = op > 0.01;
     m.material.depthWrite = op > 0.5;
-    m.material.emissive.set(isCur ? 0x3a6fd8 : inPath ? 0x1e3a70 : hovered === id ? 0x2a3f66 : 0);
+    m.material.emissive.set(isCur ? 0x3a6fd8 : inPath ? 0x1e3a70 : hoverSet.has(id) ? 0x2a3f66 : 0);
     m.material.color.copy(u.base ??= m.material.color.clone()); if (!isCur && !inPath && active) m.material.color.multiplyScalar(0.7);
     m.renderOrder = isCur ? 2 : inPath ? 1 : 0;
   }
-  const marks = [[focusIds, 1], [all ?? new Set(), 2], [new Set(hovered != null ? [hovered] : []), 3]];
+  const marks = [[focusIds, 1], [all ?? new Set(), 2], [hoverSet, 3]];
   for (let hi = 0; hi < 2; hi++) {
     const H = hemis[hi], col = H.g.attributes.color.array, N = H.n;
     const masks = marks.map(([set, tag]) => {
@@ -289,7 +292,7 @@ function paint() {
     let anyGlass = false;
     for (let v = 0; v < N; v++) {
       let r = 0.62, g = 0.6, b = 0.58;
-      if (cs) { const info = cortexIds[cid(csName, hi, cs[v])]; if (info) { r = info.color[0] / 255; g = info.color[1] / 255; b = info.color[2] / 255; } }
+      if (cs) { const info = cortexIds[cid(csName, hi, cs[v])]; if (info) { r = info.color[0] / 255 * 0.8 + 0.12; g = info.color[1] / 255 * 0.8 + 0.12; b = info.color[2] / 255 * 0.8 + 0.12; } }
       const shade = 1 - 0.45 * H.sulc[v] / 255;
       r *= shade; g *= shade; b *= shade;
       let tag = 0;
@@ -335,9 +338,9 @@ const hoverEl = document.getElementById('hover');
 canvas.addEventListener('pointermove', e => {
   const o = pick(e);
   const id = o?.id ?? null;
-  if (id !== hovered) { hovered = id; paint(); }
+  if (id !== hovered) { hovered = id; hoverSet = new Set(id != null ? [id] : []); paint(); }
   hoverEl.style.display = o ? 'block' : 'none';
-  if (o) { hoverEl.textContent = o.label; hoverEl.style.left = e.clientX + 14 + 'px'; hoverEl.style.top = e.clientY + 14 + 'px'; }
+  if (o) { const parent = o.node?.parent && o.node.parent !== tree ? ` <span class="dim">· ${esc(o.node.parent.name)}</span>` : ''; hoverEl.innerHTML = esc(o.label) + parent; hoverEl.style.left = e.clientX + 14 + 'px'; hoverEl.style.top = e.clientY + 14 + 'px'; }
 });
 let down = [0, 0];
 canvas.addEventListener('pointerdown', e => down = [e.clientX, e.clientY]);
@@ -346,7 +349,7 @@ canvas.addEventListener('pointerup', e => {
   const o = pick(e);
   if (!o) return back();
   path = null;
-  select(o.node, [o.id]);
+  select(o.node, [o.id], undefined, false);
 });
 
 /* ---------- camera ---------- */
@@ -385,14 +388,14 @@ const kind = node => node.scheme ? ({ dk: 'gyrus-level region', destrieux: /^S_|
   : node.cat ? ({ deep_grey: 'nucleus', diencephalon: 'diencephalic structure', brainstem: 'brainstem structure', cerebellum: 'cerebellar structure', ventricles: 'CSF space', tracts: 'white-matter tract', white_matter: 'white matter', arteries: 'artery', veins_sinuses: 'venous sinus', cranial_nerves: 'nerve', meninges_dura: 'dura', cortex: 'structure' })[node.cat] ?? 'structure' : 'group';
 const refItem = r => `<div class="ref"><span class="y">${esc(r.year ?? '')}</span><div><b>${esc((r.authors ?? '').replace(/ et al\.?/, ''))}</b>${r.authors?.includes('et al') ? ' <span class="m">et al.</span>' : ''}<div><a href="https://pubmed.ncbi.nlm.nih.gov/${esc(r.pmid ?? '')}" target="_blank">${esc(r.title)}</a></div></div></div>`;
 
-function select(node, ids = node.ids, side) {
+function select(node, ids = node.ids, side, fly = true) {
   sel = { node, ids, side: side ?? sideOf(ids[0]) };
   if (node.scheme && node.scheme !== pickScheme && ['dk', 'destrieux', 'hcp'].includes(node.scheme)) pickScheme = node.scheme;
-  paint(); focus(ids); markTree();
-  const crumb = ancestors(node).filter(a => a !== tree).map(a => link(a)).join(' <span class="dim">/</span> ');
+  paint(); if (fly) focus(ids); markTree(); setHash('s', node.name, ids.length === 1 && node.sides && Object.keys(node.sides).length > 1 ? sel.side : '');
+  const crumb = ancestors(node).filter(a => a !== tree && !['Nervous system', 'Central nervous system', 'Cardiovascular system'].includes(a.name)).map(a => link(a)).join(' <span class="dim">/</span> ');
   const lat = node.sides ? (ids.length === 1 && sel.side !== 'median' ? sel.side : Object.keys(node.sides).length > 1 ? 'bilateral' : 'midline') : `${node.ids.length} structures`;
   const other = node.sides && Object.keys(node.sides).length > 1 ? ' · ' + [...Object.entries(node.sides).map(([s, id]) => `<a data-node="${esc(node.name)}" data-id="${id}" class="${ids.length === 1 && ids[0] === id ? 'on' : ''}">${s}</a>`), `<a data-node="${esc(node.name)}">both</a>`].join(' ') : '';
-  const meta = `<p class="meta">${node.code && node.code !== node.name ? `<i>${esc(node.code)}</i> · ` : ''}${kind(node)} · ${lat}${other}${node.scheme ? ` · ${esc(SCHEME_NAME[node.scheme])}` : ''}</p>`;
+  const meta = `<p class="meta">${node.code && node.code !== node.name ? `<i>${esc(node.code)}</i> · ` : ''}${kind(node)} · ${lat}${other}${node.scheme ? ` · ${esc(SCHEME_NAME[node.scheme])}` : ''} · <a data-focus title="frame in view (f)">⌖ focus</a></p>`;
   const c = content[node.name];
   const hcp = node.scheme === 'hcp' ? names.hcp?.[node.code] : null;
   const para = t => t ? `<p>${esc(t)}</p>` : '';
@@ -425,7 +428,7 @@ function followPath(p, i = 0, side = sel?.side && sel.side !== 'median' ? sel.si
   const sts = stationsOf(p, side), st = sts[i];
   drawPath(sts, i);
   sel = { node: byName.get(st.name), ids: st.ids, side };
-  paint(); focus(st.ids); markTree();
+  paint(); focus(st.ids); markTree(); setHash('p', p.name, i || '');
   const sides = stationSides(p, side);
   const list = p.stations.map((s, j) => { const n = s.split('|')[0]; const crossed = (p.cross ?? []).includes(n); return `<a data-step="${j}" class="${j === i ? 'cur' : ''}">${esc(n)}<span class="n">${sides[j]}</span></a>${crossed ? '<div class="x">⤭ crosses the midline</div>' : ''}`; }).join('');
   const para = t => t ? `<p>${esc(t)}</p>` : '';
@@ -457,8 +460,21 @@ function home() {
 function back() {
   if (path) { path = null; select(sel.node, sel.ids, sel.side); return; }
   if (sel?.node.parent && sel.node !== tree) return select(sel.node.parent);
-  sel = null; isolate = false; paint(); markTree(); home();
+  sel = null; isolate = false; paint(); markTree(); home(); if (!applyingHash) history.replaceState(null, '', location.pathname);
 }
+
+/* ---------- deep links: #s=Structure[&side=left]  |  #p=Pathway[&i=3] ---------- */
+let applyingHash = false;
+function setHash(kind, name, extra) { if (applyingHash) return; const h = `#${kind}=${encodeURIComponent(name)}${extra ? `&${kind === 's' ? 'side' : 'i'}=${encodeURIComponent(extra)}` : ''}`; if (location.hash !== h) history.replaceState(null, '', h); }
+function applyHash() {
+  const q = new URLSearchParams(location.hash.slice(1));
+  applyingHash = true;
+  try {
+    if (q.get('p')) { const p = pathways.find(x => x.name === q.get('p')); if (p) followPath(p, +(q.get('i') ?? 0)); }
+    else if (q.get('s')) { const n = byName.get(q.get('s')); if (n) select(n, q.get('side') && n.sides?.[q.get('side')] != null ? [n.sides[q.get('side')]] : n.ids); }
+  } finally { applyingHash = false; }
+}
+addEventListener('hashchange', applyHash);
 
 /* ---------- left pane: hierarchy tree + pathway list ---------- */
 const treeEl = document.getElementById('tree');
@@ -467,9 +483,11 @@ function renderTree() {
   const node = n => (n.children?.length)
     ? `<details data-n="${esc(n.name)}"><summary data-node="${esc(n.name)}">${sw(n)}${esc(n.name)}</summary><div>${n.children.map(node).join('')}</div></details>`
     : `<div class="leaf" data-node="${esc(n.name)}">${sw(n)}${esc(n.name)}</div>`;
-  treeEl.innerHTML = tree.children.map(node).join('');
+  const WRAP = new Set(['Nervous system', 'Central nervous system', 'Cardiovascular system']);
+  const roots = n => WRAP.has(n.name) ? n.children.flatMap(roots) : [n];
+  treeEl.innerHTML = tree.children.flatMap(roots).map(node).join('');
   document.getElementById('count').textContent = `${allLeaves(tree).length} structures`;
-  for (const name of ['Nervous system', 'Central nervous system', 'Brain', 'Cerebrum', 'Telencephalon']) { const d = treeEl.querySelector(`details[data-n="${CSS.escape(name)}"]`); if (d) d.open = true; }
+  for (const name of ['Brain', 'Cerebrum', 'Telencephalon']) { const d = treeEl.querySelector(`details[data-n="${CSS.escape(name)}"]`); if (d) d.open = true; }
   document.getElementById('paths').innerHTML = pathways.map(p => `<a data-path="${esc(p.name)}"><i style="background:${pathColor(p)}"></i>${esc(p.name)}</a>`).join('');
 }
 function markTree() {
@@ -483,6 +501,8 @@ function markTree() {
   let d = el.closest('details'); while (d) { d.open = true; d = d.parentElement.closest('details'); }
   el.scrollIntoView({ block: 'center' });
 }
+treeEl.addEventListener('mouseover', e => { const t = e.target.closest('summary, .leaf'); const n = t && byName.get(t.dataset.node); const ids = n ? n.ids.slice(0, 400) : []; hoverSet = new Set(ids); hovered = null; paint(); });
+treeEl.addEventListener('mouseleave', () => { hoverSet = new Set(); paint(); });
 treeEl.addEventListener('click', e => {
   const t = e.target.closest('summary, .leaf'); if (!t) return;
   if (t.tagName === 'SUMMARY') { const r = t.getBoundingClientRect(); if (e.clientX - r.left < 20) return; e.preventDefault(); }
@@ -503,12 +523,15 @@ document.getElementById('modes').addEventListener('click', e => {
   if (m === 'interior') { cortexFaded = !cortexFaded; paint(); }
   if (m === 'inflate') { inflated = !inflated; paint(); }
   if (m === 'scheme') cycleScheme();
+  if (m === 'reset') resetView();
 });
+function resetView() { fly = { t0: performance.now(), from: [controls.target.clone(), camera.position.clone()], to: [new T.Vector3(0, 10, 0), new T.Vector3(-470, 90, 60)] }; }
 function cycleScheme() { const order = [null, 'dk', 'destrieux', 'hcp', 'ba', 'yeo7', 'yeo17']; colorScheme = order[(order.indexOf(colorScheme) + 1) % order.length]; if (['dk', 'destrieux', 'hcp'].includes(colorScheme)) pickScheme = colorScheme; paint(); }
 
 document.addEventListener('click', e => {
-  const a = e.target.closest('[data-node],[data-path],[data-step],[data-nav]');
+  const a = e.target.closest('[data-node],[data-path],[data-step],[data-nav],[data-focus]');
   if (!a || a.tagName === 'SUMMARY' || a.classList.contains('leaf')) return;
+  if (a.dataset.focus != null) { if (sel) focus(sel.ids); return; }
   if (a.dataset.nav === 'tree') { path = null; select(tree); }
   else if (a.dataset.nav === 'paths') showPathways();
   else if (a.dataset.path) followPath(pathways.find(p => p.name === a.dataset.path));
@@ -524,6 +547,7 @@ addEventListener('keydown', e => {
   if (e.key === 'p') cycleScheme();
   if (e.key === ' ') { e.preventDefault(); inflated = !inflated; paint(); }
   if (e.key === '/') { e.preventDefault(); document.getElementById('search').focus(); }
+  if (e.key === 'r') resetView();
   if (path && e.key === 'ArrowRight' && path.i < path.p.stations.length - 1) followPath(path.p, path.i + 1, path.side);
   if (path && e.key === 'ArrowLeft' && path.i > 0) followPath(path.p, path.i - 1, path.side);
 });
@@ -554,7 +578,7 @@ async function research(q) {
 const stage = document.getElementById('stage');
 function resize() { const w = stage.clientWidth, h = stage.clientHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); }
 addEventListener('resize', resize); resize();
-renderTree(); home(); paint();
+renderTree(); home(); paint(); applyHash();
 renderer.setAnimationLoop(now => {
   if (fly) {
     const k = Math.min(1, (now - fly.t0) / 700), e = 1 - Math.pow(1 - k, 3);
