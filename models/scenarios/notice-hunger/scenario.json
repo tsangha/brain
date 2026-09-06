@@ -1,0 +1,50 @@
+{
+  "id": "notice-hunger",
+  "title": "Notice hunger",
+  "group": "States of mind",
+  "premise": "A delayed lunch reveals how body signals become a feeling, make food more appealing, and guide the next action.",
+  "steps": [
+    {
+      "title": "Lunch is late",
+      "html": "01.html",
+      "structures": ["Tuberal hypothalamus", "Vagus nerve (X)", "Medulla oblongata"],
+      "pathways": []
+    },
+    {
+      "title": "Turn shortage into a drive to eat",
+      "html": "02.html",
+      "structures": ["Tuberal hypothalamus", "Anterior hypothalamus"],
+      "pathways": []
+    },
+    {
+      "title": "What does hunger feel like?",
+      "html": "03.html",
+      "structures": ["Insula", "Rostral anterior cingulate cortex"],
+      "pathways": []
+    },
+    {
+      "title": "Stay awake and look for food",
+      "html": "04.html",
+      "structures": ["Lateral hypothalamus"],
+      "pathways": []
+    },
+    {
+      "title": "The same sandwich is worth more",
+      "html": "05.html",
+      "structures": ["Medial orbitofrontal cortex", "Lateral orbitofrontal cortex", "Nucleus accumbens"],
+      "pathways": ["Mesolimbic pathway|left"]
+    },
+    {
+      "title": "Make lunch the next goal",
+      "html": "06.html",
+      "structures": ["Rostral middle frontal gyrus", "Caudate nucleus", "Nucleus accumbens", "Precentral gyrus", "Tuberal hypothalamus"],
+      "pathways": ["Corticostriatal associative loop (prefrontal-caudate)|left", "Corticospinal (pyramidal) tract|left"]
+    },
+    {
+      "title": "When the hunger system breaks",
+      "html": "07.html",
+      "structures": ["Tuberal hypothalamus", "Anterior hypothalamus", "Lateral hypothalamus"],
+      "pathways": []
+    }
+  ]
+}
