@@ -6,7 +6,11 @@ nodes = json.load(open('models/manifest.json'))['nodes']
 nodes = [n for n in nodes if n['category'] not in ('cortex', 'white_matter') or n['label'] in ('Hippocampus', 'Corpus callosum', 'Fornix', 'Anterior commissure', 'Hippocampal commissure', 'Stria terminalis')]  # legacy cortex/WM shell replaced by the fsaverage cortex
 atlas = json.load(open('models/atlas/manifest.json')) if os.path.exists('models/atlas/manifest.json') else []   # build_meshes.py output: MNI-native meshes
 replaced = {r for a in atlas for r in a.get('replaces', [])} | ({a['name'] for a in atlas} & {n['label'] for n in nodes})
+renames = {}                                    # legacy label -> the atlas name that superseded it (first wins if several)
+for a in atlas:
+    for r in a.get('replaces', []): renames.setdefault(r, a['name'])
 nodes = [n for n in nodes if n['label'] not in replaced]
+rename = lambda s: (lambda name, sep, side: renames.get(name, name) + sep + side)(*s.partition('|'))
 DROP = {'Bonus collection', 'Scene Collection', 'Regions of human body', 'Main divisions', 'Head', 'Neck', 'Trunk',
         'Left cerebral hemisphere', 'Right cerebal hemisphere', 'Right cerebral hemisphere'}
 CAT_ROOT = {'tracts': 'White-matter tracts', 'arteries': 'Arteries', 'veins_sinuses': 'Dural venous sinuses',
@@ -140,7 +144,9 @@ if parts:
     merged, seen = [], set()
     for f in parts + ['models/pathways_source.json']:      # parts first; the hand-written source fills any gap until every part lands
         for p in json.load(open(f)):
-            if p['name'] not in seen: merged.append(p); seen.add(p['name'])
+            if p['name'] in seen: continue
+            p['stations'] = [rename(s) for s in p['stations']]; p['cross'] = [renames.get(c, c) for c in p.get('cross', [])]
+            merged.append(p); seen.add(p['name'])
     json.dump(merged, open('models/pathways.json', 'w'), indent=0, ensure_ascii=False)
 labels = set(leaves) | set(members) | cortex_names | {'Cerebral cortex'}
 bad = [(p['name'], s) for p in json.load(open('models/pathways.json')) for s in p['stations'] if s.split('|')[0] not in labels]
@@ -156,6 +162,10 @@ for f in sorted(glob.glob('models/content/part*.json')):
     except Exception as e: print('skip', f, e)
 for new, base in aliases.items():
     if base in content and new not in content: content[new] = content[base]
+for legacy, new in renames.items():
+    if legacy in content and new not in content: content[new] = content[legacy]
+for e in content.values():
+    e['related'] = [renames.get(r, r) for r in e.get('related', [])]
 os.makedirs('models/content', exist_ok=True)
 json.dump(content, open('models/content/index.json', 'w'))
 print('content entries', len(content))
@@ -179,6 +189,7 @@ for f in sorted(glob.glob('models/scenarios/*/scenario.json')):
         if not sc.get(k): errors.append(f'{f}: missing {k}')
     if not sc.get('steps'): errors.append(f'{f}: no steps')
     for i, st in enumerate(sc.get('steps', []), 1):
+        st['structures'] = [rename(s) for s in st.get('structures', [])]
         if not st.get('title'): errors.append(f'{f}: step {i} missing title')
         if not st.get('html') or not os.path.exists(os.path.join(folder, st.get('html', ''))): errors.append(f'{f}: step {i} html file missing ({st.get("html")})')
         for s in st.get('structures', []):

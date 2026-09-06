@@ -469,6 +469,1951 @@
 ]
 },
 {
+"name": "Cortical maps",
+"children": [
+{
+"name": "Brodmann areas",
+"children": [
+{
+"name": "Brodmann area 1",
+"scheme": "ba",
+"code": "Brodmann.1",
+"ids": [
+140008,
+145009
+],
+"sides": {
+"left": 140008,
+"right": 145009
+},
+"color": [
+255,
+136,
+136
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 10",
+"scheme": "ba",
+"code": "Brodmann.10",
+"ids": [
+140043,
+145044
+],
+"sides": {
+"left": 140043,
+"right": 145044
+},
+"color": [
+68,
+204,
+255
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 11",
+"scheme": "ba",
+"code": "Brodmann.11",
+"ids": [
+140045,
+145046
+],
+"sides": {
+"left": 140045,
+"right": 145046
+},
+"color": [
+204,
+102,
+255
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 17",
+"scheme": "ba",
+"code": "Brodmann.17",
+"ids": [
+140047,
+145048
+],
+"sides": {
+"left": 140047,
+"right": 145048
+},
+"color": [
+255,
+255,
+136
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 18",
+"scheme": "ba",
+"code": "Brodmann.18",
+"ids": [
+140048,
+145049
+],
+"sides": {
+"left": 140048,
+"right": 145049
+},
+"color": [
+255,
+255,
+102
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 19",
+"scheme": "ba",
+"code": "Brodmann.19",
+"ids": [
+140024,
+145025
+],
+"sides": {
+"left": 140024,
+"right": 145025
+},
+"color": [
+255,
+221,
+119
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 2",
+"scheme": "ba",
+"code": "Brodmann.2",
+"ids": [
+140011,
+145012
+],
+"sides": {
+"left": 140011,
+"right": 145012
+},
+"color": [
+255,
+102,
+119
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 20",
+"scheme": "ba",
+"code": "Brodmann.20",
+"ids": [
+140038,
+145039
+],
+"sides": {
+"left": 140038,
+"right": 145039
+},
+"color": [
+34,
+51,
+0
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 21",
+"scheme": "ba",
+"code": "Brodmann.21",
+"ids": [
+140032,
+145033
+],
+"sides": {
+"left": 140032,
+"right": 145033
+},
+"color": [
+17,
+221,
+85
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 22",
+"scheme": "ba",
+"code": "Brodmann.22",
+"ids": [
+140029,
+145030
+],
+"sides": {
+"left": 140029,
+"right": 145030
+},
+"color": [
+0,
+204,
+0
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 23",
+"scheme": "ba",
+"code": "Brodmann.23",
+"ids": [
+140018,
+145019
+],
+"sides": {
+"left": 140018,
+"right": 145019
+},
+"color": [
+34,
+34,
+255
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 24",
+"scheme": "ba",
+"code": "Brodmann.24",
+"ids": [
+140042,
+145043
+],
+"sides": {
+"left": 140042,
+"right": 145043
+},
+"color": [
+68,
+68,
+255
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 25",
+"scheme": "ba",
+"code": "Brodmann.25",
+"ids": [
+140044,
+145045
+],
+"sides": {
+"left": 140044,
+"right": 145045
+},
+"color": [
+187,
+255,
+255
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 26",
+"scheme": "ba",
+"code": "Brodmann.26",
+"ids": [
+140054,
+145055
+],
+"sides": {
+"left": 140054,
+"right": 145055
+},
+"color": [
+193,
+51,
+59
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 27",
+"scheme": "ba",
+"code": "Brodmann.27",
+"ids": [
+140049,
+145050
+],
+"sides": {
+"left": 140049,
+"right": 145050
+},
+"color": [
+193,
+87,
+59
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 28",
+"scheme": "ba",
+"code": "Brodmann.28",
+"ids": [
+140052,
+145053
+],
+"sides": {
+"left": 140052,
+"right": 145053
+},
+"color": [
+119,
+87,
+69
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 29",
+"scheme": "ba",
+"code": "Brodmann.29",
+"ids": [
+140053,
+145054
+],
+"sides": {
+"left": 140053,
+"right": 145054
+},
+"color": [
+68,
+0,
+136
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 3",
+"scheme": "ba",
+"code": "Brodmann.3",
+"ids": [
+140007,
+145008
+],
+"sides": {
+"left": 140007,
+"right": 145008
+},
+"color": [
+255,
+187,
+187
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 30",
+"scheme": "ba",
+"code": "Brodmann.30",
+"ids": [
+140028,
+145029
+],
+"sides": {
+"left": 140028,
+"right": 145029
+},
+"color": [
+102,
+0,
+221
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 31",
+"scheme": "ba",
+"code": "Brodmann.31",
+"ids": [
+140012,
+145013
+],
+"sides": {
+"left": 140012,
+"right": 145013
+},
+"color": [
+96,
+60,
+148
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 32",
+"scheme": "ba",
+"code": "Brodmann.32",
+"ids": [
+140041,
+145042
+],
+"sides": {
+"left": 140041,
+"right": 145042
+},
+"color": [
+0,
+170,
+255
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 35",
+"scheme": "ba",
+"code": "Brodmann.35",
+"ids": [
+140051,
+145052
+],
+"sides": {
+"left": 140051,
+"right": 145052
+},
+"color": [
+119,
+17,
+17
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 36",
+"scheme": "ba",
+"code": "Brodmann.36",
+"ids": [
+140050,
+145051
+],
+"sides": {
+"left": 140050,
+"right": 145051
+},
+"color": [
+119,
+0,
+34
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 37",
+"scheme": "ba",
+"code": "Brodmann.37",
+"ids": [
+140035,
+145036
+],
+"sides": {
+"left": 140035,
+"right": 145036
+},
+"color": [
+153,
+255,
+85
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 38",
+"scheme": "ba",
+"code": "Brodmann.38",
+"ids": [
+140033,
+145034
+],
+"sides": {
+"left": 140033,
+"right": 145034
+},
+"color": [
+193,
+3,
+59
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 39",
+"scheme": "ba",
+"code": "Brodmann.39",
+"ids": [
+140019,
+145020
+],
+"sides": {
+"left": 140019,
+"right": 145020
+},
+"color": [
+170,
+68,
+17
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 4",
+"scheme": "ba",
+"code": "Brodmann.4",
+"ids": [
+140004,
+145005
+],
+"sides": {
+"left": 140004,
+"right": 145005
+},
+"color": [
+255,
+17,
+102
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 40",
+"scheme": "ba",
+"code": "Brodmann.40",
+"ids": [
+140014,
+145015
+],
+"sides": {
+"left": 140014,
+"right": 145015
+},
+"color": [
+221,
+17,
+0
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 41",
+"scheme": "ba",
+"code": "Brodmann.41",
+"ids": [
+140027,
+145028
+],
+"sides": {
+"left": 140027,
+"right": 145028
+},
+"color": [
+161,
+128,
+0
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 42",
+"scheme": "ba",
+"code": "Brodmann.42",
+"ids": [
+140030,
+145031
+],
+"sides": {
+"left": 140030,
+"right": 145031
+},
+"color": [
+255,
+67,
+0
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 43",
+"scheme": "ba",
+"code": "Brodmann.43",
+"ids": [
+140020,
+145021
+],
+"sides": {
+"left": 140020,
+"right": 145021
+},
+"color": [
+240,
+30,
+30
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 44",
+"scheme": "ba",
+"code": "Brodmann.44",
+"ids": [
+140015,
+145016
+],
+"sides": {
+"left": 140015,
+"right": 145016
+},
+"color": [
+52,
+0,
+182
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 45",
+"scheme": "ba",
+"code": "Brodmann.45",
+"ids": [
+140016,
+145017
+],
+"sides": {
+"left": 140016,
+"right": 145017
+},
+"color": [
+136,
+0,
+204
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 46",
+"scheme": "ba",
+"code": "Brodmann.46",
+"ids": [
+140046,
+145047
+],
+"sides": {
+"left": 140046,
+"right": 145047
+},
+"color": [
+102,
+68,
+51
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 47",
+"scheme": "ba",
+"code": "Brodmann.47",
+"ids": [
+140026,
+145027
+],
+"sides": {
+"left": 140026,
+"right": 145027
+},
+"color": [
+169,
+67,
+0
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 5",
+"scheme": "ba",
+"code": "Brodmann.5",
+"ids": [
+140009,
+145010
+],
+"sides": {
+"left": 140009,
+"right": 145010
+},
+"color": [
+255,
+68,
+51
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 6",
+"scheme": "ba",
+"code": "Brodmann.6",
+"ids": [
+140003,
+145004
+],
+"sides": {
+"left": 140003,
+"right": 145004
+},
+"color": [
+204,
+0,
+68
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 7",
+"scheme": "ba",
+"code": "Brodmann.7",
+"ids": [
+140010,
+145011
+],
+"sides": {
+"left": 140010,
+"right": 145011
+},
+"color": [
+204,
+68,
+17
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 8",
+"scheme": "ba",
+"code": "Brodmann.8",
+"ids": [
+140002,
+145003
+],
+"sides": {
+"left": 140002,
+"right": 145003
+},
+"color": [
+0,
+118,
+116
+],
+"cat": "cortex"
+},
+{
+"name": "Brodmann area 9",
+"scheme": "ba",
+"code": "Brodmann.9",
+"ids": [
+140005,
+145006
+],
+"sides": {
+"left": 140005,
+"right": 145006
+},
+"color": [
+0,
+119,
+204
+],
+"cat": "cortex"
+},
+{
+"name": "GYRUS",
+"scheme": "ba",
+"code": "GYRUS",
+"ids": [
+145002
+],
+"sides": {
+"right": 145002
+},
+"color": [
+170,
+170,
+170
+],
+"cat": "cortex"
+},
+{
+"name": "MEDIAL.WALL",
+"scheme": "ba",
+"code": "MEDIAL.WALL",
+"ids": [
+140064,
+145063
+],
+"sides": {
+"left": 140064,
+"right": 145063
+},
+"color": [
+19,
+19,
+19
+],
+"cat": "cortex"
+},
+{
+"name": "WS_deeper_t_3_MedOrbG_Left",
+"scheme": "ba",
+"code": "WS_deeper_t_3_MedOrbG_Left",
+"ids": [
+140123
+],
+"sides": {
+"left": 140123
+},
+"color": [
+255,
+255,
+255
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "Functional networks (Yeo)",
+"children": [
+{
+"name": "Default mode",
+"scheme": "yeo7",
+"code": "7Networks_7",
+"ids": [
+150007,
+155007
+],
+"sides": {
+"left": 150007,
+"right": 155007
+},
+"color": [
+205,
+62,
+78
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Default A",
+"scheme": "yeo17",
+"code": "17Networks_16",
+"ids": [
+160016,
+165016
+],
+"sides": {
+"left": 160016,
+"right": 165016
+},
+"color": [
+255,
+255,
+0
+],
+"cat": "cortex"
+},
+{
+"name": "Default B",
+"scheme": "yeo17",
+"code": "17Networks_17",
+"ids": [
+160017,
+165017
+],
+"sides": {
+"left": 160017,
+"right": 165017
+},
+"color": [
+205,
+62,
+78
+],
+"cat": "cortex"
+},
+{
+"name": "Default C",
+"scheme": "yeo17",
+"code": "17Networks_15",
+"ids": [
+160015,
+165015
+],
+"sides": {
+"left": 160015,
+"right": 165015
+},
+"color": [
+0,
+0,
+130
+],
+"cat": "cortex"
+},
+{
+"name": "Temporal-parietal",
+"scheme": "yeo17",
+"code": "17Networks_14",
+"ids": [
+160014,
+165014
+],
+"sides": {
+"left": 160014,
+"right": 165014
+},
+"color": [
+12,
+48,
+255
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "Dorsal attention",
+"scheme": "yeo7",
+"code": "7Networks_3",
+"ids": [
+150003,
+155003
+],
+"sides": {
+"left": 150003,
+"right": 155003
+},
+"color": [
+0,
+118,
+14
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Dorsal attention A",
+"scheme": "yeo17",
+"code": "17Networks_5",
+"ids": [
+160005,
+165005
+],
+"sides": {
+"left": 160005,
+"right": 165005
+},
+"color": [
+74,
+155,
+60
+],
+"cat": "cortex"
+},
+{
+"name": "Dorsal attention B",
+"scheme": "yeo17",
+"code": "17Networks_6",
+"ids": [
+160006,
+165006
+],
+"sides": {
+"left": 160006,
+"right": 165006
+},
+"color": [
+0,
+118,
+14
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "Frontoparietal control",
+"scheme": "yeo7",
+"code": "7Networks_6",
+"ids": [
+150006,
+155006
+],
+"sides": {
+"left": 150006,
+"right": 155006
+},
+"color": [
+230,
+148,
+34
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Control A",
+"scheme": "yeo17",
+"code": "17Networks_12",
+"ids": [
+160012,
+165012
+],
+"sides": {
+"left": 160012,
+"right": 165012
+},
+"color": [
+230,
+148,
+34
+],
+"cat": "cortex"
+},
+{
+"name": "Control B",
+"scheme": "yeo17",
+"code": "17Networks_13",
+"ids": [
+160013,
+165013
+],
+"sides": {
+"left": 160013,
+"right": 165013
+},
+"color": [
+135,
+50,
+74
+],
+"cat": "cortex"
+},
+{
+"name": "Control C",
+"scheme": "yeo17",
+"code": "17Networks_11",
+"ids": [
+160011,
+165011
+],
+"sides": {
+"left": 160011,
+"right": 165011
+},
+"color": [
+119,
+140,
+176
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "Limbic",
+"scheme": "yeo7",
+"code": "7Networks_5",
+"ids": [
+150005,
+155005
+],
+"sides": {
+"left": 150005,
+"right": 155005
+},
+"color": [
+220,
+248,
+164
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Limbic A (temporal pole)",
+"scheme": "yeo17",
+"code": "17Networks_9",
+"ids": [
+160009,
+165009
+],
+"sides": {
+"left": 160009,
+"right": 165009
+},
+"color": [
+220,
+248,
+164
+],
+"cat": "cortex"
+},
+{
+"name": "Limbic B (orbitofrontal)",
+"scheme": "yeo17",
+"code": "17Networks_10",
+"ids": [
+160010,
+165010
+],
+"sides": {
+"left": 160010,
+"right": 165010
+},
+"color": [
+122,
+135,
+50
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "Somatomotor",
+"scheme": "yeo7",
+"code": "7Networks_2",
+"ids": [
+150002,
+155002
+],
+"sides": {
+"left": 150002,
+"right": 155002
+},
+"color": [
+70,
+130,
+180
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Somatomotor A",
+"scheme": "yeo17",
+"code": "17Networks_3",
+"ids": [
+160003,
+165003
+],
+"sides": {
+"left": 160003,
+"right": 165003
+},
+"color": [
+70,
+130,
+180
+],
+"cat": "cortex"
+},
+{
+"name": "Somatomotor B",
+"scheme": "yeo17",
+"code": "17Networks_4",
+"ids": [
+160004,
+165004
+],
+"sides": {
+"left": 160004,
+"right": 165004
+},
+"color": [
+42,
+204,
+164
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "Ventral attention",
+"scheme": "yeo7",
+"code": "7Networks_4",
+"ids": [
+150004,
+155004
+],
+"sides": {
+"left": 150004,
+"right": 155004
+},
+"color": [
+196,
+58,
+250
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Salience / ventral attention A",
+"scheme": "yeo17",
+"code": "17Networks_7",
+"ids": [
+160007,
+165007
+],
+"sides": {
+"left": 160007,
+"right": 165007
+},
+"color": [
+196,
+58,
+250
+],
+"cat": "cortex"
+},
+{
+"name": "Salience / ventral attention B",
+"scheme": "yeo17",
+"code": "17Networks_8",
+"ids": [
+160008,
+165008
+],
+"sides": {
+"left": 160008,
+"right": 165008
+},
+"color": [
+255,
+152,
+213
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "Visual",
+"scheme": "yeo7",
+"code": "7Networks_1",
+"ids": [
+150001,
+155001
+],
+"sides": {
+"left": 150001,
+"right": 155001
+},
+"color": [
+120,
+18,
+134
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Visual A (central)",
+"scheme": "yeo17",
+"code": "17Networks_1",
+"ids": [
+160001,
+165001
+],
+"sides": {
+"left": 160001,
+"right": 165001
+},
+"color": [
+120,
+18,
+134
+],
+"cat": "cortex"
+},
+{
+"name": "Visual B (peripheral)",
+"scheme": "yeo17",
+"code": "17Networks_2",
+"ids": [
+160002,
+165002
+],
+"sides": {
+"left": 160002,
+"right": 165002
+},
+"color": [
+255,
+0,
+0
+],
+"cat": "cortex"
+}
+]
+}
+]
+},
+{
+"name": "Glasser multimodal parcellation",
+"children": [
+{
+"name": "Anterior Cingulate and Medial Prefrontal Cortex",
+"scheme": "hcpsec",
+"code": "Anterior Cingulate and Medial Prefrontal Cortex",
+"ids": [
+130001,
+135001
+],
+"sides": {
+"left": 130001,
+"right": 135001
+},
+"color": [
+89,
+62,
+58
+],
+"cat": "cortex",
+"refs": [
+"Area 10r",
+"Area 10v",
+"Area 25",
+"Area 33 prime",
+"Area 8BM",
+"Area 9 Middle",
+"Area a24",
+"Anterior 24 prime",
+"Area anterior 32 prime",
+"Area dorsal 32",
+"Area posterior 24",
+"Area Posterior 24 prime",
+"Area p32",
+"Area p32 prime",
+"Area s32"
+]
+},
+{
+"name": "Auditory Association Cortex",
+"scheme": "hcpsec",
+"code": "Auditory Association Cortex",
+"ids": [
+130002,
+135002
+],
+"sides": {
+"left": 130002,
+"right": 135002
+},
+"color": [
+89,
+47,
+28
+],
+"cat": "cortex",
+"refs": [
+"Auditory 4 Complex",
+"Auditory 5 Complex",
+"Area STGa",
+"Area STSd anterior",
+"Area STSd posterior",
+"Area STSv anterior",
+"Area STSv posterior",
+"Area TA2"
+]
+},
+{
+"name": "Dorsal Stream Visual Cortex",
+"scheme": "hcpsec",
+"code": "Dorsal Stream Visual Cortex",
+"ids": [
+130003,
+135003
+],
+"sides": {
+"left": 130003,
+"right": 135003
+},
+"color": [
+36,
+78,
+194
+],
+"cat": "cortex",
+"refs": [
+"IntraParietal Sulcus Area 1",
+"Area V3A",
+"Area V3B",
+"Area V6A",
+"Sixth Visual Area",
+"Seventh Visual Area"
+]
+},
+{
+"name": "DorsoLateral Prefrontal Cortex",
+"scheme": "hcpsec",
+"code": "DorsoLateral Prefrontal Cortex",
+"ids": [
+130004,
+135004
+],
+"sides": {
+"left": 130004,
+"right": 135004
+},
+"color": [
+95,
+93,
+84
+],
+"cat": "cortex",
+"refs": [
+"Area 46",
+"Area 8Ad",
+"Area 8Av",
+"Area 8B Lateral",
+"Area 8C",
+"Area 9-46d",
+"Area 9 anterior",
+"Area 9 Posterior",
+"Superior Frontal Language Area",
+"Area anterior 9-46v",
+"Inferior 6-8 Transitional Area",
+"Area posterior 9-46v",
+"Superior 6-8 Transitional Area"
+]
+},
+{
+"name": "Early Auditory Cortex",
+"scheme": "hcpsec",
+"code": "Early Auditory Cortex",
+"ids": [
+130005,
+135005
+],
+"sides": {
+"left": 130005,
+"right": 135005
+},
+"color": [
+201,
+35,
+23
+],
+"cat": "cortex",
+"refs": [
+"Primary Auditory Cortex",
+"Lateral Belt Complex",
+"Medial Belt Complex",
+"ParaBelt Complex",
+"RetroInsular Cortex"
+]
+},
+{
+"name": "Early Visual Cortex",
+"scheme": "hcpsec",
+"code": "Early Visual Cortex",
+"ids": [
+130006,
+135006
+],
+"sides": {
+"left": 130006,
+"right": 135006
+},
+"color": [
+18,
+42,
+226
+],
+"cat": "cortex",
+"refs": [
+"Second Visual Area",
+"Third Visual Area",
+"Fourth Visual Area"
+]
+},
+{
+"name": "Inferior Frontal Cortex",
+"scheme": "hcpsec",
+"code": "Inferior Frontal Cortex",
+"ids": [
+130007,
+135007
+],
+"sides": {
+"left": 130007,
+"right": 135007
+},
+"color": [
+105,
+108,
+88
+],
+"cat": "cortex",
+"refs": [
+"Area 44",
+"Area 45",
+"Area 47l (47 lateral)",
+"Area IFJa",
+"Area IFJp",
+"Area IFSa",
+"Area IFSp",
+"Area posterior 47r"
+]
+},
+{
+"name": "Inferior Parietal Cortex",
+"scheme": "hcpsec",
+"code": "Inferior Parietal Cortex",
+"ids": [
+130008,
+135008
+],
+"sides": {
+"left": 130008,
+"right": 135008
+},
+"color": [
+141,
+151,
+137
+],
+"cat": "cortex",
+"refs": [
+"Area IntraParietal 0",
+"Area IntraParietal 1",
+"Area IntraParietal 2",
+"Area PF Complex",
+"Area PFm Complex",
+"Area PF opercular",
+"Area PFt",
+"Area PGi",
+"Area PGp",
+"Area PGs"
+]
+},
+{
+"name": "Insular and Frontal Opercular Cortex",
+"scheme": "hcpsec",
+"code": "Insular and Frontal Opercular Cortex",
+"ids": [
+130009,
+135009
+],
+"sides": {
+"left": 130009,
+"right": 135009
+},
+"color": [
+143,
+102,
+83
+],
+"cat": "cortex",
+"refs": [
+"Area 52",
+"Anterior Agranular Insula Complex",
+"Anterior Ventral Insular Area",
+"Frontal OPercular Area 2",
+"Frontal OPercular Area 3",
+"Frontal OPercular Area 4",
+"Area Frontal Opercular 5",
+"Insular Granular Complex",
+"Middle Insular Area",
+"Para-Insular Area",
+"Piriform Cortex",
+"Area Posterior Insular 1",
+"Posterior Insular Area 2"
+]
+},
+{
+"name": "Lateral Temporal Cortex",
+"scheme": "hcpsec",
+"code": "Lateral Temporal Cortex",
+"ids": [
+130010,
+135010
+],
+"sides": {
+"left": 130010,
+"right": 135010
+},
+"color": [
+75,
+81,
+69
+],
+"cat": "cortex",
+"refs": [
+"Area PHT",
+"Area TE1 anterior",
+"Area TE1 Middle",
+"Area TE1 posterior",
+"Area TE2 anterior",
+"Area TE2 posterior",
+"Area TF",
+"Area TG dorsal",
+"Area TG Ventral"
+]
+},
+{
+"name": "MT+ Complex and Neighboring Visual Areas",
+"scheme": "hcpsec",
+"code": "MT+ Complex and Neighboring Visual Areas",
+"ids": [
+130011,
+135011
+],
+"sides": {
+"left": 130011,
+"right": 135011
+},
+"color": [
+53,
+98,
+156
+],
+"cat": "cortex",
+"refs": [
+"Area FST",
+"Area Lateral Occipital 1",
+"Area Lateral Occipital 2",
+"Area Lateral Occipital 3",
+"Medial Superior Temporal Area",
+"Middle Temporal Area",
+"Area PH",
+"Area V3CD",
+"Area V4t"
+]
+},
+{
+"name": "Medial Temporal Cortex",
+"scheme": "hcpsec",
+"code": "Medial Temporal Cortex",
+"ids": [
+130012,
+135012
+],
+"sides": {
+"left": 130012,
+"right": 135012
+},
+"color": [
+70,
+64,
+65
+],
+"cat": "cortex",
+"refs": [
+"Entorhinal Cortex",
+"Hippocampus",
+"ParaHippocampal Area 1",
+"ParaHippocampal Area 2",
+"ParaHippocampal Area 3",
+"Perirhinal Ectorhinal Cortex",
+"PreSubiculum"
+]
+},
+{
+"name": "Orbital and Polar Frontal Cortex",
+"scheme": "hcpsec",
+"code": "Orbital and Polar Frontal Cortex",
+"ids": [
+130013,
+135013
+],
+"sides": {
+"left": 130013,
+"right": 135013
+},
+"color": [
+73,
+58,
+59
+],
+"cat": "cortex",
+"refs": [
+"Area 10d",
+"Polar 10p",
+"Area 11l",
+"Area 13l",
+"Area 47m",
+"Area 47s",
+"Orbital Frontal Complex",
+"Area anterior 10p",
+"Area anterior 47r",
+"Area posterior 10p",
+"Posterior OFC Complex"
+]
+},
+{
+"name": "Paracentral Lobular and Mid Cingulate Cortex",
+"scheme": "hcpsec",
+"code": "Paracentral Lobular and Mid Cingulate Cortex",
+"ids": [
+130014,
+135014
+],
+"sides": {
+"left": 130014,
+"right": 135014
+},
+"color": [
+97,
+161,
+77
+],
+"cat": "cortex",
+"refs": [
+"Dorsal Area 24d",
+"Ventral Area 24d",
+"Area 5L",
+"Area 5m",
+"Area 5m ventral",
+"Area 6m anterior",
+"Area 6mp",
+"Supplementary and Cingulate Eye Field"
+]
+},
+{
+"name": "Posterior Cingulate Cortex",
+"scheme": "hcpsec",
+"code": "Posterior Cingulate Cortex",
+"ids": [
+130015,
+135015
+],
+"sides": {
+"left": 130015,
+"right": 135015
+},
+"color": [
+120,
+78,
+126
+],
+"cat": "cortex",
+"refs": [
+"Area 23c",
+"Area 23d",
+"Area 31a",
+"Area 31pd",
+"Area 31p ventral",
+"Area 7m",
+"Dorsal Transitional Visual Area",
+"PreCuneus Visual Area",
+"Parieto-Occipital Sulcus Area 1",
+"Parieto-Occipital Sulcus Area 2",
+"ProStriate Area",
+"RetroSplenial Complex",
+"Area dorsal 23 a+b",
+"Area ventral 23 a+b"
+]
+},
+{
+"name": "Posterior Opercular Cortex",
+"scheme": "hcpsec",
+"code": "Posterior Opercular Cortex",
+"ids": [
+130016,
+135016
+],
+"sides": {
+"left": 130016,
+"right": 135016
+},
+"color": [
+138,
+147,
+59
+],
+"cat": "cortex",
+"refs": [
+"Area 43",
+"Frontal OPercular Area 1",
+"Area OP1/SII",
+"Area OP2-3/VS",
+"Area OP4/PV",
+"Area PFcm"
+]
+},
+{
+"name": "Premotor Cortex",
+"scheme": "hcpsec",
+"code": "Premotor Cortex",
+"ids": [
+130017,
+135017
+],
+"sides": {
+"left": 130017,
+"right": 135017
+},
+"color": [
+111,
+170,
+109
+],
+"cat": "cortex",
+"refs": [
+"Area 55b",
+"Area 6 anterior",
+"Dorsal area 6",
+"Rostral Area 6",
+"Ventral Area 6",
+"Frontal Eye Fields",
+"Premotor Eye Field"
+]
+},
+{
+"name": "Primary Visual Cortex (V1)",
+"scheme": "hcpsec",
+"code": "Primary Visual Cortex (V1)",
+"ids": [
+130018,
+135018
+],
+"sides": {
+"left": 130018,
+"right": 135018
+},
+"color": [
+63,
+5,
+255
+],
+"cat": "cortex",
+"refs": [
+"Primary Visual Cortex"
+]
+},
+{
+"name": "Somatosensory and Motor Cortex",
+"scheme": "hcpsec",
+"code": "Somatosensory and Motor Cortex",
+"ids": [
+130019,
+135019
+],
+"sides": {
+"left": 130019,
+"right": 135019
+},
+"color": [
+36,
+191,
+31
+],
+"cat": "cortex",
+"refs": [
+"Area 1",
+"Area 2",
+"Area 3a",
+"Primary Sensory Cortex",
+"Primary Motor Cortex"
+]
+},
+{
+"name": "Superior Parietal Cortex",
+"scheme": "hcpsec",
+"code": "Superior Parietal Cortex",
+"ids": [
+130020,
+135020
+],
+"sides": {
+"left": 130020,
+"right": 135020
+},
+"color": [
+123,
+193,
+172
+],
+"cat": "cortex",
+"refs": [
+"Lateral Area 7A",
+"Medial Area 7A",
+"Area 7PC",
+"Lateral Area 7P",
+"Medial Area 7P",
+"Anterior IntraParietal Area",
+"Area Lateral IntraParietal dorsal",
+"Area Lateral IntraParietal ventral",
+"Medial IntraParietal Area",
+"Ventral IntraParietal Complex"
+]
+},
+{
+"name": "Temporo-Parieto-Occipital Junction",
+"scheme": "hcpsec",
+"code": "Temporo-Parieto-Occipital Junction",
+"ids": [
+130021,
+135021
+],
+"sides": {
+"left": 130021,
+"right": 135021
+},
+"color": [
+133,
+106,
+87
+],
+"cat": "cortex",
+"refs": [
+"PeriSylvian Language Area",
+"Superior Temporal Visual Area",
+"Area TemporoParietoOccipital Junction 1",
+"Area TemporoParietoOccipital Junction 2",
+"Area TemporoParietoOccipital Junction 3"
+]
+},
+{
+"name": "Ventral Stream Visual Cortex",
+"scheme": "hcpsec",
+"code": "Ventral Stream Visual Cortex",
+"ids": [
+130022,
+135022
+],
+"sides": {
+"left": 130022,
+"right": 135022
+},
+"color": [
+52,
+64,
+146
+],
+"cat": "cortex",
+"refs": [
+"Fusiform Face Complex",
+"Posterior InferoTemporal complex",
+"Eighth Visual Area",
+"VentroMedial Visual Area 1",
+"VentroMedial Visual Area 2",
+"VentroMedial Visual Area 3",
+"Ventral Visual Complex"
+]
+}
+]
+}
+]
+},
+{
 "name": "Nervous system",
 "children": [
 {
@@ -700,6 +2645,141 @@
 "name": "Cerebellum",
 "children": [
 {
+"name": "Cerebellar lobules",
+"children": [
+{
+"name": "Cerebellar Crus I",
+"children": [],
+"ids": [
+1438686231,
+3652199308
+],
+"cat": "cerebellum",
+"sides": {
+"right": 1438686231,
+"left": 3652199308
+}
+},
+{
+"name": "Cerebellar Crus II",
+"children": [],
+"ids": [
+1762823205,
+3956670744
+],
+"cat": "cerebellum",
+"sides": {
+"left": 1762823205,
+"right": 3956670744
+}
+},
+{
+"name": "Cerebellar lobule IX",
+"children": [],
+"ids": [
+3044072508,
+3672317575
+],
+"cat": "cerebellum",
+"sides": {
+"right": 3044072508,
+"left": 3672317575
+}
+},
+{
+"name": "Cerebellar lobule V",
+"children": [],
+"ids": [
+1947501362,
+3531847942
+],
+"cat": "cerebellum",
+"sides": {
+"left": 1947501362,
+"right": 3531847942
+}
+},
+{
+"name": "Cerebellar lobule VI",
+"children": [],
+"ids": [
+2446502733,
+4274567860
+],
+"cat": "cerebellum",
+"sides": {
+"right": 2446502733,
+"left": 4274567860
+}
+},
+{
+"name": "Cerebellar lobule VIIIa",
+"children": [],
+"ids": [
+1653276228,
+2919298404
+],
+"cat": "cerebellum",
+"sides": {
+"right": 1653276228,
+"left": 2919298404
+}
+},
+{
+"name": "Cerebellar lobule VIIIb",
+"children": [],
+"ids": [
+1044771416,
+3068236194
+],
+"cat": "cerebellum",
+"sides": {
+"left": 1044771416,
+"right": 3068236194
+}
+},
+{
+"name": "Cerebellar lobule VIIb",
+"children": [],
+"ids": [
+2088397577,
+4035301502
+],
+"cat": "cerebellum",
+"sides": {
+"right": 2088397577,
+"left": 4035301502
+}
+},
+{
+"name": "Cerebellar lobule X",
+"children": [],
+"ids": [
+2452805657,
+3113992821
+],
+"cat": "cerebellum",
+"sides": {
+"right": 2452805657,
+"left": 3113992821
+}
+},
+{
+"name": "Cerebellar lobules I\u2013IV",
+"children": [],
+"ids": [
+2181474027,
+2974575770
+],
+"cat": "cerebellum",
+"sides": {
+"right": 2181474027,
+"left": 2974575770
+}
+}
+]
+},
+{
 "name": "Cerebellar peduncles",
 "children": [
 {
@@ -717,124 +2797,141 @@
 ]
 },
 {
-"name": "Anterior quadrangular lobule",
+"name": "Cerebellar vermis",
+"children": [
+{
+"name": "Cerebellar vermis Crus I",
+"children": [],
 "ids": [
-28,
-29
+1446519368
 ],
 "cat": "cerebellum",
 "sides": {
-"left": 28,
-"right": 29
+"median": 1446519368
 }
 },
 {
-"name": "Biventral lobule",
+"name": "Cerebellar vermis Crus II",
+"children": [],
 "ids": [
-41,
-42
+3923462229
 ],
 "cat": "cerebellum",
 "sides": {
-"left": 41,
-"right": 42
+"median": 3923462229
 }
 },
 {
-"name": "Central lobule",
+"name": "Cerebellar vermis IX",
+"children": [],
 "ids": [
-53
+3237719890
 ],
 "cat": "cerebellum",
 "sides": {
-"median": 53
+"median": 3237719890
 }
 },
 {
-"name": "Culmen",
+"name": "Cerebellar vermis VI",
+"children": [],
 "ids": [
-93
+3170741269
 ],
 "cat": "cerebellum",
 "sides": {
-"median": 93
+"median": 3170741269
 }
 },
 {
-"name": "Declive",
+"name": "Cerebellar vermis VIIIa",
+"children": [],
 "ids": [
-96
+272321370
 ],
 "cat": "cerebellum",
 "sides": {
-"median": 96
+"median": 272321370
 }
 },
 {
-"name": "Flocculus",
+"name": "Cerebellar vermis VIIIb",
+"children": [],
 "ids": [
-104,
-105
+927690781
 ],
 "cat": "cerebellum",
 "sides": {
-"left": 104,
-"right": 105
+"median": 927690781
 }
 },
 {
-"name": "Folium of vermis",
+"name": "Cerebellar vermis VIIb",
+"children": [],
 "ids": [
-106
+925177660
 ],
 "cat": "cerebellum",
 "sides": {
-"median": 106
+"median": 925177660
 }
 },
 {
-"name": "Gracile lobule",
+"name": "Cerebellar vermis X",
+"children": [],
 "ids": [
-118,
-119
+476198470
 ],
 "cat": "cerebellum",
 "sides": {
-"left": 118,
-"right": 119
+"median": 476198470
+}
+}
+]
+},
+{
+"name": "Deep cerebellar nuclei",
+"children": [
+{
+"name": "Dentate nucleus",
+"children": [],
+"ids": [
+281353147,
+4228206341
+],
+"cat": "cerebellum",
+"sides": {
+"left": 281353147,
+"right": 4228206341
 }
 },
 {
-"name": "Inferior semilunar lobule",
+"name": "Fastigial nucleus",
+"children": [],
 "ids": [
-141,
-142
+2597841747,
+4074789645
 ],
 "cat": "cerebellum",
 "sides": {
-"left": 141,
-"right": 142
+"right": 2597841747,
+"left": 4074789645
 }
 },
 {
-"name": "Lingula of cerebellum",
+"name": "Interposed nucleus",
+"children": [],
 "ids": [
-179
+2124497811,
+2527815752
 ],
 "cat": "cerebellum",
 "sides": {
-"median": 179
+"right": 2124497811,
+"left": 2527815752
 }
-},
-{
-"name": "Nodule of vermis",
-"ids": [
-219
-],
-"cat": "cerebellum",
-"sides": {
-"median": 219
 }
+]
 },
 {
 "name": "Peduncle of flocculus",
@@ -846,84 +2943,6 @@
 "sides": {
 "left": 265,
 "right": 266
-}
-},
-{
-"name": "Posterior quadrangular lobule",
-"ids": [
-317,
-318
-],
-"cat": "cerebellum",
-"sides": {
-"left": 317,
-"right": 318
-}
-},
-{
-"name": "Pyramis of vermis",
-"ids": [
-329
-],
-"cat": "cerebellum",
-"sides": {
-"median": 329
-}
-},
-{
-"name": "Superior semilunar lobule",
-"ids": [
-378,
-379
-],
-"cat": "cerebellum",
-"sides": {
-"left": 378,
-"right": 379
-}
-},
-{
-"name": "Tonsil of cerebellum",
-"ids": [
-397,
-398
-],
-"cat": "cerebellum",
-"sides": {
-"left": 397,
-"right": 398
-}
-},
-{
-"name": "Tuber of vermis",
-"ids": [
-413
-],
-"cat": "cerebellum",
-"sides": {
-"median": 413
-}
-},
-{
-"name": "Uvula of vermis",
-"ids": [
-418
-],
-"cat": "cerebellum",
-"sides": {
-"median": 418
-}
-},
-{
-"name": "Wing of central lobule",
-"ids": [
-435,
-436
-],
-"cat": "cerebellum",
-"sides": {
-"left": 435,
-"right": 436
 }
 }
 ]
@@ -1401,46 +3420,6 @@
 "name": "Frontal lobe",
 "children": [
 {
-"name": "Caudal middle frontal gyrus",
-"scheme": "dk",
-"code": "caudalmiddlefrontal",
-"ids": [
-100003,
-105003
-],
-"sides": {
-"left": 100003,
-"right": 105003
-},
-"color": [
-100,
-25,
-0
-],
-"cat": "cortex",
-"children": []
-},
-{
-"name": "Frontal pole",
-"scheme": "dk",
-"code": "frontalpole",
-"ids": [
-100032,
-105032
-],
-"sides": {
-"left": 100032,
-"right": 105032
-},
-"color": [
-100,
-0,
-100
-],
-"cat": "cortex",
-"children": []
-},
-{
 "name": "Lateral orbitofrontal cortex",
 "scheme": "dk",
 "code": "lateralorbitofrontal",
@@ -1459,103 +3438,6 @@
 ],
 "cat": "cortex",
 "children": [
-{
-"name": "Orbital gyri",
-"scheme": "destrieux",
-"code": "G_orbital",
-"ids": [
-110024,
-115024
-],
-"sides": {
-"left": 110024,
-"right": 115024
-},
-"color": [
-220,
-60,
-20
-],
-"cat": "cortex",
-"children": [
-{
-"name": "Polar 10p",
-"scheme": "hcp",
-"code": "10pp_ROI",
-"ids": [
-120090,
-125090
-],
-"sides": {
-"left": 120090,
-"right": 125090
-},
-"color": [
-55,
-62,
-58
-],
-"cat": "cortex"
-},
-{
-"name": "Area 47m",
-"scheme": "hcp",
-"code": "47m_ROI",
-"ids": [
-120066,
-125066
-],
-"sides": {
-"left": 120066,
-"right": 125066
-},
-"color": [
-96,
-75,
-66
-],
-"cat": "cortex"
-},
-{
-"name": "Area 47s",
-"scheme": "hcp",
-"code": "47s_ROI",
-"ids": [
-120094,
-125094
-],
-"sides": {
-"left": 120094,
-"right": 125094
-},
-"color": [
-66,
-35,
-33
-],
-"cat": "cortex"
-},
-{
-"name": "Area anterior 47r",
-"scheme": "hcp",
-"code": "a47r_ROI",
-"ids": [
-120077,
-125077
-],
-"sides": {
-"left": 120077,
-"right": 125077
-},
-"color": [
-77,
-76,
-66
-],
-"cat": "cortex"
-}
-]
-},
 {
 "name": "Circular sulcus of the insula, anterior segment",
 "scheme": "destrieux",
@@ -1591,65 +3473,6 @@
 141,
 72,
 83
-],
-"cat": "cortex"
-}
-]
-},
-{
-"name": "Orbital sulci (H-shaped sulci)",
-"scheme": "destrieux",
-"code": "S_orbital-H_Shaped",
-"ids": [
-110065,
-115065
-],
-"sides": {
-"left": 110065,
-"right": 115065
-},
-"color": [
-101,
-20,
-20
-],
-"cat": "cortex",
-"children": [
-{
-"name": "Area 11l",
-"scheme": "hcp",
-"code": "11l_ROI",
-"ids": [
-120091,
-125091
-],
-"sides": {
-"left": 120091,
-"right": 125091
-},
-"color": [
-129,
-106,
-118
-],
-"cat": "cortex"
-},
-{
-"name": "Area 13l",
-"scheme": "hcp",
-"code": "13l_ROI",
-"ids": [
-120092,
-125092
-],
-"sides": {
-"left": 120092,
-"right": 125092
-},
-"color": [
-82,
-60,
-69
 ],
 "cat": "cortex"
 }
@@ -1709,6 +3532,162 @@
 76,
 48,
 53
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "Orbital gyri",
+"scheme": "destrieux",
+"code": "G_orbital",
+"ids": [
+110024,
+115024
+],
+"sides": {
+"left": 110024,
+"right": 115024
+},
+"color": [
+220,
+60,
+20
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area 47m",
+"scheme": "hcp",
+"code": "47m_ROI",
+"ids": [
+120066,
+125066
+],
+"sides": {
+"left": 120066,
+"right": 125066
+},
+"color": [
+96,
+75,
+66
+],
+"cat": "cortex"
+},
+{
+"name": "Area 47s",
+"scheme": "hcp",
+"code": "47s_ROI",
+"ids": [
+120094,
+125094
+],
+"sides": {
+"left": 120094,
+"right": 125094
+},
+"color": [
+66,
+35,
+33
+],
+"cat": "cortex"
+},
+{
+"name": "Area anterior 47r",
+"scheme": "hcp",
+"code": "a47r_ROI",
+"ids": [
+120077,
+125077
+],
+"sides": {
+"left": 120077,
+"right": 125077
+},
+"color": [
+77,
+76,
+66
+],
+"cat": "cortex"
+},
+{
+"name": "Polar 10p",
+"scheme": "hcp",
+"code": "10pp_ROI",
+"ids": [
+120090,
+125090
+],
+"sides": {
+"left": 120090,
+"right": 125090
+},
+"color": [
+55,
+62,
+58
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "Orbital sulci (H-shaped sulci)",
+"scheme": "destrieux",
+"code": "S_orbital-H_Shaped",
+"ids": [
+110065,
+115065
+],
+"sides": {
+"left": 110065,
+"right": 115065
+},
+"color": [
+101,
+20,
+20
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area 11l",
+"scheme": "hcp",
+"code": "11l_ROI",
+"ids": [
+120091,
+125091
+],
+"sides": {
+"left": 120091,
+"right": 125091
+},
+"color": [
+129,
+106,
+118
+],
+"cat": "cortex"
+},
+{
+"name": "Area 13l",
+"scheme": "hcp",
+"code": "13l_ROI",
+"ids": [
+120092,
+125092
+],
+"sides": {
+"left": 120092,
+"right": 125092
+},
+"color": [
+82,
+60,
+69
 ],
 "cat": "cortex"
 }
@@ -1776,26 +3755,6 @@
 ]
 },
 {
-"name": "Subcallosal area (subcallosal gyrus)",
-"scheme": "destrieux",
-"code": "G_subcallosal",
-"ids": [
-110032,
-115032
-],
-"sides": {
-"left": 110032,
-"right": 115032
-},
-"color": [
-60,
-220,
-20
-],
-"cat": "cortex",
-"children": []
-},
-{
 "name": "Suborbital sulcus (supraorbital or rostral sulcus)",
 "scheme": "destrieux",
 "code": "S_suborbital",
@@ -1853,6 +3812,26 @@
 "cat": "cortex"
 }
 ]
+},
+{
+"name": "Subcallosal area (subcallosal gyrus)",
+"scheme": "destrieux",
+"code": "G_subcallosal",
+"ids": [
+110032,
+115032
+],
+"sides": {
+"left": 110032,
+"right": 115032
+},
+"color": [
+60,
+220,
+20
+],
+"cat": "cortex",
+"children": []
 }
 ]
 },
@@ -1875,65 +3854,6 @@
 ],
 "cat": "cortex",
 "children": [
-{
-"name": "Paracentral lobule and sulcus",
-"scheme": "destrieux",
-"code": "G_and_S_paracentral",
-"ids": [
-110003,
-115003
-],
-"sides": {
-"left": 110003,
-"right": 115003
-},
-"color": [
-63,
-100,
-60
-],
-"cat": "cortex",
-"children": [
-{
-"name": "Area 5L",
-"scheme": "hcp",
-"code": "5L_ROI",
-"ids": [
-120039,
-125039
-],
-"sides": {
-"left": 120039,
-"right": 125039
-},
-"color": [
-64,
-154,
-64
-],
-"cat": "cortex"
-},
-{
-"name": "Area 5m",
-"scheme": "hcp",
-"code": "5m_ROI",
-"ids": [
-120036,
-125036
-],
-"sides": {
-"left": 120036,
-"right": 125036
-},
-"color": [
-48,
-163,
-48
-],
-"cat": "cortex"
-}
-]
-},
 {
 "name": "Marginal branch of the cingulate sulcus",
 "scheme": "destrieux",
@@ -1988,6 +3908,65 @@
 153,
 172,
 136
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "Paracentral lobule and sulcus",
+"scheme": "destrieux",
+"code": "G_and_S_paracentral",
+"ids": [
+110003,
+115003
+],
+"sides": {
+"left": 110003,
+"right": 115003
+},
+"color": [
+63,
+100,
+60
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area 5L",
+"scheme": "hcp",
+"code": "5L_ROI",
+"ids": [
+120039,
+125039
+],
+"sides": {
+"left": 120039,
+"right": 125039
+},
+"color": [
+64,
+154,
+64
+],
+"cat": "cortex"
+},
+{
+"name": "Area 5m",
+"scheme": "hcp",
+"code": "5m_ROI",
+"ids": [
+120036,
+125036
+],
+"sides": {
+"left": 120036,
+"right": 125036
+},
+"color": [
+48,
+163,
+48
 ],
 "cat": "cortex"
 }
@@ -2257,6 +4236,84 @@
 "cat": "cortex",
 "children": [
 {
+"name": "Central sulcus (fissure of Rolando)",
+"scheme": "destrieux",
+"code": "S_central",
+"ids": [
+110046,
+115046
+],
+"sides": {
+"left": 110046,
+"right": 115046
+},
+"color": [
+221,
+20,
+10
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area 3a",
+"scheme": "hcp",
+"code": "3a_ROI",
+"ids": [
+120053,
+125053
+],
+"sides": {
+"left": 120053,
+"right": 125053
+},
+"color": [
+47,
+216,
+22
+],
+"cat": "cortex"
+},
+{
+"name": "Primary Motor Cortex",
+"scheme": "hcp",
+"code": "4_ROI",
+"ids": [
+120008,
+125008
+],
+"sides": {
+"left": 120008,
+"right": 125008
+},
+"color": [
+33,
+178,
+20
+],
+"cat": "cortex"
+},
+{
+"name": "Primary Sensory Cortex",
+"scheme": "hcp",
+"code": "3b_ROI",
+"ids": [
+120009,
+125009
+],
+"sides": {
+"left": 120009,
+"right": 125009
+},
+"color": [
+35,
+205,
+21
+],
+"cat": "cortex"
+}
+]
+},
+{
 "name": "Precentral gyrus (Destrieux)",
 "scheme": "destrieux",
 "code": "G_precentral",
@@ -2335,84 +4392,6 @@
 ]
 },
 {
-"name": "Central sulcus (fissure of Rolando)",
-"scheme": "destrieux",
-"code": "S_central",
-"ids": [
-110046,
-115046
-],
-"sides": {
-"left": 110046,
-"right": 115046
-},
-"color": [
-221,
-20,
-10
-],
-"cat": "cortex",
-"children": [
-{
-"name": "Area 3a",
-"scheme": "hcp",
-"code": "3a_ROI",
-"ids": [
-120053,
-125053
-],
-"sides": {
-"left": 120053,
-"right": 125053
-},
-"color": [
-47,
-216,
-22
-],
-"cat": "cortex"
-},
-{
-"name": "Primary Sensory Cortex",
-"scheme": "hcp",
-"code": "3b_ROI",
-"ids": [
-120009,
-125009
-],
-"sides": {
-"left": 120009,
-"right": 125009
-},
-"color": [
-35,
-205,
-21
-],
-"cat": "cortex"
-},
-{
-"name": "Primary Motor Cortex",
-"scheme": "hcp",
-"code": "4_ROI",
-"ids": [
-120008,
-125008
-],
-"sides": {
-"left": 120008,
-"right": 125008
-},
-"color": [
-33,
-178,
-20
-],
-"cat": "cortex"
-}
-]
-},
-{
 "name": "Precentral sulcus, inferior part",
 "scheme": "destrieux",
 "code": "S_precentral-inf-part",
@@ -2431,25 +4410,6 @@
 ],
 "cat": "cortex",
 "children": [
-{
-"name": "Rostral Area 6",
-"scheme": "hcp",
-"code": "6r_ROI",
-"ids": [
-120078,
-125078
-],
-"sides": {
-"left": 120078,
-"right": 125078
-},
-"color": [
-178,
-214,
-151
-],
-"cat": "cortex"
-},
 {
 "name": "Area IFJp",
 "scheme": "hcp",
@@ -2485,6 +4445,25 @@
 141,
 166,
 152
+],
+"cat": "cortex"
+},
+{
+"name": "Rostral Area 6",
+"scheme": "hcp",
+"code": "6r_ROI",
+"ids": [
+120078,
+125078
+],
+"sides": {
+"left": 120078,
+"right": 125078
+},
+"color": [
+178,
+214,
+151
 ],
 "cat": "cortex"
 }
@@ -2611,162 +4590,6 @@
 ]
 },
 {
-"name": "Transverse frontopolar gyri and sulci",
-"scheme": "destrieux",
-"code": "G_and_S_transv_frontopol",
-"ids": [
-110005,
-115005
-],
-"sides": {
-"left": 110005,
-"right": 115005
-},
-"color": [
-13,
-0,
-250
-],
-"cat": "cortex",
-"children": [
-{
-"name": "Area posterior 10p",
-"scheme": "hcp",
-"code": "p10p_ROI",
-"ids": [
-120170,
-125170
-],
-"sides": {
-"left": 120170,
-"right": 125170
-},
-"color": [
-89,
-64,
-76
-],
-"cat": "cortex"
-}
-]
-},
-{
-"name": "Middle frontal gyrus",
-"scheme": "destrieux",
-"code": "G_front_middle",
-"ids": [
-110015,
-115015
-],
-"sides": {
-"left": 110015,
-"right": 115015
-},
-"color": [
-140,
-100,
-180
-],
-"cat": "cortex",
-"children": [
-{
-"name": "Area 46",
-"scheme": "hcp",
-"code": "46_ROI",
-"ids": [
-120084,
-125084
-],
-"sides": {
-"left": 120084,
-"right": 125084
-},
-"color": [
-207,
-217,
-200
-],
-"cat": "cortex"
-},
-{
-"name": "Area 8Av",
-"scheme": "hcp",
-"code": "8Av_ROI",
-"ids": [
-120067,
-125067
-],
-"sides": {
-"left": 120067,
-"right": 125067
-},
-"color": [
-53,
-54,
-43
-],
-"cat": "cortex"
-},
-{
-"name": "Area anterior 9-46v",
-"scheme": "hcp",
-"code": "a9-46v_ROI",
-"ids": [
-120085,
-125085
-],
-"sides": {
-"left": 120085,
-"right": 125085
-},
-"color": [
-145,
-112,
-128
-],
-"cat": "cortex"
-},
-{
-"name": "Inferior 6-8 Transitional Area",
-"scheme": "hcp",
-"code": "i6-8_ROI",
-"ids": [
-120097,
-125097
-],
-"sides": {
-"left": 120097,
-"right": 125097
-},
-"color": [
-90,
-98,
-83
-],
-"cat": "cortex"
-},
-{
-"name": "Area posterior 9-46v",
-"scheme": "hcp",
-"code": "p9-46v_ROI",
-"ids": [
-120083,
-125083
-],
-"sides": {
-"left": 120083,
-"right": 125083
-},
-"color": [
-138,
-149,
-134
-],
-"cat": "cortex"
-}
-]
-},
-{
 "name": "Inferior frontal sulcus",
 "scheme": "destrieux",
 "code": "S_front_inf",
@@ -2864,6 +4687,162 @@
 ]
 },
 {
+"name": "Lateral orbital sulcus",
+"scheme": "destrieux",
+"code": "S_orbital_lateral",
+"ids": [
+110063,
+115063
+],
+"sides": {
+"left": 110063,
+"right": 115063
+},
+"color": [
+221,
+100,
+20
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area posterior 47r",
+"scheme": "hcp",
+"code": "p47r_ROI",
+"ids": [
+120171,
+125171
+],
+"sides": {
+"left": 120171,
+"right": 125171
+},
+"color": [
+126,
+123,
+112
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "Middle frontal gyrus",
+"scheme": "destrieux",
+"code": "G_front_middle",
+"ids": [
+110015,
+115015
+],
+"sides": {
+"left": 110015,
+"right": 115015
+},
+"color": [
+140,
+100,
+180
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area 46",
+"scheme": "hcp",
+"code": "46_ROI",
+"ids": [
+120084,
+125084
+],
+"sides": {
+"left": 120084,
+"right": 125084
+},
+"color": [
+207,
+217,
+200
+],
+"cat": "cortex"
+},
+{
+"name": "Area 8Av",
+"scheme": "hcp",
+"code": "8Av_ROI",
+"ids": [
+120067,
+125067
+],
+"sides": {
+"left": 120067,
+"right": 125067
+},
+"color": [
+53,
+54,
+43
+],
+"cat": "cortex"
+},
+{
+"name": "Area anterior 9-46v",
+"scheme": "hcp",
+"code": "a9-46v_ROI",
+"ids": [
+120085,
+125085
+],
+"sides": {
+"left": 120085,
+"right": 125085
+},
+"color": [
+145,
+112,
+128
+],
+"cat": "cortex"
+},
+{
+"name": "Area posterior 9-46v",
+"scheme": "hcp",
+"code": "p9-46v_ROI",
+"ids": [
+120083,
+125083
+],
+"sides": {
+"left": 120083,
+"right": 125083
+},
+"color": [
+138,
+149,
+134
+],
+"cat": "cortex"
+},
+{
+"name": "Inferior 6-8 Transitional Area",
+"scheme": "hcp",
+"code": "i6-8_ROI",
+"ids": [
+120097,
+125097
+],
+"sides": {
+"left": 120097,
+"right": 125097
+},
+"color": [
+90,
+98,
+83
+],
+"cat": "cortex"
+}
+]
+},
+{
 "name": "Middle frontal sulcus",
 "scheme": "destrieux",
 "code": "S_front_middle",
@@ -2904,40 +4883,40 @@
 ]
 },
 {
-"name": "Lateral orbital sulcus",
+"name": "Transverse frontopolar gyri and sulci",
 "scheme": "destrieux",
-"code": "S_orbital_lateral",
+"code": "G_and_S_transv_frontopol",
 "ids": [
-110063,
-115063
+110005,
+115005
 ],
 "sides": {
-"left": 110063,
-"right": 115063
+"left": 110005,
+"right": 115005
 },
 "color": [
-221,
-100,
-20
+13,
+0,
+250
 ],
 "cat": "cortex",
 "children": [
 {
-"name": "Area posterior 47r",
+"name": "Area posterior 10p",
 "scheme": "hcp",
-"code": "p47r_ROI",
+"code": "p10p_ROI",
 "ids": [
-120171,
-125171
+120170,
+125170
 ],
 "sides": {
-"left": 120171,
-"right": 125171
+"left": 120170,
+"right": 125170
 },
 "color": [
-126,
-123,
-112
+89,
+64,
+76
 ],
 "cat": "cortex"
 }
@@ -3041,25 +5020,6 @@
 "cat": "cortex"
 },
 {
-"name": "Area posterior 24",
-"scheme": "hcp",
-"code": "p24_ROI",
-"ids": [
-120180,
-125180
-],
-"sides": {
-"left": 120180,
-"right": 125180
-},
-"color": [
-123,
-35,
-74
-],
-"cat": "cortex"
-},
-{
 "name": "Area p32",
 "scheme": "hcp",
 "code": "p32_ROI",
@@ -3075,6 +5035,25 @@
 95,
 32,
 52
+],
+"cat": "cortex"
+},
+{
+"name": "Area posterior 24",
+"scheme": "hcp",
+"code": "p24_ROI",
+"ids": [
+120180,
+125180
+],
+"sides": {
+"left": 120180,
+"right": 125180
+},
+"color": [
+123,
+35,
+74
 ],
 "cat": "cortex"
 },
@@ -3273,25 +5252,6 @@
 "cat": "cortex"
 },
 {
-"name": "Area 9 anterior",
-"scheme": "hcp",
-"code": "9a_ROI",
-"ids": [
-120087,
-125087
-],
-"sides": {
-"left": 120087,
-"right": 125087
-},
-"color": [
-55,
-52,
-45
-],
-"cat": "cortex"
-},
-{
 "name": "Area 9 Middle",
 "scheme": "hcp",
 "code": "9m_ROI",
@@ -3330,21 +5290,40 @@
 "cat": "cortex"
 },
 {
-"name": "Supplementary and Cingulate Eye Field",
+"name": "Area 9 anterior",
 "scheme": "hcp",
-"code": "SCEF_ROI",
+"code": "9a_ROI",
 "ids": [
-120043,
-125043
+120087,
+125087
 ],
 "sides": {
-"left": 120043,
-"right": 125043
+"left": 120087,
+"right": 125087
 },
 "color": [
-110,
-146,
-86
+55,
+52,
+45
+],
+"cat": "cortex"
+},
+{
+"name": "Superior 6-8 Transitional Area",
+"scheme": "hcp",
+"code": "s6-8_ROI",
+"ids": [
+120098,
+125098
+],
+"sides": {
+"left": 120098,
+"right": 125098
+},
+"color": [
+88,
+92,
+73
 ],
 "cat": "cortex"
 },
@@ -3368,21 +5347,21 @@
 "cat": "cortex"
 },
 {
-"name": "Superior 6-8 Transitional Area",
+"name": "Supplementary and Cingulate Eye Field",
 "scheme": "hcp",
-"code": "s6-8_ROI",
+"code": "SCEF_ROI",
 "ids": [
-120098,
-125098
+120043,
+125043
 ],
 "sides": {
-"left": 120098,
-"right": 125098
+"left": 120043,
+"right": 125043
 },
 "color": [
-88,
-92,
-73
+110,
+146,
+86
 ],
 "cat": "cortex"
 }
@@ -3429,12 +5408,187 @@
 ]
 }
 ]
+},
+{
+"name": "Caudal middle frontal gyrus",
+"scheme": "dk",
+"code": "caudalmiddlefrontal",
+"ids": [
+100003,
+105003
+],
+"sides": {
+"left": 100003,
+"right": 105003
+},
+"color": [
+100,
+25,
+0
+],
+"cat": "cortex",
+"children": []
+},
+{
+"name": "Frontal pole",
+"scheme": "dk",
+"code": "frontalpole",
+"ids": [
+100032,
+105032
+],
+"sides": {
+"left": 100032,
+"right": 105032
+},
+"color": [
+100,
+0,
+100
+],
+"cat": "cortex",
+"children": []
 }
 ]
 },
 {
 "name": "Insula",
 "children": [
+{
+"name": "Circular sulcus of the insula, superior segment",
+"scheme": "destrieux",
+"code": "S_circular_insula_sup",
+"ids": [
+110050,
+115050
+],
+"sides": {
+"left": 110050,
+"right": 115050
+},
+"color": [
+61,
+220,
+220
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area Frontal Opercular 5",
+"scheme": "hcp",
+"code": "FOP5_ROI",
+"ids": [
+120169,
+125169
+],
+"sides": {
+"left": 120169,
+"right": 125169
+},
+"color": [
+163,
+102,
+105
+],
+"cat": "cortex"
+},
+{
+"name": "Frontal OPercular Area 2",
+"scheme": "hcp",
+"code": "FOP2_ROI",
+"ids": [
+120115,
+125115
+],
+"sides": {
+"left": 120115,
+"right": 125115
+},
+"color": [
+99,
+156,
+51
+],
+"cat": "cortex"
+},
+{
+"name": "Frontal OPercular Area 3",
+"scheme": "hcp",
+"code": "FOP3_ROI",
+"ids": [
+120114,
+125114
+],
+"sides": {
+"left": 120114,
+"right": 125114
+},
+"color": [
+175,
+137,
+99
+],
+"cat": "cortex"
+},
+{
+"name": "Frontal OPercular Area 4",
+"scheme": "hcp",
+"code": "FOP4_ROI",
+"ids": [
+120108,
+125108
+],
+"sides": {
+"left": 120108,
+"right": 125108
+},
+"color": [
+182,
+148,
+129
+],
+"cat": "cortex"
+},
+{
+"name": "Insular Granular Complex",
+"scheme": "hcp",
+"code": "Ig_ROI",
+"ids": [
+120168,
+125168
+],
+"sides": {
+"left": 120168,
+"right": 125168
+},
+"color": [
+110,
+123,
+36
+],
+"cat": "cortex"
+},
+{
+"name": "Middle Insular Area",
+"scheme": "hcp",
+"code": "MI_ROI",
+"ids": [
+120109,
+125109
+],
+"sides": {
+"left": 120109,
+"right": 125109
+},
+"color": [
+157,
+116,
+106
+],
+"cat": "cortex"
+}
+]
+},
 {
 "name": "Long insular gyrus and central sulcus of the insula",
 "scheme": "destrieux",
@@ -3514,141 +5668,6 @@
 "cat": "cortex"
 }
 ]
-},
-{
-"name": "Circular sulcus of the insula, superior segment",
-"scheme": "destrieux",
-"code": "S_circular_insula_sup",
-"ids": [
-110050,
-115050
-],
-"sides": {
-"left": 110050,
-"right": 115050
-},
-"color": [
-61,
-220,
-220
-],
-"cat": "cortex",
-"children": [
-{
-"name": "Frontal OPercular Area 2",
-"scheme": "hcp",
-"code": "FOP2_ROI",
-"ids": [
-120115,
-125115
-],
-"sides": {
-"left": 120115,
-"right": 125115
-},
-"color": [
-99,
-156,
-51
-],
-"cat": "cortex"
-},
-{
-"name": "Frontal OPercular Area 3",
-"scheme": "hcp",
-"code": "FOP3_ROI",
-"ids": [
-120114,
-125114
-],
-"sides": {
-"left": 120114,
-"right": 125114
-},
-"color": [
-175,
-137,
-99
-],
-"cat": "cortex"
-},
-{
-"name": "Frontal OPercular Area 4",
-"scheme": "hcp",
-"code": "FOP4_ROI",
-"ids": [
-120108,
-125108
-],
-"sides": {
-"left": 120108,
-"right": 125108
-},
-"color": [
-182,
-148,
-129
-],
-"cat": "cortex"
-},
-{
-"name": "Area Frontal Opercular 5",
-"scheme": "hcp",
-"code": "FOP5_ROI",
-"ids": [
-120169,
-125169
-],
-"sides": {
-"left": 120169,
-"right": 125169
-},
-"color": [
-163,
-102,
-105
-],
-"cat": "cortex"
-},
-{
-"name": "Insular Granular Complex",
-"scheme": "hcp",
-"code": "Ig_ROI",
-"ids": [
-120168,
-125168
-],
-"sides": {
-"left": 120168,
-"right": 125168
-},
-"color": [
-110,
-123,
-36
-],
-"cat": "cortex"
-},
-{
-"name": "Middle Insular Area",
-"scheme": "hcp",
-"code": "MI_ROI",
-"ids": [
-120109,
-125109
-],
-"sides": {
-"left": 120109,
-"right": 125109
-},
-"color": [
-157,
-116,
-106
-],
-"cat": "cortex"
-}
-]
 }
 ],
 "sides": {
@@ -3671,46 +5690,6 @@
 {
 "name": "Limbic lobe",
 "children": [
-{
-"name": "Caudal anterior cingulate cortex",
-"scheme": "dk",
-"code": "caudalanteriorcingulate",
-"ids": [
-100002,
-105002
-],
-"sides": {
-"left": 100002,
-"right": 105002
-},
-"color": [
-125,
-100,
-160
-],
-"cat": "cortex",
-"children": []
-},
-{
-"name": "Entorhinal cortex",
-"scheme": "dk",
-"code": "entorhinal",
-"ids": [
-100006,
-105006
-],
-"sides": {
-"left": 100006,
-"right": 105006
-},
-"color": [
-220,
-20,
-10
-],
-"cat": "cortex",
-"children": []
-},
 {
 "name": "Isthmus of cingulate gyrus",
 "scheme": "dk",
@@ -3987,6 +5966,25 @@
 "cat": "cortex"
 },
 {
+"name": "Area Posterior 24 prime",
+"scheme": "hcp",
+"code": "p24pr_ROI",
+"ids": [
+120057,
+125057
+],
+"sides": {
+"left": 120057,
+"right": 125057
+},
+"color": [
+146,
+136,
+107
+],
+"cat": "cortex"
+},
+{
 "name": "Dorsal Area 24d",
 "scheme": "hcp",
 "code": "24dd_ROI",
@@ -4021,25 +6019,6 @@
 119,
 159,
 66
-],
-"cat": "cortex"
-},
-{
-"name": "Area Posterior 24 prime",
-"scheme": "hcp",
-"code": "p24pr_ROI",
-"ids": [
-120057,
-125057
-],
-"sides": {
-"left": 120057,
-"right": 125057
-},
-"color": [
-146,
-136,
-107
 ],
 "cat": "cortex"
 }
@@ -4107,6 +6086,58 @@
 ]
 },
 {
+"name": "Caudal anterior cingulate cortex",
+"scheme": "dk",
+"code": "caudalanteriorcingulate",
+"ids": [
+100002,
+105002
+],
+"sides": {
+"left": 100002,
+"right": 105002
+},
+"color": [
+125,
+100,
+160
+],
+"cat": "cortex",
+"children": []
+},
+{
+"name": "Entorhinal cortex",
+"scheme": "dk",
+"code": "entorhinal",
+"ids": [
+100006,
+105006
+],
+"sides": {
+"left": 100006,
+"right": 105006
+},
+"color": [
+220,
+20,
+10
+],
+"cat": "cortex",
+"children": []
+},
+{
+"name": "Hippocampus",
+"ids": [
+122,
+123
+],
+"cat": "cortex",
+"sides": {
+"left": 122,
+"right": 123
+}
+},
+{
 "name": "Rostral anterior cingulate cortex",
 "scheme": "dk",
 "code": "rostralanteriorcingulate",
@@ -4125,18 +6156,6 @@
 ],
 "cat": "cortex",
 "children": []
-},
-{
-"name": "Hippocampus",
-"ids": [
-122,
-123
-],
-"cat": "cortex",
-"sides": {
-"left": 122,
-"right": 123
-}
 }
 ]
 },
@@ -4204,6 +6223,84 @@
 "cat": "cortex",
 "children": [
 {
+"name": "Anterior occipital sulcus and preoccipital notch",
+"scheme": "destrieux",
+"code": "S_occipital_ant",
+"ids": [
+110060,
+115060
+],
+"sides": {
+"left": 110060,
+"right": 115060
+},
+"color": [
+61,
+20,
+180
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area FST",
+"scheme": "hcp",
+"code": "FST_ROI",
+"ids": [
+120157,
+125157
+],
+"sides": {
+"left": 120157,
+"right": 125157
+},
+"color": [
+92,
+157,
+153
+],
+"cat": "cortex"
+},
+{
+"name": "Medial Superior Temporal Area",
+"scheme": "hcp",
+"code": "MST_ROI",
+"ids": [
+120002,
+125002
+],
+"sides": {
+"left": 120002,
+"right": 125002
+},
+"color": [
+54,
+103,
+129
+],
+"cat": "cortex"
+},
+{
+"name": "Middle Temporal Area",
+"scheme": "hcp",
+"code": "MT_ROI",
+"ids": [
+120023,
+125023
+],
+"sides": {
+"left": 120023,
+"right": 125023
+},
+"color": [
+31,
+86,
+104
+],
+"cat": "cortex"
+}
+]
+},
+{
 "name": "Inferior occipital gyrus and sulcus",
 "scheme": "destrieux",
 "code": "G_and_S_occipital_inf",
@@ -4242,25 +6339,6 @@
 "cat": "cortex"
 },
 {
-"name": "Posterior InferoTemporal complex",
-"scheme": "hcp",
-"code": "PIT_ROI",
-"ids": [
-120022,
-125022
-],
-"sides": {
-"left": 120022,
-"right": 125022
-},
-"color": [
-34,
-43,
-171
-],
-"cat": "cortex"
-},
-{
 "name": "Fourth Visual Area",
 "scheme": "hcp",
 "code": "V4_ROI",
@@ -4276,6 +6354,25 @@
 14,
 28,
 214
+],
+"cat": "cortex"
+},
+{
+"name": "Posterior InferoTemporal complex",
+"scheme": "hcp",
+"code": "PIT_ROI",
+"ids": [
+120022,
+125022
+],
+"sides": {
+"left": 120022,
+"right": 125022
+},
+"color": [
+34,
+43,
+171
 ],
 "cat": "cortex"
 }
@@ -4379,46 +6476,6 @@
 ]
 },
 {
-"name": "Occipital pole",
-"scheme": "destrieux",
-"code": "Pole_occipital",
-"ids": [
-110043,
-115043
-],
-"sides": {
-"left": 110043,
-"right": 115043
-},
-"color": [
-140,
-20,
-60
-],
-"cat": "cortex",
-"children": [
-{
-"name": "Third Visual Area",
-"scheme": "hcp",
-"code": "V3_ROI",
-"ids": [
-120005,
-125005
-],
-"sides": {
-"left": 120005,
-"right": 125005
-},
-"color": [
-15,
-40,
-226
-],
-"cat": "cortex"
-}
-]
-},
-{
 "name": "Middle occipital sulcus and lunate sulcus",
 "scheme": "destrieux",
 "code": "S_oc_middle_and_Lunatus",
@@ -4459,78 +6516,40 @@
 ]
 },
 {
-"name": "Anterior occipital sulcus and preoccipital notch",
+"name": "Occipital pole",
 "scheme": "destrieux",
-"code": "S_occipital_ant",
+"code": "Pole_occipital",
 "ids": [
-110060,
-115060
+110043,
+115043
 ],
 "sides": {
-"left": 110060,
-"right": 115060
+"left": 110043,
+"right": 115043
 },
 "color": [
-61,
+140,
 20,
-180
+60
 ],
 "cat": "cortex",
 "children": [
 {
-"name": "Area FST",
+"name": "Third Visual Area",
 "scheme": "hcp",
-"code": "FST_ROI",
+"code": "V3_ROI",
 "ids": [
-120157,
-125157
+120005,
+125005
 ],
 "sides": {
-"left": 120157,
-"right": 125157
+"left": 120005,
+"right": 125005
 },
 "color": [
-92,
-157,
-153
-],
-"cat": "cortex"
-},
-{
-"name": "Medial Superior Temporal Area",
-"scheme": "hcp",
-"code": "MST_ROI",
-"ids": [
-120002,
-125002
-],
-"sides": {
-"left": 120002,
-"right": 125002
-},
-"color": [
-54,
-103,
-129
-],
-"cat": "cortex"
-},
-{
-"name": "Middle Temporal Area",
-"scheme": "hcp",
-"code": "MT_ROI",
-"ids": [
-120023,
-125023
-],
-"sides": {
-"left": 120023,
-"right": 125023
-},
-"color": [
-31,
-86,
-104
+15,
+40,
+226
 ],
 "cat": "cortex"
 }
@@ -4657,25 +6676,6 @@
 "cat": "cortex",
 "children": [
 {
-"name": "ProStriate Area",
-"scheme": "hcp",
-"code": "ProS_ROI",
-"ids": [
-120121,
-125121
-],
-"sides": {
-"left": 120121,
-"right": 125121
-},
-"color": [
-87,
-59,
-176
-],
-"cat": "cortex"
-},
-{
 "name": "Primary Visual Cortex",
 "scheme": "hcp",
 "code": "V1_ROI",
@@ -4691,6 +6691,25 @@
 63,
 5,
 255
+],
+"cat": "cortex"
+},
+{
+"name": "ProStriate Area",
+"scheme": "hcp",
+"code": "ProS_ROI",
+"ids": [
+120121,
+125121
+],
+"sides": {
+"left": 120121,
+"right": 125121
+},
+"color": [
+87,
+59,
+176
 ],
 "cat": "cortex"
 }
@@ -4896,25 +6915,6 @@
 "cat": "cortex"
 },
 {
-"name": "Superior Temporal Visual Area",
-"scheme": "hcp",
-"code": "STV_ROI",
-"ids": [
-120028,
-125028
-],
-"sides": {
-"left": 120028,
-"right": 125028
-},
-"color": [
-142,
-87,
-76
-],
-"cat": "cortex"
-},
-{
 "name": "Area TemporoParietoOccipital Junction 1",
 "scheme": "hcp",
 "code": "TPOJ1_ROI",
@@ -4970,6 +6970,25 @@
 145
 ],
 "cat": "cortex"
+},
+{
+"name": "Superior Temporal Visual Area",
+"scheme": "hcp",
+"code": "STV_ROI",
+"ids": [
+120028,
+125028
+],
+"sides": {
+"left": 120028,
+"right": 125028
+},
+"color": [
+142,
+87,
+76
+],
+"cat": "cortex"
 }
 ]
 }
@@ -4994,6 +7013,124 @@
 ],
 "cat": "cortex",
 "children": [
+{
+"name": "Postcentral gyrus (Destrieux)",
+"scheme": "destrieux",
+"code": "G_postcentral",
+"ids": [
+110028,
+115028
+],
+"sides": {
+"left": 110028,
+"right": 115028
+},
+"color": [
+20,
+180,
+140
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area 1",
+"scheme": "hcp",
+"code": "1_ROI",
+"ids": [
+120051,
+125051
+],
+"sides": {
+"left": 120051,
+"right": 125051
+},
+"color": [
+20,
+191,
+38
+],
+"cat": "cortex"
+}
+]
+},
+{
+"name": "Postcentral sulcus",
+"scheme": "destrieux",
+"code": "S_postcentral",
+"ids": [
+110068,
+115068
+],
+"sides": {
+"left": 110068,
+"right": 115068
+},
+"color": [
+21,
+140,
+200
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Anterior IntraParietal Area",
+"scheme": "hcp",
+"code": "AIP_ROI",
+"ids": [
+120117,
+125117
+],
+"sides": {
+"left": 120117,
+"right": 125117
+},
+"color": [
+136,
+220,
+166
+],
+"cat": "cortex"
+},
+{
+"name": "Area 2",
+"scheme": "hcp",
+"code": "2_ROI",
+"ids": [
+120052,
+125052
+],
+"sides": {
+"left": 120052,
+"right": 125052
+},
+"color": [
+48,
+176,
+62
+],
+"cat": "cortex"
+},
+{
+"name": "Area PFt",
+"scheme": "hcp",
+"code": "PFt_ROI",
+"ids": [
+120116,
+125116
+],
+"sides": {
+"left": 120116,
+"right": 125116
+},
+"color": [
+129,
+222,
+134
+],
+"cat": "cortex"
+}
+]
+},
 {
 "name": "Subcentral gyrus (central operculum) and sulci",
 "scheme": "destrieux",
@@ -5071,124 +7208,6 @@
 "cat": "cortex"
 }
 ]
-},
-{
-"name": "Postcentral gyrus (Destrieux)",
-"scheme": "destrieux",
-"code": "G_postcentral",
-"ids": [
-110028,
-115028
-],
-"sides": {
-"left": 110028,
-"right": 115028
-},
-"color": [
-20,
-180,
-140
-],
-"cat": "cortex",
-"children": [
-{
-"name": "Area 1",
-"scheme": "hcp",
-"code": "1_ROI",
-"ids": [
-120051,
-125051
-],
-"sides": {
-"left": 120051,
-"right": 125051
-},
-"color": [
-20,
-191,
-38
-],
-"cat": "cortex"
-}
-]
-},
-{
-"name": "Postcentral sulcus",
-"scheme": "destrieux",
-"code": "S_postcentral",
-"ids": [
-110068,
-115068
-],
-"sides": {
-"left": 110068,
-"right": 115068
-},
-"color": [
-21,
-140,
-200
-],
-"cat": "cortex",
-"children": [
-{
-"name": "Area 2",
-"scheme": "hcp",
-"code": "2_ROI",
-"ids": [
-120052,
-125052
-],
-"sides": {
-"left": 120052,
-"right": 125052
-},
-"color": [
-48,
-176,
-62
-],
-"cat": "cortex"
-},
-{
-"name": "Anterior IntraParietal Area",
-"scheme": "hcp",
-"code": "AIP_ROI",
-"ids": [
-120117,
-125117
-],
-"sides": {
-"left": 120117,
-"right": 125117
-},
-"color": [
-136,
-220,
-166
-],
-"cat": "cortex"
-},
-{
-"name": "Area PFt",
-"scheme": "hcp",
-"code": "PFt_ROI",
-"ids": [
-120116,
-125116
-],
-"sides": {
-"left": 120116,
-"right": 125116
-},
-"color": [
-129,
-222,
-134
-],
-"cat": "cortex"
-}
-]
 }
 ]
 },
@@ -5211,122 +7230,6 @@
 ],
 "cat": "cortex",
 "children": [
-{
-"name": "Precuneus (Destrieux)",
-"scheme": "destrieux",
-"code": "G_precuneus",
-"ids": [
-110030,
-115030
-],
-"sides": {
-"left": 110030,
-"right": 115030
-},
-"color": [
-25,
-20,
-140
-],
-"cat": "cortex",
-"children": [
-{
-"name": "Medial Area 7A",
-"scheme": "hcp",
-"code": "7Am_ROI",
-"ids": [
-120045,
-125045
-],
-"sides": {
-"left": 120045,
-"right": 125045
-},
-"color": [
-184,
-243,
-224
-],
-"cat": "cortex"
-},
-{
-"name": "Medial Area 7P",
-"scheme": "hcp",
-"code": "7Pm_ROI",
-"ids": [
-120029,
-125029
-],
-"sides": {
-"left": 120029,
-"right": 125029
-},
-"color": [
-149,
-181,
-188
-],
-"cat": "cortex"
-},
-{
-"name": "Area 7m",
-"scheme": "hcp",
-"code": "7m_ROI",
-"ids": [
-120030,
-125030
-],
-"sides": {
-"left": 120030,
-"right": 125030
-},
-"color": [
-42,
-31,
-44
-],
-"cat": "cortex"
-},
-{
-"name": "PreCuneus Visual Area",
-"scheme": "hcp",
-"code": "PCV_ROI",
-"ids": [
-120027,
-125027
-],
-"sides": {
-"left": 120027,
-"right": 125027
-},
-"color": [
-138,
-128,
-153
-],
-"cat": "cortex"
-},
-{
-"name": "Area ventral 23 a+b",
-"scheme": "hcp",
-"code": "v23ab_ROI",
-"ids": [
-120033,
-125033
-],
-"sides": {
-"left": 120033,
-"right": 125033
-},
-"color": [
-29,
-0,
-14
-],
-"cat": "cortex"
-}
-]
-},
 {
 "name": "Parieto-occipital sulcus",
 "scheme": "destrieux",
@@ -5425,6 +7328,122 @@
 ]
 },
 {
+"name": "Precuneus (Destrieux)",
+"scheme": "destrieux",
+"code": "G_precuneus",
+"ids": [
+110030,
+115030
+],
+"sides": {
+"left": 110030,
+"right": 115030
+},
+"color": [
+25,
+20,
+140
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area 7m",
+"scheme": "hcp",
+"code": "7m_ROI",
+"ids": [
+120030,
+125030
+],
+"sides": {
+"left": 120030,
+"right": 125030
+},
+"color": [
+42,
+31,
+44
+],
+"cat": "cortex"
+},
+{
+"name": "Area ventral 23 a+b",
+"scheme": "hcp",
+"code": "v23ab_ROI",
+"ids": [
+120033,
+125033
+],
+"sides": {
+"left": 120033,
+"right": 125033
+},
+"color": [
+29,
+0,
+14
+],
+"cat": "cortex"
+},
+{
+"name": "Medial Area 7A",
+"scheme": "hcp",
+"code": "7Am_ROI",
+"ids": [
+120045,
+125045
+],
+"sides": {
+"left": 120045,
+"right": 125045
+},
+"color": [
+184,
+243,
+224
+],
+"cat": "cortex"
+},
+{
+"name": "Medial Area 7P",
+"scheme": "hcp",
+"code": "7Pm_ROI",
+"ids": [
+120029,
+125029
+],
+"sides": {
+"left": 120029,
+"right": 125029
+},
+"color": [
+149,
+181,
+188
+],
+"cat": "cortex"
+},
+{
+"name": "PreCuneus Visual Area",
+"scheme": "hcp",
+"code": "PCV_ROI",
+"ids": [
+120027,
+125027
+],
+"sides": {
+"left": 120027,
+"right": 125027
+},
+"color": [
+138,
+128,
+153
+],
+"cat": "cortex"
+}
+]
+},
+{
 "name": "Subparietal sulcus",
 "scheme": "destrieux",
 "code": "S_subparietal",
@@ -5463,25 +7482,6 @@
 "cat": "cortex"
 },
 {
-"name": "Area 31pd",
-"scheme": "hcp",
-"code": "31pd_ROI",
-"ids": [
-120161,
-125161
-],
-"sides": {
-"left": 120161,
-"right": 125161
-},
-"color": [
-56,
-22,
-45
-],
-"cat": "cortex"
-},
-{
 "name": "Area 31p ventral",
 "scheme": "hcp",
 "code": "31pv_ROI",
@@ -5497,6 +7497,25 @@
 54,
 11,
 42
+],
+"cat": "cortex"
+},
+{
+"name": "Area 31pd",
+"scheme": "hcp",
+"code": "31pd_ROI",
+"ids": [
+120161,
+125161
+],
+"sides": {
+"left": 120161,
+"right": 125161
+},
+"color": [
+56,
+22,
+45
 ],
 "cat": "cortex"
 }
@@ -5523,6 +7542,141 @@
 ],
 "cat": "cortex",
 "children": [
+{
+"name": "Intraparietal sulcus and transverse parietal sulci",
+"scheme": "destrieux",
+"code": "S_intrapariet_and_P_trans",
+"ids": [
+110057,
+115057
+],
+"sides": {
+"left": 110057,
+"right": 115057
+},
+"color": [
+143,
+20,
+220
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area IntraParietal 1",
+"scheme": "hcp",
+"code": "IP1_ROI",
+"ids": [
+120145,
+125145
+],
+"sides": {
+"left": 120145,
+"right": 125145
+},
+"color": [
+118,
+121,
+128
+],
+"cat": "cortex"
+},
+{
+"name": "Area IntraParietal 2",
+"scheme": "hcp",
+"code": "IP2_ROI",
+"ids": [
+120144,
+125144
+],
+"sides": {
+"left": 120144,
+"right": 125144
+},
+"color": [
+176,
+166,
+174
+],
+"cat": "cortex"
+},
+{
+"name": "Area Lateral IntraParietal dorsal",
+"scheme": "hcp",
+"code": "LIPd_ROI",
+"ids": [
+120095,
+125095
+],
+"sides": {
+"left": 120095,
+"right": 125095
+},
+"color": [
+155,
+180,
+202
+],
+"cat": "cortex"
+},
+{
+"name": "Area Lateral IntraParietal ventral",
+"scheme": "hcp",
+"code": "LIPv_ROI",
+"ids": [
+120048,
+125048
+],
+"sides": {
+"left": 120048,
+"right": 125048
+},
+"color": [
+63,
+113,
+158
+],
+"cat": "cortex"
+},
+{
+"name": "IntraParietal Sulcus Area 1",
+"scheme": "hcp",
+"code": "IPS1_ROI",
+"ids": [
+120017,
+125017
+],
+"sides": {
+"left": 120017,
+"right": 125017
+},
+"color": [
+57,
+114,
+160
+],
+"cat": "cortex"
+},
+{
+"name": "Medial IntraParietal Area",
+"scheme": "hcp",
+"code": "MIP_ROI",
+"ids": [
+120050,
+125050
+],
+"sides": {
+"left": 120050,
+"right": 125050
+},
+"color": [
+136,
+206,
+204
+],
+"cat": "cortex"
+}
+]
+},
 {
 "name": "Superior occipital gyrus",
 "scheme": "destrieux",
@@ -5602,238 +7756,6 @@
 ]
 },
 {
-"name": "Superior parietal lobule (Destrieux)",
-"scheme": "destrieux",
-"code": "G_parietal_sup",
-"ids": [
-110027,
-115027
-],
-"sides": {
-"left": 110027,
-"right": 115027
-},
-"color": [
-220,
-180,
-220
-],
-"cat": "cortex",
-"children": [
-{
-"name": "Lateral Area 7A",
-"scheme": "hcp",
-"code": "7AL_ROI",
-"ids": [
-120042,
-125042
-],
-"sides": {
-"left": 120042,
-"right": 125042
-},
-"color": [
-115,
-194,
-134
-],
-"cat": "cortex"
-},
-{
-"name": "Area 7PC",
-"scheme": "hcp",
-"code": "7PC_ROI",
-"ids": [
-120047,
-125047
-],
-"sides": {
-"left": 120047,
-"right": 125047
-},
-"color": [
-68,
-177,
-108
-],
-"cat": "cortex"
-},
-{
-"name": "Lateral Area 7P",
-"scheme": "hcp",
-"code": "7PL_ROI",
-"ids": [
-120046,
-125046
-],
-"sides": {
-"left": 120046,
-"right": 125046
-},
-"color": [
-169,
-246,
-237
-],
-"cat": "cortex"
-},
-{
-"name": "Ventral IntraParietal Complex",
-"scheme": "hcp",
-"code": "VIP_ROI",
-"ids": [
-120049,
-125049
-],
-"sides": {
-"left": 120049,
-"right": 125049
-},
-"color": [
-50,
-129,
-137
-],
-"cat": "cortex"
-}
-]
-},
-{
-"name": "Intraparietal sulcus and transverse parietal sulci",
-"scheme": "destrieux",
-"code": "S_intrapariet_and_P_trans",
-"ids": [
-110057,
-115057
-],
-"sides": {
-"left": 110057,
-"right": 115057
-},
-"color": [
-143,
-20,
-220
-],
-"cat": "cortex",
-"children": [
-{
-"name": "Area IntraParietal 1",
-"scheme": "hcp",
-"code": "IP1_ROI",
-"ids": [
-120145,
-125145
-],
-"sides": {
-"left": 120145,
-"right": 125145
-},
-"color": [
-118,
-121,
-128
-],
-"cat": "cortex"
-},
-{
-"name": "Area IntraParietal 2",
-"scheme": "hcp",
-"code": "IP2_ROI",
-"ids": [
-120144,
-125144
-],
-"sides": {
-"left": 120144,
-"right": 125144
-},
-"color": [
-176,
-166,
-174
-],
-"cat": "cortex"
-},
-{
-"name": "IntraParietal Sulcus Area 1",
-"scheme": "hcp",
-"code": "IPS1_ROI",
-"ids": [
-120017,
-125017
-],
-"sides": {
-"left": 120017,
-"right": 125017
-},
-"color": [
-57,
-114,
-160
-],
-"cat": "cortex"
-},
-{
-"name": "Area Lateral IntraParietal dorsal",
-"scheme": "hcp",
-"code": "LIPd_ROI",
-"ids": [
-120095,
-125095
-],
-"sides": {
-"left": 120095,
-"right": 125095
-},
-"color": [
-155,
-180,
-202
-],
-"cat": "cortex"
-},
-{
-"name": "Area Lateral IntraParietal ventral",
-"scheme": "hcp",
-"code": "LIPv_ROI",
-"ids": [
-120048,
-125048
-],
-"sides": {
-"left": 120048,
-"right": 125048
-},
-"color": [
-63,
-113,
-158
-],
-"cat": "cortex"
-},
-{
-"name": "Medial IntraParietal Area",
-"scheme": "hcp",
-"code": "MIP_ROI",
-"ids": [
-120050,
-125050
-],
-"sides": {
-"left": 120050,
-"right": 125050
-},
-"color": [
-136,
-206,
-204
-],
-"cat": "cortex"
-}
-]
-},
-{
 "name": "Superior occipital sulcus and transverse occipital sulcus",
 "scheme": "destrieux",
 "code": "S_oc_sup_and_transversal",
@@ -5891,6 +7813,103 @@
 "cat": "cortex"
 }
 ]
+},
+{
+"name": "Superior parietal lobule (Destrieux)",
+"scheme": "destrieux",
+"code": "G_parietal_sup",
+"ids": [
+110027,
+115027
+],
+"sides": {
+"left": 110027,
+"right": 115027
+},
+"color": [
+220,
+180,
+220
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area 7PC",
+"scheme": "hcp",
+"code": "7PC_ROI",
+"ids": [
+120047,
+125047
+],
+"sides": {
+"left": 120047,
+"right": 125047
+},
+"color": [
+68,
+177,
+108
+],
+"cat": "cortex"
+},
+{
+"name": "Lateral Area 7A",
+"scheme": "hcp",
+"code": "7AL_ROI",
+"ids": [
+120042,
+125042
+],
+"sides": {
+"left": 120042,
+"right": 125042
+},
+"color": [
+115,
+194,
+134
+],
+"cat": "cortex"
+},
+{
+"name": "Lateral Area 7P",
+"scheme": "hcp",
+"code": "7PL_ROI",
+"ids": [
+120046,
+125046
+],
+"sides": {
+"left": 120046,
+"right": 125046
+},
+"color": [
+169,
+246,
+237
+],
+"cat": "cortex"
+},
+{
+"name": "Ventral IntraParietal Complex",
+"scheme": "hcp",
+"code": "VIP_ROI",
+"ids": [
+120049,
+125049
+],
+"sides": {
+"left": 120049,
+"right": 125049
+},
+"color": [
+50,
+129,
+137
+],
+"cat": "cortex"
+}
+]
 }
 ]
 },
@@ -5913,84 +7932,6 @@
 ],
 "cat": "cortex",
 "children": [
-{
-"name": "Supramarginal gyrus (inferior parietal lobule)",
-"scheme": "destrieux",
-"code": "G_pariet_inf-Supramar",
-"ids": [
-110026,
-115026
-],
-"sides": {
-"left": 110026,
-"right": 115026
-},
-"color": [
-100,
-100,
-60
-],
-"cat": "cortex",
-"children": [
-{
-"name": "Area PF Complex",
-"scheme": "hcp",
-"code": "PF_ROI",
-"ids": [
-120148,
-125148
-],
-"sides": {
-"left": 120148,
-"right": 125148
-},
-"color": [
-255,
-255,
-226
-],
-"cat": "cortex"
-},
-{
-"name": "Area PFcm",
-"scheme": "hcp",
-"code": "PFcm_ROI",
-"ids": [
-120105,
-125105
-],
-"sides": {
-"left": 120105,
-"right": 125105
-},
-"color": [
-190,
-144,
-89
-],
-"cat": "cortex"
-},
-{
-"name": "Area PF opercular",
-"scheme": "hcp",
-"code": "PFop_ROI",
-"ids": [
-120147,
-125147
-],
-"sides": {
-"left": 120147,
-"right": 125147
-},
-"color": [
-187,
-205,
-145
-],
-"cat": "cortex"
-}
-]
-},
 {
 "name": "Lateral fissure, posterior ramus",
 "scheme": "destrieux",
@@ -6051,6 +7992,84 @@
 ]
 },
 {
+"name": "Supramarginal gyrus (inferior parietal lobule)",
+"scheme": "destrieux",
+"code": "G_pariet_inf-Supramar",
+"ids": [
+110026,
+115026
+],
+"sides": {
+"left": 110026,
+"right": 115026
+},
+"color": [
+100,
+100,
+60
+],
+"cat": "cortex",
+"children": [
+{
+"name": "Area PF Complex",
+"scheme": "hcp",
+"code": "PF_ROI",
+"ids": [
+120148,
+125148
+],
+"sides": {
+"left": 120148,
+"right": 125148
+},
+"color": [
+255,
+255,
+226
+],
+"cat": "cortex"
+},
+{
+"name": "Area PF opercular",
+"scheme": "hcp",
+"code": "PFop_ROI",
+"ids": [
+120147,
+125147
+],
+"sides": {
+"left": 120147,
+"right": 125147
+},
+"color": [
+187,
+205,
+145
+],
+"cat": "cortex"
+},
+{
+"name": "Area PFcm",
+"scheme": "hcp",
+"code": "PFcm_ROI",
+"ids": [
+120105,
+125105
+],
+"sides": {
+"left": 120105,
+"right": 125105
+},
+"color": [
+190,
+144,
+89
+],
+"cat": "cortex"
+}
+]
+},
+{
 "name": "Sulcus intermedius primus (of Jensen)",
 "scheme": "destrieux",
 "code": "S_interm_prim-Jensen",
@@ -6078,26 +8097,6 @@
 "name": "Temporal lobe",
 "children": [
 {
-"name": "Banks of superior temporal sulcus",
-"scheme": "dk",
-"code": "bankssts",
-"ids": [
-100001,
-105001
-],
-"sides": {
-"left": 100001,
-"right": 105001
-},
-"color": [
-25,
-100,
-40
-],
-"cat": "cortex",
-"children": []
-},
-{
 "name": "Fusiform gyrus",
 "scheme": "dk",
 "code": "fusiform",
@@ -6116,84 +8115,6 @@
 ],
 "cat": "cortex",
 "children": [
-{
-"name": "Lateral occipitotemporal gyrus (fusiform gyrus)",
-"scheme": "destrieux",
-"code": "G_oc-temp_lat-fusifor",
-"ids": [
-110021,
-115021
-],
-"sides": {
-"left": 110021,
-"right": 115021
-},
-"color": [
-60,
-20,
-140
-],
-"cat": "cortex",
-"children": [
-{
-"name": "Fusiform Face Complex",
-"scheme": "hcp",
-"code": "FFC_ROI",
-"ids": [
-120018,
-125018
-],
-"sides": {
-"left": 120018,
-"right": 125018
-},
-"color": [
-57,
-89,
-117
-],
-"cat": "cortex"
-},
-{
-"name": "Eighth Visual Area",
-"scheme": "hcp",
-"code": "V8_ROI",
-"ids": [
-120007,
-125007
-],
-"sides": {
-"left": 120007,
-"right": 125007
-},
-"color": [
-26,
-47,
-201
-],
-"cat": "cortex"
-},
-{
-"name": "Ventral Visual Complex",
-"scheme": "hcp",
-"code": "VVC_ROI",
-"ids": [
-120163,
-125163
-],
-"sides": {
-"left": 120163,
-"right": 125163
-},
-"color": [
-53,
-61,
-124
-],
-"cat": "cortex"
-}
-]
-},
 {
 "name": "Anterior transverse collateral sulcus",
 "scheme": "destrieux",
@@ -6235,24 +8156,82 @@
 ]
 },
 {
-"name": "Posterior transverse collateral sulcus",
+"name": "Lateral occipitotemporal gyrus (fusiform gyrus)",
 "scheme": "destrieux",
-"code": "S_collat_transv_post",
+"code": "G_oc-temp_lat-fusifor",
 "ids": [
-110052,
-115052
+110021,
+115021
 ],
 "sides": {
-"left": 110052,
-"right": 115052
+"left": 110021,
+"right": 115021
 },
 "color": [
-10,
-200,
-200
+60,
+20,
+140
 ],
 "cat": "cortex",
-"children": []
+"children": [
+{
+"name": "Eighth Visual Area",
+"scheme": "hcp",
+"code": "V8_ROI",
+"ids": [
+120007,
+125007
+],
+"sides": {
+"left": 120007,
+"right": 125007
+},
+"color": [
+26,
+47,
+201
+],
+"cat": "cortex"
+},
+{
+"name": "Fusiform Face Complex",
+"scheme": "hcp",
+"code": "FFC_ROI",
+"ids": [
+120018,
+125018
+],
+"sides": {
+"left": 120018,
+"right": 125018
+},
+"color": [
+57,
+89,
+117
+],
+"cat": "cortex"
+},
+{
+"name": "Ventral Visual Complex",
+"scheme": "hcp",
+"code": "VVC_ROI",
+"ids": [
+120163,
+125163
+],
+"sides": {
+"left": 120163,
+"right": 125163
+},
+"color": [
+53,
+61,
+124
+],
+"cat": "cortex"
+}
+]
 },
 {
 "name": "Lateral occipitotemporal sulcus",
@@ -6409,6 +8388,26 @@
 "cat": "cortex"
 }
 ]
+},
+{
+"name": "Posterior transverse collateral sulcus",
+"scheme": "destrieux",
+"code": "S_collat_transv_post",
+"ids": [
+110052,
+115052
+],
+"sides": {
+"left": 110052,
+"right": 115052
+},
+"color": [
+10,
+200,
+200
+],
+"cat": "cortex",
+"children": []
 }
 ]
 },
@@ -6551,25 +8550,6 @@
 "cat": "cortex"
 },
 {
-"name": "Area TE1 anterior",
-"scheme": "hcp",
-"code": "TE1a_ROI",
-"ids": [
-120132,
-125132
-],
-"sides": {
-"left": 120132,
-"right": 125132
-},
-"color": [
-11,
-14,
-0
-],
-"cat": "cortex"
-},
-{
 "name": "Area TE1 Middle",
 "scheme": "hcp",
 "code": "TE1m_ROI",
@@ -6585,6 +8565,25 @@
 59,
 45,
 43
+],
+"cat": "cortex"
+},
+{
+"name": "Area TE1 anterior",
+"scheme": "hcp",
+"code": "TE1a_ROI",
+"ids": [
+120132,
+125132
+],
+"sides": {
+"left": 120132,
+"right": 125132
+},
+"color": [
+11,
+14,
+0
 ],
 "cat": "cortex"
 },
@@ -6631,78 +8630,116 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Superior temporal gyrus, lateral aspect",
+"name": "Circular sulcus of the insula, inferior segment",
 "scheme": "destrieux",
-"code": "G_temp_sup-Lateral",
+"code": "S_circular_insula_inf",
 "ids": [
-110034,
-115034
+110049,
+115049
 ],
 "sides": {
-"left": 110034,
-"right": 115034
+"left": 110049,
+"right": 115049
 },
 "color": [
-220,
-60,
+221,
+20,
 220
 ],
 "cat": "cortex",
 "children": [
 {
-"name": "Auditory 4 Complex",
+"name": "Area 52",
 "scheme": "hcp",
-"code": "A4_ROI",
+"code": "52_ROI",
 "ids": [
-120175,
-125175
+120103,
+125103
 ],
 "sides": {
-"left": 120175,
-"right": 125175
+"left": 120103,
+"right": 125103
 },
 "color": [
-152,
-39,
-4
+208,
+72,
+66
 ],
 "cat": "cortex"
 },
 {
-"name": "Auditory 5 Complex",
+"name": "Area Posterior Insular 1",
 "scheme": "hcp",
-"code": "A5_ROI",
+"code": "PoI1_ROI",
 "ids": [
-120125,
-125125
+120167,
+125167
 ],
 "sides": {
-"left": 120125,
-"right": 125125
+"left": 120167,
+"right": 125167
 },
 "color": [
-99,
-39,
-6
+164,
+104,
+97
 ],
 "cat": "cortex"
 },
 {
-"name": "Area STGa",
+"name": "Area TA2",
 "scheme": "hcp",
-"code": "STGa_ROI",
+"code": "TA2_ROI",
 "ids": [
-120123,
-125123
+120107,
+125107
 ],
 "sides": {
-"left": 120123,
-"right": 125123
+"left": 120107,
+"right": 125107
 },
 "color": [
-58,
+130,
 42,
-26
+27
+],
+"cat": "cortex"
+},
+{
+"name": "Medial Belt Complex",
+"scheme": "hcp",
+"code": "MBelt_ROI",
+"ids": [
+120173,
+125173
+],
+"sides": {
+"left": 120173,
+"right": 125173
+},
+"color": [
+187,
+30,
+24
+],
+"cat": "cortex"
+},
+{
+"name": "Para-Insular Area",
+"scheme": "hcp",
+"code": "PI_ROI",
+"ids": [
+120178,
+125178
+],
+"sides": {
+"left": 120178,
+"right": 125178
+},
+"color": [
+122,
+50,
+50
 ],
 "cat": "cortex"
 }
@@ -6808,116 +8845,78 @@
 ]
 },
 {
-"name": "Circular sulcus of the insula, inferior segment",
+"name": "Superior temporal gyrus, lateral aspect",
 "scheme": "destrieux",
-"code": "S_circular_insula_inf",
+"code": "G_temp_sup-Lateral",
 "ids": [
-110049,
-115049
+110034,
+115034
 ],
 "sides": {
-"left": 110049,
-"right": 115049
+"left": 110034,
+"right": 115034
 },
 "color": [
-221,
-20,
+220,
+60,
 220
 ],
 "cat": "cortex",
 "children": [
 {
-"name": "Area 52",
+"name": "Area STGa",
 "scheme": "hcp",
-"code": "52_ROI",
+"code": "STGa_ROI",
 "ids": [
-120103,
-125103
+120123,
+125123
 ],
 "sides": {
-"left": 120103,
-"right": 125103
+"left": 120123,
+"right": 125123
 },
 "color": [
-208,
-72,
-66
-],
-"cat": "cortex"
-},
-{
-"name": "Medial Belt Complex",
-"scheme": "hcp",
-"code": "MBelt_ROI",
-"ids": [
-120173,
-125173
-],
-"sides": {
-"left": 120173,
-"right": 125173
-},
-"color": [
-187,
-30,
-24
-],
-"cat": "cortex"
-},
-{
-"name": "Para-Insular Area",
-"scheme": "hcp",
-"code": "PI_ROI",
-"ids": [
-120178,
-125178
-],
-"sides": {
-"left": 120178,
-"right": 125178
-},
-"color": [
-122,
-50,
-50
-],
-"cat": "cortex"
-},
-{
-"name": "Area Posterior Insular 1",
-"scheme": "hcp",
-"code": "PoI1_ROI",
-"ids": [
-120167,
-125167
-],
-"sides": {
-"left": 120167,
-"right": 125167
-},
-"color": [
-164,
-104,
-97
-],
-"cat": "cortex"
-},
-{
-"name": "Area TA2",
-"scheme": "hcp",
-"code": "TA2_ROI",
-"ids": [
-120107,
-125107
-],
-"sides": {
-"left": 120107,
-"right": 125107
-},
-"color": [
-130,
+58,
 42,
-27
+26
+],
+"cat": "cortex"
+},
+{
+"name": "Auditory 4 Complex",
+"scheme": "hcp",
+"code": "A4_ROI",
+"ids": [
+120175,
+125175
+],
+"sides": {
+"left": 120175,
+"right": 125175
+},
+"color": [
+152,
+39,
+4
+],
+"cat": "cortex"
+},
+{
+"name": "Auditory 5 Complex",
+"scheme": "hcp",
+"code": "A5_ROI",
+"ids": [
+120125,
+125125
+],
+"sides": {
+"left": 120125,
+"right": 125125
+},
+"color": [
+99,
+39,
+6
 ],
 "cat": "cortex"
 }
@@ -7004,25 +9003,6 @@
 "cat": "cortex",
 "children": [
 {
-"name": "Area TG dorsal",
-"scheme": "hcp",
-"code": "TGd_ROI",
-"ids": [
-120131,
-125131
-],
-"sides": {
-"left": 120131,
-"right": 125131
-},
-"color": [
-35,
-34,
-23
-],
-"cat": "cortex"
-},
-{
 "name": "Area TG Ventral",
 "scheme": "hcp",
 "code": "TGv_ROI",
@@ -7038,6 +9018,25 @@
 46,
 51,
 42
+],
+"cat": "cortex"
+},
+{
+"name": "Area TG dorsal",
+"scheme": "hcp",
+"code": "TGd_ROI",
+"ids": [
+120131,
+125131
+],
+"sides": {
+"left": 120131,
+"right": 125131
+},
+"color": [
+35,
+34,
+23
 ],
 "cat": "cortex"
 }
@@ -7105,6 +9104,26 @@
 ]
 }
 ]
+},
+{
+"name": "Banks of superior temporal sulcus",
+"scheme": "dk",
+"code": "bankssts",
+"ids": [
+100001,
+105001
+],
+"sides": {
+"left": 100001,
+"right": 105001
+},
+"color": [
+25,
+100,
+40
+],
+"cat": "cortex",
+"children": []
 }
 ]
 },
@@ -7909,1951 +9928,6 @@
 "ids": [
 409,
 410
-]
-}
-]
-}
-]
-},
-{
-"name": "Cortical maps",
-"children": [
-{
-"name": "Brodmann areas",
-"children": [
-{
-"name": "GYRUS",
-"scheme": "ba",
-"code": "GYRUS",
-"ids": [
-145002
-],
-"sides": {
-"right": 145002
-},
-"color": [
-170,
-170,
-170
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 1",
-"scheme": "ba",
-"code": "Brodmann.1",
-"ids": [
-140008,
-145009
-],
-"sides": {
-"left": 140008,
-"right": 145009
-},
-"color": [
-255,
-136,
-136
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 2",
-"scheme": "ba",
-"code": "Brodmann.2",
-"ids": [
-140011,
-145012
-],
-"sides": {
-"left": 140011,
-"right": 145012
-},
-"color": [
-255,
-102,
-119
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 3",
-"scheme": "ba",
-"code": "Brodmann.3",
-"ids": [
-140007,
-145008
-],
-"sides": {
-"left": 140007,
-"right": 145008
-},
-"color": [
-255,
-187,
-187
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 4",
-"scheme": "ba",
-"code": "Brodmann.4",
-"ids": [
-140004,
-145005
-],
-"sides": {
-"left": 140004,
-"right": 145005
-},
-"color": [
-255,
-17,
-102
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 5",
-"scheme": "ba",
-"code": "Brodmann.5",
-"ids": [
-140009,
-145010
-],
-"sides": {
-"left": 140009,
-"right": 145010
-},
-"color": [
-255,
-68,
-51
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 6",
-"scheme": "ba",
-"code": "Brodmann.6",
-"ids": [
-140003,
-145004
-],
-"sides": {
-"left": 140003,
-"right": 145004
-},
-"color": [
-204,
-0,
-68
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 7",
-"scheme": "ba",
-"code": "Brodmann.7",
-"ids": [
-140010,
-145011
-],
-"sides": {
-"left": 140010,
-"right": 145011
-},
-"color": [
-204,
-68,
-17
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 8",
-"scheme": "ba",
-"code": "Brodmann.8",
-"ids": [
-140002,
-145003
-],
-"sides": {
-"left": 140002,
-"right": 145003
-},
-"color": [
-0,
-118,
-116
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 9",
-"scheme": "ba",
-"code": "Brodmann.9",
-"ids": [
-140005,
-145006
-],
-"sides": {
-"left": 140005,
-"right": 145006
-},
-"color": [
-0,
-119,
-204
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 10",
-"scheme": "ba",
-"code": "Brodmann.10",
-"ids": [
-140043,
-145044
-],
-"sides": {
-"left": 140043,
-"right": 145044
-},
-"color": [
-68,
-204,
-255
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 11",
-"scheme": "ba",
-"code": "Brodmann.11",
-"ids": [
-140045,
-145046
-],
-"sides": {
-"left": 140045,
-"right": 145046
-},
-"color": [
-204,
-102,
-255
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 17",
-"scheme": "ba",
-"code": "Brodmann.17",
-"ids": [
-140047,
-145048
-],
-"sides": {
-"left": 140047,
-"right": 145048
-},
-"color": [
-255,
-255,
-136
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 18",
-"scheme": "ba",
-"code": "Brodmann.18",
-"ids": [
-140048,
-145049
-],
-"sides": {
-"left": 140048,
-"right": 145049
-},
-"color": [
-255,
-255,
-102
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 19",
-"scheme": "ba",
-"code": "Brodmann.19",
-"ids": [
-140024,
-145025
-],
-"sides": {
-"left": 140024,
-"right": 145025
-},
-"color": [
-255,
-221,
-119
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 20",
-"scheme": "ba",
-"code": "Brodmann.20",
-"ids": [
-140038,
-145039
-],
-"sides": {
-"left": 140038,
-"right": 145039
-},
-"color": [
-34,
-51,
-0
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 21",
-"scheme": "ba",
-"code": "Brodmann.21",
-"ids": [
-140032,
-145033
-],
-"sides": {
-"left": 140032,
-"right": 145033
-},
-"color": [
-17,
-221,
-85
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 22",
-"scheme": "ba",
-"code": "Brodmann.22",
-"ids": [
-140029,
-145030
-],
-"sides": {
-"left": 140029,
-"right": 145030
-},
-"color": [
-0,
-204,
-0
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 23",
-"scheme": "ba",
-"code": "Brodmann.23",
-"ids": [
-140018,
-145019
-],
-"sides": {
-"left": 140018,
-"right": 145019
-},
-"color": [
-34,
-34,
-255
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 24",
-"scheme": "ba",
-"code": "Brodmann.24",
-"ids": [
-140042,
-145043
-],
-"sides": {
-"left": 140042,
-"right": 145043
-},
-"color": [
-68,
-68,
-255
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 25",
-"scheme": "ba",
-"code": "Brodmann.25",
-"ids": [
-140044,
-145045
-],
-"sides": {
-"left": 140044,
-"right": 145045
-},
-"color": [
-187,
-255,
-255
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 26",
-"scheme": "ba",
-"code": "Brodmann.26",
-"ids": [
-140054,
-145055
-],
-"sides": {
-"left": 140054,
-"right": 145055
-},
-"color": [
-193,
-51,
-59
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 27",
-"scheme": "ba",
-"code": "Brodmann.27",
-"ids": [
-140049,
-145050
-],
-"sides": {
-"left": 140049,
-"right": 145050
-},
-"color": [
-193,
-87,
-59
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 28",
-"scheme": "ba",
-"code": "Brodmann.28",
-"ids": [
-140052,
-145053
-],
-"sides": {
-"left": 140052,
-"right": 145053
-},
-"color": [
-119,
-87,
-69
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 29",
-"scheme": "ba",
-"code": "Brodmann.29",
-"ids": [
-140053,
-145054
-],
-"sides": {
-"left": 140053,
-"right": 145054
-},
-"color": [
-68,
-0,
-136
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 30",
-"scheme": "ba",
-"code": "Brodmann.30",
-"ids": [
-140028,
-145029
-],
-"sides": {
-"left": 140028,
-"right": 145029
-},
-"color": [
-102,
-0,
-221
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 31",
-"scheme": "ba",
-"code": "Brodmann.31",
-"ids": [
-140012,
-145013
-],
-"sides": {
-"left": 140012,
-"right": 145013
-},
-"color": [
-96,
-60,
-148
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 32",
-"scheme": "ba",
-"code": "Brodmann.32",
-"ids": [
-140041,
-145042
-],
-"sides": {
-"left": 140041,
-"right": 145042
-},
-"color": [
-0,
-170,
-255
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 35",
-"scheme": "ba",
-"code": "Brodmann.35",
-"ids": [
-140051,
-145052
-],
-"sides": {
-"left": 140051,
-"right": 145052
-},
-"color": [
-119,
-17,
-17
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 36",
-"scheme": "ba",
-"code": "Brodmann.36",
-"ids": [
-140050,
-145051
-],
-"sides": {
-"left": 140050,
-"right": 145051
-},
-"color": [
-119,
-0,
-34
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 37",
-"scheme": "ba",
-"code": "Brodmann.37",
-"ids": [
-140035,
-145036
-],
-"sides": {
-"left": 140035,
-"right": 145036
-},
-"color": [
-153,
-255,
-85
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 38",
-"scheme": "ba",
-"code": "Brodmann.38",
-"ids": [
-140033,
-145034
-],
-"sides": {
-"left": 140033,
-"right": 145034
-},
-"color": [
-193,
-3,
-59
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 39",
-"scheme": "ba",
-"code": "Brodmann.39",
-"ids": [
-140019,
-145020
-],
-"sides": {
-"left": 140019,
-"right": 145020
-},
-"color": [
-170,
-68,
-17
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 40",
-"scheme": "ba",
-"code": "Brodmann.40",
-"ids": [
-140014,
-145015
-],
-"sides": {
-"left": 140014,
-"right": 145015
-},
-"color": [
-221,
-17,
-0
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 41",
-"scheme": "ba",
-"code": "Brodmann.41",
-"ids": [
-140027,
-145028
-],
-"sides": {
-"left": 140027,
-"right": 145028
-},
-"color": [
-161,
-128,
-0
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 42",
-"scheme": "ba",
-"code": "Brodmann.42",
-"ids": [
-140030,
-145031
-],
-"sides": {
-"left": 140030,
-"right": 145031
-},
-"color": [
-255,
-67,
-0
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 43",
-"scheme": "ba",
-"code": "Brodmann.43",
-"ids": [
-140020,
-145021
-],
-"sides": {
-"left": 140020,
-"right": 145021
-},
-"color": [
-240,
-30,
-30
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 44",
-"scheme": "ba",
-"code": "Brodmann.44",
-"ids": [
-140015,
-145016
-],
-"sides": {
-"left": 140015,
-"right": 145016
-},
-"color": [
-52,
-0,
-182
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 45",
-"scheme": "ba",
-"code": "Brodmann.45",
-"ids": [
-140016,
-145017
-],
-"sides": {
-"left": 140016,
-"right": 145017
-},
-"color": [
-136,
-0,
-204
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 46",
-"scheme": "ba",
-"code": "Brodmann.46",
-"ids": [
-140046,
-145047
-],
-"sides": {
-"left": 140046,
-"right": 145047
-},
-"color": [
-102,
-68,
-51
-],
-"cat": "cortex"
-},
-{
-"name": "Brodmann area 47",
-"scheme": "ba",
-"code": "Brodmann.47",
-"ids": [
-140026,
-145027
-],
-"sides": {
-"left": 140026,
-"right": 145027
-},
-"color": [
-169,
-67,
-0
-],
-"cat": "cortex"
-},
-{
-"name": "MEDIAL.WALL",
-"scheme": "ba",
-"code": "MEDIAL.WALL",
-"ids": [
-140064,
-145063
-],
-"sides": {
-"left": 140064,
-"right": 145063
-},
-"color": [
-19,
-19,
-19
-],
-"cat": "cortex"
-},
-{
-"name": "WS_deeper_t_3_MedOrbG_Left",
-"scheme": "ba",
-"code": "WS_deeper_t_3_MedOrbG_Left",
-"ids": [
-140123
-],
-"sides": {
-"left": 140123
-},
-"color": [
-255,
-255,
-255
-],
-"cat": "cortex"
-}
-]
-},
-{
-"name": "Functional networks (Yeo)",
-"children": [
-{
-"name": "Visual",
-"scheme": "yeo7",
-"code": "7Networks_1",
-"ids": [
-150001,
-155001
-],
-"sides": {
-"left": 150001,
-"right": 155001
-},
-"color": [
-120,
-18,
-134
-],
-"cat": "cortex",
-"children": [
-{
-"name": "Visual A (central)",
-"scheme": "yeo17",
-"code": "17Networks_1",
-"ids": [
-160001,
-165001
-],
-"sides": {
-"left": 160001,
-"right": 165001
-},
-"color": [
-120,
-18,
-134
-],
-"cat": "cortex"
-},
-{
-"name": "Visual B (peripheral)",
-"scheme": "yeo17",
-"code": "17Networks_2",
-"ids": [
-160002,
-165002
-],
-"sides": {
-"left": 160002,
-"right": 165002
-},
-"color": [
-255,
-0,
-0
-],
-"cat": "cortex"
-}
-]
-},
-{
-"name": "Somatomotor",
-"scheme": "yeo7",
-"code": "7Networks_2",
-"ids": [
-150002,
-155002
-],
-"sides": {
-"left": 150002,
-"right": 155002
-},
-"color": [
-70,
-130,
-180
-],
-"cat": "cortex",
-"children": [
-{
-"name": "Somatomotor A",
-"scheme": "yeo17",
-"code": "17Networks_3",
-"ids": [
-160003,
-165003
-],
-"sides": {
-"left": 160003,
-"right": 165003
-},
-"color": [
-70,
-130,
-180
-],
-"cat": "cortex"
-},
-{
-"name": "Somatomotor B",
-"scheme": "yeo17",
-"code": "17Networks_4",
-"ids": [
-160004,
-165004
-],
-"sides": {
-"left": 160004,
-"right": 165004
-},
-"color": [
-42,
-204,
-164
-],
-"cat": "cortex"
-}
-]
-},
-{
-"name": "Dorsal attention",
-"scheme": "yeo7",
-"code": "7Networks_3",
-"ids": [
-150003,
-155003
-],
-"sides": {
-"left": 150003,
-"right": 155003
-},
-"color": [
-0,
-118,
-14
-],
-"cat": "cortex",
-"children": [
-{
-"name": "Dorsal attention A",
-"scheme": "yeo17",
-"code": "17Networks_5",
-"ids": [
-160005,
-165005
-],
-"sides": {
-"left": 160005,
-"right": 165005
-},
-"color": [
-74,
-155,
-60
-],
-"cat": "cortex"
-},
-{
-"name": "Dorsal attention B",
-"scheme": "yeo17",
-"code": "17Networks_6",
-"ids": [
-160006,
-165006
-],
-"sides": {
-"left": 160006,
-"right": 165006
-},
-"color": [
-0,
-118,
-14
-],
-"cat": "cortex"
-}
-]
-},
-{
-"name": "Ventral attention",
-"scheme": "yeo7",
-"code": "7Networks_4",
-"ids": [
-150004,
-155004
-],
-"sides": {
-"left": 150004,
-"right": 155004
-},
-"color": [
-196,
-58,
-250
-],
-"cat": "cortex",
-"children": [
-{
-"name": "Salience / ventral attention A",
-"scheme": "yeo17",
-"code": "17Networks_7",
-"ids": [
-160007,
-165007
-],
-"sides": {
-"left": 160007,
-"right": 165007
-},
-"color": [
-196,
-58,
-250
-],
-"cat": "cortex"
-},
-{
-"name": "Salience / ventral attention B",
-"scheme": "yeo17",
-"code": "17Networks_8",
-"ids": [
-160008,
-165008
-],
-"sides": {
-"left": 160008,
-"right": 165008
-},
-"color": [
-255,
-152,
-213
-],
-"cat": "cortex"
-}
-]
-},
-{
-"name": "Limbic",
-"scheme": "yeo7",
-"code": "7Networks_5",
-"ids": [
-150005,
-155005
-],
-"sides": {
-"left": 150005,
-"right": 155005
-},
-"color": [
-220,
-248,
-164
-],
-"cat": "cortex",
-"children": [
-{
-"name": "Limbic B (orbitofrontal)",
-"scheme": "yeo17",
-"code": "17Networks_10",
-"ids": [
-160010,
-165010
-],
-"sides": {
-"left": 160010,
-"right": 165010
-},
-"color": [
-122,
-135,
-50
-],
-"cat": "cortex"
-},
-{
-"name": "Limbic A (temporal pole)",
-"scheme": "yeo17",
-"code": "17Networks_9",
-"ids": [
-160009,
-165009
-],
-"sides": {
-"left": 160009,
-"right": 165009
-},
-"color": [
-220,
-248,
-164
-],
-"cat": "cortex"
-}
-]
-},
-{
-"name": "Frontoparietal control",
-"scheme": "yeo7",
-"code": "7Networks_6",
-"ids": [
-150006,
-155006
-],
-"sides": {
-"left": 150006,
-"right": 155006
-},
-"color": [
-230,
-148,
-34
-],
-"cat": "cortex",
-"children": [
-{
-"name": "Control C",
-"scheme": "yeo17",
-"code": "17Networks_11",
-"ids": [
-160011,
-165011
-],
-"sides": {
-"left": 160011,
-"right": 165011
-},
-"color": [
-119,
-140,
-176
-],
-"cat": "cortex"
-},
-{
-"name": "Control A",
-"scheme": "yeo17",
-"code": "17Networks_12",
-"ids": [
-160012,
-165012
-],
-"sides": {
-"left": 160012,
-"right": 165012
-},
-"color": [
-230,
-148,
-34
-],
-"cat": "cortex"
-},
-{
-"name": "Control B",
-"scheme": "yeo17",
-"code": "17Networks_13",
-"ids": [
-160013,
-165013
-],
-"sides": {
-"left": 160013,
-"right": 165013
-},
-"color": [
-135,
-50,
-74
-],
-"cat": "cortex"
-}
-]
-},
-{
-"name": "Default mode",
-"scheme": "yeo7",
-"code": "7Networks_7",
-"ids": [
-150007,
-155007
-],
-"sides": {
-"left": 150007,
-"right": 155007
-},
-"color": [
-205,
-62,
-78
-],
-"cat": "cortex",
-"children": [
-{
-"name": "Temporal-parietal",
-"scheme": "yeo17",
-"code": "17Networks_14",
-"ids": [
-160014,
-165014
-],
-"sides": {
-"left": 160014,
-"right": 165014
-},
-"color": [
-12,
-48,
-255
-],
-"cat": "cortex"
-},
-{
-"name": "Default C",
-"scheme": "yeo17",
-"code": "17Networks_15",
-"ids": [
-160015,
-165015
-],
-"sides": {
-"left": 160015,
-"right": 165015
-},
-"color": [
-0,
-0,
-130
-],
-"cat": "cortex"
-},
-{
-"name": "Default A",
-"scheme": "yeo17",
-"code": "17Networks_16",
-"ids": [
-160016,
-165016
-],
-"sides": {
-"left": 160016,
-"right": 165016
-},
-"color": [
-255,
-255,
-0
-],
-"cat": "cortex"
-},
-{
-"name": "Default B",
-"scheme": "yeo17",
-"code": "17Networks_17",
-"ids": [
-160017,
-165017
-],
-"sides": {
-"left": 160017,
-"right": 165017
-},
-"color": [
-205,
-62,
-78
-],
-"cat": "cortex"
-}
-]
-}
-]
-},
-{
-"name": "Glasser multimodal parcellation",
-"children": [
-{
-"name": "Anterior Cingulate and Medial Prefrontal Cortex",
-"scheme": "hcpsec",
-"code": "Anterior Cingulate and Medial Prefrontal Cortex",
-"ids": [
-130001,
-135001
-],
-"sides": {
-"left": 130001,
-"right": 135001
-},
-"color": [
-89,
-62,
-58
-],
-"cat": "cortex",
-"refs": [
-"Area 10r",
-"Area 10v",
-"Area 25",
-"Area 33 prime",
-"Area 8BM",
-"Area 9 Middle",
-"Area a24",
-"Anterior 24 prime",
-"Area anterior 32 prime",
-"Area dorsal 32",
-"Area posterior 24",
-"Area Posterior 24 prime",
-"Area p32",
-"Area p32 prime",
-"Area s32"
-]
-},
-{
-"name": "Auditory Association Cortex",
-"scheme": "hcpsec",
-"code": "Auditory Association Cortex",
-"ids": [
-130002,
-135002
-],
-"sides": {
-"left": 130002,
-"right": 135002
-},
-"color": [
-89,
-47,
-28
-],
-"cat": "cortex",
-"refs": [
-"Auditory 4 Complex",
-"Auditory 5 Complex",
-"Area STGa",
-"Area STSd anterior",
-"Area STSd posterior",
-"Area STSv anterior",
-"Area STSv posterior",
-"Area TA2"
-]
-},
-{
-"name": "Dorsal Stream Visual Cortex",
-"scheme": "hcpsec",
-"code": "Dorsal Stream Visual Cortex",
-"ids": [
-130003,
-135003
-],
-"sides": {
-"left": 130003,
-"right": 135003
-},
-"color": [
-36,
-78,
-194
-],
-"cat": "cortex",
-"refs": [
-"IntraParietal Sulcus Area 1",
-"Area V3A",
-"Area V3B",
-"Area V6A",
-"Sixth Visual Area",
-"Seventh Visual Area"
-]
-},
-{
-"name": "DorsoLateral Prefrontal Cortex",
-"scheme": "hcpsec",
-"code": "DorsoLateral Prefrontal Cortex",
-"ids": [
-130004,
-135004
-],
-"sides": {
-"left": 130004,
-"right": 135004
-},
-"color": [
-95,
-93,
-84
-],
-"cat": "cortex",
-"refs": [
-"Area 46",
-"Area 8Ad",
-"Area 8Av",
-"Area 8B Lateral",
-"Area 8C",
-"Area 9-46d",
-"Area 9 anterior",
-"Area 9 Posterior",
-"Superior Frontal Language Area",
-"Area anterior 9-46v",
-"Inferior 6-8 Transitional Area",
-"Area posterior 9-46v",
-"Superior 6-8 Transitional Area"
-]
-},
-{
-"name": "Early Auditory Cortex",
-"scheme": "hcpsec",
-"code": "Early Auditory Cortex",
-"ids": [
-130005,
-135005
-],
-"sides": {
-"left": 130005,
-"right": 135005
-},
-"color": [
-201,
-35,
-23
-],
-"cat": "cortex",
-"refs": [
-"Primary Auditory Cortex",
-"Lateral Belt Complex",
-"Medial Belt Complex",
-"ParaBelt Complex",
-"RetroInsular Cortex"
-]
-},
-{
-"name": "Early Visual Cortex",
-"scheme": "hcpsec",
-"code": "Early Visual Cortex",
-"ids": [
-130006,
-135006
-],
-"sides": {
-"left": 130006,
-"right": 135006
-},
-"color": [
-18,
-42,
-226
-],
-"cat": "cortex",
-"refs": [
-"Second Visual Area",
-"Third Visual Area",
-"Fourth Visual Area"
-]
-},
-{
-"name": "Inferior Frontal Cortex",
-"scheme": "hcpsec",
-"code": "Inferior Frontal Cortex",
-"ids": [
-130007,
-135007
-],
-"sides": {
-"left": 130007,
-"right": 135007
-},
-"color": [
-105,
-108,
-88
-],
-"cat": "cortex",
-"refs": [
-"Area 44",
-"Area 45",
-"Area 47l (47 lateral)",
-"Area IFJa",
-"Area IFJp",
-"Area IFSa",
-"Area IFSp",
-"Area posterior 47r"
-]
-},
-{
-"name": "Inferior Parietal Cortex",
-"scheme": "hcpsec",
-"code": "Inferior Parietal Cortex",
-"ids": [
-130008,
-135008
-],
-"sides": {
-"left": 130008,
-"right": 135008
-},
-"color": [
-141,
-151,
-137
-],
-"cat": "cortex",
-"refs": [
-"Area IntraParietal 0",
-"Area IntraParietal 1",
-"Area IntraParietal 2",
-"Area PF Complex",
-"Area PFm Complex",
-"Area PF opercular",
-"Area PFt",
-"Area PGi",
-"Area PGp",
-"Area PGs"
-]
-},
-{
-"name": "Insular and Frontal Opercular Cortex",
-"scheme": "hcpsec",
-"code": "Insular and Frontal Opercular Cortex",
-"ids": [
-130009,
-135009
-],
-"sides": {
-"left": 130009,
-"right": 135009
-},
-"color": [
-143,
-102,
-83
-],
-"cat": "cortex",
-"refs": [
-"Area 52",
-"Anterior Agranular Insula Complex",
-"Anterior Ventral Insular Area",
-"Frontal OPercular Area 2",
-"Frontal OPercular Area 3",
-"Frontal OPercular Area 4",
-"Area Frontal Opercular 5",
-"Insular Granular Complex",
-"Middle Insular Area",
-"Para-Insular Area",
-"Piriform Cortex",
-"Area Posterior Insular 1",
-"Posterior Insular Area 2"
-]
-},
-{
-"name": "Lateral Temporal Cortex",
-"scheme": "hcpsec",
-"code": "Lateral Temporal Cortex",
-"ids": [
-130010,
-135010
-],
-"sides": {
-"left": 130010,
-"right": 135010
-},
-"color": [
-75,
-81,
-69
-],
-"cat": "cortex",
-"refs": [
-"Area PHT",
-"Area TE1 anterior",
-"Area TE1 Middle",
-"Area TE1 posterior",
-"Area TE2 anterior",
-"Area TE2 posterior",
-"Area TF",
-"Area TG dorsal",
-"Area TG Ventral"
-]
-},
-{
-"name": "MT+ Complex and Neighboring Visual Areas",
-"scheme": "hcpsec",
-"code": "MT+ Complex and Neighboring Visual Areas",
-"ids": [
-130011,
-135011
-],
-"sides": {
-"left": 130011,
-"right": 135011
-},
-"color": [
-53,
-98,
-156
-],
-"cat": "cortex",
-"refs": [
-"Area FST",
-"Area Lateral Occipital 1",
-"Area Lateral Occipital 2",
-"Area Lateral Occipital 3",
-"Medial Superior Temporal Area",
-"Middle Temporal Area",
-"Area PH",
-"Area V3CD",
-"Area V4t"
-]
-},
-{
-"name": "Medial Temporal Cortex",
-"scheme": "hcpsec",
-"code": "Medial Temporal Cortex",
-"ids": [
-130012,
-135012
-],
-"sides": {
-"left": 130012,
-"right": 135012
-},
-"color": [
-70,
-64,
-65
-],
-"cat": "cortex",
-"refs": [
-"Entorhinal Cortex",
-"Hippocampus",
-"ParaHippocampal Area 1",
-"ParaHippocampal Area 2",
-"ParaHippocampal Area 3",
-"Perirhinal Ectorhinal Cortex",
-"PreSubiculum"
-]
-},
-{
-"name": "Orbital and Polar Frontal Cortex",
-"scheme": "hcpsec",
-"code": "Orbital and Polar Frontal Cortex",
-"ids": [
-130013,
-135013
-],
-"sides": {
-"left": 130013,
-"right": 135013
-},
-"color": [
-73,
-58,
-59
-],
-"cat": "cortex",
-"refs": [
-"Area 10d",
-"Polar 10p",
-"Area 11l",
-"Area 13l",
-"Area 47m",
-"Area 47s",
-"Orbital Frontal Complex",
-"Area anterior 10p",
-"Area anterior 47r",
-"Area posterior 10p",
-"Posterior OFC Complex"
-]
-},
-{
-"name": "Paracentral Lobular and Mid Cingulate Cortex",
-"scheme": "hcpsec",
-"code": "Paracentral Lobular and Mid Cingulate Cortex",
-"ids": [
-130014,
-135014
-],
-"sides": {
-"left": 130014,
-"right": 135014
-},
-"color": [
-97,
-161,
-77
-],
-"cat": "cortex",
-"refs": [
-"Dorsal Area 24d",
-"Ventral Area 24d",
-"Area 5L",
-"Area 5m",
-"Area 5m ventral",
-"Area 6m anterior",
-"Area 6mp",
-"Supplementary and Cingulate Eye Field"
-]
-},
-{
-"name": "Posterior Cingulate Cortex",
-"scheme": "hcpsec",
-"code": "Posterior Cingulate Cortex",
-"ids": [
-130015,
-135015
-],
-"sides": {
-"left": 130015,
-"right": 135015
-},
-"color": [
-120,
-78,
-126
-],
-"cat": "cortex",
-"refs": [
-"Area 23c",
-"Area 23d",
-"Area 31a",
-"Area 31pd",
-"Area 31p ventral",
-"Area 7m",
-"Dorsal Transitional Visual Area",
-"PreCuneus Visual Area",
-"Parieto-Occipital Sulcus Area 1",
-"Parieto-Occipital Sulcus Area 2",
-"ProStriate Area",
-"RetroSplenial Complex",
-"Area dorsal 23 a+b",
-"Area ventral 23 a+b"
-]
-},
-{
-"name": "Posterior Opercular Cortex",
-"scheme": "hcpsec",
-"code": "Posterior Opercular Cortex",
-"ids": [
-130016,
-135016
-],
-"sides": {
-"left": 130016,
-"right": 135016
-},
-"color": [
-138,
-147,
-59
-],
-"cat": "cortex",
-"refs": [
-"Area 43",
-"Frontal OPercular Area 1",
-"Area OP1/SII",
-"Area OP2-3/VS",
-"Area OP4/PV",
-"Area PFcm"
-]
-},
-{
-"name": "Premotor Cortex",
-"scheme": "hcpsec",
-"code": "Premotor Cortex",
-"ids": [
-130017,
-135017
-],
-"sides": {
-"left": 130017,
-"right": 135017
-},
-"color": [
-111,
-170,
-109
-],
-"cat": "cortex",
-"refs": [
-"Area 55b",
-"Area 6 anterior",
-"Dorsal area 6",
-"Rostral Area 6",
-"Ventral Area 6",
-"Frontal Eye Fields",
-"Premotor Eye Field"
-]
-},
-{
-"name": "Primary Visual Cortex (V1)",
-"scheme": "hcpsec",
-"code": "Primary Visual Cortex (V1)",
-"ids": [
-130018,
-135018
-],
-"sides": {
-"left": 130018,
-"right": 135018
-},
-"color": [
-63,
-5,
-255
-],
-"cat": "cortex",
-"refs": [
-"Primary Visual Cortex"
-]
-},
-{
-"name": "Somatosensory and Motor Cortex",
-"scheme": "hcpsec",
-"code": "Somatosensory and Motor Cortex",
-"ids": [
-130019,
-135019
-],
-"sides": {
-"left": 130019,
-"right": 135019
-},
-"color": [
-36,
-191,
-31
-],
-"cat": "cortex",
-"refs": [
-"Area 1",
-"Area 2",
-"Area 3a",
-"Primary Sensory Cortex",
-"Primary Motor Cortex"
-]
-},
-{
-"name": "Superior Parietal Cortex",
-"scheme": "hcpsec",
-"code": "Superior Parietal Cortex",
-"ids": [
-130020,
-135020
-],
-"sides": {
-"left": 130020,
-"right": 135020
-},
-"color": [
-123,
-193,
-172
-],
-"cat": "cortex",
-"refs": [
-"Lateral Area 7A",
-"Medial Area 7A",
-"Area 7PC",
-"Lateral Area 7P",
-"Medial Area 7P",
-"Anterior IntraParietal Area",
-"Area Lateral IntraParietal dorsal",
-"Area Lateral IntraParietal ventral",
-"Medial IntraParietal Area",
-"Ventral IntraParietal Complex"
-]
-},
-{
-"name": "Temporo-Parieto-Occipital Junction",
-"scheme": "hcpsec",
-"code": "Temporo-Parieto-Occipital Junction",
-"ids": [
-130021,
-135021
-],
-"sides": {
-"left": 130021,
-"right": 135021
-},
-"color": [
-133,
-106,
-87
-],
-"cat": "cortex",
-"refs": [
-"PeriSylvian Language Area",
-"Superior Temporal Visual Area",
-"Area TemporoParietoOccipital Junction 1",
-"Area TemporoParietoOccipital Junction 2",
-"Area TemporoParietoOccipital Junction 3"
-]
-},
-{
-"name": "Ventral Stream Visual Cortex",
-"scheme": "hcpsec",
-"code": "Ventral Stream Visual Cortex",
-"ids": [
-130022,
-135022
-],
-"sides": {
-"left": 130022,
-"right": 135022
-},
-"color": [
-52,
-64,
-146
-],
-"cat": "cortex",
-"refs": [
-"Fusiform Face Complex",
-"Posterior InferoTemporal complex",
-"Eighth Visual Area",
-"VentroMedial Visual Area 1",
-"VentroMedial Visual Area 2",
-"VentroMedial Visual Area 3",
-"Ventral Visual Complex"
 ]
 }
 ]

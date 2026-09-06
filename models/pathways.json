@@ -306,8 +306,8 @@
 "Vestibular nerve",
 "Vestibular nuclei",
 "Inferior cerebellar peduncle",
-"Flocculus",
-"Nodule of vermis"
+"Cerebellar lobule X",
+"Cerebellar vermis X"
 ],
 "cross": [],
 "summary": "Head-motion and gravity signals from the semicircular canals and otolith organs travel in the vestibular nerve to the vestibular nuclei in the lateral medulla and pons, and from there through the medial part of the inferior cerebellar peduncle into the flocculonodular lobe, the oldest part of the cerebellum. Some primary vestibular axons take the same route into the cerebellum without a synapse, the only sensory afferents to do so.",
@@ -695,7 +695,7 @@
 "Cerebral peduncle",
 "Pons",
 "Middle cerebellar peduncle",
-"Superior semilunar lobule",
+"Cerebellar Crus I",
 "Superior cerebellar peduncle",
 "Dentatorubrothalamic tract",
 "Red nucleus",
@@ -2290,8 +2290,8 @@
 "stations": [
 "Medulla oblongata",
 "Inferior cerebellar peduncle",
-"Culmen",
-"Central lobule"
+"Cerebellar lobule V",
+"Cerebellar lobules I–IV"
 ],
 "cross": [],
 "summary": "Proprioceptive information from muscle spindles, tendon organs and joints of the trunk and legs climbs the dorsal spinocerebellar tract (from Clarke's column) and its arm equivalent, the cuneocerebellar tract, and enters the cerebellum through the inferior cerebellar peduncle to end as mossy fibres in the anterior lobe vermis and paravermis. The ventral spinocerebellar tract takes a different route, crossing twice and entering through the superior peduncle.",
@@ -2515,8 +2515,8 @@
 "name": "Cerebello-vestibular output (flocculonodular lobe to vestibular nuclei)",
 "system": "Vestibular",
 "stations": [
-"Flocculus",
-"Nodule of vermis",
+"Cerebellar lobule X",
+"Cerebellar vermis X",
 "Vestibular nuclei",
 "Medulla oblongata"
 ],
@@ -2666,8 +2666,8 @@
 "Posterior inferior cerebellar artery",
 "Medulla oblongata",
 "Inferior cerebellar peduncle",
-"Tonsil of cerebellum",
-"Inferior semilunar lobule"
+"Cerebellar lobule IX",
+"Cerebellar Crus II"
 ],
 "cross": [],
 "summary": "The posterior inferior cerebellar artery, the largest branch of the vertebral artery, loops around the lateral medulla and the cerebellar tonsil before fanning over the inferior surface of the cerebellum. On its way it supplies the lateral medulla, the inferior cerebellar peduncle and the choroid plexus of the fourth ventricle, and its occlusion, or more often occlusion of the parent vertebral artery, produces the lateral medullary syndrome.",

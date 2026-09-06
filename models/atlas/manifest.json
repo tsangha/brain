@@ -1,0 +1,1428 @@
+[
+  {
+    "id": 272321370,
+    "name": "Cerebellar vermis VIIIa",
+    "side": "median",
+    "cat": "cerebellum",
+    "parents": [
+      "Brain",
+      "Cerebellum",
+      "Cerebellar vermis"
+    ],
+    "replaces": [
+      "Pyramis of vermis"
+    ],
+    "source": {
+      "atlas": "SUIT / Diedrichsen 2009, 2011 (MNIsegment)",
+      "citation": "Diedrichsen et al. (2009), NeuroImage 46:39–46, doi:10.1016/j.neuroimage.2009.01.045; Diedrichsen et al. (2011), NeuroImage 54:1786–1794, doi:10.1016/j.neuroimage.2010.10.035.",
+      "licence": "CC BY-NC 3.0",
+      "url": "https://diedrichsenlab.org/imaging/propatlas.htm",
+      "licence_url": "https://diedrichsenlab.org/imaging/suit_download.htm",
+      "space": "MNI152, SPM segmentation-normalized atlas, SUIT 2.6 AFNI distribution, 2 mm"
+    },
+    "schematic": false,
+    "centroid_mni": [
+      0.696078,
+      -67.411765,
+      -37.284314
+    ],
+    "volume_mm3": 1632.0,
+    "faces": 596,
+    "source_label": "18",
+    "source_centroid_mni": [
+      0.696078,
+      -67.411765,
+      -37.284314
+    ],
+    "voxel_size_mm": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "source_region": "Vermis_VIIIa"
+  },
+  {
+    "id": 281353147,
+    "name": "Dentate nucleus",
+    "side": "left",
+    "cat": "cerebellum",
+    "parents": [
+      "Brain",
+      "Cerebellum",
+      "Deep cerebellar nuclei"
+    ],
+    "replaces": [],
+    "source": {
+      "atlas": "SUIT / Diedrichsen 2009, 2011 (MNIsegment)",
+      "citation": "Diedrichsen et al. (2009), NeuroImage 46:39–46, doi:10.1016/j.neuroimage.2009.01.045; Diedrichsen et al. (2011), NeuroImage 54:1786–1794, doi:10.1016/j.neuroimage.2010.10.035.",
+      "licence": "CC BY-NC 3.0",
+      "url": "https://diedrichsenlab.org/imaging/propatlas.htm",
+      "licence_url": "https://diedrichsenlab.org/imaging/suit_download.htm",
+      "space": "MNI152, SPM segmentation-normalized atlas, SUIT 2.6 AFNI distribution, 2 mm"
+    },
+    "schematic": false,
+    "centroid_mni": [
+      -13.962085,
+      -59.023697,
+      -34.748815
+    ],
+    "volume_mm3": 1688.0,
+    "faces": 632,
+    "source_label": "29",
+    "source_centroid_mni": [
+      -13.962085,
+      -59.023697,
+      -34.748815
+    ],
+    "voxel_size_mm": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "source_region": "Left_Dentate"
+  },
+  {
+    "id": 476198470,
+    "name": "Cerebellar vermis X",
+    "side": "median",
+    "cat": "cerebellum",
+    "parents": [
+      "Brain",
+      "Cerebellum",
+      "Cerebellar vermis"
+    ],
+    "replaces": [
+      "Nodule of vermis"
+    ],
+    "source": {
+      "atlas": "SUIT / Diedrichsen 2009, 2011 (MNIsegment)",
+      "citation": "Diedrichsen et al. (2009), NeuroImage 46:39–46, doi:10.1016/j.neuroimage.2009.01.045; Diedrichsen et al. (2011), NeuroImage 54:1786–1794, doi:10.1016/j.neuroimage.2010.10.035.",
+      "licence": "CC BY-NC 3.0",
+      "url": "https://diedrichsenlab.org/imaging/propatlas.htm",
+      "licence_url": "https://diedrichsenlab.org/imaging/suit_download.htm",
+      "space": "MNI152, SPM segmentation-normalized atlas, SUIT 2.6 AFNI distribution, 2 mm"
+    },
+    "schematic": false,
+    "centroid_mni": [
+      1.08,
+      -48.2,
+      -35.68
+    ],
+    "volume_mm3": 400.0,
+    "faces": 192,
+    "source_label": "27",
+    "source_centroid_mni": [
+      1.08,
+      -48.2,
+      -35.68
+    ],
+    "voxel_size_mm": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "source_region": "Vermis_X"
+  },
+  {
+    "id": 925177660,
+    "name": "Cerebellar vermis VIIb",
+    "side": "median",
+    "cat": "cerebellum",
+    "parents": [
+      "Brain",
+      "Cerebellum",
+      "Cerebellar vermis"
+    ],
+    "replaces": [
+      "Tuber of vermis"
+    ],
+    "source": {
+      "atlas": "SUIT / Diedrichsen 2009, 2011 (MNIsegment)",
+      "citation": "Diedrichsen et al. (2009), NeuroImage 46:39–46, doi:10.1016/j.neuroimage.2009.01.045; Diedrichsen et al. (2011), NeuroImage 54:1786–1794, doi:10.1016/j.neuroimage.2010.10.035.",
+      "licence": "CC BY-NC 3.0",
+      "url": "https://diedrichsenlab.org/imaging/propatlas.htm",
+      "licence_url": "https://diedrichsenlab.org/imaging/suit_download.htm",
+      "space": "MNI152, SPM segmentation-normalized atlas, SUIT 2.6 AFNI distribution, 2 mm"
+    },
+    "schematic": false,
+    "centroid_mni": [
+      0.322581,
+      -68.967742,
+      -31.225806
+    ],
+    "volume_mm3": 248.0,
+    "faces": 152,
+    "source_label": "15",
+    "source_centroid_mni": [
+      0.322581,
+      -68.967742,
+      -31.225806
+    ],
+    "voxel_size_mm": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "source_region": "Vermis_VIIb"
+  },
+  {
+    "id": 927690781,
+    "name": "Cerebellar vermis VIIIb",
+    "side": "median",
+    "cat": "cerebellum",
+    "parents": [
+      "Brain",
+      "Cerebellum",
+      "Cerebellar vermis"
+    ],
+    "replaces": [
+      "Pyramis of vermis"
+    ],
+    "source": {
+      "atlas": "SUIT / Diedrichsen 2009, 2011 (MNIsegment)",
+      "citation": "Diedrichsen et al. (2009), NeuroImage 46:39–46, doi:10.1016/j.neuroimage.2009.01.045; Diedrichsen et al. (2011), NeuroImage 54:1786–1794, doi:10.1016/j.neuroimage.2010.10.035.",
+      "licence": "CC BY-NC 3.0",
+      "url": "https://diedrichsenlab.org/imaging/propatlas.htm",
+      "licence_url": "https://diedrichsenlab.org/imaging/suit_download.htm",
+      "space": "MNI152, SPM segmentation-normalized atlas, SUIT 2.6 AFNI distribution, 2 mm"
+    },
+    "schematic": false,
+    "centroid_mni": [
+      0.153846,
+      -64.021978,
+      -41.186813
+    ],
+    "volume_mm3": 728.0,
+    "faces": 372,
+    "source_label": "21",
+    "source_centroid_mni": [
+      0.153846,
+      -64.021978,
+      -41.186813
+    ],
+    "voxel_size_mm": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "source_region": "Vermis_VIIIb"
+  },
+  {
+    "id": 1044771416,
+    "name": "Cerebellar lobule VIIIb",
+    "side": "left",
+    "cat": "cerebellum",
+    "parents": [
+      "Brain",
+      "Cerebellum",
+      "Cerebellar lobules"
+    ],
+    "replaces": [
+      "Biventral lobule"
+    ],
+    "source": {
+      "atlas": "SUIT / Diedrichsen 2009, 2011 (MNIsegment)",
+      "citation": "Diedrichsen et al. (2009), NeuroImage 46:39–46, doi:10.1016/j.neuroimage.2009.01.045; Diedrichsen et al. (2011), NeuroImage 54:1786–1794, doi:10.1016/j.neuroimage.2010.10.035.",
+      "licence": "CC BY-NC 3.0",
+      "url": "https://diedrichsenlab.org/imaging/propatlas.htm",
+      "licence_url": "https://diedrichsenlab.org/imaging/suit_download.htm",
+      "space": "MNI152, SPM segmentation-normalized atlas, SUIT 2.6 AFNI distribution, 2 mm"
+    },
+    "schematic": false,
+    "centroid_mni": [
+      -16.250401,
+      -51.861958,
+      -54.59069
+    ],
+    "volume_mm3": 4984.0,
+    "faces": 1444,
+    "source_label": "20",
+    "source_centroid_mni": [
+      -16.250401,
+      -51.861958,
+      -54.59069
+    ],
+    "voxel_size_mm": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "source_region": "Left_VIIIb"
+  },
+  {
+    "id": 1438686231,
+    "name": "Cerebellar Crus I",
+    "side": "right",
+    "cat": "cerebellum",
+    "parents": [
+      "Brain",
+      "Cerebellum",
+      "Cerebellar lobules"
+    ],
+    "replaces": [
+      "Superior semilunar lobule"
+    ],
+    "source": {
+      "atlas": "SUIT / Diedrichsen 2009, 2011 (MNIsegment)",
+      "citation": "Diedrichsen et al. (2009), NeuroImage 46:39–46, doi:10.1016/j.neuroimage.2009.01.045; Diedrichsen et al. (2011), NeuroImage 54:1786–1794, doi:10.1016/j.neuroimage.2010.10.035.",
+      "licence": "CC BY-NC 3.0",
+      "url": "https://diedrichsenlab.org/imaging/propatlas.htm",
+      "licence_url": "https://diedrichsenlab.org/imaging/suit_download.htm",
+      "space": "MNI152, SPM segmentation-normalized atlas, SUIT 2.6 AFNI distribution, 2 mm"
+    },
+    "schematic": false,
+    "centroid_mni": [
+      37.26879,
+      -67.44034,
+      -31.66879
+    ],
+    "volume_mm3": 18840.0,
+    "faces": 3564,
+    "source_label": "10",
+    "source_centroid_mni": [
+      37.26879,
+      -67.44034,
+      -31.66879
+    ],
+    "voxel_size_mm": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "source_region": "Right_CrusI"
+  },
+  {
+    "id": 1446519368,
+    "name": "Cerebellar vermis Crus I",
+    "side": "median",
+    "cat": "cerebellum",
+    "parents": [
+      "Brain",
+      "Cerebellum",
+      "Cerebellar vermis"
+    ],
+    "replaces": [
+      "Folium of vermis"
+    ],
+    "source": {
+      "atlas": "SUIT / Diedrichsen 2009, 2011 (MNIsegment)",
+      "citation": "Diedrichsen et al. (2009), NeuroImage 46:39–46, doi:10.1016/j.neuroimage.2009.01.045; Diedrichsen et al. (2011), NeuroImage 54:1786–1794, doi:10.1016/j.neuroimage.2010.10.035.",
+      "licence": "CC BY-NC 3.0",
+      "url": "https://diedrichsenlab.org/imaging/propatlas.htm",
+      "licence_url": "https://diedrichsenlab.org/imaging/suit_download.htm",
+      "space": "MNI152, SPM segmentation-normalized atlas, SUIT 2.6 AFNI distribution, 2 mm"
+    },
+    "schematic": false,
+    "centroid_mni": [
+      -4.0,
+      -79.333333,
+      -25.333333
+    ],
+    "volume_mm3": 24.0,
+    "faces": 24,
+    "source_label": "9",
+    "source_centroid_mni": [
+      -4.0,
+      -79.333333,
+      -25.333333
+    ],
+    "voxel_size_mm": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "source_region": "Vermis_CrusI"
+  },
+  {
+    "id": 1653276228,
+    "name": "Cerebellar lobule VIIIa",
+    "side": "right",
+    "cat": "cerebellum",
+    "parents": [
+      "Brain",
+      "Cerebellum",
+      "Cerebellar lobules"
+    ],
+    "replaces": [
+      "Biventral lobule"
+    ],
+    "source": {
+      "atlas": "SUIT / Diedrichsen 2009, 2011 (MNIsegment)",
+      "citation": "Diedrichsen et al. (2009), NeuroImage 46:39–46, doi:10.1016/j.neuroimage.2009.01.045; Diedrichsen et al. (2011), NeuroImage 54:1786–1794, doi:10.1016/j.neuroimage.2010.10.035.",
+      "licence": "CC BY-NC 3.0",
+      "url": "https://diedrichsenlab.org/imaging/propatlas.htm",
+      "licence_url": "https://diedrichsenlab.org/imaging/suit_download.htm",
+      "space": "MNI152, SPM segmentation-normalized atlas, SUIT 2.6 AFNI distribution, 2 mm"
+    },
+    "schematic": false,
+    "centroid_mni": [
+      24.701847,
+      -58.828496,
+      -52.722955
+    ],
+    "volume_mm3": 6064.0,
+    "faces": 1818,
+    "source_label": "19",
+    "source_centroid_mni": [
+      24.701847,
+      -58.828496,
+      -52.722955
+    ],
+    "voxel_size_mm": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "source_region": "Right_VIIIa"
+  },
+  {
+    "id": 1762823205,
+    "name": "Cerebellar Crus II",
+    "side": "left",
+    "cat": "cerebellum",
+    "parents": [
+      "Brain",
+      "Cerebellum",
+      "Cerebellar lobules"
+    ],
+    "replaces": [
+      "Inferior semilunar lobule"
+    ],
+    "source": {
+      "atlas": "SUIT / Diedrichsen 2009, 2011 (MNIsegment)",
+      "citation": "Diedrichsen et al. (2009), NeuroImage 46:39–46, doi:10.1016/j.neuroimage.2009.01.045; Diedrichsen et al. (2011), NeuroImage 54:1786–1794, doi:10.1016/j.neuroimage.2010.10.035.",
+      "licence": "CC BY-NC 3.0",
+      "url": "https://diedrichsenlab.org/imaging/propatlas.htm",
+      "licence_url": "https://diedrichsenlab.org/imaging/suit_download.htm",
+      "space": "MNI152, SPM segmentation-normalized atlas, SUIT 2.6 AFNI distribution, 2 mm"
+    },
+    "schematic": false,
+    "centroid_mni": [
+      -25.348115,
+      -75.172949,
+      -42.334812
+    ],
+    "volume_mm3": 14432.0,
+    "faces": 3368,
+    "source_label": "11",
+    "source_centroid_mni": [
+      -25.348115,
+      -75.172949,
+      -42.334812
+    ],
+    "voxel_size_mm": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "source_region": "Left_CrusII"
+  },
+  {
+    "id": 1947501362,
+    "name": "Cerebellar lobule V",
+    "side": "left",
+    "cat": "cerebellum",
+    "parents": [
+      "Brain",
+      "Cerebellum",
+      "Cerebellar lobules"
+    ],
+    "replaces": [
+      "Culmen",
+      "Anterior quadrangular lobule"
+    ],
+    "source": {
+      "atlas": "SUIT / Diedrichsen 2009, 2011 (MNIsegment)",
+      "citation": "Diedrichsen et al. (2009), NeuroImage 46:39–46, doi:10.1016/j.neuroimage.2009.01.045; Diedrichsen et al. (2011), NeuroImage 54:1786–1794, doi:10.1016/j.neuroimage.2010.10.035.",
+      "licence": "CC BY-NC 3.0",
+      "url": "https://diedrichsenlab.org/imaging/propatlas.htm",
+      "licence_url": "https://diedrichsenlab.org/imaging/suit_download.htm",
+      "space": "MNI152, SPM segmentation-normalized atlas, SUIT 2.6 AFNI distribution, 2 mm"
+    },
+    "schematic": false,
+    "centroid_mni": [
+      -13.396779,
+      -50.237189,
+      -19.04246
+    ],
+    "volume_mm3": 5464.0,
+    "faces": 1732,
+    "source_label": "3",
+    "source_centroid_mni": [
+      -13.396779,
+      -50.237189,
+      -19.04246
+    ],
+    "voxel_size_mm": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "source_region": "Left_V"
+  },
+  {
+    "id": 2088397577,
+    "name": "Cerebellar lobule VIIb",
+    "side": "right",
+    "cat": "cerebellum",
+    "parents": [
+      "Brain",
+      "Cerebellum",
+      "Cerebellar lobules"
+    ],
+    "replaces": [
+      "Gracile lobule"
+    ],
+    "source": {
+      "atlas": "SUIT / Diedrichsen 2009, 2011 (MNIsegment)",
+      "citation": "Diedrichsen et al. (2009), NeuroImage 46:39–46, doi:10.1016/j.neuroimage.2009.01.045; Diedrichsen et al. (2011), NeuroImage 54:1786–1794, doi:10.1016/j.neuroimage.2010.10.035.",
+      "licence": "CC BY-NC 3.0",
+      "url": "https://diedrichsenlab.org/imaging/propatlas.htm",
+      "licence_url": "https://diedrichsenlab.org/imaging/suit_download.htm",
+      "space": "MNI152, SPM segmentation-normalized atlas, SUIT 2.6 AFNI distribution, 2 mm"
+    },
+    "schematic": false,
+    "centroid_mni": [
+      26.713924,
+      -66.683544,
+      -50.288608
+    ],
+    "volume_mm3": 6320.0,
+    "faces": 2068,
+    "source_label": "16",
+    "source_centroid_mni": [
+      26.713924,
+      -66.683544,
+      -50.288608
+    ],
+    "voxel_size_mm": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "source_region": "Right_VIIb"
+  },
+  {
+    "id": 2124497811,
+    "name": "Interposed nucleus",
+    "side": "right",
+    "cat": "cerebellum",
+    "parents": [
+      "Brain",
+      "Cerebellum",
+      "Deep cerebellar nuclei"
+    ],
+    "replaces": [],
+    "source": {
+      "atlas": "SUIT / Diedrichsen 2009, 2011 (MNIsegment)",
+      "citation": "Diedrichsen et al. (2009), NeuroImage 46:39–46, doi:10.1016/j.neuroimage.2009.01.045; Diedrichsen et al. (2011), NeuroImage 54:1786–1794, doi:10.1016/j.neuroimage.2010.10.035.",
+      "licence": "CC BY-NC 3.0",
+      "url": "https://diedrichsenlab.org/imaging/propatlas.htm",
+      "licence_url": "https://diedrichsenlab.org/imaging/suit_download.htm",
+      "space": "MNI152, SPM segmentation-normalized atlas, SUIT 2.6 AFNI distribution, 2 mm"
+    },
+    "schematic": false,
+    "centroid_mni": [
+      7.935484,
+      -56.83871,
+      -29.032258
+    ],
+    "volume_mm3": 248.0,
+    "faces": 160,
+    "source_label": "32",
+    "source_centroid_mni": [
+      7.935484,
+      -56.83871,
+      -29.032258
+    ],
+    "voxel_size_mm": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "source_region": "Right_Interposed"
+  },
+  {
+    "id": 2181474027,
+    "name": "Cerebellar lobules I–IV",
+    "side": "right",
+    "cat": "cerebellum",
+    "parents": [
+      "Brain",
+      "Cerebellum",
+      "Cerebellar lobules"
+    ],
+    "replaces": [
+      "Lingula of cerebellum",
+      "Central lobule",
+      "Wing of central lobule",
+      "Culmen",
+      "Anterior quadrangular lobule"
+    ],
+    "source": {
+      "atlas": "SUIT / Diedrichsen 2009, 2011 (MNIsegment)",
+      "citation": "Diedrichsen et al. (2009), NeuroImage 46:39–46, doi:10.1016/j.neuroimage.2009.01.045; Diedrichsen et al. (2011), NeuroImage 54:1786–1794, doi:10.1016/j.neuroimage.2010.10.035.",
+      "licence": "CC BY-NC 3.0",
+      "url": "https://diedrichsenlab.org/imaging/propatlas.htm",
+      "licence_url": "https://diedrichsenlab.org/imaging/suit_download.htm",
+      "space": "MNI152, SPM segmentation-normalized atlas, SUIT 2.6 AFNI distribution, 2 mm"
+    },
+    "schematic": false,
+    "centroid_mni": [
+      9.909228,
+      -43.506808,
+      -18.157337
+    ],
+    "volume_mm3": 5288.0,
+    "faces": 1616,
+    "source_label": "2",
+    "source_centroid_mni": [
+      9.909228,
+      -43.506808,
+      -18.157337
+    ],
+    "voxel_size_mm": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "source_region": "Right_I_IV"
+  },
+  {
+    "id": 2446502733,
+    "name": "Cerebellar lobule VI",
+    "side": "right",
+    "cat": "cerebellum",
+    "parents": [
+      "Brain",
+      "Cerebellum",
+      "Cerebellar lobules"
+    ],
+    "replaces": [
+      "Posterior quadrangular lobule"
+    ],
+    "source": {
+      "atlas": "SUIT / Diedrichsen 2009, 2011 (MNIsegment)",
+      "citation": "Diedrichsen et al. (2009), NeuroImage 46:39–46, doi:10.1016/j.neuroimage.2009.01.045; Diedrichsen et al. (2011), NeuroImage 54:1786–1794, doi:10.1016/j.neuroimage.2010.10.035.",
+      "licence": "CC BY-NC 3.0",
+      "url": "https://diedrichsenlab.org/imaging/propatlas.htm",
+      "licence_url": "https://diedrichsenlab.org/imaging/suit_download.htm",
+      "space": "MNI152, SPM segmentation-normalized atlas, SUIT 2.6 AFNI distribution, 2 mm"
+    },
+    "schematic": false,
+    "centroid_mni": [
+      24.140963,
+      -58.753664,
+      -25.115143
+    ],
+    "volume_mm3": 11464.0,
+    "faces": 2584,
+    "source_label": "7",
+    "source_centroid_mni": [
+      24.140963,
+      -58.753664,
+      -25.115143
+    ],
+    "voxel_size_mm": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "source_region": "Right_VI"
+  },
+  {
+    "id": 2452805657,
+    "name": "Cerebellar lobule X",
+    "side": "right",
+    "cat": "cerebellum",
+    "parents": [
+      "Brain",
+      "Cerebellum",
+      "Cerebellar lobules"
+    ],
+    "replaces": [
+      "Flocculus"
+    ],
+    "source": {
+      "atlas": "SUIT / Diedrichsen 2009, 2011 (MNIsegment)",
+      "citation": "Diedrichsen et al. (2009), NeuroImage 46:39–46, doi:10.1016/j.neuroimage.2009.01.045; Diedrichsen et al. (2011), NeuroImage 54:1786–1794, doi:10.1016/j.neuroimage.2010.10.035.",
+      "licence": "CC BY-NC 3.0",
+      "url": "https://diedrichsenlab.org/imaging/propatlas.htm",
+      "licence_url": "https://diedrichsenlab.org/imaging/suit_download.htm",
+      "space": "MNI152, SPM segmentation-normalized atlas, SUIT 2.6 AFNI distribution, 2 mm"
+    },
+    "schematic": false,
+    "centroid_mni": [
+      21.045872,
+      -37.908257,
+      -44.917431
+    ],
+    "volume_mm3": 872.0,
+    "faces": 380,
+    "source_label": "28",
+    "source_centroid_mni": [
+      21.045872,
+      -37.908257,
+      -44.917431
+    ],
+    "voxel_size_mm": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "source_region": "Right_X"
+  },
+  {
+    "id": 2527815752,
+    "name": "Interposed nucleus",
+    "side": "left",
+    "cat": "cerebellum",
+    "parents": [
+      "Brain",
+      "Cerebellum",
+      "Deep cerebellar nuclei"
+    ],
+    "replaces": [],
+    "source": {
+      "atlas": "SUIT / Diedrichsen 2009, 2011 (MNIsegment)",
+      "citation": "Diedrichsen et al. (2009), NeuroImage 46:39–46, doi:10.1016/j.neuroimage.2009.01.045; Diedrichsen et al. (2011), NeuroImage 54:1786–1794, doi:10.1016/j.neuroimage.2010.10.035.",
+      "licence": "CC BY-NC 3.0",
+      "url": "https://diedrichsenlab.org/imaging/propatlas.htm",
+      "licence_url": "https://diedrichsenlab.org/imaging/suit_download.htm",
+      "space": "MNI152, SPM segmentation-normalized atlas, SUIT 2.6 AFNI distribution, 2 mm"
+    },
+    "schematic": false,
+    "centroid_mni": [
+      -5.9375,
+      -56.875,
+      -29.1875
+    ],
+    "volume_mm3": 256.0,
+    "faces": 164,
+    "source_label": "31",
+    "source_centroid_mni": [
+      -5.9375,
+      -56.875,
+      -29.1875
+    ],
+    "voxel_size_mm": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "source_region": "Left_Interposed"
+  },
+  {
+    "id": 2597841747,
+    "name": "Fastigial nucleus",
+    "side": "right",
+    "cat": "cerebellum",
+    "parents": [
+      "Brain",
+      "Cerebellum",
+      "Deep cerebellar nuclei"
+    ],
+    "replaces": [],
+    "source": {
+      "atlas": "SUIT / Diedrichsen 2009, 2011 (MNIsegment)",
+      "citation": "Diedrichsen et al. (2009), NeuroImage 46:39–46, doi:10.1016/j.neuroimage.2009.01.045; Diedrichsen et al. (2011), NeuroImage 54:1786–1794, doi:10.1016/j.neuroimage.2010.10.035.",
+      "licence": "CC BY-NC 3.0",
+      "url": "https://diedrichsenlab.org/imaging/propatlas.htm",
+      "licence_url": "https://diedrichsenlab.org/imaging/suit_download.htm",
+      "space": "MNI152, SPM segmentation-normalized atlas, SUIT 2.6 AFNI distribution, 2 mm"
+    },
+    "schematic": false,
+    "centroid_mni": [
+      3.333333,
+      -53.0,
+      -27.333333
+    ],
+    "volume_mm3": 48.0,
+    "faces": 40,
+    "source_label": "34",
+    "source_centroid_mni": [
+      3.333333,
+      -53.0,
+      -27.333333
+    ],
+    "voxel_size_mm": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "source_region": "Right_Fastigial"
+  },
+  {
+    "id": 2919298404,
+    "name": "Cerebellar lobule VIIIa",
+    "side": "left",
+    "cat": "cerebellum",
+    "parents": [
+      "Brain",
+      "Cerebellum",
+      "Cerebellar lobules"
+    ],
+    "replaces": [
+      "Biventral lobule"
+    ],
+    "source": {
+      "atlas": "SUIT / Diedrichsen 2009, 2011 (MNIsegment)",
+      "citation": "Diedrichsen et al. (2009), NeuroImage 46:39–46, doi:10.1016/j.neuroimage.2009.01.045; Diedrichsen et al. (2011), NeuroImage 54:1786–1794, doi:10.1016/j.neuroimage.2010.10.035.",
+      "licence": "CC BY-NC 3.0",
+      "url": "https://diedrichsenlab.org/imaging/propatlas.htm",
+      "licence_url": "https://diedrichsenlab.org/imaging/suit_download.htm",
+      "space": "MNI152, SPM segmentation-normalized atlas, SUIT 2.6 AFNI distribution, 2 mm"
+    },
+    "schematic": false,
+    "centroid_mni": [
+      -22.889197,
+      -58.941828,
+      -52.32964
+    ],
+    "volume_mm3": 5776.0,
+    "faces": 1744,
+    "source_label": "17",
+    "source_centroid_mni": [
+      -22.889197,
+      -58.941828,
+      -52.32964
+    ],
+    "voxel_size_mm": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "source_region": "Left_VIIIa"
+  },
+  {
+    "id": 2974575770,
+    "name": "Cerebellar lobules I–IV",
+    "side": "left",
+    "cat": "cerebellum",
+    "parents": [
+      "Brain",
+      "Cerebellum",
+      "Cerebellar lobules"
+    ],
+    "replaces": [
+      "Lingula of cerebellum",
+      "Central lobule",
+      "Wing of central lobule",
+      "Culmen",
+      "Anterior quadrangular lobule"
+    ],
+    "source": {
+      "atlas": "SUIT / Diedrichsen 2009, 2011 (MNIsegment)",
+      "citation": "Diedrichsen et al. (2009), NeuroImage 46:39–46, doi:10.1016/j.neuroimage.2009.01.045; Diedrichsen et al. (2011), NeuroImage 54:1786–1794, doi:10.1016/j.neuroimage.2010.10.035.",
+      "licence": "CC BY-NC 3.0",
+      "url": "https://diedrichsenlab.org/imaging/propatlas.htm",
+      "licence_url": "https://diedrichsenlab.org/imaging/suit_download.htm",
+      "space": "MNI152, SPM segmentation-normalized atlas, SUIT 2.6 AFNI distribution, 2 mm"
+    },
+    "schematic": false,
+    "centroid_mni": [
+      -6.986003,
+      -44.96423,
+      -16.992224
+    ],
+    "volume_mm3": 5144.0,
+    "faces": 1504,
+    "source_label": "1",
+    "source_centroid_mni": [
+      -6.986003,
+      -44.96423,
+      -16.992224
+    ],
+    "voxel_size_mm": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "source_region": "Left_I_IV"
+  },
+  {
+    "id": 3044072508,
+    "name": "Cerebellar lobule IX",
+    "side": "right",
+    "cat": "cerebellum",
+    "parents": [
+      "Brain",
+      "Cerebellum",
+      "Cerebellar lobules"
+    ],
+    "replaces": [
+      "Tonsil of cerebellum"
+    ],
+    "source": {
+      "atlas": "SUIT / Diedrichsen 2009, 2011 (MNIsegment)",
+      "citation": "Diedrichsen et al. (2009), NeuroImage 46:39–46, doi:10.1016/j.neuroimage.2009.01.045; Diedrichsen et al. (2011), NeuroImage 54:1786–1794, doi:10.1016/j.neuroimage.2010.10.035.",
+      "licence": "CC BY-NC 3.0",
+      "url": "https://diedrichsenlab.org/imaging/propatlas.htm",
+      "licence_url": "https://diedrichsenlab.org/imaging/suit_download.htm",
+      "space": "MNI152, SPM segmentation-normalized atlas, SUIT 2.6 AFNI distribution, 2 mm"
+    },
+    "schematic": false,
+    "centroid_mni": [
+      7.210526,
+      -55.049342,
+      -48.424342
+    ],
+    "volume_mm3": 4864.0,
+    "faces": 1300,
+    "source_label": "25",
+    "source_centroid_mni": [
+      7.210526,
+      -55.049342,
+      -48.424342
+    ],
+    "voxel_size_mm": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "source_region": "Right_IX"
+  },
+  {
+    "id": 3068236194,
+    "name": "Cerebellar lobule VIIIb",
+    "side": "right",
+    "cat": "cerebellum",
+    "parents": [
+      "Brain",
+      "Cerebellum",
+      "Cerebellar lobules"
+    ],
+    "replaces": [
+      "Biventral lobule"
+    ],
+    "source": {
+      "atlas": "SUIT / Diedrichsen 2009, 2011 (MNIsegment)",
+      "citation": "Diedrichsen et al. (2009), NeuroImage 46:39–46, doi:10.1016/j.neuroimage.2009.01.045; Diedrichsen et al. (2011), NeuroImage 54:1786–1794, doi:10.1016/j.neuroimage.2010.10.035.",
+      "licence": "CC BY-NC 3.0",
+      "url": "https://diedrichsenlab.org/imaging/propatlas.htm",
+      "licence_url": "https://diedrichsenlab.org/imaging/suit_download.htm",
+      "space": "MNI152, SPM segmentation-normalized atlas, SUIT 2.6 AFNI distribution, 2 mm"
+    },
+    "schematic": false,
+    "centroid_mni": [
+      17.241491,
+      -51.517018,
+      -54.204214
+    ],
+    "volume_mm3": 4936.0,
+    "faces": 1406,
+    "source_label": "22",
+    "source_centroid_mni": [
+      17.241491,
+      -51.517018,
+      -54.204214
+    ],
+    "voxel_size_mm": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "source_region": "Right_VIIIb"
+  },
+  {
+    "id": 3113992821,
+    "name": "Cerebellar lobule X",
+    "side": "left",
+    "cat": "cerebellum",
+    "parents": [
+      "Brain",
+      "Cerebellum",
+      "Cerebellar lobules"
+    ],
+    "replaces": [
+      "Flocculus"
+    ],
+    "source": {
+      "atlas": "SUIT / Diedrichsen 2009, 2011 (MNIsegment)",
+      "citation": "Diedrichsen et al. (2009), NeuroImage 46:39–46, doi:10.1016/j.neuroimage.2009.01.045; Diedrichsen et al. (2011), NeuroImage 54:1786–1794, doi:10.1016/j.neuroimage.2010.10.035.",
+      "licence": "CC BY-NC 3.0",
+      "url": "https://diedrichsenlab.org/imaging/propatlas.htm",
+      "licence_url": "https://diedrichsenlab.org/imaging/suit_download.htm",
+      "space": "MNI152, SPM segmentation-normalized atlas, SUIT 2.6 AFNI distribution, 2 mm"
+    },
+    "schematic": false,
+    "centroid_mni": [
+      -20.254902,
+      -38.294118,
+      -45.0
+    ],
+    "volume_mm3": 816.0,
+    "faces": 356,
+    "source_label": "26",
+    "source_centroid_mni": [
+      -20.254902,
+      -38.294118,
+      -45.0
+    ],
+    "voxel_size_mm": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "source_region": "Left_X"
+  },
+  {
+    "id": 3170741269,
+    "name": "Cerebellar vermis VI",
+    "side": "median",
+    "cat": "cerebellum",
+    "parents": [
+      "Brain",
+      "Cerebellum",
+      "Cerebellar vermis"
+    ],
+    "replaces": [
+      "Declive"
+    ],
+    "source": {
+      "atlas": "SUIT / Diedrichsen 2009, 2011 (MNIsegment)",
+      "citation": "Diedrichsen et al. (2009), NeuroImage 46:39–46, doi:10.1016/j.neuroimage.2009.01.045; Diedrichsen et al. (2011), NeuroImage 54:1786–1794, doi:10.1016/j.neuroimage.2010.10.035.",
+      "licence": "CC BY-NC 3.0",
+      "url": "https://diedrichsenlab.org/imaging/propatlas.htm",
+      "licence_url": "https://diedrichsenlab.org/imaging/suit_download.htm",
+      "space": "MNI152, SPM segmentation-normalized atlas, SUIT 2.6 AFNI distribution, 2 mm"
+    },
+    "schematic": false,
+    "centroid_mni": [
+      0.940874,
+      -70.74036,
+      -20.544987
+    ],
+    "volume_mm3": 3112.0,
+    "faces": 792,
+    "source_label": "6",
+    "source_centroid_mni": [
+      0.940874,
+      -70.74036,
+      -20.544987
+    ],
+    "voxel_size_mm": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "source_region": "Vermis_VI"
+  },
+  {
+    "id": 3237719890,
+    "name": "Cerebellar vermis IX",
+    "side": "median",
+    "cat": "cerebellum",
+    "parents": [
+      "Brain",
+      "Cerebellum",
+      "Cerebellar vermis"
+    ],
+    "replaces": [
+      "Uvula of vermis"
+    ],
+    "source": {
+      "atlas": "SUIT / Diedrichsen 2009, 2011 (MNIsegment)",
+      "citation": "Diedrichsen et al. (2009), NeuroImage 46:39–46, doi:10.1016/j.neuroimage.2009.01.045; Diedrichsen et al. (2011), NeuroImage 54:1786–1794, doi:10.1016/j.neuroimage.2010.10.035.",
+      "licence": "CC BY-NC 3.0",
+      "url": "https://diedrichsenlab.org/imaging/propatlas.htm",
+      "licence_url": "https://diedrichsenlab.org/imaging/suit_download.htm",
+      "space": "MNI152, SPM segmentation-normalized atlas, SUIT 2.6 AFNI distribution, 2 mm"
+    },
+    "schematic": false,
+    "centroid_mni": [
+      0.403226,
+      -56.516129,
+      -37.290323
+    ],
+    "volume_mm3": 992.0,
+    "faces": 460,
+    "source_label": "24",
+    "source_centroid_mni": [
+      0.403226,
+      -56.516129,
+      -37.290323
+    ],
+    "voxel_size_mm": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "source_region": "Vermis_IX"
+  },
+  {
+    "id": 3531847942,
+    "name": "Cerebellar lobule V",
+    "side": "right",
+    "cat": "cerebellum",
+    "parents": [
+      "Brain",
+      "Cerebellum",
+      "Cerebellar lobules"
+    ],
+    "replaces": [
+      "Culmen",
+      "Anterior quadrangular lobule"
+    ],
+    "source": {
+      "atlas": "SUIT / Diedrichsen 2009, 2011 (MNIsegment)",
+      "citation": "Diedrichsen et al. (2009), NeuroImage 46:39–46, doi:10.1016/j.neuroimage.2009.01.045; Diedrichsen et al. (2011), NeuroImage 54:1786–1794, doi:10.1016/j.neuroimage.2010.10.035.",
+      "licence": "CC BY-NC 3.0",
+      "url": "https://diedrichsenlab.org/imaging/propatlas.htm",
+      "licence_url": "https://diedrichsenlab.org/imaging/suit_download.htm",
+      "space": "MNI152, SPM segmentation-normalized atlas, SUIT 2.6 AFNI distribution, 2 mm"
+    },
+    "schematic": false,
+    "centroid_mni": [
+      14.444113,
+      -51.135618,
+      -18.843517
+    ],
+    "volume_mm3": 5368.0,
+    "faces": 1698,
+    "source_label": "4",
+    "source_centroid_mni": [
+      14.444113,
+      -51.135618,
+      -18.843517
+    ],
+    "voxel_size_mm": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "source_region": "Right_V"
+  },
+  {
+    "id": 3652199308,
+    "name": "Cerebellar Crus I",
+    "side": "left",
+    "cat": "cerebellum",
+    "parents": [
+      "Brain",
+      "Cerebellum",
+      "Cerebellar lobules"
+    ],
+    "replaces": [
+      "Superior semilunar lobule"
+    ],
+    "source": {
+      "atlas": "SUIT / Diedrichsen 2009, 2011 (MNIsegment)",
+      "citation": "Diedrichsen et al. (2009), NeuroImage 46:39–46, doi:10.1016/j.neuroimage.2009.01.045; Diedrichsen et al. (2011), NeuroImage 54:1786–1794, doi:10.1016/j.neuroimage.2010.10.035.",
+      "licence": "CC BY-NC 3.0",
+      "url": "https://diedrichsenlab.org/imaging/propatlas.htm",
+      "licence_url": "https://diedrichsenlab.org/imaging/suit_download.htm",
+      "space": "MNI152, SPM segmentation-normalized atlas, SUIT 2.6 AFNI distribution, 2 mm"
+    },
+    "schematic": false,
+    "centroid_mni": [
+      -35.37739,
+      -68.512884,
+      -32.096426
+    ],
+    "volume_mm3": 19248.0,
+    "faces": 3554,
+    "source_label": "8",
+    "source_centroid_mni": [
+      -35.37739,
+      -68.512884,
+      -32.096426
+    ],
+    "voxel_size_mm": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "source_region": "Left_CrusI"
+  },
+  {
+    "id": 3672317575,
+    "name": "Cerebellar lobule IX",
+    "side": "left",
+    "cat": "cerebellum",
+    "parents": [
+      "Brain",
+      "Cerebellum",
+      "Cerebellar lobules"
+    ],
+    "replaces": [
+      "Tonsil of cerebellum"
+    ],
+    "source": {
+      "atlas": "SUIT / Diedrichsen 2009, 2011 (MNIsegment)",
+      "citation": "Diedrichsen et al. (2009), NeuroImage 46:39–46, doi:10.1016/j.neuroimage.2009.01.045; Diedrichsen et al. (2011), NeuroImage 54:1786–1794, doi:10.1016/j.neuroimage.2010.10.035.",
+      "licence": "CC BY-NC 3.0",
+      "url": "https://diedrichsenlab.org/imaging/propatlas.htm",
+      "licence_url": "https://diedrichsenlab.org/imaging/suit_download.htm",
+      "space": "MNI152, SPM segmentation-normalized atlas, SUIT 2.6 AFNI distribution, 2 mm"
+    },
+    "schematic": false,
+    "centroid_mni": [
+      -6.267327,
+      -54.617162,
+      -48.894389
+    ],
+    "volume_mm3": 4848.0,
+    "faces": 1304,
+    "source_label": "23",
+    "source_centroid_mni": [
+      -6.267327,
+      -54.617162,
+      -48.894389
+    ],
+    "voxel_size_mm": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "source_region": "Left_IX"
+  },
+  {
+    "id": 3923462229,
+    "name": "Cerebellar vermis Crus II",
+    "side": "median",
+    "cat": "cerebellum",
+    "parents": [
+      "Brain",
+      "Cerebellum",
+      "Cerebellar vermis"
+    ],
+    "replaces": [
+      "Tuber of vermis"
+    ],
+    "source": {
+      "atlas": "SUIT / Diedrichsen 2009, 2011 (MNIsegment)",
+      "citation": "Diedrichsen et al. (2009), NeuroImage 46:39–46, doi:10.1016/j.neuroimage.2009.01.045; Diedrichsen et al. (2011), NeuroImage 54:1786–1794, doi:10.1016/j.neuroimage.2010.10.035.",
+      "licence": "CC BY-NC 3.0",
+      "url": "https://diedrichsenlab.org/imaging/propatlas.htm",
+      "licence_url": "https://diedrichsenlab.org/imaging/suit_download.htm",
+      "space": "MNI152, SPM segmentation-normalized atlas, SUIT 2.6 AFNI distribution, 2 mm"
+    },
+    "schematic": false,
+    "centroid_mni": [
+      0.717949,
+      -75.641026,
+      -31.205128
+    ],
+    "volume_mm3": 624.0,
+    "faces": 294,
+    "source_label": "12",
+    "source_centroid_mni": [
+      0.717949,
+      -75.641026,
+      -31.205128
+    ],
+    "voxel_size_mm": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "source_region": "Vermis_CrusII"
+  },
+  {
+    "id": 3956670744,
+    "name": "Cerebellar Crus II",
+    "side": "right",
+    "cat": "cerebellum",
+    "parents": [
+      "Brain",
+      "Cerebellum",
+      "Cerebellar lobules"
+    ],
+    "replaces": [
+      "Inferior semilunar lobule"
+    ],
+    "source": {
+      "atlas": "SUIT / Diedrichsen 2009, 2011 (MNIsegment)",
+      "citation": "Diedrichsen et al. (2009), NeuroImage 46:39–46, doi:10.1016/j.neuroimage.2009.01.045; Diedrichsen et al. (2011), NeuroImage 54:1786–1794, doi:10.1016/j.neuroimage.2010.10.035.",
+      "licence": "CC BY-NC 3.0",
+      "url": "https://diedrichsenlab.org/imaging/propatlas.htm",
+      "licence_url": "https://diedrichsenlab.org/imaging/suit_download.htm",
+      "space": "MNI152, SPM segmentation-normalized atlas, SUIT 2.6 AFNI distribution, 2 mm"
+    },
+    "schematic": false,
+    "centroid_mni": [
+      25.383223,
+      -76.55522,
+      -40.887145
+    ],
+    "volume_mm3": 13256.0,
+    "faces": 3116,
+    "source_label": "13",
+    "source_centroid_mni": [
+      25.383223,
+      -76.55522,
+      -40.887145
+    ],
+    "voxel_size_mm": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "source_region": "Right_CrusII"
+  },
+  {
+    "id": 4035301502,
+    "name": "Cerebellar lobule VIIb",
+    "side": "left",
+    "cat": "cerebellum",
+    "parents": [
+      "Brain",
+      "Cerebellum",
+      "Cerebellar lobules"
+    ],
+    "replaces": [
+      "Gracile lobule"
+    ],
+    "source": {
+      "atlas": "SUIT / Diedrichsen 2009, 2011 (MNIsegment)",
+      "citation": "Diedrichsen et al. (2009), NeuroImage 46:39–46, doi:10.1016/j.neuroimage.2009.01.045; Diedrichsen et al. (2011), NeuroImage 54:1786–1794, doi:10.1016/j.neuroimage.2010.10.035.",
+      "licence": "CC BY-NC 3.0",
+      "url": "https://diedrichsenlab.org/imaging/propatlas.htm",
+      "licence_url": "https://diedrichsenlab.org/imaging/suit_download.htm",
+      "space": "MNI152, SPM segmentation-normalized atlas, SUIT 2.6 AFNI distribution, 2 mm"
+    },
+    "schematic": false,
+    "centroid_mni": [
+      -24.62166,
+      -66.967651,
+      -50.571027
+    ],
+    "volume_mm3": 5688.0,
+    "faces": 2064,
+    "source_label": "14",
+    "source_centroid_mni": [
+      -24.62166,
+      -66.967651,
+      -50.571027
+    ],
+    "voxel_size_mm": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "source_region": "Left_VIIb"
+  },
+  {
+    "id": 4074789645,
+    "name": "Fastigial nucleus",
+    "side": "left",
+    "cat": "cerebellum",
+    "parents": [
+      "Brain",
+      "Cerebellum",
+      "Deep cerebellar nuclei"
+    ],
+    "replaces": [],
+    "source": {
+      "atlas": "SUIT / Diedrichsen 2009, 2011 (MNIsegment)",
+      "citation": "Diedrichsen et al. (2009), NeuroImage 46:39–46, doi:10.1016/j.neuroimage.2009.01.045; Diedrichsen et al. (2011), NeuroImage 54:1786–1794, doi:10.1016/j.neuroimage.2010.10.035.",
+      "licence": "CC BY-NC 3.0",
+      "url": "https://diedrichsenlab.org/imaging/propatlas.htm",
+      "licence_url": "https://diedrichsenlab.org/imaging/suit_download.htm",
+      "space": "MNI152, SPM segmentation-normalized atlas, SUIT 2.6 AFNI distribution, 2 mm"
+    },
+    "schematic": false,
+    "centroid_mni": [
+      -1.333333,
+      -53.0,
+      -27.333333
+    ],
+    "volume_mm3": 48.0,
+    "faces": 40,
+    "source_label": "33",
+    "source_centroid_mni": [
+      -1.333333,
+      -53.0,
+      -27.333333
+    ],
+    "voxel_size_mm": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "source_region": "Left_Fastigial"
+  },
+  {
+    "id": 4228206341,
+    "name": "Dentate nucleus",
+    "side": "right",
+    "cat": "cerebellum",
+    "parents": [
+      "Brain",
+      "Cerebellum",
+      "Deep cerebellar nuclei"
+    ],
+    "replaces": [],
+    "source": {
+      "atlas": "SUIT / Diedrichsen 2009, 2011 (MNIsegment)",
+      "citation": "Diedrichsen et al. (2009), NeuroImage 46:39–46, doi:10.1016/j.neuroimage.2009.01.045; Diedrichsen et al. (2011), NeuroImage 54:1786–1794, doi:10.1016/j.neuroimage.2010.10.035.",
+      "licence": "CC BY-NC 3.0",
+      "url": "https://diedrichsenlab.org/imaging/propatlas.htm",
+      "licence_url": "https://diedrichsenlab.org/imaging/suit_download.htm",
+      "space": "MNI152, SPM segmentation-normalized atlas, SUIT 2.6 AFNI distribution, 2 mm"
+    },
+    "schematic": false,
+    "centroid_mni": [
+      15.943396,
+      -58.990566,
+      -34.754717
+    ],
+    "volume_mm3": 1696.0,
+    "faces": 632,
+    "source_label": "30",
+    "source_centroid_mni": [
+      15.943396,
+      -58.990566,
+      -34.754717
+    ],
+    "voxel_size_mm": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "source_region": "Right_Dentate"
+  },
+  {
+    "id": 4274567860,
+    "name": "Cerebellar lobule VI",
+    "side": "left",
+    "cat": "cerebellum",
+    "parents": [
+      "Brain",
+      "Cerebellum",
+      "Cerebellar lobules"
+    ],
+    "replaces": [
+      "Posterior quadrangular lobule"
+    ],
+    "source": {
+      "atlas": "SUIT / Diedrichsen 2009, 2011 (MNIsegment)",
+      "citation": "Diedrichsen et al. (2009), NeuroImage 46:39–46, doi:10.1016/j.neuroimage.2009.01.045; Diedrichsen et al. (2011), NeuroImage 54:1786–1794, doi:10.1016/j.neuroimage.2010.10.035.",
+      "licence": "CC BY-NC 3.0",
+      "url": "https://diedrichsenlab.org/imaging/propatlas.htm",
+      "licence_url": "https://diedrichsenlab.org/imaging/suit_download.htm",
+      "space": "MNI152, SPM segmentation-normalized atlas, SUIT 2.6 AFNI distribution, 2 mm"
+    },
+    "schematic": false,
+    "centroid_mni": [
+      -22.503958,
+      -58.986807,
+      -24.919525
+    ],
+    "volume_mm3": 12128.0,
+    "faces": 2714,
+    "source_label": "5",
+    "source_centroid_mni": [
+      -22.503958,
+      -58.986807,
+      -24.919525
+    ],
+    "voxel_size_mm": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "source_region": "Left_VI"
+  }
+]
