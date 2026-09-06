@@ -377,9 +377,11 @@ function boundsOf(ids) {
   }
   return box;
 }
+const HEAD = new T.Box3(new T.Vector3(-95, -85, -125), new T.Vector3(95, 100, 110));   // MNI head volume in scene units; nerves and vessels that run on into the neck are framed only within it
 function focus(ids) {
   const box = boundsOf(ids);
   if (box.isEmpty()) return;
+  const clipped = box.clone().intersect(HEAD); if (!clipped.isEmpty()) box.copy(clipped);
   hoverEl.style.display = 'none';
   const sph = box.getBoundingSphere(new T.Sphere());
   const dist = Math.max(sph.radius, 60) / Math.sin(camera.fov * Math.PI / 360) * 1.8;
