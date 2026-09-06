@@ -76,7 +76,9 @@ Two special links make the lesson interactive — use them generously, they are 
 from the story to the anatomy and back:
 - `<a data-node="Putamen">the putamen</a>` — selects that structure (exact tree name; add
   `data-side="left"` to pick a side). The brain lights it and the *Structure* view shows its write-up.
-- `<a data-path="Corticospinal (pyramidal) tract">the corticospinal tract</a>` — draws that pathway.
+- `<a data-path="Corticospinal (pyramidal) tract">the corticospinal tract</a>` — draws that pathway. Add
+  `data-side="right"` to draw the right-sided route; without it, the link uses the side the current
+  step draws that pathway on (or left).
 
 Available CSS classes you may use: `sec` (small uppercase section label), `lead` (larger opening
 paragraph), `dim` (muted text), `b` on a `<ul>` (bulleted list with spacing), `kbd` (key cap).

@@ -536,7 +536,7 @@ async function showStep(fly = true) {
   const [html, sources] = await Promise.all([scnCache.get(key), srcKey ? scnCache.get(srcKey) : '']);
   if (scn?.s !== sc || scn.i !== i || scn.view !== 'scenario') return;
   const lit = (st.structures ?? []).map(x => { const [name, side] = x.split('|'); const n = byName.get(name); return n ? `<span class="chip" data-node="${esc(name)}" ${side ? `data-side="${side}"` : ''}>${esc(name)}${side ? ` <span class="dim">${side}</span>` : ''}</span>` : ''; }).join('');
-  const drawn = (st.pathways ?? []).map(x => { const [name] = x.split('|'); const pw = pathways.find(p => p.name === name); return pw ? `<span class="chip" data-path="${esc(name)}"><span class="sw" style="border-radius:50%;background:${pathColor(pw)}"></span>${esc(name)}</span>` : ''; }).join('');
+  const drawn = (st.pathways ?? []).map(x => { const [name, side] = x.split('|'); const pw = pathways.find(p => p.name === name); return pw ? `<span class="chip" data-path="${esc(name)}" ${side ? `data-side="${side}"` : ''}><span class="sw" style="border-radius:50%;background:${pathColor(pw)}"></span>${esc(name)}${side ? ` <span class="dim">${side}</span>` : ''}</span>` : ''; }).join('');
   info.innerHTML = viewToggle()
     + `<p class="crumb"><a data-sc="">Scenarios</a> <span class="dim">/</span> ${esc(sc.group)} <span class="dim">/</span> ${esc(sc.title)}</p>`
     + `<h1>${esc(st.title)}</h1><p class="meta">step ${i + 1} of ${sc.steps.length} · <span class="kbd">←</span> <span class="kbd">→</span></p>`
@@ -612,7 +612,7 @@ document.addEventListener('click', e => {
   if (a.dataset.node && scn && a.dataset.side) { path = null; const n = byName.get(a.dataset.node); if (n) { select(n, n.sides?.[a.dataset.side] != null ? [n.sides[a.dataset.side]] : n.ids); return; } }
   if (a.dataset.nav === 'tree') { path = null; select(tree); }
   else if (a.dataset.nav === 'paths') showPathways();
-  else if (a.dataset.path) followPath(pathways.find(p => p.name === a.dataset.path));
+  else if (a.dataset.path) { const pw = pathways.find(p => p.name === a.dataset.path); if (!pw) return; const stepSide = scn ? (scn.s.steps[scn.i].pathways ?? []).map(x => x.split('|')).find(([n]) => n === pw.name)?.[1] : null; followPath(pw, 0, a.dataset.side || stepSide || undefined); }
   else if (a.dataset.step != null) { const i = +a.dataset.step; if (path && i >= 0 && i < path.p.stations.length) followPath(path.p, i, path.side); }
   else { path = null; const n = byName.get(a.dataset.node); if (n) select(n, a.dataset.id ? [+a.dataset.id] : n.ids); }
 });
