@@ -1228,5 +1228,131 @@
   "authors": "Alheid GF et al.",
   "year": 1988,
   "pmid": "3059226"
+ },
+ "bartsch2006": {
+  "title": "Selective affection of hippocampal CA-1 neurons in patients with transient global amnesia without long-term sequelae.",
+  "authors": "Bartsch T et al.",
+  "year": 2006,
+  "pmid": "17003071"
+ },
+ "west1990": {
+  "title": "Unbiased stereological estimation of the number of neurons in the human hippocampus.",
+  "authors": "West MJ et al.",
+  "year": 1990,
+  "pmid": "2358525"
+ },
+ "maresh2008": {
+  "title": "Principles of glomerular organization in the human olfactory bulb--implications for odor processing.",
+  "authors": "Maresh A et al.",
+  "year": 2008,
+  "pmid": "18612420"
+ },
+ "okeefe1971": {
+  "title": "The hippocampus as a spatial map. Preliminary evidence from unit activity in the freely-moving rat.",
+  "authors": "O'Keefe J et al.",
+  "year": 1971,
+  "pmid": "5124915"
+ },
+ "kirino1982": {
+  "title": "Delayed neuronal death in the gerbil hippocampus following ischemia.",
+  "authors": "Kirino T",
+  "year": 1982,
+  "pmid": "7093691"
+ },
+ "wei2015": {
+  "title": "Processing of visually evoked innate fear by a non-canonical thalamic pathway.",
+  "authors": "Wei P et al.",
+  "year": 2015,
+  "pmid": "25854147"
+ },
+ "mcewen1999": {
+  "title": "Stress and hippocampal plasticity.",
+  "authors": "McEwen BS",
+  "year": 1999,
+  "pmid": "10202533"
+ },
+ "narabayashi1963": {
+  "title": "Stereotaxic amygdalotomy for behavior disorders.",
+  "authors": "NARABAYASHI H et al.",
+  "year": 1963,
+  "pmid": "13937583"
+ },
+ "boesveldt2017": {
+  "title": "Anosmia-A Clinical Review.",
+  "authors": "Boesveldt S et al.",
+  "year": 2017,
+  "pmid": "28531300"
+ },
+ "osullivan2001": {
+  "title": "MRI hyperintensities of the temporal lobe and external capsule in patients with CADASIL.",
+  "authors": "O'Sullivan M et al.",
+  "year": 2001,
+  "pmid": "11245715"
+ },
+ "selden1998": {
+  "title": "Trajectories of cholinergic pathways within the cerebral hemispheres of the human brain.",
+  "authors": "Selden NR et al.",
+  "year": 1998,
+  "pmid": "9874478"
+ },
+ "catani2005": {
+  "title": "Perisylvian language networks of the human brain.",
+  "authors": "Catani M et al.",
+  "year": 2005,
+  "pmid": "15597383"
+ },
+ "yeatman2014": {
+  "title": "The vertical occipital fasciculus: a century of controversy resolved by in vivo measurements.",
+  "authors": "Yeatman JD et al.",
+  "year": 2014,
+  "pmid": "25404310"
+ },
+ "heinrich2004": {
+  "title": "Clinicoradiologic subtypes of Marchiafava-Bignami disease.",
+  "authors": "Heinrich A et al.",
+  "year": 2004,
+  "pmid": "15372245"
+ },
+ "fisher1982": {
+  "title": "Lacunar strokes and infarcts: a review.",
+  "authors": "Fisher CM",
+  "year": 1982,
+  "pmid": "7048128"
+ },
+ "yeh2018": {
+  "title": "Population-averaged atlas of the macroscale human structural connectome and its network topology.",
+  "authors": "Yeh FC et al.",
+  "year": 2018,
+  "pmid": "29758339"
+ },
+ "mandonnet2018": {
+  "title": "The Nomenclature of Human White Matter Association Pathways: Proposal for a Systematic Taxonomic Anatomical Classification.",
+  "authors": "Mandonnet E et al.",
+  "year": 2018,
+  "pmid": "30459566"
+ },
+ "lindenberg2012": {
+  "title": "Predicting functional motor potential in chronic stroke patients using diffusion tensor imaging.",
+  "authors": "Lindenberg R et al.",
+  "year": 2012,
+  "pmid": "21538700"
+ },
+ "caverzasi2014": {
+  "title": "Q-ball of inferior fronto-occipital fasciculus and beyond.",
+  "authors": "Caverzasi E et al.",
+  "year": 2014,
+  "pmid": "24945305"
+ },
+ "kamali2013": {
+  "title": "Tracing superior longitudinal fasciculus connectivity in the human brain using high resolution diffusion tensor tractography.",
+  "authors": "Kamali A et al.",
+  "year": 2014,
+  "pmid": "23288254"
+ },
+ "vergani2014": {
+  "title": "White matter connections of the supplementary motor area in humans.",
+  "authors": "Vergani F et al.",
+  "year": 2014,
+  "pmid": "24741063"
  }
 }
