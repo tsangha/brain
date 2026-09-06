@@ -59,7 +59,8 @@
   .lesson table { border-collapse: collapse; font-size: 12.5px; margin: 8px 0 12px; } .lesson td, .lesson th { border-bottom: 1px solid #1b1b1f; padding: 4px 8px 4px 0; text-align: left; vertical-align: top; }
   .lesson details { margin: 8px 0; } .lesson summary { cursor: pointer; color: #9a9aa2; } .lesson blockquote { margin: 8px 0; padding-left: 12px; border-left: 2px solid #2f4a7a; color: #b8b8be; }
   .lesson a[data-node], .lesson a[data-path] { border-bottom: 1px dotted #3a4a70; }
-  .stepnav { display: flex; justify-content: space-between; margin: 26px 0 0; padding-top: 12px; border-top: 1px solid var(--line); font-size: 13px; }
+  .stepnav { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin: 26px 0 0; padding-top: 12px; border-top: 1px solid var(--line); font-size: 13px; }
+  .stepnav a:last-child { text-align: right; }
   #paths a { display: flex; align-items: center; gap: 8px; padding: 3px 8px; border-radius: 5px; color: #c9c9cf; font-size: 13px; }
   #paths a:hover { background: #151519; } #paths a.sel { background: #1a2036; color: #fff; }
   #paths i { width: 7px; height: 7px; border-radius: 50%; flex: none; }
