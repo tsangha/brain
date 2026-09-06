@@ -1,0 +1,38 @@
+{
+  "id": "taste-an-orange",
+  "title": "Taste an orange",
+  "group": "Sensing",
+  "premise": "A bite of orange reveals how the tongue, nose and sense of touch make one flavour—and why a blocked nose takes so much away.",
+  "steps": [
+    {
+      "title": "The first sweet–sour burst",
+      "html": "01.html",
+      "structures": [],
+      "pathways": []
+    },
+    {
+      "title": "Three nerves carry the news",
+      "html": "02.html",
+      "structures": ["Facial nerve (VII)", "Vagus nerve (X)", "Medulla oblongata", "Thalamus"],
+      "pathways": ["Gustatory pathway"]
+    },
+    {
+      "title": "The brain reads the bite",
+      "html": "03.html",
+      "structures": ["Insula", "Postcentral gyrus", "Trigeminal nerve (V)"],
+      "pathways": []
+    },
+    {
+      "title": "Where orange flavour comes from",
+      "html": "04.html",
+      "structures": ["Olfactory nerve (I)", "Piriform Cortex", "Insula", "Lateral orbitofrontal cortex", "Medial orbitofrontal cortex"],
+      "pathways": []
+    },
+    {
+      "title": "Why a cold makes it bland",
+      "html": "05.html",
+      "structures": ["Olfactory nerve (I)", "Insula", "Lateral orbitofrontal cortex"],
+      "pathways": []
+    }
+  ]
+}

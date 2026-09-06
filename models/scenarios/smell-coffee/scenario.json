@@ -1,0 +1,38 @@
+{
+  "id": "smell-coffee",
+  "title": "Smell coffee",
+  "group": "Sensing",
+  "premise": "A cup of coffee turns airborne molecules into a familiar smell, a remembered kitchen and a reason to move closer.",
+  "steps": [
+    {
+      "title": "A smell begins as a pattern",
+      "html": "01.html",
+      "structures": ["Olfactory nerve (I)"],
+      "pathways": []
+    },
+    {
+      "title": "The shortcut into cortex",
+      "html": "02.html",
+      "structures": ["Olfactory nerve (I)", "Piriform Cortex", "Corticomedial group", "Entorhinal cortex"],
+      "pathways": ["Olfactory pathway"]
+    },
+    {
+      "title": "That’s coffee",
+      "html": "03.html",
+      "structures": ["Piriform Cortex", "Lateral orbitofrontal cortex", "Medial orbitofrontal cortex", "Mediodorsal nucleus"],
+      "pathways": []
+    },
+    {
+      "title": "A kitchen comes back",
+      "html": "04.html",
+      "structures": ["Corticomedial group", "Basolateral complex", "Entorhinal cortex", "Hippocampus"],
+      "pathways": ["Olfactory-amygdala-entorhinal route"]
+    },
+    {
+      "title": "You move towards the cup",
+      "html": "05.html",
+      "structures": ["Medial orbitofrontal cortex", "Nucleus accumbens", "Lateral hypothalamus", "Precentral gyrus"],
+      "pathways": []
+    }
+  ]
+}
