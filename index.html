@@ -524,7 +524,7 @@ const scnRoutes = () => scn ? (scn.s.steps[scn.i].pathways ?? []).map(x => { con
 const scnRouteIds = () => scnRoutes().flatMap(r => r.sts.flatMap(st => st.ids));
 /* schematic: each route as a vertical chain of stations (full names, read top to bottom); lit structures filled, current station ringed; a loose column for lit structures not on a route */
 let schemaOn = true;
-const shortName = n => { const t = n.replace(/\s*\(.*?\)\s*/g, ' ').trim(); return t.length > 26 ? t.slice(0, 25) + '…' : t; };
+const shortName = (n, max = 26) => { const t = n.replace(/\s*\(.*?\)\s*/g, ' ').trim(); return t.length > max ? t.slice(0, max - 1) + '…' : t; };
 function schematic() {
   const el = document.getElementById('schema');
   let cols = [], lit = new Set(), curIds = new Set();
@@ -539,11 +539,11 @@ function schematic() {
   let svg = '';
   cols.forEach((col, ci) => {
     const x = ci * CW + 8, n = col.sts.length;
-    svg += `<text x="${x}" y="10" class="t">${esc(col.name.toUpperCase().slice(0, 30))}</text>`;
+    const maxCh = Math.floor((CW - 14) / 6.4), head = col.name.toUpperCase(); svg += `<text x="${x}" y="10" class="t"><title>${esc(col.name)}</title>${esc(head.length > maxCh ? head.slice(0, maxCh - 1) + '…' : head)}</text>`;
     if (!col.loose && n > 1) svg += `<path d="M${x + 4} ${TOP + LH / 2} L${x + 4} ${TOP + LH / 2 + LH * (n - 1)}" stroke="${col.color}" stroke-opacity=".5" stroke-width="1.2" fill="none"/>`;
     col.sts.forEach((st, i) => {
       const y = TOP + LH / 2 + LH * i, isLit = st.ids.some(id => lit.has(id)), isCur = st.ids.some(id => curIds.has(id));
-      svg += `<g class="n" data-node="${esc(st.name)}" data-side="${st.side ?? ''}"><circle cx="${x + 4}" cy="${y}" r="${isCur ? 4.5 : 3}" fill="${isLit || isCur ? col.color : '#0d0d0f'}" stroke="${col.color}" stroke-width="${isCur ? 2 : 1.2}"/><text x="${x + 14}" y="${y + 3.5}" class="${isLit || isCur ? 'on' : ''}"><title>${esc(st.name)}</title>${esc(shortName(st.name))}</text>${!col.loose && col.cross.includes(st.name) && i < n - 1 ? `<text x="${x + 14}" y="${y + LH / 2 + 3}" style="fill:${col.color};font-size:8px">⤭ crosses</text>` : ''}</g>`;
+      svg += `<g class="n" data-node="${esc(st.name)}" data-side="${st.side ?? ''}"><circle cx="${x + 4}" cy="${y}" r="${isCur ? 4.5 : 3}" fill="${isLit || isCur ? col.color : '#0d0d0f'}" stroke="${col.color}" stroke-width="${isCur ? 2 : 1.2}"/><text x="${x + 14}" y="${y + 3.5}" class="${isLit || isCur ? 'on' : ''}"><title>${esc(st.name)}</title>${esc(shortName(st.name, Math.floor((CW - 22) / 6.4)))}</text>${!col.loose && col.cross.includes(st.name) && i < n - 1 ? `<text x="${x + 14}" y="${y + LH / 2 + 3}" style="fill:${col.color};font-size:8px">⤭ crosses</text>` : ''}</g>`;
     });
   });
   el.innerHTML = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${svg}</svg>`;
