@@ -148,7 +148,7 @@ if parts:
             p['stations'] = [rename(s) for s in p['stations']]; p['cross'] = [renames.get(c, c) for c in p.get('cross', [])]
             merged.append(p); seen.add(p['name'])
     json.dump(merged, open('models/pathways.json', 'w'), indent=0, ensure_ascii=False)
-labels = set(leaves) | set(members) | cortex_names | {'Cerebral cortex'}
+labels = set(leaves) | set(members) | cortex_names | {'Cerebral cortex'} | {a['name'] for a in atlas} | {p for a in atlas for p in a['parents']}
 bad = [(p['name'], s) for p in json.load(open('models/pathways.json')) for s in p['stations'] if s.split('|')[0] not in labels]
 if bad: print('unknown stations:', bad); sys.exit(1)
 def count(n): return 1 + sum(count(c) for c in n.get('children', []))
