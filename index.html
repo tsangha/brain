@@ -2,7 +2,7 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Brain</title>
+<title>Brain — Tajwar Singh Sangha</title>
 <style>
   :root { color-scheme: dark; --bg: #0a0a0b; --pane: #0d0d0f; --line: #1b1b1f; --fg: #e4e4e6; --mute: #6b6b72; --dim: #45454c; --acc: #8ab4f8; --mono: ui-monospace, SFMono-Regular, Menlo, monospace; }
   html, body { margin: 0; height: 100%; background: var(--bg); color: var(--fg); font: 13.5px/1.5 system-ui, -apple-system, "Inter", sans-serif; overflow: hidden; }
@@ -24,6 +24,8 @@
   #modes button { background: #141417; border: 1px solid #222; color: #9a9aa2; font: 11.5px system-ui; padding: 4px 9px; border-radius: 5px; cursor: pointer; }
   #modes button.on { background: #1d2a44; border-color: #2f4a7a; color: #cfe0ff; }
   /* left pane */
+  .home-back { display: inline-block; padding: 0 14px 6px; font: 11px var(--mono); color: var(--mute); }
+  .home-back:hover { color: var(--fg); }
   .lh { display: flex; justify-content: space-between; align-items: baseline; padding: 0 14px 8px; }
   .lh b { font-weight: 600; font-size: 14px; }
   .lh span { font: 11px var(--mono); color: var(--mute); }
@@ -95,6 +97,7 @@
 </style>
 <body>
 <nav id="left">
+  <a class="home-back" href="/">&larr; tajwarsangha.com</a>
   <div class="lh"><b>Brain</b><span id="count"></span></div>
   <input id="search" placeholder="Search structures" autocomplete="off">
   <div id="tree"></div>
@@ -822,9 +825,10 @@ addEventListener('keydown', e => {
 });
 
 /* ---------- knowledge ---------- */
+const hasBookPdf = location.hostname === 'localhost' || location.hostname === '127.0.0.1';
 function bookHtml(name) {
   const b = book[name]; if (!b) return '';
-  const ch = c => `<div class="ref"><span class="y">ch. ${c.ch}</span><div><b>${esc(c.title)}</b><div class="m links">${c.pages.map(([pdf, p]) => `<a href="book.pdf#page=${pdf}" target="_blank">p.${p}</a>`).join('')}</div></div></div>`;
+  const ch = c => `<div class="ref"><span class="y">ch. ${c.ch}</span><div><b>${esc(c.title)}</b><div class="m links">${c.pages.map(([pdf, p]) => hasBookPdf ? `<a href="book.pdf#page=${pdf}" target="_blank">p.${p}</a>` : `<span style="margin-right:10px">p.${p}</span>`).join('')}</div></div></div>`;
   return `<div class="sec">Principles of Neural Science</div><p class="dim" style="font-size:12px">${b.n} mentions · chapters ranked by relevance</p>${b.chapters.map(ch).join('')}`;
 }
 async function wiki(q) {
